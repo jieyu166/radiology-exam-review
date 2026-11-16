@@ -1,13 +1,15 @@
 ---
-concepts: [giant-cell-tumor]
+concepts:
+  - giant-cell-tumor
 name: Giant Cell Tumor of Bone (GCT)
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - giant cell tumor
   - GCT
   - osteoclastoma
   - 巨細胞瘤
-dateRev: 2026-07-12
+dateRev: 2026-11-16
 ---
 
 # giant-cell-tumor
@@ -25,7 +27,8 @@ dateRev: 2026-07-12
 
 ### 平片（判讀骨架）
 - **位置三要素**：**長骨末端 meta-epiphyseal、偏心 (eccentric)、延伸至軟骨下/關節面**。約 84–99% 的病灶延伸至距關節面 1 cm 以內，是強支持徵象。[^2][^3]
-- **骨成熟後（closed physis）**：好發第三、四十年（約 80% 在 20–55 歲），骨骺已閉合;此點與骨骺未閉合的 chondroblastoma 對比。[^2]
+- **骨成熟後（closed physis）**：約 80% 在 20–50 歲（Chakarun、Radiopaedia；SICOT-J 綜述寫 20–55 歲）、高峰 3rd decade，97–99% 發生在 physis 已閉合時;此點與骨骺未閉合的 chondroblastoma 對比。[^2][^4]
+- **起源**：起於 metaphysis，physis 閉合後才延伸進 epiphysis 到關節下;Chakarun 據其所知無跨越未閉 physis 的報告[^2]，但 Resnick Fig 21.70 圖說有骨骼未成熟病例穿過 physis 進入 epiphysis[^5]，屬文獻分歧。
 - **溶骨型態**：**地圖狀 (geographic) 溶骨**、**窄移行帶 (narrow zone of transition) 但無硬化邊 (non-sclerotic margin)**——「偏心頂關節面、邊緣不硬化」即抓住核心。[^2][^3]
 - **無基質鈣化、無周邊骨膜反應**：GCT 不產生礦化腫瘤基質;除非合併病理性骨折，否則無骨膜反應。[^3]
 - **皮質**：可變薄、膨脹、甚至破壞;CT 評估皮質殼 (cortical shell) 與其完整性最佳。[^3]
@@ -63,7 +66,8 @@ dateRev: 2026-07-12
 [^1]: **Campanacci 影像分級（article 級）**。Campanacci M et al. *Giant-cell tumor of bone*. J Bone Joint Surg Am. 1987;69(1):106-114（doi:10.2106/00004623-198769010-00018）;分級內容並經 Sobti A et al. *Giant cell tumor of bone – an overview*. Arch Bone Jt Surg. 2016;4(1):2-9（PMC4733230）及下列 review 複核：Grade 1 latent／Grade 2 active／Grade 3 aggressive 與對應治療策略。
 [^2]: **review（article 級，PMC 開放全文）**。van der Heijden L 等綜論與 Chakarun CJ et al. *Giant cell tumor of bone: review, mimics, and new developments in treatment*. RadioGraphics. 2013;33(1):197-211（doi:10.1148/rg.331125089）;經 *Giant cell tumor of bone revisited*. SICOT-J. 2017;3:54（doi:10.1051/sicotj/2017041, PMC5598212）查證：meta-epiphyseal、軟骨下延伸（84–99% 距關節面 1 cm 內）、closed physis（約 80% 在 20–55 歲）、好發遠端股骨 23–30%／近端脛骨 20–25%／遠端橈骨 10–12%／薦骨 4–9%、multicentric <1%;MRI T1 低-中、T2 高、含鐵血黃素低訊號、次發 ABC fluid-fluid levels 10–14%;肺轉移 2–5%、惡性轉化 5–10%（次發惡性 ~87%，放療相關 ~76%）。
 [^3]: **review（article 級，PMC 開放全文）**。*Radiological Features of Giant Cell Tumours of Bone*（PMC7381871）與 *Imaging of giant cell tumor of bone*（PMC2989147）：地圖狀溶骨、**窄移行帶非硬化緣**、無基質礦化、無骨膜反應（除非病理性骨折）、CT 評估皮質殼;MRI 腫塊內低 T2 訊號、CT 對應 T2 hypointense rim 支持 GCT;DDx——fluid-fluid levels 為 ABC 特徵、棕色瘤需結合 PTH／高血鈣、chondroblastoma 骨骺且 MRI 明顯骨髓水腫、clear cell chondrosarcoma 骨骺惡性、giant cell-rich／telangiectatic osteosarcoma 膨脹但少大量骨樣基質。
-[^4]: **Radiopaedia（snippet/403，未實讀全文）** *Giant cell tumour of bone*. Radiopaedia.org, rID 1385, DOI [10.53347/rID-1385](https://doi.org/10.53347/rID-1385)（搜尋摘要 accessed 2026-07-12）——骨骺閉合後 20–40 歲、長骨末端偏心延伸至軟骨下、遠端股骨最常見；次發 ABC 達 10–14%（fluid-fluid levels）；肺轉移約 2–5%（文獻 1–6%）屬良性肺植入。與既有白名單 Tier-1（Chakarun RadioGraphics 2013）一致。
+[^4]: **Radiopaedia** Amini B, Knipe H, Rachcoff A, et al. *Giant cell tumour of bone*. Radiopaedia.org, rID 1385, DOI [10.53347/rID-1385](https://doi.org/10.53347/rID-1385)，last revised 2026-11-07（2026-11-16 讀全文：80% 在 20–50 歲、高峰 20–30 歲；97–99% physis 已閉合；推測起於 metaphysis 側）。舊版依搜尋摘要記為「骨骺閉合後 20–40 歲」，已更正;其餘：長骨末端偏心延伸至軟骨下、遠端股骨最常見；次發 ABC 達 10–14%（fluid-fluid levels）；肺轉移約 2–5%（文獻 1–6%）屬良性肺植入。與既有白名單 Tier-1（Chakarun RadioGraphics 2013）一致。
+[^5]: Resnick D, Jacobson JA, Chung CB, Kransdorf MJ, Pathria MN. Tumors and Tumor-like Lesions of Bone. In: Resnick's Bone and Joint Imaging. 4th ed. Ch. 21. Elsevier; 2025.（ClinicalKey，2026-11-16）
 
 ## 題目
 > [!question]- Which of the following lesions does not present matrix mineralization? (2021-202)
