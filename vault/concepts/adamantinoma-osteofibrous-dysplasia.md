@@ -46,16 +46,37 @@ dateRev: 2026-11-16
 | 外觀 | 皮質內溶骨、硬化緣，可毛玻璃或泡泡狀；無骨膜反應；可前彎[^2][^5] | 皮質型多分葉溶骨，至少部分硬化緣；X 光只見 15% 穿出皮質，實際約 50%[^1] |
 | 髓腔 | 來源分歧：STATdx DDx 頁說應限於皮質[^3]；STATdx OFD 本文說典型由皮質延伸進髓腔[^2]；Resnick 說較大者會侵入[^10] | 多數侵入；只限於皮質者 <10%[^1][^3] |
 
-- 經典實證：年齡加 X 光徵象區分 FD（含 OFD）與 adamantinoma，正確率 87% 與 95%；偏向 FD 的是年輕、毛玻璃、前彎、沒有多層骨膜反應、沒有 moth-eaten 破壞[^11]。
+- 經典實證：年齡加 X 光徵象區分 FD（含 OFD）與 adamantinoma，正確率 87% 與 95%；偏向 FD 的是年輕、毛玻璃、前彎、沒有多層骨膜反應、沒有 moth-eaten 破壞[^11]。該研究為 FD 46 例、adamantinoma 22 例，用年齡加 4 個 X 光徵象做判別分析[^11]。
+
+**其他來源並列（數字不同處）**
+- **OFD 年齡**：Grainger 出生到 40 歲、近 50% 在 10 歲以下[^13]；Resnick 多在 first two decades（0–19 歲）[^10]；Radiopaedia 最常見約 10 歲，最大報告 63 歲[^5]。成人罕見但非不可能。
+- **OFD 部位**：脛骨 >90%（Grainger）[^13]、90%（Resnick）[^10]；同側腓骨 20%（STATdx、Grainger）[^2][^13]。
+- **Adamantinoma 年齡**：Radiopaedia 多在 2nd–5th decades（10–49 歲），占原發骨腫瘤 <1%[^4]；Resnick 也寫 2nd–5th decades、女性發病較早[^10]；STATdx median 25–35 歲（範圍 3–86）[^1]。
+- **Adamantinoma 脛骨比例**：STATdx 85–90%[^1]、Resnick 80–90%[^10]、Radiopaedia 寫最多 85% 在脛骨中段骨幹[^4]。
+- **多灶**：STATdx 同骨多發 27%、Resnick 可高達 50%；同側腓骨 STATdx 10%、Resnick 10–50%[^1][^10]。
+- **大小**：Khanna 脛骨 24 例（OFD 5、OFD-like adamantinoma 11、adamantinoma 8）平均長度 OFD 6.1 cm、OFD-like 6.5 cm、adamantinoma 13.2 cm[^12]；與上表 STATdx 平均約 10 cm 不同，並列。
+
+**皮質起源與 X 光型態**
+- OFD：STATdx 寫**起自皮質**、溶骨夾硬化、geographic 有硬化緣、多房、常多灶[^2]；Resnick 寫外圍有硬化帶、呈 bubblelike 或 ground glass，較大病灶會侵入髓腔[^10]；Grainger 寫約 1/3 完全侵犯髓腔，這種情況要懷疑 OFD-like adamantinoma[^13]。
+- Adamantinoma：以皮質為基底、多分葉溶骨、膨脹[^1]。Khanna：adamantinoma 8 例中 7 例邊緣呈 **moth-eaten**、7 例在軸切面 MRI **完全侵犯髓腔**；OFD 與 OFD-like 則少見完全髓腔侵犯[^12]。
+- **和 FD 的分界**：Radiopaedia 寫 FD 以髓腔為主、較均質，沒有 OFD 的分區現象（zonal phenomenon）[^5]。說法分歧：Resnick 寫 OFD 絕大多數可與 FD 區分[^10]；STATdx 寫脛骨 FD 常起自皮質，X 光上可能無法與 OFD 區分[^2]。見 [[fibrous-dysplasia]]。
 
 ### MRI
 - Adamantinoma：單一分葉灶，或病灶內多發小結節；可見被正常骨隔開的分離病灶；強烈均質強化[^6]。
 - 髓腔侵犯越完整越支持 adamantinoma[^1]。
 - MRI 特徵與組織亞型無關，無法區分 OFD-like 與 classic[^1][^6]。
+- Van der Woude 22 例的細節：全部位於脛骨骨幹，19/22 在前側皮質，12 例延伸到髓腔；全部呈強烈、均質的靜態強化；6 例有被正常骨隔開的分離病灶[^6]。
+- STATdx（adamantinoma）：髓腔侵犯 60%、MR 上皮質突破 32–50%、軟組織腫塊 9%、強化瀰漫均質且強烈[^1]。
+- **OFD 的 MRI**：STATdx 皮質膨出 58%、內部低訊號帶與多房 91%、強化明顯且多不均質[^2]；Radiopaedia 寫強化瀰漫但不如 adamantinoma 強[^5]。
+- 軸切面 MRI 看到大範圍病灶、moth-eaten 邊緣、完全侵犯髓腔，偏向 classic adamantinoma（Khanna）[^12]。
 
 ### 切片陷阱
 - 上皮細胞集中在病灶中央，周邊切片可能只取到 OFD 樣組織；有研究 24 例中 21% 在手術標本升級為 adamantinoma[^1]。
 - 細針抽吸無法診斷 OFD，需從中央取足量 core[^2]。
+- Khanna 原文：19 例有針刺切片者，4 例切片結果與手術病理不同，其中 3 例由 OFD／OFD-like adamantinoma 升級為 classic adamantinoma；這 3 例的影像本來就較像 adamantinoma，作者認為影像可協助避免誤診[^12]。
+
+### 預後（數字並列）
+- STATdx：只做邊緣切除復發 90%、轉移 12–29%[^1]；Radiopaedia：轉移 15–30%、10 年存活可達 92%[^4]。
 
 ## 鑑別
 
@@ -95,6 +116,8 @@ dateRev: 2026-11-16
 [^9]: Gaillard F, Knipe H, Silverstone L, et al. Non-ossifying fibroma. Radiopaedia.org, rID 1731. doi:10.53347/rID-1731. Last revised 2026-09-29.
 [^10]: Resnick D, Jacobson JA, Chung CB, Kransdorf MJ, Pathria MN. Tumors and Tumor-like Lesions of Bone. In: Resnick's Bone and Joint Imaging. 4th ed. Ch. 21, pp. 361-434. Elsevier; 2025.
 [^11]: Bloem JL, van der Heul RO, Schuttevaer HM, Kuipers D. Fibrous dysplasia vs adamantinoma of the tibia: differentiation based on discriminant analysis of clinical and plain film findings. AJR Am J Roentgenol 1991;156(5):1017-1023. doi:10.2214/ajr.156.5.2017924. PMID 2017924.（依摘要）
+[^12]: Khanna M, Delaney D, Tirabosco R, Saifuddin A. Osteofibrous dysplasia, osteofibrous dysplasia-like adamantinoma and adamantinoma: correlation of radiological imaging features with surgical histology and assessment of the use of radiology in contributing to needle biopsy diagnosis. Skeletal Radiol 2008;37(12):1077-1084. doi:10.1007/s00256-008-0553-1. PMID 18690429.（脛骨 24 例；依摘要，PubMed 核對 2026-11-16）
+[^13]: Saifuddin A, Tyler P. Bone Tumours (1). In: Grainger & Allison's Diagnostic Radiology. 7th ed. Ch. 40, pp. 1009–1040. Elsevier; 2021.（ClinicalKey，2026-11-16）
 
 ## 題目
 
