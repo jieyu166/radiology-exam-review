@@ -26,7 +26,7 @@ dateRev: 2026-11-16
 **NOF 是兒童長骨幹骺端最典型的「leave-me-alone」病變：偏心地圖狀透亮＋薄硬化緣＋清楚移行帶，隨年齡向骨幹遷移並自行硬化消退。** 判讀分水嶺：**偏心 metaphyseal＋地圖狀透亮＋薄/緻密硬化緣＋清楚移行帶＋長軸平行骨軸**——與 GCT（骨閉合後鄰關節面）、fibrous dysplasia（毛玻璃基質）、enchondroma（手足軟骨鈣化）三者相互對比。記憶鉤：FEGNOMASHIC 的「N」，生長板旁的偏心「凹槽」，長大自己填平。
 
 ## Summary
-- **定義與譜系**：NOF 與 **fibrous cortical defect（FCD）組織學相同**[^7]；WHO 5th 不再建議 FCD、metaphyseal fibrous defect、benign fibrous histiocytoma 等名稱，統稱 NOF[^1][^8]，且 WHO 現已將 NOF 視為腫瘤[^9]。傳統區分：**FCD 是較小（<2–3 cm）、限於皮質的那種；NOF 較大、侵入髓腔**[^7][^8]；Jaffe 的原始定義只看是否穿入髓腔[^9]。
+- **定義與譜系**：NOF 與 **fibrous cortical defect（FCD）組織學相同**[^7]；WHO 5th 不再建議 FCD、metaphyseal fibrous defect、benign fibrous histiocytoma 等名稱，統稱 NOF[^1][^8]，且 WHO 現已將 NOF 視為腫瘤[^9]。傳統區分：**FCD 是較小（<2–3 cm）、限於皮質的那種；NOF 較大、侵入髓腔**[^7][^8]；Jaffe 的原始定義只看是否穿入髓腔[^9]。（舊版依 [^4] 寫成 FCD <3 cm、NOF >3–5 cm，已更正）
 - **族群/位置**：兒童與青少年；兒童有一個以上 NOF 的比例：STATdx Peds 最多 35%[^7]、Radiopaedia 30–40%[^1]；Cureus 病例系列寫 4–10 歲約 20–30%[^2]。好發**長骨幹骺端（metaphysis）、鄰近生長板**，最常見**股骨遠端、脛骨近端/遠端**，其次腓骨、近端肱骨、橈骨。[^1][^2]
 - **X 光（診斷主力）**：**偏心、地圖狀透亮、髓內/皮質為基底、薄而緻密硬化緣、清楚（窄）移行帶、多分葉/多房（polycyclic）**；長軸平行骨長軸；endosteal scalloping，覆蓋皮質可輕度膨脹變薄但**無皮質破壞、無 periosteal reaction、無軟組織腫塊**——典型即可確診，屬「leave-me-alone」病變。[^1][^2]
 - **自然史（Ritschl 分期）**：A＝透亮、邊界清；B＝透亮＋薄硬化緣；C＝由邊緣向內漸進硬化；D＝完全硬化（healed）。隨骨骼成熟由活躍期轉為靜止，**向骨幹遷移並硬化消退/最終 ossify**；**stage B 報告為病理性骨折風險較高**，建議追蹤至 stage C。女性因骨齡成熟較快而較早消退。[^1][^3]
