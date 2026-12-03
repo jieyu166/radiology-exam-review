@@ -1,7 +1,7 @@
 const fs = require('fs');
 const vm = require('vm');
 
-const code = fs.readFileSync('js/question-timer.js', 'utf8') + '\nglobalThis.QuestionTimer = QuestionTimer;\n' + fs.readFileSync('js/note-renderer.js', 'utf8') + '\nglobalThis.NoteRenderer = NoteRenderer;\n' + fs.readFileSync('js/vault-question-view.js', 'utf8') + '\nglobalThis.VaultQuestionView = VaultQuestionView;';
+const code = fs.readFileSync('js/question-timer.js', 'utf8') + '\nglobalThis.QuestionTimer = QuestionTimer;\n' + fs.readFileSync('js/concept-display.js', 'utf8') + '\nglobalThis.ConceptDisplay = ConceptDisplay;\n' + fs.readFileSync('js/note-renderer.js', 'utf8') + '\nglobalThis.NoteRenderer = NoteRenderer;\n' + fs.readFileSync('js/vault-question-view.js', 'utf8') + '\nglobalThis.VaultQuestionView = VaultQuestionView;';
 const context = { console, window: { REX_PUBLICATION_BASE: 'dist/' } };
 vm.createContext(context);
 vm.runInContext(code, context);
@@ -107,7 +107,7 @@ assert(!correctedHidden.includes('vault-question-correction'), 'correction must 
 const linkNote = JSON.parse(JSON.stringify(note));
 linkNote.raw = 'Question text\n\n(A) One\n(B) Two\n(C) Three\n(D) Four\n(E) Five\n??\nAns: B\nSee [[brain-abscess]] for details';
 const linkHtml = context.VaultQuestionView.renderHtml(linkNote, { selected: 'B', revealed: true });
-assert(linkHtml.includes('class="concept-link vault-question-concept" href="#/concept/brain-abscess" target="_blank" rel="noopener"'), 'relation link opens in a new tab');
+assert(linkHtml.includes('class="concept-link vault-concept-chip" href="#/concept/brain-abscess" target="_blank" rel="noopener"'), 'relation link opens in a new tab');
 assert(/<a class="note-wikilink[^"]*" href="#\/concept\/brain-abscess" target="_blank" rel="noopener">/.test(linkHtml), 'explanation wikilink opens in a new tab: ' + linkHtml.match(/<a class="note-wikilink[^>]*>/)?.[0]);
 assert(!context.NoteRenderer.render('See [[brain-abscess]]', {}).includes('target="_blank"'), 'plain concept-page rendering keeps same-tab links');
 
@@ -124,4 +124,27 @@ assert(built.elapsedMs === 42000 && built.confidence === 3 && built.source === '
 const builtExam = context.VaultQuestionView.buildResult(note, { selected: 'B', revealed: false, confidence: 2, timer: null }, { mode: 'exam' }, 5000);
 assert(builtExam.source === 'exam' && builtExam.elapsedMs === null && builtExam.correct === true, 'exam result without timer');
 assert(context.VaultQuestionView.isCorrect(note.record.sr, 'B') === true && context.VaultQuestionView.isScorable(note.record.sr) === true, 'isCorrect/isScorable exported');
+
+// related concepts: display name + summary, deduplicated, only after reveal; redundant concept lines collapsed
+const conceptIndex = { entries: [{ id: 'upj-obstruction', name: 'Ureteropelvic junction obstruction', summary: '擴張不等於阻塞。' }] };
+context.VaultQuestionView.setConceptIndex(conceptIndex);
+const upjNote = JSON.parse(JSON.stringify(note));
+upjNote.record.id = '2016-001';
+upjNote.record.sourceSha256 = 'b'.repeat(64);
+upjNote.record.sr.conceptIds = ['upj-obstruction', 'UPJ-Obstruction', 'unknown-concept'];
+upjNote.raw = 'Question text\n\n(A) One\n(B) Two\n(C) Three\n(D) Four\n(E) Five\n??\nAns: B\n(D) 正確：說明。\n概念：[[upj-obstruction]]\n\n\n## 概念\n![[upj-obstruction]]';
+upjNote.record.sr.back = { startLine: 9, endLine: 15 };
+const upjHtml = context.VaultQuestionView.renderHtml(upjNote, { selected: 'B', revealed: true });
+assert((upjHtml.match(/href="#\/concept\/upj-obstruction"/g) || []).length === 1, 'deduplicated concept link appears once: ' + upjHtml);
+assert(upjHtml.includes('<strong class="vault-concept-chip-name">Ureteropelvic junction obstruction</strong>'), 'concept chip shows the display name');
+assert(upjHtml.includes('<span class="vault-concept-chip-summary">擴張不等於阻塞。</span>'), 'concept chip shows the summary');
+assert(upjHtml.includes('<strong class="vault-concept-chip-name">unknown-concept</strong>') && !/unknown-concept<\/strong><span class="vault-concept-chip-summary">/.test(upjHtml), 'unknown concept falls back to its id without summary');
+assert(!upjHtml.includes('note-unresolved-embed') && !upjHtml.includes('<h2>概念</h2>') && !upjHtml.includes('概念：'), 'redundant 概念 line and embed section are collapsed');
+assert(upjHtml.includes('(D) 正確：說明。'), 'other explanation lines are kept');
+assert(upjHtml.includes('data-report-kind="question" data-report-target="2016-001" data-report-sha="' + 'b'.repeat(64) + '"') && upjHtml.includes('回報錯誤'), 'revealed card offers a report button with id and sha');
+const upjHidden = context.VaultQuestionView.renderHtml(upjNote, { selected: '', revealed: false });
+assert(!upjHidden.includes('相關概念') && !upjHidden.includes('#/concept/upj-obstruction') && !upjHidden.includes('data-report-kind'), 'no related concepts or report button before reveal');
+const overrideHtml = context.VaultQuestionView.renderHtml(upjNote, { selected: 'B', revealed: true }, { conceptIndex: { entries: [{ id: 'upj-obstruction', name: 'Override name', summary: '' }] } });
+assert(overrideHtml.includes('Override name') && !overrideHtml.includes('vault-concept-chip-summary">擴張'), 'options.conceptIndex overrides the registered index');
+context.VaultQuestionView.setConceptIndex(null);
 console.log('vault question view tests passed');

@@ -58,6 +58,7 @@ export function makeEnv(overrides = {}) {
     BOOTSTRAP_INVITE_CODE: 'BOOTSTRAPBOOTSTRAPBOOT22',
     LOGIN_LIMITER: { limit: async () => ({ success: true }) },
     REGISTER_LIMITER: { limit: async () => ({ success: true }) },
+    REPORT_LIMITER: { limit: async () => ({ success: true }) },
   }, overrides);
 }
 

@@ -78,6 +78,46 @@ const VaultQuestionView = (function () {
 
   const CONFIDENCE_LEVELS =[{ value: 1, label: '猜' }, { value: 2, label: '普通' }, { value: 3, label: '有把握' }];
 
+  /* ── 相關概念：名稱＋摘要（change error-reports-and-concept-names） ── */
+  let _conceptLookup = null;
+
+  function _display() {
+    return typeof ConceptDisplay !== 'undefined' ? ConceptDisplay : null;
+  }
+
+  /** Register the concepts index (entries array or {entries}) used to label related concepts. */
+  function setConceptIndex(source) {
+    const display = _display();
+    _conceptLookup = display ? display.buildLookup(source) : null;
+  }
+
+  function _lookup(options) {
+    const display = _display();
+    if (options && options.conceptIndex && display) return display.buildLookup(options.conceptIndex);
+    return _conceptLookup;
+  }
+
+  function _relatedConceptsHtml(sr, options) {
+    const display = _display();
+    const ids = sr.conceptIds || [];
+    const items = display
+      ? display.relatedConcepts(ids, _lookup(options))
+      : [...new Set(ids.map(String))].map(id => ({ id, name: id, summary: '' }));
+    if (!items.length) return '';
+    const chips = items.map(item => `<a class="concept-link vault-concept-chip" href="#/concept/${encodeURIComponent(item.id)}" target="_blank" rel="noopener"><strong class="vault-concept-chip-name">${_esc(item.name)}</strong>${item.summary ? `<span class="vault-concept-chip-summary">${_esc(item.summary)}</span>` : ''}</a>`).join('');
+    return `<div class="vault-question-relations"><div class="vault-question-relations-title">相關概念</div><div class="vault-concept-chips">${chips}</div></div>`;
+  }
+
+  function _explanationText(note, sr) {
+    const text = _sliceLines(note.raw, sr.back);
+    const display = _display();
+    return display ? display.stripRedundantConceptLines(text) : text;
+  }
+
+  function _reportButtonHtml(record) {
+    return `<div class="vault-report-row"><button type="button" class="btn btn-outline btn-sm vault-report-btn" data-report-kind="question" data-report-target="${_esc(record.id)}" data-report-sha="${_esc(record.sourceSha256 || '')}">回報錯誤</button></div>`;
+  }
+
   function _timer() {
     return typeof QuestionTimer !== 'undefined' ? QuestionTimer : null;
   }
@@ -132,8 +172,8 @@ const VaultQuestionView = (function () {
     const correctionHtml = revealed && sr.answerStatus === 'corrected' && officialAnswer
       ? `<div class="vault-question-correction">官方公布 ${_esc(officialAnswer)} 有誤，依覆核答案 ${_esc(correct || '?')} 計分</div>`
       : '';
-    const backHtml = revealed ? `<div class="vault-question-back"><div class="vault-answer-badge">${_esc(scorable ? `答案：${correct || '?'}` : (sr.answerStatus === 'no_valid_answer' ? '無可接受答案' : '答案待覆核'))}</div>${correctionHtml}${_explanationStatusHtml(note.record)}${referenceHtml}${_noteRenderer(_sliceLines(note.raw, sr.back), note, options)}</div>` : '';
-    const relationHtml = (sr.conceptIds || []).map(id => `<a class="concept-link vault-question-concept" href="#/concept/${encodeURIComponent(id)}" target="_blank" rel="noopener">${_esc(id)}</a>`).join('');
+    // Related concepts appear only after reveal (names/summaries would otherwise hint the answer).
+    const backHtml = revealed ? `<div class="vault-question-back"><div class="vault-answer-badge">${_esc(scorable ? `答案：${correct || '?'}` : (sr.answerStatus === 'no_valid_answer' ? '無可接受答案' : '答案待覆核'))}</div>${correctionHtml}${_explanationStatusHtml(note.record)}${referenceHtml}${_noteRenderer(_explanationText(note, sr), note, options)}${_relatedConceptsHtml(sr, options)}${_reportButtonHtml(note.record)}</div>` : '';
     const confidenceHtml = mode === 'card' && !revealed && scorable
       ? `<div class="vault-question-confidence"><span>答前信心（可略過）：</span>${CONFIDENCE_LEVELS.map(level => `<button type="button" class="vault-confidence-btn${current.confidence === level.value ? ' selected' : ''}" data-confidence="${level.value}">${_esc(level.label)}</button>`).join('')}</div>`
       : '';
@@ -144,7 +184,6 @@ const VaultQuestionView = (function () {
       <div class="vault-question-options">${optionHtml}</div>
       ${revealed && scorable ? `<div class="vault-question-result ${_isCorrect(sr, selected) ? 'correct' : 'incorrect'}">${_isCorrect(sr, selected) ? '答對' : '答錯'}</div>` : ''}
       ${backHtml}
-      ${relationHtml ? `<div class="vault-question-relations">相關概念：${relationHtml}</div>` : ''}
     </article>`;
   }
 
@@ -201,5 +240,5 @@ const VaultQuestionView = (function () {
     return { state, render };
   }
 
-  return { renderHtml, scoreAnswers, bind, buildResult, isCorrect: _isCorrect, isScorable: _isScorable, isExplanationReviewed: _isExplanationReviewed, CONFIDENCE_LEVELS };
+  return { renderHtml, scoreAnswers, bind, buildResult, setConceptIndex, isCorrect: _isCorrect, isScorable: _isScorable, isExplanationReviewed: _isExplanationReviewed, CONFIDENCE_LEVELS };
 })();

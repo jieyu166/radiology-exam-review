@@ -1,6 +1,6 @@
 # 帳號與學習進度同步（rex-api）
 
-Spectra change：`account-progress-sync`（2026-10-10）；註冊改為自助申請＋管理員審核：`self-registration-approval`（2026-12-04）。內容（題目、概念）仍由 vault 編譯成靜態檔；後端只存帳號與學習狀態。
+Spectra change：`account-progress-sync`（2026-10-10）；註冊改為自助申請＋管理員審核：`self-registration-approval`（2026-12-04）；錯誤回報：`error-reports-and-concept-names`（2026-12-04）。內容（題目、概念）仍由 vault 編譯成靜態檔；後端只存帳號與學習狀態。
 
 ## 架構
 
@@ -9,14 +9,16 @@ GitHub Pages（index.html + js/，零建置）
   ├─ js/data-loader.js   rex_progress v3：attempts（append-only）、bookmarks、examHistory、outbox、sync
   ├─ js/attempt-outbox.js 離線佇列：啟動／online／回前景／pagehide 觸發，循序分批（≤40）補送，首敗即停
   ├─ js/question-timer.js 單題計時（只算可見區間，10 分鐘 outlier）
-  └─ js/sync-client.js    fetch 包裝：Bearer token、login/register/logout/me/pushOutbox/pullSnapshot、listRegistrations/approveRegistration/rejectRegistration
+  ├─ js/sync-client.js    fetch 包裝：Bearer token、login/register/logout/me/pushOutbox/pullSnapshot、listRegistrations/approveRegistration/rejectRegistration、submitReport/listReports/resolveReport/dismissReport
+  └─ js/report-dialog.js  「回報錯誤」按鈕（題卡詳解區、概念頁）、回報表單、管理員回報清單項目
           │  Authorization: Bearer <token>（不用 cookie：github.io ↔ workers.dev 跨站，Safari 擋第三方 cookie）
           ▼
 Cloudflare Worker rex-api（worker/，plain JS ES module，wrangler.jsonc）
   ├─ /auth/*   自助申請（待審核，REGISTER_LIMITER + 待審核上限）、登入（LOGIN_LIMITER + D1 鎖定）、登出、me
-  ├─ /admin/*  待審核清單／核准／拒絕、使用者列表／停用（role=admin）
+  ├─ /admin/*  待審核清單／核准／拒絕、使用者列表／停用、錯誤回報列表／處理（role=admin）
   ├─ /sync/*   attempts／bookmarks／exams 上傳、snapshot 下載
-  └─ D1 rex-progress：users（含 status）、sessions、login_attempts、attempts、bookmarks、exam_results（invites 表保留但已停用）
+  ├─ /reports  登入使用者送出錯誤回報（REPORT_LIMITER + 每人 open 上限）
+  └─ D1 rex-progress：users（含 status）、sessions、login_attempts、attempts、bookmarks、exam_results、reports（invites 表保留但已停用）
 ```
 
 ## 資料模型
@@ -28,6 +30,14 @@ Cloudflare Worker rex-api（worker/，plain JS ES module，wrangler.jsonc）
 - `users.password_hash`：`$pbkdf2-sha256$i=<n>$<salt>$<hash>`（PHC，base64url）。登入時若 `<n>` 低於目前設定會透明重雜湊。
 - `users.status`：`pending`（申請中，不能登入）／`active`／`rejected`（被拒絕，同時寫入 `disabled_at`）；`reviewed_at`、`reviewed_by` 記錄審核時間與審核者。停用（`disabled_at`）與 status 互相獨立：停用的 active 帳號仍不能登入。session 查詢同時要求 `status = 'active'` 且未停用。
 - `invites`：邀請制時代的表，2026-12-04 起不再有任何程式讀寫；保留歷史紀錄（誰邀請了誰），不做不可逆的 `DROP TABLE`。
+- `reports`（migration `0006_reports.sql`）：`user_id`（可為 NULL，`ON DELETE SET NULL`）、`kind` question|concept、`target_id`（題號或概念 id）、`category` answer|explanation|image|layout|other、`message`（1–1000 字）、`page_url`、`source_sha256`、`status` open|resolved|dismissed、`created_at`、`resolved_at`、`resolved_by`。索引 `(status, created_at)`、`(user_id, status)`。
+
+## 錯誤回報流程
+
+1. 題卡揭曉後的詳解區與概念頁標題列有「回報錯誤」按鈕。未登入時按下只顯示「請先登入後回報」並開啟設定面板帳號區，不送任何請求。
+2. 登入後按下開啟小表單：錯誤類型（答案錯誤／詳解錯誤／圖片錯誤／題目排版／其他）、說明（必填、上限 1000 字）。自動帶入題號或概念 id、目前頁面網址、record 的 `sourceSha256`（回報當下的內容版本，方便管理員判斷是否已修正）。成功顯示「已收到回報，感謝協助」。
+3. 防濫用：需登入（帳號需管理員核准）、`REPORT_LIMITER` 每使用者 60 秒 5 次（429 `rate_limited`）、每使用者未處理（open）回報上限 100（`vars.MAX_OPEN_REPORTS_PER_USER`，429 `too_many_open_reports`；上限檢查與寫入為同一條 SQL）。
+4. 管理員在設定面板「錯誤回報」清單（狀態篩選：未處理／已處理／不處理／全部）看到題號／概念連結（新分頁開啟）、類型、說明、回報者、時間，按「標記已處理」或「不處理」。所有使用者文字以 text node 呈現。
 
 ## 帳號申請與審核流程
 
@@ -53,7 +63,13 @@ Cloudflare Worker rex-api（worker/，plain JS ES module，wrangler.jsonc）
 | POST | /admin/users/:id/reject | | 200（pending → rejected，並設 disabled_at） | 404 registration_not_found |
 | GET | /admin/users | | 200 `{users:[{id, username, displayName, role, status, createdAt, disabledAt, reviewedAt}]}` | 403 |
 | POST | /admin/users/:id/disable | | 200（該使用者所有 session 失效） | 400 cannot_disable_self、404 |
+| POST | /reports | Bearer；`{kind: question\|concept, targetId, category: answer\|explanation\|image\|layout\|other, message, pageUrl?, sourceSha256?}` | 201 `{ok: true, id}`（status open） | 401 unauthorized、429 rate_limited／too_many_open_reports、400 invalid_kind／invalid_target／invalid_category／invalid_message／invalid_page_url／invalid_source_sha256 |
+| GET | /admin/reports?status=open\|resolved\|dismissed\|all | 預設 open，最多 500 筆 | 200 `{reports:[{id, kind, targetId, category, message, pageUrl, sourceSha256, status, createdAt, resolvedAt, resolvedBy, reporter:{id, username, displayName}}]}`（新→舊） | 400 invalid_status、403 |
+| POST | /admin/reports/:id/resolve | | 200（open → resolved，記錄 resolved_at／resolved_by） | 404 report_not_found |
+| POST | /admin/reports/:id/dismiss | | 200（open → dismissed） | 404 report_not_found |
 | GET | /health | | 200 | |
+
+欄位規則：`targetId` 1–128 字、符合 `^[A-Za-z0-9_][A-Za-z0-9_.-]*$`；`message` 去頭尾空白後 1–1000 字；`pageUrl` 為 http(s) 且 ≤ 500 字；`sourceSha256` 為 64 位小寫 hex。限流在欄位驗證之前執行。
 
 所有 `/admin/*` 非 admin 回 403、未登入回 401；`/admin/invites*` 已移除（404）。所有錯誤格式：`{error: <code>, message, …}`。CORS 只對 `ALLOWED_ORIGINS` 內的 Origin 回 allow headers，`Access-Control-Max-Age: 7200`。
 
@@ -73,9 +89,9 @@ cd worker
 npm install
 npx wrangler d1 migrations apply rex-progress --local
 npx wrangler dev --port 8787        # 或在 Claude Code 用 .claude/launch.json 的 rex-api
-npm test                            # node --test test/*.test.js（47 tests，含 node:sqlite D1 stub）
+npm test                            # node --test test/*.test.js（57 tests，含 node:sqlite D1 stub）
 BASE=http://127.0.0.1:8787 bash test/smoke.sh   # 先驗證自助申請 201 pending／登入 403，再以 .dev.vars 的 BOOTSTRAP_INVITE_CODE 建首位帳號；
-                                    # 已有 active 帳號時改用 SMOKE_USER/SMOKE_PASS 登入
+                                    # 已有 active 帳號時改用 SMOKE_USER/SMOKE_PASS 登入；最後驗證錯誤回報 401/201/400 與管理員列出／處理
 ```
 
 `worker/.dev.vars`（gitignored）放本機 secrets；`.wrangler/` 為本機 D1 狀態。
@@ -99,10 +115,19 @@ BASE=http://127.0.0.1:8787 bash test/smoke.sh   # 先驗證自助申請 201 pend
 3. 推送前端（GitHub Pages）。若前端早於 Worker 上線，舊 Worker 會因缺邀請碼回 400 `invite_invalid`。
 4. 回滾：`npx wrangler rollback` 回前一版 Worker；新增欄位留在 D1 對舊版無害。但舊版不檢查 status，回滾前請先拒絕或刪除所有 pending 帳號。
 
+### 部署 error-reports-and-concept-names（2026-12-04）的順序
+
+1. `cd worker && npx wrangler d1 migrations apply rex-progress --remote`：套用 `0006_reports.sql`（只新增 `reports` 表與兩個索引，不動既有資料；舊版 Worker 不讀此表，可先套用）。
+2. `npx wrangler deploy`：上線新 Worker（新增 `REPORT_LIMITER` ratelimits binding，namespace_id 1003、5 次／60 秒，與 `MAX_OPEN_REPORTS_PER_USER` var）。若先部署 Worker 而未套 migration，`POST /reports` 會回 500。
+3. 驗證：未登入 `curl -X POST <Worker>/reports` 回 401；管理員 token `GET /admin/reports` 回 200。
+4. 推送前端（GitHub Pages）。前端早於 Worker 上線時，送出回報會顯示「回報服務尚未啟用」，不影響作答。
+5. 回滾：`npx wrangler rollback`；`reports` 表留在 D1 無害。
+
 ## 前端行為
 
 - 未登入：一切如常，作答寫本機；設定面板顯示登入表單與「申請帳號」表單（無邀請碼欄位）。
-- 管理員登入：設定面板顯示「待審核帳號」清單，可重新整理、核准、拒絕。
+- 管理員登入：設定面板顯示「待審核帳號」清單，可重新整理、核准、拒絕；下方「錯誤回報」清單可依狀態篩選並標記已處理／不處理。
+- 回報錯誤：題卡揭曉後與概念頁有「回報錯誤」按鈕；未登入時提示「請先登入後回報」並開啟帳號區。
 - 登入後：首次把本機 v2 進度轉成的 legacy attempts 上傳（`sync.migratedLegacy`），再 `pullSnapshot` 合併；之後每次作答即時入 outbox，啟動／上線／回前景／pagehide 自動補送；設定面板顯示待同步筆數與上次同步時間。
 - 401：清除本機 session、保留 outbox、提示重新登入。
 - 題卡 `answerStatus: corrected`：frontmatter `officialAnswer` 記錄有誤的官方答案，`correctAnswer` 為覆核答案；揭曉後顯示「官方公布 X 有誤，依覆核答案 Y 計分」。

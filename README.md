@@ -8,7 +8,8 @@
 
 - **卡片與列表**：逐題複習、顯示答案詳解，依年份、次專科、已覆核狀態等條件篩選
 - **模擬考**：抽題、倒數計時、評分與考試紀錄
-- **概念筆記**：閱讀 Markdown 內容，透過 wikilink 與題目、概念互相連結
+- **概念筆記**：閱讀 Markdown 內容，透過 wikilink 與題目、概念互相連結；題卡揭曉後以「概念名稱＋一行摘要」列出相關概念，概念頁標題顯示概念名稱
+- **錯誤回報**：登入後可在題卡詳解區與概念頁按「回報錯誤」，管理員在設定面板處理
 - **來源追溯**：發布資料保留來源路徑與 SHA256，方便比對內容版本
 - **學習進度**：瀏覽器本機保存星號、作答與考試紀錄，可匯出／匯入備份
 - **響應式設計**：支援手機、平板與桌面
@@ -58,7 +59,11 @@ node scripts/test_content_store.js
 node scripts/test_note_renderer.js
 node scripts/test_vault_question_view.js
 node scripts/test_study_progress.js
+node scripts/test_concept_display.js
+node scripts/test_report_dialog.js
 ```
+
+完整清單以 workflow 的「Run browser-compatible smoke tests」步驟為準；後端測試另以 `cd worker && npm test` 執行。
 
 [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) 的流程為：
 
@@ -83,6 +88,7 @@ GitHub repository 的 **Settings → Pages → Source** 應使用 **GitHub Actio
 - 申請有防濫用限制（同一 IP 每分鐘 3 次、待審核上限 50 筆）；全新部署的第一位管理員以 `BOOTSTRAP_INVITE_CODE`（請求欄位 `bootstrapCode`）建立。
 - 登入用帳號密碼，session 為 Bearer token（30 天），不使用 cookie。
 - 題卡可標記官方答案有誤：frontmatter `answerStatus: corrected` 加 `officialAnswer`，以 `correctAnswer` 為覆核答案計分。
+- 錯誤回報：題卡揭曉後的詳解區與概念頁有「回報錯誤」按鈕（需登入；未登入會提示並開啟帳號區）。可選答案錯誤／詳解錯誤／圖片錯誤／題目排版／其他並填寫說明（上限 1000 字），系統自動附上題號或概念 id、頁面網址與內容版本（sourceSha256）。每人每分鐘最多 5 次、未處理回報上限 100 筆。管理員在設定面板「錯誤回報」清單標記已處理或不處理。
 - 後端架構、API 契約、本機開發與正式部署步驟見 [`docs/account-sync.md`](docs/account-sync.md)。
 
 ## 學習排程與統計
@@ -117,6 +123,8 @@ radiology-exam-review/
 │   ├── content-store.js         # 發布套件讀取
 │   ├── note-renderer.js         # Markdown / wikilink 顯示
 │   ├── vault-question-view.js   # 題目與答案顯示
+│   ├── concept-display.js       # 概念名稱／摘要與冗餘概念行收合
+│   ├── report-dialog.js         # 回報錯誤表單與管理員回報清單項目
 │   ├── vault-app.js             # 路由、篩選與複習模式
 │   └── data-loader.js           # 學習進度、舊 patch 匯出相容功能
 ├── scripts/
