@@ -91,6 +91,21 @@ const NoteRenderer = (function () {
     return { href: `#/concept/${legacyId}`, unresolved: true };
   }
 
+  const AI_FIGURE_CAPTION = 'AI 示意圖，非真實影像';
+
+  // Reviewed summary figures are AI-generated illustrations; label them at render time so the
+  // published raw note (and its publishedSha256) stays identical to the vault source.
+  function _isAiSummaryCallout(type, title) {
+    return String(type || '').trim().toLowerCase() === 'info'
+      && /Summary\s*圖/.test(String(title || ''))
+      && /醫師已覆核/.test(String(title || ''));
+  }
+
+  function _image(html, options) {
+    if (!options || !options._aiFigure) return html;
+    return `<span class="note-ai-figure">${html}<small class="note-ai-caption">${AI_FIGURE_CAPTION}</small></span>`;
+  }
+
   function _inline(raw, options, embeds, footnotes) {
     let text = _esc(raw);
     const placeholders = [];
@@ -105,11 +120,11 @@ const NoteRenderer = (function () {
       if (!path) return `<span class="note-unresolved-embed">${_esc(label || target)}</span>`;
       const src = _safeAsset(path, options);
       if (!src) return `<span class="note-unresolved-embed">${_esc(label || target)}</span>`;
-      return hold(`<img class="note-image" src="${_esc(src)}" alt="${_esc(label || target)}" loading="lazy" />`);
+      return hold(_image(`<img class="note-image" src="${_esc(src)}" alt="${_esc(label || target)}" loading="lazy" />`, options));
     });
     text = text.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, alt, src) => {
       const safe = _safeAsset(src, options);
-      return safe ? hold(`<img class="note-image" src="${_esc(safe)}" alt="${_esc(alt)}" loading="lazy" />`) : _esc(alt);
+      return safe ? hold(_image(`<img class="note-image" src="${_esc(safe)}" alt="${_esc(alt)}" loading="lazy" />`, options)) : _esc(alt);
     });
     text = text.replace(/\[\[([^\]|]+?)(?:\|([^\]]+?))?\]\]/g, (_, target, label) => {
       const display = label || target;
@@ -221,7 +236,8 @@ const NoteRenderer = (function () {
           body.push(lines[cursor].replace(/^\s*>\s?/, ''));
           cursor++;
         }
-        const nested = renderDocument(body.join('\n'), Object.assign({}, config, { _nested: true }));
+        const aiFigure = !!config._aiFigure || (!!callout && _isAiSummaryCallout(callout[1], callout[3]));
+        const nested = renderDocument(body.join('\n'), Object.assign({}, config, { _nested: true, _aiFigure: aiFigure }));
         warnings.push(...nested.warnings.map(warning => Object.assign({}, warning, { line: warning.line + index + (callout ? 1 : 0) })));
         if (!callout) {
           html.push(`<blockquote class="note-quote">${nested.html}</blockquote>`);

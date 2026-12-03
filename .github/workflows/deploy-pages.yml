@@ -16,6 +16,8 @@ on:
       - 'js/**'
       - 'css/**'
       - 'index.html'
+      - 'sw.js'
+      - 'scripts/test_static_site_build.py'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -56,6 +58,7 @@ jobs:
         run: |
           python scripts/test_vault_site.py
           python scripts/test_publication_filter.py
+          python scripts/test_static_site_build.py
           node scripts/test_content_store.js
           node scripts/test_note_renderer.js
           node scripts/test_vault_question_view.js
@@ -74,6 +77,8 @@ jobs:
           node scripts/test_report_dialog.js
           node scripts/test_filter_summary.js
           node scripts/test_list_search.js
+          node scripts/test_publication_path.js
+          node scripts/test_sw_strategy.js
 
       - name: Upload failed build reports
         if: always()
