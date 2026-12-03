@@ -1,6 +1,6 @@
 /* =====================================================
    sync-client.js — rex-api 客戶端（Bearer token）
-   登入／申請帳號（待管理員審核）／登出／me、管理員審核、outbox 傳輸、snapshot 下載與首次登入的 legacy 上傳。
+   登入／申請帳號（待管理員審核）／登出／me、管理員審核、錯誤回報與管理員回報處理、outbox 傳輸、snapshot 下載與首次登入的 legacy 上傳。
    401 一律清除本機 session、保留 outbox。
    ===================================================== */
 
@@ -217,5 +217,34 @@ const SyncClient = (function () {
     return request('POST', _reviewPath(id, 'reject'), { body: {}, auth: true });
   }
 
-  return { configure, request, login, register, logout, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status, listRegistrations, approveRegistration, rejectRegistration, ApiError, BATCH };
+  /* ── 錯誤回報（change error-reports-and-concept-names） ── */
+  const REPORT_STATUSES = ['open', 'resolved', 'dismissed', 'all'];
+
+  /** Logged-in user: send an error report {kind, targetId, category, message, pageUrl?, sourceSha256?}; resolves {ok, id}. */
+  function submitReport(payload) {
+    return request('POST', '/reports', { body: payload, auth: true });
+  }
+
+  /** Admin: reports filtered by status (open | resolved | dismissed | all), newest first. */
+  async function listReports(status) {
+    const value = REPORT_STATUSES.includes(status) ? status : 'open';
+    const data = await request('GET', `/admin/reports?status=${encodeURIComponent(value)}`, { auth: true });
+    return (data && data.reports) || [];
+  }
+
+  function _reportPath(id, action) {
+    const n = Number(id);
+    if (!Number.isInteger(n) || n <= 0) throw new ApiError(400, 'invalid_id', '回報編號無效');
+    return `/admin/reports/${n}/${action}`;
+  }
+
+  function resolveReport(id) {
+    return request('POST', _reportPath(id, 'resolve'), { body: {}, auth: true });
+  }
+
+  function dismissReport(id) {
+    return request('POST', _reportPath(id, 'dismiss'), { body: {}, auth: true });
+  }
+
+  return { configure, request, login, register, logout, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status, listRegistrations, approveRegistration, rejectRegistration, submitReport, listReports, resolveReport, dismissReport, ApiError, BATCH };
 })();

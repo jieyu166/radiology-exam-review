@@ -68,6 +68,8 @@ jobs:
           node scripts/test_review_view.js
           node scripts/test_exam_builder.js
           node scripts/test_concept_filter.js
+          node scripts/test_concept_display.js
+          node scripts/test_report_dialog.js
 
       - name: Upload failed build reports
         if: always()

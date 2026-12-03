@@ -8,7 +8,15 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from vault_site.compiler import SCHEMA_VERSION, build_package, discover_sources, validate_package
+from vault_site.compiler import (
+    SCHEMA_VERSION,
+    build_package,
+    concept_display_name,
+    concept_summary,
+    discover_sources,
+    markdown_plain_text,
+    validate_package,
+)
 
 
 class VaultSiteCompilerTests(unittest.TestCase):
@@ -285,6 +293,54 @@ class VaultSiteCompilerTests(unittest.TestCase):
         result = validate_package(self.vault, output)
         self.assertFalse(result.ok)
         self.assertTrue(any(error["code"] == "missing_package_file" and error["sourcePath"] == "questions/2024/2024-001.md" for error in result.errors))
+
+    def test_concept_display_name_falls_back_to_first_alias(self) -> None:
+        self.assertEqual(concept_display_name({"name": "Brain abscess"}, "brain-abscess"), "Brain abscess")
+        slug_name = {"name": "upj-obstruction", "aliases": ["", "Ureteropelvic junction obstruction", "UPJO"]}
+        self.assertEqual(concept_display_name(slug_name, "upj-obstruction"), "Ureteropelvic junction obstruction")
+        self.assertEqual(concept_display_name({"aliases": "Single alias"}, "x-id"), "Single alias")
+        self.assertEqual(concept_display_name({"name": "x-id"}, "x-id"), "x-id")
+        self.assertEqual(concept_display_name({}, "x-id"), "x-id")
+
+    def test_concept_summary_sources_and_plain_text(self) -> None:
+        self.assertEqual(
+            concept_summary("# brain-abscess\n\n**Ring-enhancing lesion with restricted diffusion[^1] is the key sign.** More text.\n"),
+            "Ring-enhancing lesion with restricted diffusion is the key sign.",
+        )
+        self.assertEqual(
+            concept_summary("**Short.**\n\n## Summary\n\n- **定義**:A[^1]\n- B\n- C\n"),
+            "定義:A；B",
+        )
+        self.assertEqual(concept_summary("# x\n\nPlain lead without bold.\n"), "")
+        self.assertEqual(concept_summary("**" + "字" * 200 + "。**\n"), "字" * 159 + "…")
+        self.assertEqual(len(concept_summary("**" + "字" * 200 + "。**\n")), 160)
+        self.assertEqual(concept_summary("**See [[lam|LAM]] and [[plch]] details now.**\n"), "See LAM and plch details now.")
+        self.assertEqual(
+            concept_summary("**急性間質性肺炎（AIP）**為快速進展的間質性肺炎，CT 分三期。其他。\n"),
+            "急性間質性肺炎（AIP）為快速進展的間質性肺炎，CT 分三期。",
+        )
+        self.assertEqual(
+            concept_summary("> [!tip] callout first\n\n![[x.png]]\n\n**`Code` and ==mark== <b>tag</b> with *em* sentence.**\n"),
+            "Code and mark tag with em sentence.",
+        )
+        self.assertEqual(markdown_plain_text("a  [link](https://x.test)\n b"), "a link b")
+
+    def test_concept_index_publishes_display_name_and_summary(self) -> None:
+        (self.vault / "concepts" / "upj-obstruction.md").write_text(
+            "---\nname: upj-obstruction\naliases:\n  - Ureteropelvic junction obstruction\n  - UPJO\n---\n# upj-obstruction\n\n"
+            "**擴張不等於阻塞，diuretic renogram 才是功能性阻塞的黃金標準。** 其餘內文。\n\n## Summary\n\n- 定義\n",
+            encoding="utf-8",
+        )
+        output = self.root / "names-dist"
+        self.assertTrue(build_package(self.vault, output, strict=True).ok)
+        entries = {entry["id"]: entry for entry in json.loads((output / "indexes/concepts.json").read_text(encoding="utf-8"))["entries"]}
+        self.assertEqual(entries["upj-obstruction"]["name"], "Ureteropelvic junction obstruction")
+        self.assertEqual(entries["upj-obstruction"]["summary"], "擴張不等於阻塞，diuretic renogram 才是功能性阻塞的黃金標準。")
+        self.assertEqual(entries["brain-abscess"]["name"], "Brain abscess")
+        self.assertIsInstance(entries["brain-abscess"]["summary"], str)
+        search = {entry["id"]: entry for entry in json.loads((output / "indexes/search.json").read_text(encoding="utf-8"))["entries"]}
+        self.assertEqual(search["upj-obstruction"]["title"], "Ureteropelvic junction obstruction")
+        self.assertTrue(validate_package(self.vault, output).ok)
 
     def test_repeated_build_is_byte_deterministic(self) -> None:
         first = self.root / "first-dist"

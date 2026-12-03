@@ -198,6 +198,8 @@ const VaultApp = (function () {
     if (role) role.textContent = status.role === 'admin' ? '（管理者）' : '';
     const adminBox = document.getElementById('admin-registrations');
     if (adminBox) adminBox.hidden = !(status.loggedIn && status.role === 'admin');
+    const reportsBox = document.getElementById('admin-reports');
+    if (reportsBox) reportsBox.hidden = !(status.loggedIn && status.role === 'admin');
     const sync = document.getElementById('sync-status');
     if (sync) sync.textContent = status.loggedIn
       ? `同步狀態：待同步 ${status.pending} 筆，上次同步 ${_formatSyncTime(status.lastSyncAt)}`
@@ -271,6 +273,85 @@ const VaultApp = (function () {
     }
   }
 
+  /** Admin only: error reports filtered by the status select (DOM nodes via ReportDialog.renderReportItem). */
+  async function _loadReports() {
+    const box = document.getElementById('admin-reports');
+    const list = document.getElementById('report-list');
+    const empty = document.getElementById('reports-empty');
+    if (!box || !list || typeof SyncClient === 'undefined' || typeof ReportDialog === 'undefined') return;
+    const status = SyncClient.status();
+    if (!status.loggedIn || status.role !== 'admin') { box.hidden = true; list.textContent = ''; return; }
+    box.hidden = false;
+    const filter = document.getElementById('report-status-filter');
+    const wanted = filter ? filter.value : 'open';
+    let reports;
+    try {
+      reports = await SyncClient.listReports(wanted);
+    } catch (error) {
+      list.textContent = '';
+      if (empty) { empty.hidden = false; empty.textContent = `無法載入錯誤回報：${error.status === 404 ? '回報服務尚未啟用' : error.message}`; }
+      if (error.status === 401 || error.status === 403) _refreshAccountPanel();
+      return;
+    }
+    list.textContent = '';
+    if (empty) { empty.hidden = reports.length > 0; empty.textContent = wanted === 'open' ? '目前沒有未處理的回報。' : '沒有符合條件的回報。'; }
+    for (const report of reports) list.appendChild(ReportDialog.renderReportItem(document, report));
+  }
+
+  /** Open the settings panel at the account section (used when an anonymous user presses 「回報錯誤」). */
+  function _openAccountSection() {
+    const panel = document.getElementById('settings-panel');
+    if (panel) panel.hidden = false;
+    const loginForm = document.getElementById('login-form');
+    const registerForm = document.getElementById('register-form');
+    if (loginForm && registerForm && !SyncClient.status().loggedIn) { loginForm.hidden = false; registerForm.hidden = true; }
+    _refreshAccountPanel();
+    _accountMessage('請先登入後回報', true);
+    const section = document.getElementById('account-section');
+    if (section && typeof section.scrollIntoView === 'function') section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const username = document.getElementById('login-username');
+    if (username && !SyncClient.status().loggedIn) username.focus({ preventScroll: true });
+  }
+
+  function _bindReporting() {
+    if (typeof ReportDialog === 'undefined' || typeof SyncClient === 'undefined') return;
+    ReportDialog.install(document, {
+      client: SyncClient,
+      isLoggedIn: () => SyncClient.status().loggedIn,
+      onLoginRequired: _openAccountSection,
+      getLocation: () => window.location.href,
+    });
+    const refresh = document.getElementById('refresh-reports-btn');
+    if (refresh && !refresh.dataset.vaultBound) {
+      refresh.dataset.vaultBound = '1';
+      refresh.addEventListener('click', () => { _loadReports(); });
+    }
+    const filter = document.getElementById('report-status-filter');
+    if (filter && !filter.dataset.vaultBound) {
+      filter.dataset.vaultBound = '1';
+      filter.addEventListener('change', () => { _loadReports(); });
+    }
+    const list = document.getElementById('report-list');
+    if (list && !list.dataset.vaultBound) {
+      list.dataset.vaultBound = '1';
+      list.addEventListener('click', async event => {
+        const button = event.target.closest('button[data-report-action]');
+        if (!button || !list.contains(button)) return;
+        const action = button.dataset.reportAction;
+        list.querySelectorAll('button').forEach(b => { b.disabled = true; });
+        try {
+          if (action === 'resolve') await SyncClient.resolveReport(button.dataset.id);
+          else await SyncClient.dismissReport(button.dataset.id);
+          _accountMessage(action === 'resolve' ? '已標記為已處理。' : '已標記為不處理。');
+        } catch (error) {
+          _accountMessage(`處理回報失敗：${error.status === 404 ? '此回報已被處理或不存在' : error.message}`, true);
+        }
+        await _loadReports();
+      });
+    }
+    _loadReports();
+  }
+
   async function _afterLoginFlow() {
     try {
       _accountMessage('登入成功，正在同步學習紀錄…');
@@ -281,6 +362,7 @@ const VaultApp = (function () {
     }
     _refreshAccountPanel();
     _loadRegistrations();
+    _loadReports();
     _renderRoute();
   }
 
@@ -350,7 +432,7 @@ const VaultApp = (function () {
     const logout = document.getElementById('logout-btn');
     if (logout && !logout.dataset.vaultBound) {
       logout.dataset.vaultBound = '1';
-      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _refreshAccountPanel(); _loadRegistrations(); });
+      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _refreshAccountPanel(); _loadRegistrations(); _loadReports(); });
     }
     const refreshRegs = document.getElementById('refresh-registrations-btn');
     if (refreshRegs && !refreshRegs.dataset.vaultBound) {
@@ -451,8 +533,9 @@ const VaultApp = (function () {
     const list = section.querySelector('#vault-question-list');
     const draw = query => {
       const needle = String(query || '').toLowerCase();
-      const visible = entries.filter(entry => !needle || JSON.stringify(entry).toLowerCase().includes(needle));
-      list.innerHTML = visible.map(entry => `<a class="vault-list-item" href="#/card?qid=${encodeURIComponent(entry.id)}"><strong>${_esc(entry.id)}</strong><span>${_esc(_subs(entry).join(', '))}</span><span>${_esc(_years(entry).join(' / '))}</span><span>${_esc((entry.conceptIds || []).join(', '))}</span></a>`).join('') || '<div class="vault-empty">沒有符合條件的題目</div>';
+      const haystack = entry => `${JSON.stringify(entry)} ${(entry.conceptIds || []).map(_conceptLabel).join(' ')}`.toLowerCase();
+      const visible = entries.filter(entry => !needle || haystack(entry).includes(needle));
+      list.innerHTML = visible.map(entry => `<a class="vault-list-item" href="#/card?qid=${encodeURIComponent(entry.id)}"><strong>${_esc(entry.id)}</strong><span>${_esc(_subs(entry).join(', '))}</span><span>${_esc(_years(entry).join(' / '))}</span><span>${_esc([...new Set((entry.conceptIds || []).map(_conceptLabel))].join(', '))}</span></a>`).join('') || '<div class="vault-empty">沒有符合條件的題目</div>';
     };
     draw('');
     section.querySelector('#vault-search').addEventListener('input', event => draw(event.target.value));
@@ -486,6 +569,22 @@ const VaultApp = (function () {
     return state.indexes && state.indexes[name] && Array.isArray(state.indexes[name].entries) ? state.indexes[name].entries : [];
   }
 
+  let _conceptLookupCache = null;
+  /** lower-case concept id → {id, name, summary}; rebuilt when the indexes object changes. */
+  function _conceptLookup() {
+    const source = state.indexes && state.indexes.concepts;
+    if (!_conceptLookupCache || _conceptLookupCache.source !== source) {
+      const map = typeof ConceptDisplay !== 'undefined' ? ConceptDisplay.buildLookup(source) : new Map();
+      _conceptLookupCache = { source, map };
+    }
+    return _conceptLookupCache.map;
+  }
+
+  function _conceptLabel(id) {
+    const hit = _conceptLookup().get(String(id).toLowerCase());
+    return hit ? hit.name : String(id);
+  }
+
   async function _renderConcept(id) {
     const section = _shell('概念', '<div class="vault-loading">載入概念…</div>');
     const token = ++state.routeToken;
@@ -493,12 +592,17 @@ const VaultApp = (function () {
       const note = await ContentStore.getConcept(id);
       if (token !== state.routeToken) return;
       if (!note) throw new Error('找不到 published concept ' + id);
-      const title = note.record.frontmatter && (note.record.frontmatter.name || note.record.id) || id;
+      const conceptId = note.record.id || id;
+      const indexed = _conceptLookup().get(String(conceptId).toLowerCase());
+      const title = (indexed && indexed.name) || (note.record.frontmatter && note.record.frontmatter.name) || conceptId;
       const relations = _indexEntries('relations').find(item => item.conceptId === id);
       const relatedIds = relations ? relations.questionIds : [];
       const drillButton = relatedIds.length >= 2 && window.RexScheduler ? `<button class="btn btn-outline btn-sm" id="vault-concept-drill">練這個概念的題（跨年交錯）</button>` : '';
-      section.innerHTML = `<div class="vault-concept-header"><a href="#/concepts">← 概念列表</a><h2>${_esc(title)}</h2><small>${_esc(id)}</small></div><div class="vault-note-content" id="vault-concept-note"></div><div class="vault-related"><h3>相關題目（${relatedIds.length}）${drillButton}</h3>${relatedIds.length ? relatedIds.map(qid => `<a href="#/card?qid=${encodeURIComponent(qid)}">${_esc(qid)}</a>`).join('、') : '無'}</div>`;
-      NoteRenderer.renderTo(section.querySelector('#vault-concept-note'), note.raw, { record: note.record });
+      const reportButton = `<button type="button" class="btn btn-outline btn-sm vault-report-btn" data-report-kind="concept" data-report-target="${_esc(conceptId)}" data-report-sha="${_esc(note.record.sourceSha256 || '')}">回報錯誤</button>`;
+      section.innerHTML = `<div class="vault-concept-header"><a href="#/concepts">← 概念列表</a><div class="vault-concept-title-row"><h1 class="vault-concept-title">${_esc(title)}</h1>${reportButton}</div><small class="vault-concept-slug">${_esc(conceptId)}</small></div><div class="vault-note-content" id="vault-concept-note"></div><div class="vault-related"><h3>相關題目（${relatedIds.length}）${drillButton}</h3>${relatedIds.length ? relatedIds.map(qid => `<a href="#/card?qid=${encodeURIComponent(qid)}">${_esc(qid)}</a>`).join('、') : '無'}</div>`;
+      // The note body usually opens with `# <slug>`; the page h1 already carries the name.
+      const body = typeof ConceptDisplay !== 'undefined' ? ConceptDisplay.stripLeadingTitle(note.raw, conceptId, title) : note.raw;
+      NoteRenderer.renderTo(section.querySelector('#vault-concept-note'), body, { record: note.record });
       const drillBtn = section.querySelector('#vault-concept-drill');
       if (drillBtn) drillBtn.onclick = () => {
         const byId = new Map(_entries('question').map(e => [e.id, e]));
@@ -735,6 +839,7 @@ const VaultApp = (function () {
   async function init() {
     _hideLegacyEditorControls();
     _bindAccountPanel();
+    _bindReporting();
     _bindSchedulerSettings();
     document.querySelectorAll('.nav-tab, .bottom-tab').forEach(button => {
       if (button.dataset.vaultBound) return;
@@ -744,6 +849,7 @@ const VaultApp = (function () {
     try {
       state.indexes = await ContentStore.loadIndexes();
       if (typeof NoteRenderer !== 'undefined' && typeof NoteRenderer.setLinkIndexes === 'function') NoteRenderer.setLinkIndexes(state.indexes);
+      if (typeof VaultQuestionView.setConceptIndex === 'function') VaultQuestionView.setConceptIndex(state.indexes.concepts);
       _populateFilters();
       await _renderRoute();
     } catch (error) {

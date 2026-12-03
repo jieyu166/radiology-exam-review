@@ -1,16 +1,21 @@
-// /admin/* routes: registration review and user management (role=admin only).
+// /admin/* routes: registration review, user management and error-report triage (role=admin only).
 
 import { json, HttpError } from './http.js';
 import { requireAdmin } from './session.js';
+import { routeAdminReports } from './reports.js';
 
 function changed(result) {
   return !!(result && result.meta && result.meta.changes);
 }
 
-export async function routeAdmin(request, env, ctx, { path, cors }) {
+export async function routeAdmin(request, env, ctx, { path, url, cors }) {
   const now = Date.now();
   const admin = await requireAdmin(request, env, now);
 
+  if (path.startsWith('/admin/reports')) {
+    const handled = await routeAdminReports(request, env, { path, url, cors, admin, now });
+    if (handled) return handled;
+  }
   if (path === '/admin/registrations' && request.method === 'GET') {
     const { results } = await env.DB.prepare("SELECT id, username, display_name, created_at FROM users WHERE status = 'pending' ORDER BY created_at, id").all();
     return json(200, { registrations: results.map(row => ({ id: row.id, username: row.username, displayName: row.display_name, createdAt: row.created_at })) }, cors);

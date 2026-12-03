@@ -61,6 +61,12 @@ async function mockFetch(url, init) {
   }
   if (path === '/admin/registrations') return response(200, { registrations: [{ id: 7, username: 'pending.user', displayName: 'P', createdAt: 1700000000000 }] });
   if (/^\/admin\/users\/\d+\/(approve|reject)$/.test(path)) return response(200, { ok: true });
+  if (path === '/reports') {
+    if (body.message === 'flood') return response(429, { error: 'rate_limited', message: 'too many reports, slow down' });
+    return response(201, { ok: true, id: 11 });
+  }
+  if (path.startsWith('/admin/reports?')) return response(200, { reports: [{ id: 11, kind: 'question', targetId: '2016-001', status: new URL('https://x' + path).searchParams.get('status') }] });
+  if (/^\/admin\/reports\/\d+\/(resolve|dismiss)$/.test(path)) return response(200, { ok: true });
   if (path === '/auth/logout') return response(200, { ok: true });
   return response(404, { error: 'not_found' });
 }
@@ -171,6 +177,34 @@ outbox.configure({ transport: client.transport });
   try { await client.approveRegistration('1/../../x'); } catch (e) { badId = e; }
   assert(badId && badId.code === 'invalid_id', 'non-numeric id is rejected before any request');
   assert(typeof client.createInvite === 'undefined', 'invite API removed from the client');
+
+  // error reports: submit + admin list/resolve/dismiss carry the bearer token; errors keep their code
+  calls.length = 0;
+  const payload = { kind: 'question', targetId: '2016-001', category: 'answer', message: '答案應為 C', pageUrl: 'http://localhost:8777/#/card?qid=2016-001', sourceSha256: 'a'.repeat(64) };
+  const created = await client.submitReport(payload);
+  assert(created.ok === true && created.id === 11, 'submitReport resolves {ok, id}');
+  const reportCall = calls.find(c => c.path === '/reports');
+  assert(reportCall.method === 'POST' && reportCall.auth === 'Bearer tok-1' && reportCall.body.targetId === '2016-001' && reportCall.body.category === 'answer', 'report body and bearer header');
+  let limited = null;
+  try { await client.submitReport(Object.assign({}, payload, { message: 'flood' })); } catch (e) { limited = e; }
+  assert(limited && limited.status === 429 && limited.code === 'rate_limited' && api.getSession() !== null, '429 surfaces rate_limited and keeps the session');
+  const openReports = await client.listReports();
+  assert(openReports.length === 1 && openReports[0].status === 'open', 'listReports defaults to status=open');
+  const allReports = await client.listReports('all');
+  assert(allReports[0].status === 'all', 'listReports passes status=all');
+  await client.listReports('bogus');
+  await client.resolveReport(11);
+  await client.dismissReport('12');
+  const reportCalls = calls.filter(c => c.path.startsWith('/admin/reports')).map(c => `${c.method} ${c.path} ${c.auth}`);
+  assert(reportCalls.join('|') === 'GET /admin/reports?status=open Bearer tok-1|GET /admin/reports?status=all Bearer tok-1|GET /admin/reports?status=open Bearer tok-1|POST /admin/reports/11/resolve Bearer tok-1|POST /admin/reports/12/dismiss Bearer tok-1', 'report admin calls: ' + reportCalls.join('|'));
+  let badReportId = null;
+  try { await client.resolveReport('3/../../x'); } catch (e) { badReportId = e; }
+  assert(badReportId && badReportId.code === 'invalid_id', 'non-numeric report id is rejected before any request');
+  api.clearSession();
+  let anonymous = null;
+  try { await client.submitReport(payload); } catch (e) { anonymous = e; }
+  assert(anonymous && anonymous.status === 401 && anonymous.code === 'no_session', 'submitReport without a session is refused locally');
+  api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });
 
   // logout clears session even if the server call fails
   api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });

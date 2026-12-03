@@ -640,6 +640,109 @@ def _record_path(note: SourceNote) -> str:
     return f"records/{note.kind}/{_safe_path(note.note_id)}.json"
 
 
+CONCEPT_SUMMARY_MAX = 160
+CONCEPT_LEAD_MIN = 12
+_LEAD_BOLD_RE = re.compile(r"^\*\*(.+?)\*\*")
+_SUMMARY_HEADING_RE = re.compile(r"^\s{0,3}##\s+Summary\s*#*\s*$", re.IGNORECASE)
+_TOP_BULLET_RE = re.compile(r"^ ?[-*+]\s+(.+?)\s*$")
+_SENTENCE_END = ("。", "！", "？", "!", "?", ".")
+_SENTENCE_RE = re.compile(r"^(.+?(?:[。！？]|[.!?](?=\s|$)))")
+_PLAIN_RULES: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\[\^[^\]]+\]"), ""),
+    (re.compile(r"!\[\[[^\]]+\]\]"), ""),
+    (re.compile(r"\[\[([^\]|]+)\|([^\]]+)\]\]"), r"\2"),
+    (re.compile(r"\[\[([^\]]+)\]\]"), r"\1"),
+    (re.compile(r"!\[[^\]]*\]\([^)]*\)"), ""),
+    (re.compile(r"\[([^\]]+)\]\([^)]+\)"), r"\1"),
+    (re.compile(r"<[^>]+>"), ""),
+    (re.compile(r"\*\*|__|==|`"), ""),
+    (re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)"), r"\1"),
+    (re.compile(r"\s+"), " "),
+)
+
+
+def markdown_plain_text(text: str) -> str:
+    """Flatten inline Obsidian Markdown to plain text (footnotes, emphasis, code, highlights and tags dropped)."""
+    value = str(text or "")
+    for pattern, replacement in _PLAIN_RULES:
+        value = pattern.sub(replacement, value)
+    return value.strip()
+
+
+def _truncate(text: str, limit: int = CONCEPT_SUMMARY_MAX) -> str:
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
+def concept_display_name(frontmatter: dict[str, Any], note_id: str) -> str:
+    """Human-readable concept name: frontmatter name unless it is just the slug, then the first alias."""
+    raw_name = frontmatter.get("name")
+    name = str(raw_name).strip() if raw_name not in (None, "") else ""
+    if name and name != note_id:
+        return name
+    aliases = frontmatter.get("aliases") or []
+    if isinstance(aliases, str):
+        aliases = [aliases]
+    if isinstance(aliases, list):
+        for alias in aliases:
+            value = str(alias).strip() if alias not in (None, "") else ""
+            if value:
+                return value
+    return name or note_id
+
+
+def concept_summary(body_text: str) -> str:
+    """One-line plain-text summary: the bold lead sentence, else the first two `## Summary` bullets (<= 160 chars)."""
+    lines = str(body_text or "").splitlines()
+    paragraph: list[str] = []
+    in_fence = False
+    for line in lines:
+        stripped = line.strip()
+        if FENCE_OPEN_RE.match(line):
+            in_fence = not in_fence
+            if paragraph:
+                break
+            continue
+        if in_fence:
+            continue
+        if not stripped:
+            if paragraph:
+                break
+            continue
+        if paragraph:
+            paragraph.append(stripped)
+            continue
+        if HEADING_RE.match(line) or BLOCKQUOTE_LINE_RE.match(line) or stripped.startswith("![") or stripped == "---":
+            continue
+        paragraph.append(stripped)
+    lead = " ".join(paragraph)
+    match = _LEAD_BOLD_RE.match(lead)
+    if match:
+        candidate = markdown_plain_text(match.group(1))
+        if not candidate.endswith(_SENTENCE_END):
+            # The bold span is only the subject ("**AIP** is ..."): use the paragraph's first sentence instead.
+            sentence = _SENTENCE_RE.match(markdown_plain_text(lead))
+            candidate = sentence.group(1).strip() if sentence else markdown_plain_text(lead)
+        if len(candidate) >= CONCEPT_LEAD_MIN:
+            return _truncate(candidate)
+    bullets: list[str] = []
+    in_summary = False
+    for line in lines:
+        if _SUMMARY_HEADING_RE.match(line):
+            in_summary = True
+            continue
+        if in_summary and HEADING_RE.match(line):
+            break
+        if in_summary:
+            bullet = _TOP_BULLET_RE.match(line)
+            if bullet:
+                text = markdown_plain_text(bullet.group(1))
+                if text:
+                    bullets.append(text)
+                if len(bullets) == 2:
+                    break
+    return _truncate("；".join(bullets)) if bullets else ""
+
+
 def _inventory_entry(note: SourceNote, status: str, **extra: Any) -> dict[str, Any]:
     return {"sourcePath": note.relative_path, "kind": note.kind, "id": note.note_id, "status": status, **extra}
 
@@ -737,7 +840,14 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
         entry = next(item for item in manifest_entries if item["id"] == record["id"] and item["kind"] == record["kind"])
         frontmatter = record.get("frontmatter", {})
         if record["kind"] == "concept":
-            concepts.append(dict(entry, name=frontmatter.get("name") or record["id"], subspecialty=frontmatter.get("subspecialty", []), aliases=frontmatter.get("aliases", [])))
+            note = seen_ids[record["id"]]
+            concepts.append(dict(
+                entry,
+                name=concept_display_name(frontmatter, record["id"]),
+                summary=concept_summary(note.body_text),
+                subspecialty=frontmatter.get("subspecialty", []),
+                aliases=frontmatter.get("aliases", []),
+            ))
         else:
             years = frontmatter.get("year", [])
             if not isinstance(years, list):
@@ -763,7 +873,8 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
         if record["kind"] == "question" and record.get("sr"):
             for concept_id in record["sr"].get("conceptIds", []):
                 relation_map.setdefault(concept_id, []).append(record["id"])
-        search_entries.append({"id": record["id"], "kind": record["kind"], "sourcePath": record["sourcePath"], "title": record["frontmatter"].get("name") or record["id"]})
+        title = concept_display_name(record["frontmatter"], record["id"]) if record["kind"] == "concept" else (record["frontmatter"].get("name") or record["id"])
+        search_entries.append({"id": record["id"], "kind": record["kind"], "sourcePath": record["sourcePath"], "title": title})
     relations = [{"conceptId": key, "questionIds": sorted(set(value))} for key, value in sorted(relation_map.items())]
     for entry in search_entries:
         entry["title"] = str(entry["title"])

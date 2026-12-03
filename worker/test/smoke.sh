@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # End-to-end smoke test against a running `wrangler dev` (local D1).
 # Usage: BASE=http://127.0.0.1:8787 BOOT=<BOOTSTRAP_INVITE_CODE from .dev.vars> bash test/smoke.sh
-# Flow: pending self-registration (201, login 403) -> bootstrap register -> login -> upload 3 attempts -> resend (ignored=3) -> snapshot -> logout -> 401
+# Flow: pending self-registration (201, login 403) -> bootstrap register -> login -> upload 3 attempts -> resend (ignored=3) -> snapshot -> error report (401/201/400, admin list+resolve) -> logout -> 401
 set -u
 BASE="${BASE:-http://127.0.0.1:8787}"
 BOOT="${BOOT:-$(grep '^BOOTSTRAP_INVITE_CODE' "$(dirname "$0")/../.dev.vars" 2>/dev/null | cut -d= -f2 | tr -d '" ')}"
@@ -49,6 +49,21 @@ code=$(req POST /sync/attempts "$TOKEN" "$ITEMS"); check "resend attempts" 200 "
 code=$(req POST /sync/attempts "$TOKEN" '{"items":[{"clientId":"bad","questionId":"x","chosen":"F","isCorrect":false,"source":"card","clientTs":1}]}'); check "invalid item" 400 "$code"
 code=$(req POST /sync/bookmarks "$TOKEN" '{"items":[{"questionId":"2020-100","starred":true,"updatedAt":1700000000005}]}'); check "bookmark" 200 "$code"
 code=$(req GET "/sync/snapshot" "$TOKEN"); check "snapshot" 200 "$code"; check "snapshot attempts" 3 "$(jsonval "['attempts'].__len__()")"
+
+# Error reports: anonymous 401, member/admin 201, invalid category 400; admin can list + resolve, member gets 403.
+REPORT='{"kind":"question","targetId":"2020-100","category":"explanation","message":"smoke report","pageUrl":"http://localhost:8777/#/card?qid=2020-100"}'
+code=$(req POST /reports "" "$REPORT"); check "report anonymous" 401 "$code"
+code=$(req POST /reports "$TOKEN" "$REPORT"); check "report create" 201 "$code"; REPORT_ID=$(jsonval "['id']")
+code=$(req POST /reports "$TOKEN" '{"kind":"question","targetId":"2020-100","category":"typo","message":"x"}'); check "report invalid category" 400 "$code"
+req GET /auth/me "$TOKEN" >/dev/null; ROLE=$(jsonval "['user']['role']")
+if [ "$ROLE" = "admin" ]; then
+  code=$(req GET "/admin/reports?status=open" "$TOKEN"); check "admin list reports" 200 "$code"
+  code=$(req POST "/admin/reports/$REPORT_ID/resolve" "$TOKEN" '{}'); check "admin resolve report" 200 "$code"
+  code=$(req POST "/admin/reports/$REPORT_ID/resolve" "$TOKEN" '{}'); check "admin resolve twice" 404 "$code"
+else
+  code=$(req GET /admin/reports "$TOKEN"); check "member list reports" 403 "$code"
+fi
+
 code=$(req POST /auth/logout "$TOKEN"); check "logout" 200 "$code"
 code=$(req GET /auth/me "$TOKEN"); check "after logout" 401 "$code"
 code=$(req GET /sync/snapshot "$TOKEN"); check "snapshot after logout" 401 "$code"
