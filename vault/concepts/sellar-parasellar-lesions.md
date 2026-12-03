@@ -46,7 +46,7 @@ dateRev: 2026-07-01
 [^2]: STATdx / Radiology Review Manual（2018 交換考題詳解 p.141 引用；Tier 2 資料庫）。顱咽管瘤兒童最常見非膠質腫瘤；下視丘錯構瘤為不強化病灶(合併性早熟/gelastic seizures)；Rathke cleft cyst不強化邊界清楚正中線病灶；腦垂體中風為急性出血/缺血轉變之臨床症候群。
 
 ## 題目
-> [!question]- About pituitary gland, which is incorrect? (2018-250)
+> [!question]- About pituitary gland, which is incorrect? (2018-137)
 > **In T2-weighted image, hyperintense signal is usually observed at neurohypophysis（C）**——實際為T1高訊號，此敘述錯誤。[^1]
 
 > [!question]- About sellar and parasellar lesions, which is incorrect? (2018-091)

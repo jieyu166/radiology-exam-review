@@ -56,7 +56,7 @@ dateRev: 2026-07-10
 [^5]: **Radiopaedia（公開）**：*Windowing (CT)*. rID-52108（DOI [10.53347/rID-52108](https://doi.org/10.53347/rID-52108)），https://radiopaedia.org/articles/windowing-ct （accessed 2026-07-10）。window width＝影像中 CT 值的顯示範圍，寬窗顯示更寬範圍、對比較低；**寬窗（400–2000 HU）用於衰減差異大的區域（肺、皮質骨）**，窄窗（50–350 HU）用於衰減相近之軟組織；典型值 腦 W80/L40、肺 W1500/L−600、縱膈 W350/L50、肝 W150/L30、骨 W1800/L400。佐證「肺窗 window width 最寬」之考點。
 
 ## 題目
-> [!question]- About CT attenuation, which one is CORRECT (2020-307)
+> [!question]- About CT attenuation, which one is CORRECT (2020-158)
 > **Normal lung parenchyma is about −700 to −950 HU（D）**——正確。HU 以 Hounsfield 單獨命名（非唯一發明者）、HU 非直接與物理密度線性相關（為衰減係數之線性轉換）、冠狀 CTA 最佳血管內強化約 250-300 HU 非 800，其餘皆錯。[^1][^2]
 
 > [!question]- 有關 Hounsfield Units (HU) 的敘述，何者正確？（2022-297）
@@ -72,7 +72,7 @@ dateRev: 2026-07-10
 >
 > **答案：A（X-ray attenuation）**。CT 影像重建呈現的是各體素之**X 光衰減（衰減係數）空間分布**，再以 HU 線性轉換顯示；並非 X 光穿透率、像素質量或體素密度本身。[^1][^2][^4]
 
-> [!question]- CT images depict patterns of:（2022-405）
+> [!question]- CT images depict patterns of:（2022-351）
 > A. X-ray attenuation（X-ray transmission / Pixel mass / Voxel density）
 >
 > **答案：A（X-ray attenuation，關鍵）**。CT 重建各體素之衰減係數（μ）空間分布並以 HU 線性轉換顯示；X 光穿透率（transmission）是偵測器原始量、非影像所呈現的量，pixel mass／voxel density 亦非直接呈現量。[^1][^2][^4]

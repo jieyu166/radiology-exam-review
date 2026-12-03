@@ -90,7 +90,7 @@ dateRev: 2026-07-12
 [^12]: **Radiopaedia（snippet/403）** *Chronic cholecystitis*（rID 24003）、*Xanthogranulomatous cholecystitis*（rID 15947）、*Porcelain gallbladder*（rID 12408）、*Diffuse gallbladder wall thickening (DDx)*（rID 9421）. Radiopaedia.org（搜尋摘要 accessed 2026-07-12）——慢性膽囊炎約 95% 合併膽石；XGC 為阻塞破裂之 Rokitansky-Aschoff 竇致壁內低衰減結節、連續黏膜線為鑑別膽囊癌關鍵；瓷膽囊癌風險現代下修約 6%；瀰漫壁增厚＋低密度非膽囊炎專屬，須納全身病因（心／腎衰、門脈高壓、低白蛋白）。
 
 ## 題目
-> [!question]- Which of the following statements about ultrasound of the gallbladder is incorrect. (2018-243)
+> [!question]- Which of the following statements about ultrasound of the gallbladder is incorrect. (2018-017)
 > **Thickening of the gallbladder wall alone should be the specific diagnosis of acute cholecystitis（A）**——單獨壁增厚非特異性診斷依據，此敘述錯誤。鬱血性心衰竭致壁增厚(B)、膽囊癌可無彩色都卜勒血流(C)、總膽管結石為膽管擴張最常見原因(D)、腺肌症comet tail源自RAS結晶(E)皆為正確描述。[^10]
 
 > [!question]- Which of the following is NOT a typical ultrasound finding of chronic cholecystitis? (2018-272)

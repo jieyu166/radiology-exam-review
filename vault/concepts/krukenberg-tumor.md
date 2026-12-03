@@ -54,7 +54,7 @@ dateRev: 2026-07-10
 [^4]: **Tier 1** Taylor EC, Irshaid L, Mathur M. *Multimodality Imaging Approach to Ovarian Neoplasms with Pathologic Correlation*. RadioGraphics 2021;41(1):289-315（DOI [10.1148/rg.2021200086](https://doi.org/10.1148/rg.2021200086)；奇美 Chrome 帳號實際查證 accessed 2026-07-10）：卵巢腫瘤四大類含 metastases；「Secondary tumors of the ovary or metastases are most commonly from gastrointestinal malignancies (colon...)」，「Ovarian metastases are bilateral in the vast majority of cases」；Krukenberg tumor 為印戒細胞、胃腸道（胃）來源；影像非特異、以實質或囊實混合為主。（STATdx 於本次 session 遭圖書館登入牆阻擋，改以白名單 RadioGraphics 正文查核。）
 
 ## 題目
-> [!question]- Which of the following is NOT correct about Krukenberg tumor? (2018-313)
+> [!question]- Which of the following is NOT correct about Krukenberg tumor? (2018-021)
 > **Predominantly cystic ovarian tumors（D）**——實際上以實質為主或囊實混合，此敘述錯誤。[^1]
 
 > [!question]- Which of the following statement about metastatic ovarian tumor is wrong? (2021-121)

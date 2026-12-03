@@ -41,11 +41,9 @@ dateRev: 2026-07-10
 [^2]: **Tier 1** Vijay K, Borhani AA. *Renal Infarction*. STATdx（Genitourinary, Dx, updated 2025-09-05）Elsevier（實際查證 accessed 2026-07-05）：最佳線索＝周邊楔形無強化區＋強化之 cortical rim；分節梗塞 base 朝包膜、apex 朝腎門；global 梗塞腎臟正常或腫大＋包膜下積液／腎周條紋、腎影缺失或減弱；cortical rim sign 約梗塞後 6–8 小時出現、見於 50%（包膜下側支循環完整）；急性期 CT 可正常大小±包膜下積液與腎周條紋；MDCT+顯影為最佳工具；直線分界＋rim sign 傾向梗塞、腎周條紋傾向腎盂腎炎。
 
 ## 題目
-> [!question]- Which of the finding about the acute renal infarction can be seen in the computed tomography? (2022-388)
+> [!question]- Which of the finding about the acute renal infarction can be seen in the computed tomography? (2021-151)
 > **All of the above（D，關鍵）**——急性腎梗塞 CT 可見 ①cortical rim sign（皮質環徵，包膜下側支供血之薄環持續強化，約梗塞後 6–8 小時、見於約半數）②edematous enlargement（急性期腎臟正常或水腫性腫大＋包膜下積液／腎周條紋）③wedge-shaped area of absent enhancement（周邊楔形無強化區，base 朝包膜、apex 朝腎門），三者皆為典型所見，故選「以上皆是」。⚠️ 原題選項經解析退化併入 A，四選項應為 cortical rim sign／edematous enlargement／wedge-shaped 無強化區／All of the above。[^1][^2]
 
-> [!question]- Which of the finding about the acute renal infarction can be seen in the computed tomography? (2021-151)
-> **D（All of the above）**——急性腎梗塞 CT 可見 ①cortical rim sign（皮質環，包膜下側支供血之薄環持續強化，約梗塞後 6–8 小時、見於約半數）②edematous enlargement（急性期腎臟正常或水腫性腫大±包膜下積液／腎周條紋）③wedge-shaped area of absent enhancement（周邊楔形無強化區，base 朝包膜、apex 朝腎門），三者皆為典型所見，故選以上皆是。
 
 ## 考題
 ```dataview

@@ -61,7 +61,7 @@ same:
 [^4]: **Radiopaedia（公開）**：*Agatston score*. https://radiopaedia.org/articles/agatston-score （accessed 2026-07-10）。Agatston 分數之非顯影低劑量 ECG 閘控 CT 計分與冠心病風險分層（0＝no evidence、1–99 minimal/mild、100–399 moderate、≥400 severe）。
 
 ## 題目
-> [!question]- In a calcium scoring scan, what is the definition of a calcified plaque? (2016-291)
+> [!question]- In a calcium scoring scan, what is the definition of a calcified plaque? (2016-151)
 > **Greater than 130HU units and 1mm²（B）**——Agatston法標準定義：鈣化斑塊密度>130 HU、面積≥1 mm²。[^1]
 
 > [!question]- The description about Agatston calcium scoring, which is wrong? (2020-327)

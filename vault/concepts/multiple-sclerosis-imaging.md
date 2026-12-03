@@ -49,11 +49,9 @@ dateRev: 2026-07-12
 [^5]: **Tier 1** Rai P, Bathla G, et al. *The 2024 Update to the McDonald Criteria for Multiple Sclerosis: A Guide for Radiologists.* AJR Am J Roentgenol. 2026;226(4):e2533997（DOI [10.2214/AJR.25.33997](https://doi.org/10.2214/AJR.25.33997)；摘要 accessed 2026-07-12）：2024 更新新增 optic nerve 為第 5 個 DIS 部位，並納入 CVS＋PRL 為選用支持標記。
 
 ## 題目
-> [!question]- Regarding to MS, which is wrong? (2022-397)
+> [!question]- Regarding to MS, which is wrong? (2021-146)
 > **B（關鍵）** 「F:M ≈ 1:2」為錯——MS **女性多於男性（約 2–3:1）**，此選項把男女比顛倒。其餘皆正確：A. 發病峰值 20–40 歲；C. optic neuritis（約半數日後發展為 MS）；D. T2 高訊號 Dawson fingers（腦室周圍沿髓靜脈垂直排列之典型斑塊）。[^2][^3]
 
-> [!question]- Regarding to MS, which is wrong? (2021-146)
-> **B（F:M ≈ 1:2）**——錯誤；MS 女性多於男性（F:M 約 2:1），此選項把男女比顛倒。其餘正確：A. 發病峰值 20–40 歲；C. optic neuritis（約 50% 日後發展為 MS）；D. T2 高訊號 Dawson fingers（腦室周圍沿深髓靜脈垂直排列之斑塊）。
 
 ## 考題
 ```dataview

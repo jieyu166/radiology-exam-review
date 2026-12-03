@@ -882,9 +882,13 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
             concept_ids = sr.get("conceptIds", [])
             if record.get("sr"):
                 question_texts.append(question_search_text(seen_ids[record["id"]], sr))
+            repeated = frontmatter.get("repeatedAs", [])
+            if not isinstance(repeated, list):
+                repeated = [repeated] if repeated not in (None, "") else []
             questions.append(dict(
                 entry,
                 years=years,
+                repeatedAs=[str(value) for value in repeated],
                 subspecialty=_subspecialty_list(frontmatter.get("subspecialty")),
                 conceptIds=concept_ids,
                 checked=frontmatter.get("checked", False),

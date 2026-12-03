@@ -114,7 +114,7 @@ dateRev: 2026-07-12
 > [!question]- Which type of microcalcifications in mammography dose it indicate malignancy? (2020-346)
 > **Fine pleomorphic（D）**——細多形鈣化屬可疑型態(BI-RADS 4)，PPV約29-58%。Popcorn、eggshell(rim)、milk of calcium皆為典型良性鈣化型態。[^1][^2]
 
-> [!question]- According to the ACR BI-RADS 5th edition, which one of the suspicious calcifications has the lowest PPV? (2020-386)
+> [!question]- According to the ACR BI-RADS 5th edition, which one of the suspicious calcifications has the lowest PPV? (2020-006)
 > **Amorphous（B）**——三種可疑鈣化型態(amorphous、coarse heterogeneous、fine pleomorphic)皆列4B類，其中amorphous之PPV最低(約7.2-10.5%)，低於coarse heterogeneous(約13%平均)。[^2]
 
 > [!question]- Which of the following description about breast calcification is WRONG? (2020-302)

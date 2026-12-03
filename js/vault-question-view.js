@@ -70,6 +70,17 @@ const VaultQuestionView = (function () {
     return value === true || (typeof value === 'string' && value.trim().toLowerCase() === 'true');
   }
 
+  // repeatedAs: ids of identical questions (same stem + options) merged into this card.
+  // Shown before reveal: it tells the reader the question recurs, not what the answer is.
+  function _repeatHtml(record) {
+    const fm = (record && record.frontmatter) || {};
+    const raw = fm.repeatedAs;
+    const others = (Array.isArray(raw) ? raw : (raw == null || raw === '' ? [] : [raw])).map(v => String(v).trim()).filter(Boolean);
+    if (!others.length) return '';
+    const ids = [String(record.id || '')].filter(Boolean).concat(others);
+    return `<div class="vault-question-repeat" title="題幹與選項完全相同的題目已合併為此題">重複出題 ${ids.length} 次：${_esc(ids.join('、'))}</div>`;
+  }
+
   function _explanationStatusHtml(record) {
     return _isExplanationReviewed(record)
       ? '<div class="vault-explanation-status reviewed">醫師已覆核</div>'
@@ -178,6 +189,7 @@ const VaultQuestionView = (function () {
       ? `<div class="vault-question-confidence"><span>答前信心（可略過）：</span>${CONFIDENCE_LEVELS.map(level => `<button type="button" class="vault-confidence-btn${current.confidence === level.value ? ' selected' : ''}" data-confidence="${level.value}">${_esc(level.label)}</button>`).join('')}</div>`
       : '';
     return `<article class="vault-question" data-question-id="${_esc(note.record.id)}" data-source-sha256="${_esc(note.record.sourceSha256 || '')}">
+      ${_repeatHtml(note.record)}
       <div class="vault-question-front">${_noteRenderer(parts.questionText, note, options)}</div>
       ${reviewBadge}
       ${confidenceHtml}

@@ -45,7 +45,7 @@ dateRev: 2026-07-01
 [^3]: **Tier 1** Nicolas-Jilwan M, AlSayed M. *Mucopolysaccharidoses: overview of neuroimaging manifestations*. Pediatr Radiol 2018;48(10):1503-1520（據 PubMed，DOI [10.1007/s00247-018-4139-3](https://doi.org/10.1007/s00247-018-4139-3)；實際查證 accessed 2026-07-04）——黏多醣症神經影像回顧：擴大血管周圍腔、白質病變、腦萎縮、腦積水、顱頸交界狹窄與脊髓壓迫，並說明影像於監測進展與及時介入之角色。
 
 ## 題目
-> [!question]- Which one is not lysosomal disorder? (2018-284)
+> [!question]- Which one is not lysosomal disorder? (2018-083)
 > **Kearns-Sayre syndrome（A）**——為粒線體疾病，非溶酶體儲積症。[^1]
 
 ## 考題

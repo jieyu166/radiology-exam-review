@@ -30,11 +30,9 @@ aliases:
 [^2]: **Tier 1** *Abdominal Aorta and Visceral Vasculature Anatomy*. STATdx（Anatomy）Elsevier（實際查證 accessed 2026-07-05）：Right gastric artery 通常源自 proper hepatic artery，供應胃小彎並終端與胃左動脈吻合；小彎側形成 left gastric-to-right gastric 動脈弓（連接腹腔動脈與遠端肝動脈）。原題引用 Song SY et al. *Celiac axis and common hepatic artery variations in 5002 patients.* J Vasc Interv Radiol 2001;12:957–963（大宗肝動脈變異解剖研究，Tier 1 IR 期刊）。
 
 ## 題目
-> [!question]- The most frequent origin of right gastric artery is (2022-393)
+> [!question]- The most frequent origin of right gastric artery is (2021-161)
 > **Proper hepatic artery（B，關鍵）**——RGA 最常源自固有肝動脈（約 43–53%），為固有肝動脈或其遠端分支最常見之非肝分支；common hepatic（9–20%）、gastroduodenal（3–26%）、left hepatic 為較少見起源。⚠️ 原題四選項（Common hepatic／Proper hepatic／Left hepatic／Gastroduodenal artery）經解析退化併入 A。[^1][^2]
 
-> [!question]- The most frequent origin of right gastric artery is (2021-161)
-> **B（Proper hepatic artery）**——胃右動脈（RGA）最常源自固有肝動脈（約 43–53%），為肝動脈幹或其遠端分支最常見之非肝分支；common hepatic（9–20%）、gastroduodenal（3–26%）、left hepatic 為較少見起源。
 
 ## 考題
 ```dataview

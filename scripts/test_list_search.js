@@ -81,4 +81,9 @@ assert(LS.nextShown(30, 0) === 30, '30/0 → 30');
 assert(LS.nextShown(0, 0) === 0, '0/0 → 0');
 assert(LS.nextShown(100, 50, 10) === 60, 'custom page size');
 
+// Old ids of merged duplicates still find the surviving card.
+const merged = LS.buildHaystack({ id: '2016-001', repeatedAs: ['2016-190', '2018-433'], years: ['2016', '2018'] }, null, []);
+assert(LS.matches(merged, LS.tokenize('2018-433')), 'search by merged old id');
+assert(!LS.matches(LS.buildHaystack({ id: '2016-002' }, null, []), LS.tokenize('2018-433')), 'unrelated card does not match old id');
+
 console.log('list search tests passed');

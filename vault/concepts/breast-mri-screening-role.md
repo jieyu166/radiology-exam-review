@@ -44,7 +44,7 @@ dateRev: 2026-07-03
 [^2]: 官方 2020 詳解（題目所引補充文獻）——ADC 切點 0.92×10⁻³ mm²/s 提供 91.5% 敏感/86.5% 特異；DCE-MRI 單獨敏感度 97.9%、特異度 75.7%；**DWI 尚不足以取代 DCE-MRI**（結論與上述 Radiology 2019 一手來源一致）。
 
 ## 題目
-> [!question]- Which one of the following statements is wrong? (2020-387)
+> [!question]- Which one of the following statements is wrong? (2020-009)
 > **DWI 已足以取代顯影劑加強乳房 MRI（C）為錯誤**——DWI 敏感度佳但尚不足以取代 DCE-MRI。[^1][^2]
 
 ## 考題

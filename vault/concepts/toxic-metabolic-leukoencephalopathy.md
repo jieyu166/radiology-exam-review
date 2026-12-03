@@ -57,7 +57,7 @@ same:
 > [!question]- Which one of the following is wrong? (chasing the dragon) (2018-245)
 > **The practice of cocaine inhalation is called "chasing the dragon."（B）**——實際上「chasing the dragon」為海洛因吸入方式，非古柯鹼，此敘述錯誤。古柯鹼致中風+出血(A)、海洛因為白質病變代表藥物(C)、鑑別關鍵為非高血壓+小腦侵犯(D)、酒精致灰質白質皆流失(E)皆為正確描述。[^1]
 
-> [!question]- Which one of the following is wrong? (phenytoin/TPN) (2018-246)
+> [!question]- Which one of the following is wrong? (phenytoin/TPN) (2018-136)
 > **The side effects of phenytoin include skull bone thinning and cerebellar atrophy（C）**——實際為顱骨「增厚」而非變薄，此敘述錯誤。鈣調神經磷酸酶抑制劑致PRES(A)、古柯鹼/安非他命致PRES(B)、笑氣致脊髓亞急性合併退化(D)、長期TPN併發症主因錳沉積(E)皆為正確描述。[^1]
 
 ## 考題

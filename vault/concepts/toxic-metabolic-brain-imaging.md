@@ -108,7 +108,7 @@ dateRev: 2026-07-12
 > [!question]- Which of the following descriptions about posterior reversible encephalopathy syndrome is false? (2020-372)
 > **多數病患呈現血壓上升（B）為易誤導之錯誤敘述**——實際上多數病患僅輕度血壓上升，約20-30%病患血壓正常。潛在可逆之皮質下血管源性水腫、雙側不對稱T2/FLAIR高訊號無擴散受限、可能併發SAH與腦梗塞，皆為正確敘述。[^5]
 
-> [!question]- Which of the following descriptions about carbon monoxide poisoning is false? (2020-373)
+> [!question]- Which of the following descriptions about carbon monoxide poisoning is false? (2020-111)
 > **白質訊號變化不可逆（D）為錯誤敘述**——CO中毒遲發性白質病變數月後可完全或部分消退，並非不可逆。病灶周邊薄層T2低訊號邊緣、雙側蒼白球對稱擴散受限、第二常見侵犯部位為大腦白質，皆為正確敘述。[^5]
 
 > [!question]- About toxic and metabolic brain disorders, which following statement is false? (2021-062)

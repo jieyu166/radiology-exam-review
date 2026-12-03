@@ -57,7 +57,7 @@ nonImagingReason: 光電效應物理機轉為輻射物理主題，無可判讀�
 [^3]: **Tier 1** McKetty MH. *The AAPM/RSNA physics tutorial for residents. X-ray attenuation*. RadioGraphics 1998;18(1):151-63（據 PubMed，DOI [10.1148/radiographics.18.1.9460114](https://doi.org/10.1148/radiographics.18.1.9460114)；實際查證 accessed 2026-07-04）——**衰減＝X 光束穿過物質強度衰減，由吸收（光電）或偏折（散射）造成，受束能量與吸收體原子序影響**；linear/mass attenuation coefficient；**I=I₀e^(−μx)（單能束指數關係）**；以 half-value layer（HVL）與 homogeneity coefficient 描述穿透力；**加濾片降束強度、增 HVL、降病人曝露、改善影像品質**——佐證光電吸收隨低能量/高 Z 增強及其對影像對比與衰減之整體意義。原「官方/Radiopaedia」弱來源已由本次 RadioGraphics DOI Tier 1 查核升級。
 
 ## 題目
-> [!question]- 光電效應容易發生在什麼狀況? (2020-380)
+> [!question]- 光電效應容易發生在什麼狀況? (2020-162)
 > **內層電子（C）**——光電效應為光子與內層電子碰撞之結果；有利條件為**原子序大、入射能量低**（機率 ∝ Z³/E³），非原子序小或能量高。[^1][^2]
 
 ## 考題

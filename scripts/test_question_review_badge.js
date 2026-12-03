@@ -86,4 +86,16 @@ for (const [value, expected] of cases) {
 }
 assert(View.isExplanationReviewed(null) === false, 'null record is unreviewed');
 
+// Merged duplicates: repeatedAs shows a "重複出題" line before the stem, even before reveal.
+{
+  const html = View.renderHtml(makeNote({ checked: false, repeatedAs: ['2016-190', '2018-433'] }), { revealed: false });
+  assert(html.includes('重複出題 3 次：2016-001、2016-190、2018-433'), 'repeat line lists own id then merged ids');
+  assert(html.indexOf('vault-question-repeat') < html.indexOf('vault-question-front'), 'repeat line precedes the stem');
+  const single = View.renderHtml(makeNote({ checked: false, repeatedAs: '2018-433' }), { revealed: false });
+  assert(single.includes('重複出題 2 次：2016-001、2018-433'), 'scalar repeatedAs accepted');
+  for (const none of [undefined, [], '', null]) {
+    assert(!View.renderHtml(makeNote({ checked: false, repeatedAs: none }), { revealed: false }).includes('vault-question-repeat'), `no repeat line for ${JSON.stringify(none)}`);
+  }
+}
+
 console.log('question review badge tests passed');

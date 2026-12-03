@@ -716,6 +716,20 @@ a { color: var(--primary); text-decoration: none; }
   font-size: 0.9rem;
 }
 
+/* 重複出題（相同題幹＋選項已合併） */
+.vault-question-repeat {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid #c7d2fe;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
 /* ===== content-review-signals：題卡詳解覆核狀態 ===== */
 .vault-explanation-status {
   display: inline-block;

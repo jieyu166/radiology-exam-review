@@ -74,7 +74,7 @@ dateRev: 2026-07-12
 [^8]: **Radiopaedia（snippet/403）** *Femoral hernia*（rID 23937, DOI 10.53347/rID-23937）、*Inguinal hernia*（rID 12533, DOI 10.53347/rID-12533）. Radiopaedia.org（搜尋摘要 accessed 2026-07-12）——三型以 inferior epigastric vessels 為軸：indirect 外側經深環（可入陰囊）、direct 內側經 Hesselbach 三角、femoral 於腹股溝韌帶後下方經 femoral canal；股疝疝囊位恥骨結節外下且近乎必壓迫股靜脈（近乎專屬徵象）。
 
 ## 題目
-> [!question]- Features of abdominal wall hernia, which one is wrong? (2021-351)
+> [!question]- Features of abdominal wall hernia, which one is wrong? (2018-140)
 > **B（Femoral hernias are more common than inguinal hernia）**——腹股溝疝為最常見腹壁疝，股疝遠少於腹股溝疝（且好發女性、絞扼風險較高），故此敘述錯誤。其餘正確：腹股溝疝最常見(A)、臍疝好發女性(C)、造口旁疝(parastomal)為切口疝(incisional)之亞型(D)。（同 2018-147）
 
 ## 考題

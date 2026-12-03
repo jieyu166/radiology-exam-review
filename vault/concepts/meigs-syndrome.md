@@ -65,7 +65,7 @@ dateRev: 2026-07-03
 > [!question]- Which is not the triad of Meigs syndrome? (2020-364)
 > **惡性卵巢腫瘤**——Meigs 之腫瘤成分須為良性（多為纖維瘤）；惡性＋積液為 pseudo-Meigs。[^1][^3]
 
-> [!question]- Which of the following is NOT correct about Meigs syndrome? (2018-312)
+> [!question]- Which of the following is NOT correct about Meigs syndrome? (2018-024)
 > **Presence of peritoneal nodules**——Meigs 不合併腹膜結節（有結節疑惡性），此敘述錯誤；合併腹水與肋膜積液、與卵巢腫瘤相關、腫瘤 T2WI 低訊號皆正確。[^2][^3]
 
 ## 考題

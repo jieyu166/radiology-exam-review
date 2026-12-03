@@ -80,7 +80,7 @@ dateRev: 2026-07-10
 [^5]: 2019 交換考詳解；Breast Tomosynthesis E-Book, p.28：Tomosynthesis 對 focal asymmetry 陽性病灶之 recall rate 降幅最大。
 
 ## 題目
-> [!question]- 關於DBT乳房診斷應用,何者有誤? (2016-271)
+> [!question]- 關於DBT乳房診斷應用,何者有誤? (2016-152)
 > **「DBT薄切片使微鈣化個別形態評估更佳」有誤（D）**——薄切片提升鈣化可見度但分散多層,並未提升形態評估。architectural distortion顯示佳、focal asymmetry確認、one-view定位皆正確。[^1][^2]
 
 > [!question]- ACR 規定每張乳房攝影平均乳腺劑量於標準假體下不得超過 3mGy，下列哪一項檢查超過規定劑量? (2018-447)

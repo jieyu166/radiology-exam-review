@@ -50,7 +50,7 @@ dateRev: 2026-07-03
 [^2]: *Juvenile nasopharyngeal angiofibroma*. Radiopaedia.org（Gaillard F, Kumar K, Murphy A, et al；rID 1541；DOI [10.53347/rID-1541](https://doi.org/10.53347/rID-1541)；實際查證 accessed 2026-07-06）：罕見、良性但局部侵犯性之血管性腫瘤，**幾乎僅見 10–18 歲年輕男性**；影像為以**蝶顎孔為中心的強烈強化軟組織腫塊**，MRI 具明顯 flow voids；血管攝影 tumor blush，供血多來自 ECA（internal maxillary artery）分支。**因極度富血管，「biopsy can sometimes be fatal」——不建議切片，診斷以臨床＋影像＋血管攝影為主**。可因 Eustachian 管阻塞致中耳炎、危及生命之鼻出血。
 
 ## 題目
-> [!question]- A 13-year-old male presents with recurrent epistaxis. CT shows a highly vascular mass in the nasopharynx, with widening of the pterygopalatine fossa and invasion of the sphenoid sinus. Which arterial branch is the feeding vessel likely to be arising from? (2017-303)
+> [!question]- A 13-year-old male presents with recurrent epistaxis. CT shows a highly vascular mass in the nasopharynx, with widening of the pterygopalatine fossa and invasion of the sphenoid sinus. Which arterial branch is the feeding vessel likely to be arising from? (2017-061)
 > **Internal maxillary artery（D）**——JNA 主要供血來自同側 IMA 遠端分支（尤其 sphenopalatine、descending palatine、posterior superior alveolar）；ascending pharyngeal artery 可提供次要供血。[^1]
 
 > [!question]- Which is incorrect about juvenile nasopharyngeal angiofibroma? (2022-448)

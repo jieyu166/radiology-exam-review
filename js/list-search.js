@@ -39,6 +39,7 @@ const ListSearch = (function () {
   function buildHaystack(entry, text, conceptLabels) {
     const e = entry || {};
     const parts = [e.id]
+      .concat(_list(e.repeatedAs).map(_str))
       .concat(_list(e.years).map(_str))
       .concat(_list(e.subspecialty).map(_str))
       .concat(_list(e.conceptIds).map(_str))

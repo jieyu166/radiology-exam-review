@@ -45,7 +45,7 @@ dateRev: 2026-07-05
 [^2]: Weerakkody Y, Balasubramanian S, et al. *Left ventricular pseudoaneurysm*. Radiopaedia.org, rID-11038（https://doi.org/10.53347/rID-11038, accessed 2026-07-05）；及 *Left ventricular aneurysm*. Radiopaedia.org（https://radiopaedia.org/articles/left-ventricular-aneurysm）。頸／瘤體比 <0.5（多 0.25–0.5）、後外側好發、破裂率 30–45%、真性動脈瘤寬頸／前壁好發／<5% STEMI／瘤壁為心肌＋心內膜纖維化。
 
 ## 題目
-> [!question]- Which of the following is true about noninvasive imaging for evaluating ischemic heart disease? (2022-290)
+> [!question]- Which of the following is true about noninvasive imaging for evaluating ischemic heart disease? (2022-097)
 > **D. A left ventricular pseudoaneurysm differ from left ventricular aneurysm by having narrow neck in CT and MR images.**
 > 假性動脈瘤是心室游離壁破裂被心包／血栓包住，瘤壁不含心肌，具特徵性「窄頸」（頸／瘤體比 <0.5）；真性動脈瘤瘤壁保有三層、呈寬頸——故 D 正確。（A）中度狹窄 50–69% 不一定 flow-limiting；（B）CCTA 屬解剖性評估、語意亦不成立；（C）偵測左心室血栓最佳為 LGE／早期增強或超音波，非 native T1 mapping。[^1][^2]
 

@@ -58,7 +58,7 @@ up: "[[lung-cancer]]"
 - 附帶教學點：胸廓入口（thoracic inlet）最可靠的標誌為軸位 CT 上可見的左右第一肋（first ribs）。[^5]
 
 ## 題目
-> [!question]- Regarding lung cancer staging, which is NOT correct? (2016-266)
+> [!question]- Regarding lung cancer staging, which is NOT correct? (2016-194)
 > **「AAH/AIS/MIA列入8th edition TNM分期」不正確（C）**——三者皆為preinvasive/微侵犯病灶，非正式TNM分期對象。SCLC extensive disease定義(對)、adenocarcinoma為女性/非吸菸者最常見型態(對)、CT肋膜增厚判斷胸壁侵犯不準確(對)皆正確。[^1]
 
 > [!question]- Which statement about lung cancer staging according to AJCC 8th edition is false? (2018-114)

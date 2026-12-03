@@ -41,11 +41,9 @@ dateRev: 2026-07-10
 [^2]: **Tier 1** Canan A, Martínez-Jiménez S. *Coarctation of Aorta*. STATdx（Cardiac, Dx, updated 2025-01-23）Elsevier（實際查證 accessed 2026-07-05）：縮窄最常於左鎖骨下遠端；preductal 遠端血流賴 PDA、closure 可致命，complex coarctation 常在嬰兒期表現且多 preductal；postductal 常為 simple coarctation、多晚期發現；cerebral aneurysm 2.5–10%；側支經 subclavian→internal mammary→intercostal，rib notching（Roesler）侵犯第 3–8 肋、<5 歲罕見；figure-3 徵、bicuspid AV 50–85%、Turner 約 20%；治療嬰兒外科、兒童／成人 balloon angioplasty、recoarctation 用 stent。
 
 ## 題目
-> [!question]- Which description about features of coarctation is incorrect? (2022-390)
+> [!question]- Which description about features of coarctation is incorrect? (2021-153)
 > **the post-ductal type presents in infancy（D，關鍵）為錯誤**——導管後（adult／postductal）型多為 simple coarctation、常晚期才被發現；於**嬰兒期**表現者為 preductal（infantile）／complex coarctation（遠端血流依賴 PDA）。其餘正確：(A) berry aneurysm 為公認合併症（cerebral aneurysm 2.5–10%）；(B) isthmus（峽部）為最常見部位；(C) 側面 CXR 可見擴張之內乳（internal mammary）動脈側支（併 inferior rib notching）。[^1][^2]
 
-> [!question]- Which description about features of coarctation is incorrect? (2021-153)
-> **D（the post-ductal type presents in infancy）為錯誤**——導管後（adult／postductal）型多為 simple coarctation、常晚期才被發現；於嬰兒期表現者為 preductal（infantile）／complex 型（遠端血流依賴 PDA）。其餘正確：(A) berry aneurysm 為公認合併症（cerebral aneurysm 2.5–10%）；(B) isthmus（峽部，左鎖骨下遠端）為最常見部位；(C) 側位 CXR 可見擴張之內乳動脈側支併 inferior rib notching。
 
 ## 考題
 ```dataview

@@ -42,7 +42,7 @@ dateRev: 2026-07-01
 [^2]: **Tier 1** Yildiz H, Hakyemez B, Koroglu M, Yesildag A, Baykal B. *Intracranial lipomas: importance of localization*. Neuroradiology 2006;48(1):1-7（據 PubMed，DOI [10.1007/s00234-005-0001-z](https://doi.org/10.1007/s00234-005-0001-z)；實際查證 accessed 2026-07-04）——24例CT/MR影像回顧：顱內脂肪瘤為罕見先天畸形，兩大偏好位置為胼胝體周圍與背側中腦；CT呈極低衰減、MR呈短T1短T2，多為偶然發現且常合併中線畸形與動脈瘤，sylvian fissure型與癲癇相關。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 題目
-> [!question]- Which of the following is WRONG about intracranial lipoma. (2018-282)
+> [!question]- Which of the following is WRONG about intracranial lipoma. (2018-095)
 > **Tissue from all 3 embryonic germ layers（A）**——實際主要為中胚層來源之間質組織，非來自所有3胚層，此敘述錯誤。[^1]
 
 ## 考題

@@ -312,7 +312,7 @@ dateRev: 2026-12-04
 - (C) 免疫抑制：cyclosporine、tacrolimus 等[^1][^3]。
 - (D) 子癇：五大臨床情境之一，產後數週內也可發生[^3]。
 
-> [!note] 考點（2018 交換：[[2018-246]]）
+> [!note] 考點（2018 交換：[[2018-136]]）
 > 問「何者**錯誤**」，答 **C（phenytoin 造成顱骨變薄）**。出題來源：Tamrazi 2012 RadioGraphics[^21]。
 
 - (A) 正確：calcineurin inhibitor（cyclosporine、tacrolimus）是 PRES 的典型藥物誘因；10–40% 用藥者有神經毒性，停藥或換藥通常可改善[^3][^11]。

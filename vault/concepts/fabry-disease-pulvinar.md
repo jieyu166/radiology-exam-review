@@ -48,11 +48,9 @@ dateRev: 2026-07-10
 > [!question]- Which one of following entities has a key imaging feature of T1 hyperintensity in the pulvinar? (2020-334)
 > **Fabry disease**——pulvinar sign（T1 外側枕核高訊號）為法布瑞氏症 pathognomonic 神經影像徵象，與鈣化沉積相關。[^1][^2]
 
-> [!question]- Regarding to Fabry disease, which one is wrong (2022-259)
+> [!question]- Regarding to Fabry disease, which one is wrong (2021-145)
 > **C（Never dolichoectasia）**錯誤——Fabry 典型即有基底動脈 dolichoectasia；X 性聯溶酶體儲積症、雙側深灰質鈣化、醣鞘脂堆積皆正確。[^1]
 
-> [!question]- Regarding to Fabry disease, which one is wrong (2021-145)
-> **C（Never dolichoectasia）**——錯誤；Fabry disease 典型即有 basilar artery dolichoectasia（醣鞘脂堆積致血管病變）。其餘皆正確：A. X 性聯溶酶體醣鞘脂代謝障礙（α-半乳糖苷酶 A 缺乏）；B. NECT 雙側常對稱之基底節與視丘鈣化；D. 醣鞘脂堆積於多種組織。
 
 ## 考題
 ```dataview

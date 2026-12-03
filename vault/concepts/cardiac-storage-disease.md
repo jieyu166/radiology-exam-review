@@ -43,7 +43,7 @@ dateRev: 2026-07-01
 [^1]: *RadioGraphics* 2013;33:1977-2001（2018 交換考題詳解 p.106 引用；Tier 1 影像期刊）。Danon disease為肝醣儲積症(LAMP2突變)，三主徵心肌病/骨骼肌病/智能障礙；Fabry disease為溶酶體儲積症(α-galactosidase缺乏)，男性不明原因LVH盛行率3–6%，多為同心圓肥厚(晚期可不對稱)，晚期LGE見於中壁、常在心臟基底部下側壁；Gaucher disease為人類最常見溶酶體儲積症，侵犯骨髓/脾/肝，不造成心室肥厚。
 
 ## 題目
-> [!question]- Which of the following storage disease not demonstrating ventricular hypertrophy? (2018-213)
+> [!question]- Which of the following storage disease not demonstrating ventricular hypertrophy? (2018-082)
 > **Gaucher Disease（A）**——主要侵犯骨髓/脾/肝，不造成心室肥厚。Fabry disease(B)、Danon disease(C)皆可造成左心室肥厚。[^1]
 
 ## 考題

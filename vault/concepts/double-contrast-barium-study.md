@@ -35,11 +35,9 @@ dateRev: 2026-07-10
 - **輔助技術**：以 glucagon（或他國用 hyoscine N-butylbromide/Buscopan）誘導腸道低張以改善撐脹；壓迫（compression）可分開重疊腸圈；轉動病人 360° 一至四次以刷洗與塗佈鋇劑。[^2]
 
 ## 題目
-> [!question]- What is "double contrast" GI images? (2022-291)
+> [!question]- What is "double contrast" GI images? (2021-352)
 > **Air + Barium（D）**——雙重對比＝正性對比劑（高密度鋇劑，塗佈／etch 黏膜）＋負性對比劑（空氣或 CO₂，撐開管腔）兩者並用；單以水或單一對比皆非。[^1][^2]
 
-> [!question]- What is “double contrast” GI images? (2021-352)
-> **D（Air + Barium）**——雙重對比（double contrast）＝正性對比劑（高密度鋇劑，塗佈／etch 黏膜）＋負性對比劑（空氣或 CO₂，撐開管腔）兩者並用；單用空氣、單用鋇劑或水皆非。
 
 ## 考題
 ```dataview

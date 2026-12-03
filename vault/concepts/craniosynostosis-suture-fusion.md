@@ -56,7 +56,7 @@ dateRev: 2026-07-10
 [^2]: **Tier 1（RadioGraphics）**：Glass RB, Fernbach SK, Norton KI, et al. *The Infant Skull: A Vault of Information.* RadioGraphics. 2004;24(2):507-22. [DOI](https://doi.org/10.1148/rg.242035105)（PMID 15026597，據 Radiopaedia 參考書目，accessed 2026-07-10）。佐證嬰兒顱骨縫線正常發育與顱縫早閉之影像評估；另 AJR Benson ML et al. *Primary craniosynostosis: imaging features.* AJR 1996;166(3):697-703 描述各縫早閉之影像特徵。
 
 ## 題目
-> [!question]- Which of the following matches is INCORRECT about craniosynostosis? (2021-209)
+> [!question]- Which of the following matches is INCORRECT about craniosynostosis? (2020-114)
 > **C（Early fusion of one coronal suture — Brachycephaly）——不正確，即本題答案。** 單側（one）冠狀縫早閉造成的是 **anterior/frontal plagiocephaly（前部斜頭，伴同側 harlequin eye）**，而非 brachycephaly；brachycephaly（短頭）需**雙側**冠狀縫和／或雙側人字縫早閉。其餘配對正確：A. 矢狀縫早閉→scaphocephaly；B. 額縫早閉→trigonocephaly；D. 單側人字縫早閉→(posterior) plagiocephaly。[^1][^2]
 
 ## 考題

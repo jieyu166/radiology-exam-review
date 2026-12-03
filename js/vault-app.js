@@ -836,7 +836,9 @@ const VaultApp = (function () {
     }
     const qid = params.get('qid');
     if (qid) {
-      const found = entries.findIndex(item => item.id === qid);
+      // A merged duplicate's old id resolves to the card that absorbed it (repeatedAs).
+      let found = entries.findIndex(item => item.id === qid);
+      if (found < 0) found = entries.findIndex(item => Array.isArray(item.repeatedAs) && item.repeatedAs.includes(qid));
       if (found >= 0) state.cardIndex = found;
     }
     if (!entries.length) { _shell('卡片模式', '<div class="vault-empty">沒有符合條件的題目</div>'); return; }
