@@ -342,6 +342,36 @@ class VaultSiteCompilerTests(unittest.TestCase):
         self.assertEqual(search["upj-obstruction"]["title"], "Ureteropelvic junction obstruction")
         self.assertTrue(validate_package(self.vault, output).ok)
 
+    def test_question_text_index_has_plain_stem_and_options(self) -> None:
+        (self.vault / "questions" / "2024" / "2024-009.md").write_text(
+            "---\nid: 2024-009\nreference: \"Secret Reference Book P.1\"\n---\n"
+            "#交換 #2024交換 #Breast 下列 Digital Breast **Tomosynthesis** 何者為**錯**?[^1]\n"
+            "第二行題幹 [[brain-abscess|膿瘍]]\n"
+            "(A) Tungsten anode\n(B) **Rhodium** filter\ncontinued option line\nC. Third ==option==\n??\n"
+            "**Ans: C**\nExplanation text that must stay private.\n",
+            encoding="utf-8",
+        )
+        output = self.root / "text-dist"
+        self.assertTrue(build_package(self.vault, output, strict=True).ok)
+        raw = (output / "indexes/question-text.json").read_text(encoding="utf-8")
+        index = json.loads(raw)
+        self.assertEqual(index["schemaVersion"], SCHEMA_VERSION)
+        self.assertEqual([entry["id"] for entry in index["entries"]], ["2024-001", "2024-009"])
+        entries = {entry["id"]: entry for entry in index["entries"]}
+        self.assertEqual(entries["2024-001"]["stem"], "Which is correct?")
+        self.assertEqual([option["letter"] for option in entries["2024-001"]["options"]], list("ABCDE"))
+        self.assertEqual(entries["2024-001"]["options"][0]["text"], "One")
+        item = entries["2024-009"]
+        self.assertEqual(item["stem"], "下列 Digital Breast Tomosynthesis 何者為錯? 第二行題幹 膿瘍")
+        self.assertEqual(item["options"], [
+            {"letter": "A", "text": "Tungsten anode"},
+            {"letter": "B", "text": "Rhodium filter continued option line"},
+            {"letter": "C", "text": "Third option"},
+        ])
+        for private in ("Explanation", "Secret Reference Book", "Ans", "#交換"):
+            self.assertNotIn(private, raw)
+        self.assertTrue(validate_package(self.vault, output).ok)
+
     def test_repeated_build_is_byte_deterministic(self) -> None:
         first = self.root / "first-dist"
         second = self.root / "second-dist"

@@ -743,6 +743,31 @@ def concept_summary(body_text: str) -> str:
     return _truncate("；".join(bullets)) if bullets else ""
 
 
+_LEADING_TAGS_RE = re.compile(r"^\s*(?:#[^\s#]+\s*)+")
+_OPTION_MARKER_RE = re.compile(r"^\s*(?:[-*]\s*)?(?:\([A-Ea-e]\)|[A-Ea-e][.)])\s+")
+
+
+def _plain_lines(lines: list[str]) -> str:
+    """Plain text of note lines: leading Obsidian tags dropped per line, then markdown_plain_text."""
+    return markdown_plain_text(" ".join(_LEADING_TAGS_RE.sub("", line) for line in lines))
+
+
+def question_search_text(note: SourceNote, sr: dict[str, Any]) -> dict[str, Any]:
+    """Plain-text stem and options for the list full-text search (no explanation, no reference)."""
+    lines = note.published_text.splitlines()
+    options = sr.get("options") or []
+    front = sr.get("front") or {}
+    stem_start = int(front.get("startLine") or 1) - 1
+    stem_end = int(options[0]["startLine"]) - 1 if options else max(stem_start, int(front.get("endLine") or 1) - 1)
+    option_texts = []
+    for option in options:
+        chunk = lines[int(option["startLine"]) - 1:int(option["endLine"])]
+        if chunk:
+            chunk = [_OPTION_MARKER_RE.sub("", chunk[0], count=1)] + chunk[1:]
+        option_texts.append({"letter": option["letter"], "text": _plain_lines(chunk)})
+    return {"id": note.note_id, "stem": _plain_lines(lines[stem_start:stem_end]), "options": option_texts}
+
+
 def _inventory_entry(note: SourceNote, status: str, **extra: Any) -> dict[str, Any]:
     return {"sourcePath": note.relative_path, "kind": note.kind, "id": note.note_id, "status": status, **extra}
 
@@ -836,6 +861,7 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
 
     concepts = []
     questions = []
+    question_texts: list[dict[str, Any]] = []
     for record in records:
         entry = next(item for item in manifest_entries if item["id"] == record["id"] and item["kind"] == record["kind"])
         frontmatter = record.get("frontmatter", {})
@@ -854,6 +880,8 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
                 years = [years] if years not in (None, "") else []
             sr = record.get("sr") or {}
             concept_ids = sr.get("conceptIds", [])
+            if record.get("sr"):
+                question_texts.append(question_search_text(seen_ids[record["id"]], sr))
             questions.append(dict(
                 entry,
                 years=years,
@@ -931,6 +959,7 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
         _write_json(output_root / "indexes/concepts.json", {"schemaVersion": SCHEMA_VERSION, "entries": concepts})
         _write_json(output_root / "indexes/questions.json", {"schemaVersion": SCHEMA_VERSION, "entries": questions})
         _write_json(output_root / "indexes/relations.json", {"schemaVersion": SCHEMA_VERSION, "entries": relations})
+        _write_json(output_root / "indexes/question-text.json", {"schemaVersion": SCHEMA_VERSION, "entries": sorted(question_texts, key=lambda item: item["id"])})
         _write_json(output_root / "indexes/search.json", {"schemaVersion": SCHEMA_VERSION, "entries": sorted(search_entries, key=lambda item: (item["kind"], item["id"]))})
         _write_json(output_root / "build-report.json", report)
     elif write:
