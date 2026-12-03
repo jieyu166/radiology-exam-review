@@ -1,7 +1,9 @@
 ---
-concepts: [diastematomyelia]
+concepts:
+  - diastematomyelia
 name: Diastematomyelia (Split Cord Malformation)
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - diastematomyelia
   - split cord malformation

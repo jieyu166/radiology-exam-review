@@ -1,7 +1,9 @@
 ---
-concepts: [arrhythmogenic-rv-dysplasia]
+concepts:
+  - arrhythmogenic-rv-dysplasia
 name: Arrhythmogenic Right Ventricular Dysplasia (ARVD/ARVC)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - ARVD
   - ARVC

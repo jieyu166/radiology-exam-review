@@ -1,7 +1,9 @@
 ---
-concepts: [bilateral-subcortical-dwi-hyperintensity-ddx]
+concepts:
+  - bilateral-subcortical-dwi-hyperintensity-ddx
 name: Bilateral Subcortical (Corticomedullary Junction) DWI Hyperintensity DDx
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - corticomedullary junction DWI
   - NIID DWI sign

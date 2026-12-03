@@ -1,7 +1,9 @@
 ---
-concepts: [2-hydroxyglutarate-idh-mutant-glioma]
+concepts:
+  - 2-hydroxyglutarate-idh-mutant-glioma
 name: 2-Hydroxyglutarate (2-HG) MRS in IDH-mutant Glioma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 2-hydroxyglutarate
   - 2-HG peak

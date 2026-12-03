@@ -1,7 +1,9 @@
 ---
-concepts: [idiopathic-intracranial-hypertension]
+concepts:
+  - idiopathic-intracranial-hypertension
 name: Idiopathic Intracranial Hypertension (IIH)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - IIH
   - pseudotumor cerebri

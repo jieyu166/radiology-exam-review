@@ -1,7 +1,9 @@
 ---
-concepts: [renal-cell-carcinoma-imaging]
+concepts:
+  - renal-cell-carcinoma-imaging
 name: Renal Cell Carcinoma Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - RCC imaging
   - RCC staging

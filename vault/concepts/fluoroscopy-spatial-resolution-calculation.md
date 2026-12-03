@@ -1,14 +1,16 @@
 ---
-concepts: [fluoroscopy-spatial-resolution-calculation]
+concepts:
+  - fluoroscopy-spatial-resolution-calculation
 name: Digital Imaging Spatial Resolution Calculation (FOV/Matrix)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - field of view matrix resolution
   - pixel size calculation
   - Nyquist limiting resolution
   - 照野矩陣解析度計算
 nonImaging: true
-nonImagingReason: "純物理計算題（FOV/矩陣推算像素大小與極限解析度），無可判讀影像特徵"
+nonImagingReason: 純物理計算題（FOV/矩陣推算像素大小與極限解析度），無可判讀影像特徵
 dateRev: 2026-07-03
 ---
 

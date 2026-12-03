@@ -1,7 +1,9 @@
 ---
-concepts: [breast-cancer-implants]
+concepts:
+  - breast-cancer-implants
 name: Breast Cancer in Women with Implants
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast cancer implants
   - augmented breast cancer

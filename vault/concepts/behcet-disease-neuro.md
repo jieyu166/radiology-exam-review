@@ -1,7 +1,9 @@
 ---
-concepts: [behcet-disease-neuro]
+concepts:
+  - behcet-disease-neuro
 name: Neuro-Behçet Disease — CNS Distribution
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - neuro-Behçet
   - Behçet disease brain

@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-venous-thrombosis-mri]
+concepts:
+  - cerebral-venous-thrombosis-mri
 name: Cerebral Venous Thrombosis — MRI Signal Evolution
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - CVT MRI
   - dural sinus thrombosis

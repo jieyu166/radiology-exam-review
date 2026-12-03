@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-liver-tumors]
+concepts:
+  - pediatric-liver-tumors
 name: Pediatric Liver Tumors (Benign)
-subspecialty: [PED, ABD]
+subspecialty:
+  - PED
+  - ABD
 aliases:
   - pediatric liver tumor
   - infantile hemangioendothelioma

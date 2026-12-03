@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-zonal-anatomy]
+concepts:
+  - prostate-zonal-anatomy
 name: Prostate Zonal Anatomy — BPH vs Cancer Localization
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - prostate zones
   - transition zone

@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-mra-technique]
+concepts:
+  - coronary-mra-technique
 name: Coronary MR Angiography — Technique & Clinical Utility
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - coronary MRA
   - CMR coronary angiography

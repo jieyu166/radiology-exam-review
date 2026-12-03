@@ -1,7 +1,9 @@
 ---
-concepts: [upper-tract-urothelial-carcinoma-staging]
+concepts:
+  - upper-tract-urothelial-carcinoma-staging
 name: Upper Tract Urothelial Carcinoma — AJCC 8th Staging
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - upper tract urothelial carcinoma staging
   - renal pelvis urothelial carcinoma staging

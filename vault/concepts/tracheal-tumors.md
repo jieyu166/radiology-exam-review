@@ -1,7 +1,9 @@
 ---
-concepts: [tracheal-tumors]
+concepts:
+  - tracheal-tumors
 name: Tracheal Tumors (Benign vs Malignant)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - tracheal tumors
   - tracheal neoplasm

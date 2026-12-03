@@ -1,7 +1,10 @@
 ---
-concepts: [cryptococcosis]
+concepts:
+  - cryptococcosis
 name: Cryptococcosis (CNS & Pulmonary)
-subspecialty: [NR, CH]
+subspecialty:
+  - NR
+  - CH
 aliases:
   - cryptococcosis
   - CNS cryptococcosis

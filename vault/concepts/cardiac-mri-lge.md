@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mri-lge]
+concepts:
+  - cardiac-mri-lge
 name: Cardiac MRI — LGE for Myocardial Scar
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - late gadolinium enhancement
   - LGE

@@ -1,7 +1,10 @@
 ---
-concepts: [normal-myelination-pattern]
+concepts:
+  - normal-myelination-pattern
 name: Normal Brain Myelination Pattern (Pediatric MRI)
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - myelination timeline
   - 正常髓鞘化時程

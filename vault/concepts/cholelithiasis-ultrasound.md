@@ -1,7 +1,9 @@
 ---
-concepts: [cholelithiasis-ultrasound]
+concepts:
+  - cholelithiasis-ultrasound
 name: Cholelithiasis — Ultrasound Findings
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - gallstone ultrasound
   - 膽結石超音波

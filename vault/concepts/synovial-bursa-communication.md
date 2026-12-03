@@ -1,7 +1,9 @@
 ---
-concepts: [synovial-bursa-communication]
+concepts:
+  - synovial-bursa-communication
 name: Joint–Bursa Normal Communication
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - synovial bursa communication
   - iliopsoas bursa hip joint

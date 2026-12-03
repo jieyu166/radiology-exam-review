@@ -1,7 +1,9 @@
 ---
-concepts: [hiv-chest-manifestations]
+concepts:
+  - hiv-chest-manifestations
 name: HIV — Chest Manifestations & Hilar Lymphadenopathy
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - HIV related chest disease
   - AIDS thoracic manifestations

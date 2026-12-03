@@ -1,7 +1,9 @@
 ---
-concepts: [intracranial-germ-cell-tumors]
+concepts:
+  - intracranial-germ-cell-tumors
 name: Intracranial Germ Cell Tumors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intracranial germ cell tumor
   - CNS germinoma

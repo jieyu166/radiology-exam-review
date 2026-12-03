@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-morphology-features]
+concepts:
+  - breast-mri-morphology-features
 name: Breast MRI — Morphologic Features (Benign vs Malignant)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast MRI malignancy features
   - Cooper's ligament traversing

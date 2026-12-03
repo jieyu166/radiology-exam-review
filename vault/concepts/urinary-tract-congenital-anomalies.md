@@ -1,7 +1,10 @@
 ---
-concepts: [urinary-tract-congenital-anomalies]
+concepts:
+  - urinary-tract-congenital-anomalies
 name: Urinary Tract Congenital Anomalies — Key Facts
-subspecialty: [ABD, PED]
+subspecialty:
+  - ABD
+  - PED
 aliases:
   - renal duplication
   - fetal lobulation

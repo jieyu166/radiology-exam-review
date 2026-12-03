@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-hamartoma]
+concepts:
+  - pulmonary-hamartoma
 name: Pulmonary Hamartoma
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary hamartoma
   - popcorn calcification

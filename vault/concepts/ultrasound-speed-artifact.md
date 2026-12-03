@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-speed-artifact]
+concepts:
+  - ultrasound-speed-artifact
 name: Speed Displacement (Propagation Velocity) Artifact
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - speed displacement artifact
   - propagation velocity artifact

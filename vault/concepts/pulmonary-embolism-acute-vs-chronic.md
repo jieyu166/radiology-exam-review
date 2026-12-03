@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-embolism-acute-vs-chronic]
+concepts:
+  - pulmonary-embolism-acute-vs-chronic
 name: Pulmonary Embolism — Acute vs Chronic Physiology
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pulmonary embolism
   - chronic thromboembolic pulmonary hypertension

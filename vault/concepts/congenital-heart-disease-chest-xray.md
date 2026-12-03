@@ -1,8 +1,12 @@
 ---
-concepts: [congenital-heart-disease-chest-xray]
+concepts:
+  - congenital-heart-disease-chest-xray
 name: Congenital Heart Disease Chest X-ray Approach
-subspecialty: [CV, PED]
-modality: [XR]
+subspecialty:
+  - CV
+  - PED
+modality:
+  - XR
 aliases:
   - CHD chest film
   - congenital heart chest radiograph

@@ -1,7 +1,9 @@
 ---
-concepts: [ovarian-fibrothecoma]
+concepts:
+  - ovarian-fibrothecoma
 name: Ovarian Fibrothecoma
-subspecialty: [OBGYN]
+subspecialty:
+  - OBGYN
 aliases:
   - ovarian fibroma-thecoma
   - Meigs syndrome

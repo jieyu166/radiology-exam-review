@@ -1,7 +1,9 @@
 ---
-concepts: [embolic-materials]
+concepts:
+  - embolic-materials
 name: Embolic Materials — Properties and Selection
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - embolization agents
   - Gelfoam

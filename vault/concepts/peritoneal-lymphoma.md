@@ -1,7 +1,9 @@
 ---
-concepts: [peritoneal-lymphoma]
+concepts:
+  - peritoneal-lymphoma
 name: Lymphoma of the Peritoneum
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - primary peritoneal lymphoma
   - primary effusion lymphoma

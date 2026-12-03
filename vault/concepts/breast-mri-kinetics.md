@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-kinetics]
+concepts:
+  - breast-mri-kinetics
 name: Breast MRI Kinetic Curves & MRS
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - kinetic curve
   - washout curve

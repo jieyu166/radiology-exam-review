@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-induced-changes]
+concepts:
+  - radiation-induced-changes
 name: Radiation-induced CNS Changes (Post-RT Brain)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - radiation-induced changes
   - post-radiation brain changes

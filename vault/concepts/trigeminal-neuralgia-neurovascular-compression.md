@@ -1,7 +1,9 @@
 ---
-concepts: [trigeminal-neuralgia-neurovascular-compression]
+concepts:
+  - trigeminal-neuralgia-neurovascular-compression
 name: Trigeminal Neuralgia — Neurovascular Compression Syndrome
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - neurovascular compression syndrome
   - trigeminal neuralgia MRI

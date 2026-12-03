@@ -1,7 +1,10 @@
 ---
-concepts: [aaa-evar-followup-imaging]
+concepts:
+  - aaa-evar-followup-imaging
 name: AAA Post-EVAR Follow-up — Imaging with Renal Impairment
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - EVAR follow-up
   - endoleak surveillance renal impairment

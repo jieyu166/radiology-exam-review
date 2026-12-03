@@ -1,7 +1,9 @@
 ---
-concepts: [uac-catheter-route]
+concepts:
+  - uac-catheter-route
 name: Umbilical Arterial Catheter Position
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - UAC
   - umbilical arterial catheter

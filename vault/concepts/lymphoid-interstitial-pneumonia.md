@@ -1,7 +1,9 @@
 ---
-concepts: [lymphoid-interstitial-pneumonia]
+concepts:
+  - lymphoid-interstitial-pneumonia
 name: Lymphoid Interstitial Pneumonia (LIP) — Pediatric AIDS
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - LIP
   - pulmonary lymphoid hyperplasia

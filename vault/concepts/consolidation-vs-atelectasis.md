@@ -1,7 +1,9 @@
 ---
-concepts: [consolidation-vs-atelectasis]
+concepts:
+  - consolidation-vs-atelectasis
 name: Consolidation vs Atelectasis — Radiologic Features
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary consolidation
   - lung consolidation features

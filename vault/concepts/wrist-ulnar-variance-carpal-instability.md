@@ -1,7 +1,9 @@
 ---
-concepts: [wrist-ulnar-variance-carpal-instability]
+concepts:
+  - wrist-ulnar-variance-carpal-instability
 name: Wrist — Ulnar Variance, Ulnar Impaction & Carpal Instability
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - 腕關節解剖
   - ulnar impaction syndrome

@@ -1,7 +1,9 @@
 ---
-concepts: [nonspecific-interstitial-pneumonia]
+concepts:
+  - nonspecific-interstitial-pneumonia
 name: Nonspecific Interstitial Pneumonia (NSIP)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - nonspecific interstitial pneumonia
   - NSIP

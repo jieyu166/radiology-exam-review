@@ -1,7 +1,9 @@
 ---
-concepts: [theca-lutein-cyst]
+concepts:
+  - theca-lutein-cyst
 name: Theca Lutein Cyst (Hyperreactio Luteinalis)
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - theca lutein cyst
   - hyperreactio luteinalis

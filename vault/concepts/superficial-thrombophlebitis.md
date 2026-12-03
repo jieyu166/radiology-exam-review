@@ -1,7 +1,10 @@
 ---
-concepts: [superficial-thrombophlebitis]
+concepts:
+  - superficial-thrombophlebitis
 name: Superficial Thrombophlebitis
-subspecialty: [US, CV]
+subspecialty:
+  - US
+  - CV
 aliases:
   - superficial thrombophlebitis
   - superficial vein thrombosis

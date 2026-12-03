@@ -1,7 +1,10 @@
 ---
-concepts: [juvenile-idiopathic-arthritis-imaging]
+concepts:
+  - juvenile-idiopathic-arthritis-imaging
 name: Juvenile Idiopathic Arthritis (JIA) Imaging
-subspecialty: [PED, MSK]
+subspecialty:
+  - PED
+  - MSK
 aliases:
   - JIA
   - juvenile idiopathic arthritis

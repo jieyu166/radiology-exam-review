@@ -1,7 +1,9 @@
 ---
-concepts: [thymoma]
+concepts:
+  - thymoma
 name: Thymoma
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - thymoma
   - thymic epithelial tumor

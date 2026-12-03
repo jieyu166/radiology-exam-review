@@ -1,7 +1,9 @@
 ---
-concepts: [digital-radiography-detectors]
+concepts:
+  - digital-radiography-detectors
 name: Digital Radiography Detectors (Direct vs Indirect)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - flat panel detector
   - direct digital detector
@@ -10,7 +12,7 @@ aliases:
   - 數位偵測器
 dateRev: 2026-06-29
 nonImaging: true
-nonImagingReason: "純數位 X 光偵測器物理/工程主題（direct/indirect 轉換、a-Se 光導體、CsI 閃爍體、TFT 讀出），無影像判讀內容"
+nonImagingReason: 純數位 X 光偵測器物理/工程主題（direct/indirect 轉換、a-Se 光導體、CsI 閃爍體、TFT 讀出），無影像判讀內容
 ---
 
 # digital-radiography-detectors

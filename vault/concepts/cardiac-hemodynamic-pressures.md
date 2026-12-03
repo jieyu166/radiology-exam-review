@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-hemodynamic-pressures]
+concepts:
+  - cardiac-hemodynamic-pressures
 name: Normal Cardiac Chamber & Pulmonary Pressures
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac pressures
   - pulmonary artery pressure

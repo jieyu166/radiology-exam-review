@@ -1,7 +1,9 @@
 ---
-concepts: [photoelectric-effect-conditions]
+concepts:
+  - photoelectric-effect-conditions
 name: Photoelectric Effect — Favorable Conditions
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - photoelectric effect
   - inner shell electron
@@ -9,7 +11,7 @@ aliases:
   - 光電效應發生條件
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "光電效應物理機轉為輻射物理主題，無可判讀的影像特徵"
+nonImagingReason: 光電效應物理機轉為輻射物理主題，無可判讀的影像特徵
 ---
 
 # photoelectric-effect-conditions

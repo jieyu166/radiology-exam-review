@@ -1,7 +1,9 @@
 ---
-concepts: [uterine-mullerian-anomalies]
+concepts:
+  - uterine-mullerian-anomalies
 name: Uterine (Müllerian) Anomalies & DES Exposure
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - uterine anomaly
   - Mullerian duct anomaly

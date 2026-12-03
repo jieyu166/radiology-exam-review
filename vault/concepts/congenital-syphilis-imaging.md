@@ -1,7 +1,9 @@
 ---
-concepts: [congenital-syphilis-imaging]
+concepts:
+  - congenital-syphilis-imaging
 name: Congenital Syphilis Imaging Signs
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - congenital syphilis
   - Wimberger corner sign

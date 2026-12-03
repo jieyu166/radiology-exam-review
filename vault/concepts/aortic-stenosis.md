@@ -1,7 +1,9 @@
 ---
-concepts: [aortic-stenosis]
+concepts:
+  - aortic-stenosis
 name: Aortic Stenosis (AS) — Imaging & CT
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - aortic stenosis
   - aortic valve area

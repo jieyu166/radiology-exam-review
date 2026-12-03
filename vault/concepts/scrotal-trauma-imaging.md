@@ -1,7 +1,9 @@
 ---
-concepts: [scrotal-trauma-imaging]
+concepts:
+  - scrotal-trauma-imaging
 name: Scrotal Trauma — Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - testicular rupture
   - testicular fracture

@@ -1,7 +1,9 @@
 ---
-concepts: [small-bowel-hemangioma]
+concepts:
+  - small-bowel-hemangioma
 name: Small Bowel Hemangioma
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - small bowel hemangioma
   - 小腸血管瘤

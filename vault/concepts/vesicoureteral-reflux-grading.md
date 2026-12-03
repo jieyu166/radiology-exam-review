@@ -1,7 +1,9 @@
 ---
-concepts: [vesicoureteral-reflux-grading]
+concepts:
+  - vesicoureteral-reflux-grading
 name: Vesicoureteral Reflux (VUR) Grading
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - VUR grading
   - 膀胱輸尿管逆流分級

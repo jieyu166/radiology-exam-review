@@ -1,7 +1,9 @@
 ---
-concepts: [dorsal-dermal-sinus]
+concepts:
+  - dorsal-dermal-sinus
 name: Dorsal Dermal Sinus
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - dorsal dermal sinus
   - spinal dermal sinus

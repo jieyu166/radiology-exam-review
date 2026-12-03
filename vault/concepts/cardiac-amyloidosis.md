@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-amyloidosis]
+concepts:
+  - cardiac-amyloidosis
 name: Cardiac Amyloidosis — MRI Manifestations
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac amyloidosis MRI
   - amyloid heart disease

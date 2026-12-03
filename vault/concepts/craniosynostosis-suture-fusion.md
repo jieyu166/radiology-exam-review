@@ -1,7 +1,9 @@
 ---
-concepts: [craniosynostosis-suture-fusion]
+concepts:
+  - craniosynostosis-suture-fusion
 name: Craniosynostosis — Suture Fusion & Head Shape
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - craniosynostosis
   - suture fusion head shape

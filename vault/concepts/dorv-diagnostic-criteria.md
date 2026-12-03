@@ -1,7 +1,10 @@
 ---
-concepts: [dorv-diagnostic-criteria]
+concepts:
+  - dorv-diagnostic-criteria
 name: Double Outlet Right Ventricle (DORV) — Diagnostic Criteria
-subspecialty: [PED, CV]
+subspecialty:
+  - PED
+  - CV
 aliases:
   - DORV
   - Anderson definition DORV

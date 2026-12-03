@@ -1,7 +1,9 @@
 ---
-concepts: [aspects-score]
+concepts:
+  - aspects-score
 name: ASPECTS (Alberta Stroke Program Early CT Score)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - ASPECTS
   - Alberta Stroke Program Early CT Score

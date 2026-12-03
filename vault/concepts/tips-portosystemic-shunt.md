@@ -1,7 +1,9 @@
 ---
-concepts: [tips-portosystemic-shunt]
+concepts:
+  - tips-portosystemic-shunt
 name: TIPS (Transjugular Intrahepatic Portosystemic Shunt)
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - TIPS
   - transjugular intrahepatic portosystemic shunt

@@ -1,7 +1,9 @@
 ---
-concepts: [hematologic-malignancy-pulmonary]
+concepts:
+  - hematologic-malignancy-pulmonary
 name: Pulmonary Complications of Hematologic Malignancy
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 血液惡性腫瘤肺部併發症
   - leukostasis

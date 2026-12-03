@@ -1,7 +1,9 @@
 ---
-concepts: [neoadjuvant-chemo-breast-cancer]
+concepts:
+  - neoadjuvant-chemo-breast-cancer
 name: Neoadjuvant Chemotherapy in Breast Cancer
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - neoadjuvant chemotherapy breast
   - axillary dissection omission

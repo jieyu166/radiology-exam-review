@@ -1,7 +1,9 @@
 ---
-concepts: [bladder-urethral-trauma-imaging]
+concepts:
+  - bladder-urethral-trauma-imaging
 name: Bladder & Urethral Trauma — Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - CT cystography
   - static cystography

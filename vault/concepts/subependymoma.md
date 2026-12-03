@@ -1,7 +1,9 @@
 ---
-concepts: [subependymoma]
+concepts:
+  - subependymoma
 name: Subependymoma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - subependymoma brain
   - 室管膜下瘤

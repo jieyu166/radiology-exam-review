@@ -1,7 +1,9 @@
 ---
-concepts: [posterior-cerebral-artery-branches]
+concepts:
+  - posterior-cerebral-artery-branches
 name: Posterior Cerebral Artery (PCA) — Segments & Branches
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - posterior cerebral artery branches
   - PCA segments

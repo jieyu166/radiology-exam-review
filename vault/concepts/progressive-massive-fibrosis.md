@@ -1,7 +1,9 @@
 ---
-concepts: [progressive-massive-fibrosis]
+concepts:
+  - progressive-massive-fibrosis
 name: Progressive Massive Fibrosis (PMF)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - progressive massive fibrosis
   - PMF

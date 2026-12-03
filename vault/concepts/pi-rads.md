@@ -1,7 +1,9 @@
 ---
-concepts: [pi-rads]
+concepts:
+  - pi-rads
 name: PI-RADS v2 (Prostate MRI)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - PI-RADS
   - PI-RADS v2

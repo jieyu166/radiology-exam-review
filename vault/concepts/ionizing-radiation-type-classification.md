@@ -1,7 +1,9 @@
 ---
-concepts: [ionizing-radiation-type-classification]
+concepts:
+  - ionizing-radiation-type-classification
 name: Ionizing Radiation — Particle vs Electromagnetic Wave Type
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - particle type ionizing radiation
   - electromagnetic wave type ionizing radiation

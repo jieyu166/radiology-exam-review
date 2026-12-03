@@ -1,7 +1,9 @@
 ---
-concepts: [sinusoidal-obstruction-syndrome]
+concepts:
+  - sinusoidal-obstruction-syndrome
 name: Sinusoidal Obstruction Syndrome (SOS)
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - SOS
   - 肝竇阻塞症候群

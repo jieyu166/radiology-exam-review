@@ -1,7 +1,9 @@
 ---
-concepts: [silhouette-sign]
+concepts:
+  - silhouette-sign
 name: Silhouette Sign & Incomplete Border Sign
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - silhouette sign
   - incomplete border sign

@@ -1,7 +1,9 @@
 ---
-concepts: [enlarged-coronary-sinus]
+concepts:
+  - enlarged-coronary-sinus
 name: Enlarged (Dilated) Coronary Sinus
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - dilated coronary sinus
   - enlarged coronary sinus

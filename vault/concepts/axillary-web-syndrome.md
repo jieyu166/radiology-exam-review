@@ -1,7 +1,9 @@
 ---
-concepts: [axillary-web-syndrome]
+concepts:
+  - axillary-web-syndrome
 name: Axillary Web Syndrome (Cording)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - axillary web syndrome
   - AWS

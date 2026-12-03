@@ -1,7 +1,9 @@
 ---
-concepts: [cavitating-lung-nodule]
+concepts:
+  - cavitating-lung-nodule
 name: Cavitating Lung Nodule
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 空洞性肺結節
   - cavitary lung lesion

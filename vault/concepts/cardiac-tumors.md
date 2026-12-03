@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-tumors]
+concepts:
+  - cardiac-tumors
 name: Cardiac Tumors — Most Common
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac tumors
   - cardiac myxoma

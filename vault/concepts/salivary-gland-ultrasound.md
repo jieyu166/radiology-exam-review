@@ -1,7 +1,10 @@
 ---
-concepts: [salivary-gland-ultrasound]
+concepts:
+  - salivary-gland-ultrasound
 name: Salivary Gland Ultrasound
-subspecialty: [US, H&N]
+subspecialty:
+  - US
+  - H&N
 aliases:
   - salivary gland ultrasound
   - Sjogren syndrome

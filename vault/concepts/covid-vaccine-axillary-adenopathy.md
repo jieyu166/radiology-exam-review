@@ -1,7 +1,9 @@
 ---
-concepts: [covid-vaccine-axillary-adenopathy]
+concepts:
+  - covid-vaccine-axillary-adenopathy
 name: COVID-19 Vaccine–Related Axillary Adenopathy
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - COVID vaccine axillary adenopathy
   - COVID-19 vaccine lymphadenopathy

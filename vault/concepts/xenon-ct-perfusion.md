@@ -1,7 +1,10 @@
 ---
-concepts: [xenon-ct-perfusion]
+concepts:
+  - xenon-ct-perfusion
 name: Xenon-Enhanced CT (Xe/CT) Perfusion
-subspecialty: [NR, Physics]
+subspecialty:
+  - NR
+  - Physics
 aliases:
   - xenon inhalation CT
   - Xe-CT

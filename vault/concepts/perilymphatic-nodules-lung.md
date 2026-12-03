@@ -1,7 +1,9 @@
 ---
-concepts: [perilymphatic-nodules-lung]
+concepts:
+  - perilymphatic-nodules-lung
 name: Perilymphatic Pulmonary Nodule Distribution — DDx
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - perilymphatic nodules
   - pulmonary nodule distribution

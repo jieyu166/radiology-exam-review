@@ -1,7 +1,10 @@
 ---
-concepts: [spinal-metastasis-pathways]
+concepts:
+  - spinal-metastasis-pathways
 name: Spinal Column & Leptomeningeal Metastasis — Spread Pathways
-subspecialty: [NR, MSK]
+subspecialty:
+  - NR
+  - MSK
 aliases:
   - spinal metastasis spread pathway
   - Batson venous plexus

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-imaging-modality-by-age]
+concepts:
+  - breast-imaging-modality-by-age
 name: Palpable Breast Lump — First-Line Imaging by Age
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - palpable breast mass imaging
   - breast ultrasound vs mammography age

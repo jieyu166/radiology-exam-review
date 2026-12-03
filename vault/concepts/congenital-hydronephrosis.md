@@ -1,7 +1,10 @@
 ---
-concepts: [congenital-hydronephrosis]
+concepts:
+  - congenital-hydronephrosis
 name: Congenital / Antenatal Hydronephrosis
-subspecialty: [PED, ABD]
+subspecialty:
+  - PED
+  - ABD
 aliases:
   - congenital hydronephrosis
   - antenatal hydronephrosis

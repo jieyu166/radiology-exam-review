@@ -1,7 +1,10 @@
 ---
-concepts: [igg4-related-disease]
+concepts:
+  - igg4-related-disease
 name: IgG4-Related Disease
-subspecialty: [CH, ABD]
+subspecialty:
+  - CH
+  - ABD
 aliases:
   - IgG4-related disease
   - Mikulicz disease

@@ -1,7 +1,9 @@
 ---
-concepts: [tfcc-palmer-classification]
+concepts:
+  - tfcc-palmer-classification
 name: TFCC — Palmer Classification
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - TFCC classification
   - Palmer classification TFCC

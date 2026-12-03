@@ -1,7 +1,9 @@
 ---
-concepts: [mr-spectroscopy-brain]
+concepts:
+  - mr-spectroscopy-brain
 name: MR Spectroscopy (MRS) — Brain Metabolite Peaks
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - MRS brain
   - MR spectroscopy

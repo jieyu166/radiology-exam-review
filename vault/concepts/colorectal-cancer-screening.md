@@ -1,7 +1,9 @@
 ---
-concepts: [colorectal-cancer-screening]
+concepts:
+  - colorectal-cancer-screening
 name: Colorectal Cancer Screening — Risk-Based Age of Onset
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - colorectal cancer screening
   - average risk screening age

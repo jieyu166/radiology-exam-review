@@ -1,7 +1,9 @@
 ---
-concepts: [ajcc-8th-head-neck-n-staging]
+concepts:
+  - ajcc-8th-head-neck-n-staging
 name: AJCC 8th Edition — Head/Neck Cancer N Staging (ENE)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - AJCC 8th N staging
   - extranodal extension staging

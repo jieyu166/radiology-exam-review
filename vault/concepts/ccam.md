@@ -1,7 +1,10 @@
 ---
-concepts: [ccam]
+concepts:
+  - ccam
 name: CCAM / CPAM (Congenital Pulmonary Airway Malformation)
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - CCAM
   - CPAM

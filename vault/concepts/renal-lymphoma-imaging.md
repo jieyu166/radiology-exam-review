@@ -1,7 +1,9 @@
 ---
-concepts: [renal-lymphoma-imaging]
+concepts:
+  - renal-lymphoma-imaging
 name: Renal Lymphoma Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - renal lymphoma
   - 腎臟淋巴瘤影像

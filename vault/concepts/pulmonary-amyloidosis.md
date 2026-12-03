@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-amyloidosis]
+concepts:
+  - pulmonary-amyloidosis
 name: Pulmonary / Thoracic Amyloidosis
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary amyloidosis
   - thoracic amyloidosis

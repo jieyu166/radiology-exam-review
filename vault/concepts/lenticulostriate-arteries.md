@@ -1,7 +1,9 @@
 ---
-concepts: [lenticulostriate-arteries]
+concepts:
+  - lenticulostriate-arteries
 name: Lenticulostriate Arteries (Anatomy)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - lenticulostriate arteries
   - anterolateral central arteries

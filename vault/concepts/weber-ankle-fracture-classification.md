@@ -1,7 +1,9 @@
 ---
-concepts: [weber-ankle-fracture-classification]
+concepts:
+  - weber-ankle-fracture-classification
 name: Weber (AO-Danis-Weber) Classification — Rotational Malleolar Fracture
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - Weber classification ankle fracture
   - Danis-Weber classification

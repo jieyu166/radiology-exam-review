@@ -1,14 +1,17 @@
 ---
-concepts: [pediatric-cardiac-imaging-modality-selection]
+concepts:
+  - pediatric-cardiac-imaging-modality-selection
 name: Pediatric Cardiac Imaging — Modality Selection (CHD)
-subspecialty: [PED, CV]
+subspecialty:
+  - PED
+  - CV
 aliases:
   - cardiac CT vs MRI children
   - CHD imaging modality
   - 小兒先天性心臟病影像模式選擇
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "影像模態選擇之比較，非單一病例影像判讀"
+nonImagingReason: 影像模態選擇之比較，非單一病例影像判讀
 ---
 
 # pediatric-cardiac-imaging-modality-selection

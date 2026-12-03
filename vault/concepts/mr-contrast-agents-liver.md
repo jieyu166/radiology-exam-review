@@ -1,7 +1,9 @@
 ---
-concepts: [mr-contrast-agents-liver]
+concepts:
+  - mr-contrast-agents-liver
 name: Liver Imaging Contrast Agents — Uptake Mechanisms
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - SPIO liver contrast
   - Sonazoid CEUS

@@ -1,7 +1,9 @@
 ---
-concepts: [mri-safety-pregnancy]
+concepts:
+  - mri-safety-pregnancy
 name: MRI Safety in Pregnancy
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - MRI in pregnancy
   - pregnant MRI safety

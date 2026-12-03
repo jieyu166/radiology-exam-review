@@ -1,7 +1,9 @@
 ---
-concepts: [ascending-aortic-aneurysm]
+concepts:
+  - ascending-aortic-aneurysm
 name: Ascending Aortic Aneurysm — Surgical Threshold
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - ascending aortic aneurysm
   - thoracic aortic aneurysm surgery threshold

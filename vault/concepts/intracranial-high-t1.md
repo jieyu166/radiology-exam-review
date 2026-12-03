@@ -1,7 +1,9 @@
 ---
-concepts: [intracranial-high-t1]
+concepts:
+  - intracranial-high-t1
 name: Intracranial Lesions with High T1 Signal
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 顱內T1高訊號病灶
 ---

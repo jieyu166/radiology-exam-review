@@ -1,7 +1,9 @@
 ---
-concepts: [hypersensitivity-pneumonitis]
+concepts:
+  - hypersensitivity-pneumonitis
 name: Hypersensitivity Pneumonitis (HP) & Headcheese Sign
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - hypersensitivity pneumonitis
   - HP

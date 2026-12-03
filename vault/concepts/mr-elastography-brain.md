@@ -1,9 +1,12 @@
 ---
-concepts: [mr-elastography-brain]
+concepts:
+  - mr-elastography-brain
 name: MR Elastography of the Brain
-subspecialty: [NR, Physics]
+subspecialty:
+  - NR
+  - Physics
 nonImaging: true
-nonImagingReason: "腦部 MR 彈性成像之技術原理與量化硬度應用主題，重點在成像物理而非單一疾病影像判讀。"
+nonImagingReason: 腦部 MR 彈性成像之技術原理與量化硬度應用主題，重點在成像物理而非單一疾病影像判讀。
 aliases:
   - MRE brain
   - MR elastography

@@ -1,7 +1,10 @@
 ---
-concepts: [contrast-enhanced-mra]
+concepts:
+  - contrast-enhanced-mra
 name: MR Angiography Techniques (Gadolinium vs Non-contrast)
-subspecialty: [CV, Physics]
+subspecialty:
+  - CV
+  - Physics
 aliases:
   - contrast-enhanced MRA
   - time-resolved MRA

@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-physics-basics]
+concepts:
+  - ultrasound-physics-basics
 name: Ultrasound Physics — Basics
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - ultrasound physics
   - sound velocity tissue

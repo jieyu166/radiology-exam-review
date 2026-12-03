@@ -1,7 +1,9 @@
 ---
-concepts: [soft-tissue-lipoma-ultrasound]
+concepts:
+  - soft-tissue-lipoma-ultrasound
 name: Soft-Tissue Lipoma — Ultrasound Appearance
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - soft tissue lipoma ultrasound
   - superficial lipoma sonography

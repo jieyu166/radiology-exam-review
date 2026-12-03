@@ -1,7 +1,9 @@
 ---
-concepts: [temporal-bone-trauma-ossicular]
+concepts:
+  - temporal-bone-trauma-ossicular
 name: Temporal Bone Trauma — Ossicular Dislocation
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - ossicular dislocation
   - incudostapedial joint dislocation

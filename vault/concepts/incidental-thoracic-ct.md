@@ -1,7 +1,9 @@
 ---
-concepts: [incidental-thoracic-ct]
+concepts:
+  - incidental-thoracic-ct
 name: Incidental Findings on Thoracic CT Management
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 胸部CT偶發現處理
 dateRev: 2026-07-02

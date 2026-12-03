@@ -1,7 +1,9 @@
 ---
-concepts: [adnexal-torsion]
+concepts:
+  - adnexal-torsion
 name: Adnexal (Ovarian) Torsion — Imaging Features
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - ovarian torsion
   - adnexal torsion

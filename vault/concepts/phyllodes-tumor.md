@@ -1,7 +1,9 @@
 ---
-concepts: [phyllodes-tumor]
+concepts:
+  - phyllodes-tumor
 name: Phyllodes Tumor of the Breast
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - phyllodes tumor
   - phyllodes tumour

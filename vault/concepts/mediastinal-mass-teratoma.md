@@ -1,7 +1,9 @@
 ---
-concepts: [mediastinal-mass-teratoma]
+concepts:
+  - mediastinal-mass-teratoma
 name: Anterior Mediastinal Mass — Mature Teratoma
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - mediastinal teratoma
   - germ cell tumor mediastinum

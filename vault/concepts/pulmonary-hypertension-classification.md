@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-hypertension-classification]
+concepts:
+  - pulmonary-hypertension-classification
 name: Pulmonary Hypertension — WHO Classification
-subspecialty: [CV, CH]
+subspecialty:
+  - CV
+  - CH
 aliases:
   - pulmonary hypertension WHO groups
   - pulmonary arterial hypertension

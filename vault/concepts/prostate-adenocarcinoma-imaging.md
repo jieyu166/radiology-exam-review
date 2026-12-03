@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-adenocarcinoma-imaging]
+concepts:
+  - prostate-adenocarcinoma-imaging
 name: Prostate Adenocarcinoma — Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - prostate cancer imaging
   - peripheral zone prostate cancer

@@ -1,7 +1,9 @@
 ---
-concepts: [angiography-standing-wave]
+concepts:
+  - angiography-standing-wave
 name: Angiography Standing Arterial Waves
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - standing wave artifact
   - 駐波偽影

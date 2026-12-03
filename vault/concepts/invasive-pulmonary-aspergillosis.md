@@ -1,7 +1,9 @@
 ---
-concepts: [invasive-pulmonary-aspergillosis]
+concepts:
+  - invasive-pulmonary-aspergillosis
 name: Invasive Pulmonary Aspergillosis (IPA)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - invasive pulmonary aspergillosis
   - IPA

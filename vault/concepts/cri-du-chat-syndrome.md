@@ -1,8 +1,14 @@
 ---
-concepts: [cri-du-chat-syndrome]
+concepts:
+  - cri-du-chat-syndrome
 name: Cri du Chat Syndrome (5p− Syndrome)
-subspecialty: [PED, NR]
-modality: [XR, US, MR]
+subspecialty:
+  - PED
+  - NR
+modality:
+  - XR
+  - US
+  - MR
 aliases:
   - 5p deletion syndrome
   - cat cry syndrome

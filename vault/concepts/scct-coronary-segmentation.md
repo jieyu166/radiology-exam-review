@@ -1,7 +1,9 @@
 ---
-concepts: [scct-coronary-segmentation]
+concepts:
+  - scct-coronary-segmentation
 name: SCCT 18-Segment Coronary Model
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - SCCT coronary segmentation
   - 18-segment coronary model

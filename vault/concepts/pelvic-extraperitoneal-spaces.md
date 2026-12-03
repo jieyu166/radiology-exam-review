@@ -1,7 +1,9 @@
 ---
-concepts: [pelvic-extraperitoneal-spaces]
+concepts:
+  - pelvic-extraperitoneal-spaces
 name: Pelvic Extraperitoneal Spaces — Prevesical & Perivesical Space Anatomy and Tumor Spread
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - perivesical space
   - prevesical space

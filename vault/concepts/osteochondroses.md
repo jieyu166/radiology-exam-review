@@ -1,7 +1,9 @@
 ---
-concepts: [osteochondroses]
+concepts:
+  - osteochondroses
 name: Osteochondroses — AVN-Related Bone Diseases
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - osteochondrosis
   - Panner disease

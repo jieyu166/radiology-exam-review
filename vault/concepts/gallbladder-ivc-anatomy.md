@@ -1,7 +1,10 @@
 ---
-concepts: [gallbladder-ivc-anatomy]
+concepts:
+  - gallbladder-ivc-anatomy
 name: Gallbladder — Relation to IVC and Main Lobar Fissure
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - gallbladder anatomy ultrasound
   - main lobar fissure

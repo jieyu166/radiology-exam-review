@@ -1,7 +1,10 @@
 ---
-concepts: [portal-vein-doppler]
+concepts:
+  - portal-vein-doppler
 name: Normal Portal Vein Doppler Flow Pattern
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - portal vein doppler
   - hepatopetal flow

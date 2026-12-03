@@ -1,7 +1,9 @@
 ---
-concepts: [vur-pediatric]
+concepts:
+  - vur-pediatric
 name: Pediatric Vesicoureteral Reflux
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - vesicoureteral reflux
   - VUR

@@ -1,7 +1,10 @@
 ---
-concepts: [neuroblastoma-mediastinal]
+concepts:
+  - neuroblastoma-mediastinal
 name: Neuroblastoma — Posterior Mediastinal Mass
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - thoracic neuroblastoma
   - posterior mediastinal mass child

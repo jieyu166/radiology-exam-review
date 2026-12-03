@@ -1,7 +1,10 @@
 ---
-concepts: [fontan-tcpc-imaging]
+concepts:
+  - fontan-tcpc-imaging
 name: Fontan / TCPC — CT/MRI Surveillance
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - Fontan procedure
   - total cavopulmonary connection

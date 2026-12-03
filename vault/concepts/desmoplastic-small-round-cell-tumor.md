@@ -1,7 +1,9 @@
 ---
-concepts: [desmoplastic-small-round-cell-tumor]
+concepts:
+  - desmoplastic-small-round-cell-tumor
 name: Desmoplastic Small Round Cell Tumor (DSRCT)
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - DSRCT
   - desmoplastic small round cell tumor

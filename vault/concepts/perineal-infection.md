@@ -1,7 +1,9 @@
 ---
-concepts: [perineal-infection]
+concepts:
+  - perineal-infection
 name: Perineal Infection Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - 會陰感染影像
 ---

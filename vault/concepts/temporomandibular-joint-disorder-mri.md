@@ -1,7 +1,9 @@
 ---
-concepts: [temporomandibular-joint-disorder-mri]
+concepts:
+  - temporomandibular-joint-disorder-mri
 name: Temporomandibular Joint Disorder — MRI
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - TMJ dysfunction
   - temporomandibular joint disorder

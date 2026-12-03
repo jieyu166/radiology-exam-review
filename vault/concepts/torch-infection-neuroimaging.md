@@ -1,7 +1,9 @@
 ---
-concepts: [torch-infection-neuroimaging]
+concepts:
+  - torch-infection-neuroimaging
 name: TORCH Congenital Infection — Neuroimaging
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - TORCH infection
   - blueberry muffin baby

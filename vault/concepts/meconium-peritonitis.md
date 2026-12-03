@@ -1,7 +1,9 @@
 ---
-concepts: [meconium-peritonitis]
+concepts:
+  - meconium-peritonitis
 name: Meconium Peritonitis
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - 胎便性腹膜炎
 dateRev: 2026-07-02

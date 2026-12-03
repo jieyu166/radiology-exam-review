@@ -1,7 +1,9 @@
 ---
-concepts: [cpfe-syndrome]
+concepts:
+  - cpfe-syndrome
 name: Combined Pulmonary Fibrosis and Emphysema (CPFE)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - CPFE
   - combined pulmonary fibrosis and emphysema

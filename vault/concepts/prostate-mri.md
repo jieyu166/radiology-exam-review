@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-mri]
+concepts:
+  - prostate-mri
 name: Prostate MRI (T2, DWI/ADC, DCE)
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - prostate MRI
   - prostate cancer ADC

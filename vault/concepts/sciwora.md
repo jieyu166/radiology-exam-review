@@ -1,7 +1,10 @@
 ---
-concepts: [sciwora]
+concepts:
+  - sciwora
 name: Pediatric Spinal Cord Injury & SCIWORA
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - SCIWORA
   - spinal cord injury without radiographic abnormality

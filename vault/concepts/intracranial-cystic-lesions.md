@@ -1,7 +1,9 @@
 ---
-concepts: [intracranial-cystic-lesions]
+concepts:
+  - intracranial-cystic-lesions
 name: Intracranial Cystic Lesions — DWI
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intracranial cystic lesions
   - epidermoid cyst DWI

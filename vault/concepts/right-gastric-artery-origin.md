@@ -1,7 +1,9 @@
 ---
-concepts: [right-gastric-artery-origin]
+concepts:
+  - right-gastric-artery-origin
 name: Right Gastric Artery Origin
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - right gastric artery
   - right gastric artery origin

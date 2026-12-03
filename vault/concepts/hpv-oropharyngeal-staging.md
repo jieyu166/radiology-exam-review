@@ -1,7 +1,9 @@
 ---
-concepts: [hpv-oropharyngeal-staging]
+concepts:
+  - hpv-oropharyngeal-staging
 name: HPV-Associated Oropharyngeal Cancer — AJCC 8th Clinical Staging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - HPV oropharyngeal cancer staging
   - p16-positive oropharyngeal cancer TNM

@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-stenosis]
+concepts:
+  - pulmonary-stenosis
 name: Pulmonary (Valve) Stenosis — Imaging
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - pulmonary stenosis
   - pulmonary valve stenosis

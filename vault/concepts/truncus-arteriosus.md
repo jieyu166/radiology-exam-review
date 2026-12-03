@@ -1,7 +1,10 @@
 ---
-concepts: [truncus-arteriosus]
+concepts:
+  - truncus-arteriosus
 name: Truncus Arteriosus
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - truncus arteriosus
   - common arterial trunk

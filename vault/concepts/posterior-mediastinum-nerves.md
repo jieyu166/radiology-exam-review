@@ -1,7 +1,9 @@
 ---
-concepts: [posterior-mediastinum-nerves]
+concepts:
+  - posterior-mediastinum-nerves
 name: Thoracic Nerves — Posterior Mediastinum Involvement
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - phrenic nerve mediastinum
   - vagus nerve mediastinum

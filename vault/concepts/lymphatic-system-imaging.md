@@ -1,7 +1,9 @@
 ---
-concepts: [lymphatic-system-imaging]
+concepts:
+  - lymphatic-system-imaging
 name: Lymphatic System Imaging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lymphatic system
   - thoracic duct

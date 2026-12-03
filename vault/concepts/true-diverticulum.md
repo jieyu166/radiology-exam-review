@@ -1,7 +1,9 @@
 ---
-concepts: [true-diverticulum]
+concepts:
+  - true-diverticulum
 name: True vs False Diverticulum
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - true diverticulum
   - false diverticulum

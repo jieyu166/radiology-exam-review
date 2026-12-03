@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mri-function]
+concepts:
+  - cardiac-mri-function
 name: Cardiac MRI — Ventricular Volumes & Function
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac MRI function
   - right ventricular volume

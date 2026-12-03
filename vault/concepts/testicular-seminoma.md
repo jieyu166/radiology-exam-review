@@ -1,7 +1,9 @@
 ---
-concepts: [testicular-seminoma]
+concepts:
+  - testicular-seminoma
 name: Testicular Seminoma
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - testicular cancer
   - seminoma

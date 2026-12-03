@@ -1,7 +1,9 @@
 ---
-concepts: [coracoid-process-bone-tumors]
+concepts:
+  - coracoid-process-bone-tumors
 name: Bone Tumors of the Coracoid Process — 喙突原發骨腫瘤
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - coracoid process bone tumor
   - coracoid process tumor

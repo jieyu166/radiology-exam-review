@@ -1,7 +1,9 @@
 ---
-concepts: [vegf-inhibitor-thoracic-complications]
+concepts:
+  - vegf-inhibitor-thoracic-complications
 name: VEGF Inhibitor — Thoracic Complications
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - Bevacizumab complications
   - antiangiogenic therapy complications

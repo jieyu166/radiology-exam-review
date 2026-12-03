@@ -1,7 +1,9 @@
 ---
-concepts: [egpa-churg-strauss]
+concepts:
+  - egpa-churg-strauss
 name: Eosinophilic Granulomatosis with Polyangiitis (Churg-Strauss)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - eosinophilic granulomatosis with polyangiitis
   - EGPA

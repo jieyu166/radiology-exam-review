@@ -1,8 +1,11 @@
 ---
-concepts: [cytotoxic-lesions-corpus-callosum]
+concepts:
+  - cytotoxic-lesions-corpus-callosum
 name: Cytotoxic Lesions of the Corpus Callosum (CLOCCs)
-subspecialty: [NR]
-modality: [MR]
+subspecialty:
+  - NR
+modality:
+  - MR
 aliases:
   - CLOCCs
   - reversible splenial lesion

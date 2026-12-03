@@ -1,7 +1,9 @@
 ---
-concepts: [covid-19-brain-mri]
+concepts:
+  - covid-19-brain-mri
 name: Brain MRI Findings in Severe COVID-19
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - COVID-19 brain MRI
   - COVID neuroimaging

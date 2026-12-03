@@ -1,7 +1,9 @@
 ---
-concepts: [acute-papillary-muscle-rupture]
+concepts:
+  - acute-papillary-muscle-rupture
 name: Acute Papillary Muscle Rupture
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - papillary muscle rupture
   - acute mitral regurgitation post-MI

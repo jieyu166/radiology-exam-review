@@ -1,7 +1,10 @@
 ---
-concepts: [rfa-ultrasound-monitoring]
+concepts:
+  - rfa-ultrasound-monitoring
 name: Radiofrequency Ablation — Ultrasound Monitoring
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - RFA ultrasound
   - ablation hyperechoic change

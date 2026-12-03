@@ -1,7 +1,9 @@
 ---
-concepts: [aortic-dissection]
+concepts:
+  - aortic-dissection
 name: Aortic Dissection (Stanford & DeBakey Classification)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - aortic dissection
   - Stanford classification

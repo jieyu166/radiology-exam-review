@@ -1,7 +1,10 @@
 ---
-concepts: [dvt-ultrasound]
+concepts:
+  - dvt-ultrasound
 name: DVT — Ultrasound Diagnosis
-subspecialty: [US, CV]
+subspecialty:
+  - US
+  - CV
 aliases:
   - deep vein thrombosis ultrasound
   - DVT compression ultrasound

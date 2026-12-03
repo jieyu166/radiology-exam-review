@@ -1,7 +1,9 @@
 ---
-concepts: [pseudoangiomatous-stromal-hyperplasia]
+concepts:
+  - pseudoangiomatous-stromal-hyperplasia
 name: Pseudoangiomatous Stromal Hyperplasia (PASH)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - PASH
   - 假血管瘤樣間質增生

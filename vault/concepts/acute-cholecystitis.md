@@ -1,7 +1,10 @@
 ---
-concepts: [acute-cholecystitis]
+concepts:
+  - acute-cholecystitis
 name: Acute Cholecystitis — Calculous & Acalculous
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - acute cholecystitis
   - acute calculous cholecystitis

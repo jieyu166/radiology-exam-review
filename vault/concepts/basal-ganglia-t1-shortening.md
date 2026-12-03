@@ -1,7 +1,9 @@
 ---
-concepts: [basal-ganglia-t1-shortening]
+concepts:
+  - basal-ganglia-t1-shortening
 name: Basal Ganglia T1 Shortening — Causes
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - basal ganglia T1 hyperintensity
   - T1 shortening basal ganglia

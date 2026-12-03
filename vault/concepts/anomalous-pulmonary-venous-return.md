@@ -1,7 +1,9 @@
 ---
-concepts: [anomalous-pulmonary-venous-return]
+concepts:
+  - anomalous-pulmonary-venous-return
 name: Anomalous Pulmonary Venous Return (TAPVR/PAPVR)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - anomalous pulmonary venous return
   - TAPVR

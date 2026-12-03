@@ -1,7 +1,9 @@
 ---
-concepts: [multicystic-dysplastic-kidney]
+concepts:
+  - multicystic-dysplastic-kidney
 name: Multicystic Dysplastic Kidney (MCDK)
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - multicystic dysplastic kidney
   - MCDK

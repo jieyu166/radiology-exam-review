@@ -1,7 +1,9 @@
 ---
-concepts: [covid19-chest-ct]
+concepts:
+  - covid19-chest-ct
 name: COVID-19 — Chest CT Imaging Features & Role
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - COVID-19 CT
   - crazy paving

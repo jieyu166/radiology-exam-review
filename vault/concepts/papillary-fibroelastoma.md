@@ -1,7 +1,9 @@
 ---
-concepts: [papillary-fibroelastoma]
+concepts:
+  - papillary-fibroelastoma
 name: Papillary Fibroelastoma
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - papillary fibroelastoma
   - cardiac papillary fibroelastoma

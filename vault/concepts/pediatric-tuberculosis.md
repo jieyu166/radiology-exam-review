@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-tuberculosis]
+concepts:
+  - pediatric-tuberculosis
 name: Pediatric Tuberculosis — Diagnostic Challenges
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - childhood TB
   - pediatric TB diagnosis

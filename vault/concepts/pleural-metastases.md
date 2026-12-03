@@ -1,7 +1,9 @@
 ---
-concepts: [pleural-metastases]
+concepts:
+  - pleural-metastases
 name: Pleural Metastases (Common Primaries)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pleural metastases
   - pleural metastasis primaries

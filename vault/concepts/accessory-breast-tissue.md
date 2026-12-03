@@ -1,7 +1,9 @@
 ---
-concepts: [accessory-breast-tissue]
+concepts:
+  - accessory-breast-tissue
 name: Accessory Breast Tissue
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - accessory breast
   - ectopic breast

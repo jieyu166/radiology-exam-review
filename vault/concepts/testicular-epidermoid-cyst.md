@@ -1,7 +1,9 @@
 ---
-concepts: [testicular-epidermoid-cyst]
+concepts:
+  - testicular-epidermoid-cyst
 name: Testicular Epidermoid Cyst
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - testicular epidermoid cyst
   - onion skin sign testis

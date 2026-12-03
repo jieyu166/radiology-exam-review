@@ -1,7 +1,9 @@
 ---
-concepts: [ct-venography]
+concepts:
+  - ct-venography
 name: CT Venography (CTV) vs MRV — Advantages
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - CT venography
   - CTV

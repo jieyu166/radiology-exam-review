@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-dose-reference]
+concepts:
+  - radiation-dose-reference
 name: Effective Dose Reference Values (Mettler 2008 Catalog)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - effective dose
   - radiation dose reference
@@ -9,7 +11,7 @@ aliases:
   - Mettler catalog
 dateRev: 2026-07-01
 nonImaging: true
-nonImagingReason: "各檢查有效劑量參考值表，輻射安全/物理非影像判讀"
+nonImagingReason: 各檢查有效劑量參考值表，輻射安全/物理非影像判讀
 ---
 
 # radiation-dose-reference

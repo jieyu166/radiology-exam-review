@@ -1,7 +1,9 @@
 ---
-concepts: [pyogenic-liver-abscess-ultrasound]
+concepts:
+  - pyogenic-liver-abscess-ultrasound
 name: Pyogenic Liver Abscess — Ultrasound
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - liver abscess ultrasound
   - 化膿性肝膿瘍超音波

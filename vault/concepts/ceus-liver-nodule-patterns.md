@@ -1,7 +1,10 @@
 ---
-concepts: [ceus-liver-nodule-patterns]
+concepts:
+  - ceus-liver-nodule-patterns
 name: Contrast-Enhanced US (CEUS) — Cirrhotic Liver Nodule Patterns
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - CEUS liver nodule
   - contrast-enhanced ultrasound cirrhosis

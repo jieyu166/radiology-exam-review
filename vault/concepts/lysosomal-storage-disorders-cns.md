@@ -1,7 +1,9 @@
 ---
-concepts: [lysosomal-storage-disorders-cns]
+concepts:
+  - lysosomal-storage-disorders-cns
 name: Lysosomal Storage Disorders — CNS
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - lysosomal storage disease
   - metachromatic leukodystrophy

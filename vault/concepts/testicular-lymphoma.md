@@ -1,7 +1,9 @@
 ---
-concepts: [testicular-lymphoma]
+concepts:
+  - testicular-lymphoma
 name: Testicular Lymphoma
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - testicular lymphoma
   - 睪丸淋巴瘤

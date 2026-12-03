@@ -1,7 +1,9 @@
 ---
-concepts: [neck-lymph-nodes]
+concepts:
+  - neck-lymph-nodes
 name: Neck Lymph Nodes — Metastasis & Level Classification
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - neck lymph nodes
   - cervical node levels

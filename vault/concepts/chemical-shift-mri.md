@@ -1,7 +1,10 @@
 ---
-concepts: [chemical-shift-mri]
+concepts:
+  - chemical-shift-mri
 name: Chemical Shift MRI (In-phase / Opposed-phase)
-subspecialty: [ABD, MSK]
+subspecialty:
+  - ABD
+  - MSK
 aliases:
   - in-phase opposed-phase
   - India ink artifact

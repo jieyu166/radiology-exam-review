@@ -1,7 +1,9 @@
 ---
-concepts: [us-contrast-agents-sonazoid]
+concepts:
+  - us-contrast-agents-sonazoid
 name: US Contrast Agent — Sonazoid (Kupffer Phase)
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - Sonazoid
   - Kupffer cell imaging

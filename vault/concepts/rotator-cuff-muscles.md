@@ -1,7 +1,9 @@
 ---
-concepts: [rotator-cuff-muscles]
+concepts:
+  - rotator-cuff-muscles
 name: Rotator Cuff Muscles (SITS)
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - rotator cuff muscles
   - SITS muscles

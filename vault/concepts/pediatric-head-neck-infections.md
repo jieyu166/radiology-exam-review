@@ -1,8 +1,14 @@
 ---
-concepts: [pediatric-head-neck-infections]
+concepts:
+  - pediatric-head-neck-infections
 name: Pediatric Head and Neck Infections
-subspecialty: [PED, NR]
-modality: [CT, US, MR]
+subspecialty:
+  - PED
+  - NR
+modality:
+  - CT
+  - US
+  - MR
 aliases:
   - pediatric cervical adenitis
   - pediatric upper airway obstruction

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-mass-morphology]
+concepts:
+  - breast-mri-mass-morphology
 name: Breast MRI — Mass Internal Enhancement (Rim Enhancement)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - rim enhancement breast MR
   - breast mass internal enhancement

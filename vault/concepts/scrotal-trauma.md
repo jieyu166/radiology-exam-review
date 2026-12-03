@@ -1,7 +1,9 @@
 ---
-concepts: [scrotal-trauma]
+concepts:
+  - scrotal-trauma
 name: Scrotal Trauma — Testicular Rupture/Fracture
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - scrotal trauma
   - testicular rupture

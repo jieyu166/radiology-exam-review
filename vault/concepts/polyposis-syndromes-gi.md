@@ -1,7 +1,10 @@
 ---
-concepts: [polyposis-syndromes-gi]
+concepts:
+  - polyposis-syndromes-gi
 name: GI Polyposis Syndromes — Classification
-subspecialty: [ABD, PED]
+subspecialty:
+  - ABD
+  - PED
 aliases:
   - Peutz-Jeghers syndrome
   - polyposis syndrome

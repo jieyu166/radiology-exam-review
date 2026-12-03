@@ -1,7 +1,9 @@
 ---
-concepts: [pectus-excavatum]
+concepts:
+  - pectus-excavatum
 name: Pectus Excavatum (Funnel Chest) & Haller Index
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pectus excavatum
   - funnel chest

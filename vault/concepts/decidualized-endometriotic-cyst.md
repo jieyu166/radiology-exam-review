@@ -1,7 +1,10 @@
 ---
-concepts: [decidualized-endometriotic-cyst]
+concepts:
+  - decidualized-endometriotic-cyst
 name: Decidualized Endometriotic Cyst — MRI vs Ovarian Carcinoma
-subspecialty: [MRI, US]
+subspecialty:
+  - MRI
+  - US
 aliases:
   - decidualized endometriosis
   - decidualized endometriotic cyst

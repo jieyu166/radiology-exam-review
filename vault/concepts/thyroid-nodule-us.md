@@ -1,7 +1,10 @@
 ---
-concepts: [thyroid-nodule-us]
+concepts:
+  - thyroid-nodule-us
 name: Thyroid Nodule — Suspicious US Features (TI-RADS)
-subspecialty: [US, H&N]
+subspecialty:
+  - US
+  - H&N
 aliases:
   - thyroid nodule ultrasound
   - TI-RADS

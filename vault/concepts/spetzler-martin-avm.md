@@ -1,7 +1,9 @@
 ---
-concepts: [spetzler-martin-avm]
+concepts:
+  - spetzler-martin-avm
 name: Spetzler-Martin AVM Grading
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - SM grading
   - AVM分級

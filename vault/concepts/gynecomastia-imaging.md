@@ -1,7 +1,9 @@
 ---
-concepts: [gynecomastia-imaging]
+concepts:
+  - gynecomastia-imaging
 name: Gynecomastia — Imaging Features
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - gynecomastia
   - 男子女乳症

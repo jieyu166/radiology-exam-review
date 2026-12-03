@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-artery-sarcoma]
+concepts:
+  - pulmonary-artery-sarcoma
 name: Pulmonary Artery Sarcoma
-subspecialty: [CH, CV]
+subspecialty:
+  - CH
+  - CV
 aliases:
   - PA sarcoma
   - pulmonary artery intimal sarcoma

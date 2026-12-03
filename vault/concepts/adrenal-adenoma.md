@@ -1,21 +1,18 @@
 ---
 name: Adrenal Adenoma
-subspecialty: [ABD, GU]
+subspecialty:
+  - ABD
+  - GU
 aliases:
   - 腎上腺腺瘤
   - adrenal cortical adenoma
 dateRev: 2026-07-10
-concepts: [adrenal-adenoma]
+concepts:
+  - adrenal-adenoma
 up: "[[adrenal-imaging]]"
 ---
 
 # adrenal-adenoma
-
-> [!info] Summary 圖・待醫師覆核
-> ![Summary 圖：Adrenal adenoma｜腎上腺腺瘤](https://img-hosting.jieyu166.workers.dev/i/52xxg0o.png)
-> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/52xxg0o.png)
->
-> 教學摘要圖，內容仍待醫師覆核。
 
 
 > [!info] 從屬（Breadcrumbs）

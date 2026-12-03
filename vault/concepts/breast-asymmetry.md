@@ -1,7 +1,9 @@
 ---
-concepts: [breast-asymmetry]
+concepts:
+  - breast-asymmetry
 name: Breast Asymmetries (BI-RADS Mammography)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast asymmetry
   - focal asymmetry

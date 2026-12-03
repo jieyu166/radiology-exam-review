@@ -1,7 +1,9 @@
 ---
-concepts: [do-not-touch-bone-lesions]
-name: "\"Do Not Touch\" Bone Lesions"
-subspecialty: [MSK]
+concepts:
+  - do-not-touch-bone-lesions
+name: '"Do Not Touch" Bone Lesions'
+subspecialty:
+  - MSK
 aliases:
   - do not touch lesions
   - leave me alone lesions

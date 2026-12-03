@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-sequestration]
+concepts:
+  - pulmonary-sequestration
 name: Pulmonary Sequestration (Intralobar vs Extralobar)
-subspecialty: [CH, PED]
+subspecialty:
+  - CH
+  - PED
 aliases:
   - pulmonary sequestration
   - extralobar sequestration

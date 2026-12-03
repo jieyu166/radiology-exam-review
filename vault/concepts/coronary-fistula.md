@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-fistula]
+concepts:
+  - coronary-fistula
 name: Coronary Artery Fistula
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - coronary artery fistula
   - 冠狀動脈瘻管

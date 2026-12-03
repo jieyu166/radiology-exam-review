@@ -1,7 +1,9 @@
 ---
-concepts: [mediastinal-pleural-mri]
+concepts:
+  - mediastinal-pleural-mri
 name: Mediastinal and Pleural MRI
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 縱膈腔胸膜MRI
   - mediastinal MRI

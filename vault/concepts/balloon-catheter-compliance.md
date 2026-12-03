@@ -1,7 +1,9 @@
 ---
-concepts: [balloon-catheter-compliance]
+concepts:
+  - balloon-catheter-compliance
 name: Balloon Catheter Compliance & Vessel Rupture Risk
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - low compliance balloon
   - high compliance balloon

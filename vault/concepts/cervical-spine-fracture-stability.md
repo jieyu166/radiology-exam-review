@@ -1,7 +1,9 @@
 ---
-concepts: [cervical-spine-fracture-stability]
+concepts:
+  - cervical-spine-fracture-stability
 name: Cervical Spine Fracture Stability
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - Jefferson fracture
   - Hangman fracture

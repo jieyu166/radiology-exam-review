@@ -1,7 +1,9 @@
 ---
-concepts: [aortic-intramural-hematoma-ibp]
+concepts:
+  - aortic-intramural-hematoma-ibp
 name: Aortic Intramural Hematoma — Intramural Blood Pool (IBP)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - intramural blood pool
   - IBP aortic

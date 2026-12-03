@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-pseudoaneurysm]
+concepts:
+  - cerebral-pseudoaneurysm
 name: Cerebral Pseudoaneurysm
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - false aneurysm brain
   - traumatic pseudoaneurysm

@@ -1,7 +1,9 @@
 ---
-concepts: [opscc-hpv]
+concepts:
+  - opscc-hpv
 name: Oropharyngeal Squamous Cell Carcinoma (OPSCC) — HPV vs Smoking
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - OPSCC
   - HPV-related oropharyngeal cancer

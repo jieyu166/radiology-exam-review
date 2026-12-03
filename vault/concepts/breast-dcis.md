@@ -1,7 +1,9 @@
 ---
-concepts: [breast-dcis]
+concepts:
+  - breast-dcis
 name: Breast Ductal Carcinoma In Situ (DCIS) — MRI Features
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - DCIS
   - ductal carcinoma in situ

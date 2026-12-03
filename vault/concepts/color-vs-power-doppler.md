@@ -1,7 +1,10 @@
 ---
-concepts: [color-vs-power-doppler]
+concepts:
+  - color-vs-power-doppler
 name: Color Doppler vs Power Doppler
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - power Doppler
   - color Doppler
@@ -9,7 +12,7 @@ aliases:
   - 彩色都卜勒
   - 能量都卜勒
 nonImaging: true
-nonImagingReason: "都卜勒模式原理比較題，無特定病例影像特徵"
+nonImagingReason: 都卜勒模式原理比較題，無特定病例影像特徵
 dateRev: 2026-07-12
 ---
 

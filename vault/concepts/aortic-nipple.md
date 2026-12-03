@@ -1,7 +1,9 @@
 ---
-concepts: [aortic-nipple]
+concepts:
+  - aortic-nipple
 name: Aortic Nipple
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - aortic nipple
   - left superior intercostal vein

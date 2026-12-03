@@ -1,7 +1,10 @@
 ---
-concepts: [urethral-anomalies-congenital]
+concepts:
+  - urethral-anomalies-congenital
 name: Congenital Urethral Anomalies (PUV, Duplication, Cowper, Megalourethra)
-subspecialty: [GU, PED]
+subspecialty:
+  - GU
+  - PED
 aliases:
   - congenital urethral anomalies
   - posterior urethral valve

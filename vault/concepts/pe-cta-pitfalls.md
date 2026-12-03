@@ -1,7 +1,10 @@
 ---
-concepts: [pe-cta-pitfalls]
+concepts:
+  - pe-cta-pitfalls
 name: CT Pulmonary Angiography — PE Pitfalls
-subspecialty: [CH, CV]
+subspecialty:
+  - CH
+  - CV
 aliases:
   - pulmonary embolism CT pitfalls
   - CTPA pitfalls

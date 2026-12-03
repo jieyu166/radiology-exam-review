@@ -1,7 +1,9 @@
 ---
-concepts: [mosaic-attenuation]
+concepts:
+  - mosaic-attenuation
 name: Mosaic Attenuation — DDx
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - mosaic attenuation
   - mosaic perfusion

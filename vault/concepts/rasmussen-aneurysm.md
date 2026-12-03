@@ -1,7 +1,10 @@
 ---
-concepts: [rasmussen-aneurysm]
+concepts:
+  - rasmussen-aneurysm
 name: Rasmussen Aneurysm (Pulmonary Artery Pseudoaneurysm in TB)
-subspecialty: [CH, IR]
+subspecialty:
+  - CH
+  - IR
 aliases:
   - Rasmussen aneurysm
   - pulmonary arterial pseudoaneurysm

@@ -1,7 +1,10 @@
 ---
-concepts: [hair-on-end-skull]
+concepts:
+  - hair-on-end-skull
 name: Hair-on-End Skull Appearance
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - crew-cut skull
   - 頭骨毛刷樣外觀

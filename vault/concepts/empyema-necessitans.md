@@ -1,7 +1,9 @@
 ---
-concepts: [empyema-necessitans]
+concepts:
+  - empyema-necessitans
 name: Empyema Necessitans
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - empyema necessitans
   - empyema necessitatis

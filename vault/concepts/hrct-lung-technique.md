@@ -1,7 +1,10 @@
 ---
-concepts: [hrct-lung-technique]
+concepts:
+  - hrct-lung-technique
 name: HRCT of the Lung — Technique
-subspecialty: [CH, Physics]
+subspecialty:
+  - CH
+  - Physics
 aliases:
   - HRCT
   - high resolution CT lung

@@ -1,7 +1,9 @@
 ---
-concepts: [splenic-tumors]
+concepts:
+  - splenic-tumors
 name: Splenic Tumors (Overview)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - splenic tumors
   - splenic neoplasms

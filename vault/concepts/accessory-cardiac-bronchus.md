@@ -1,7 +1,9 @@
 ---
-concepts: [accessory-cardiac-bronchus]
+concepts:
+  - accessory-cardiac-bronchus
 name: Accessory Cardiac Bronchus
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - cardiac bronchus
   - 副心臟支氣管

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-enhancement-patterns]
+concepts:
+  - breast-mri-enhancement-patterns
 name: Breast MRI Enhancement Patterns
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast MRI enhancement
   - non-mass enhancement

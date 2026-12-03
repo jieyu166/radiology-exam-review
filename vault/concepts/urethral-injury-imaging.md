@@ -1,7 +1,9 @@
 ---
-concepts: [urethral-injury-imaging]
+concepts:
+  - urethral-injury-imaging
 name: Urethral Injury Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - urethral injury
   - retrograde urethrography

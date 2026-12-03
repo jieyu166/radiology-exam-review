@@ -1,7 +1,9 @@
 ---
-concepts: [honeycombing-lung]
+concepts:
+  - honeycombing-lung
 name: Honeycombing Lung Associations
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 蜂窩肺
   - Pulmonary fibrosis honeycombing

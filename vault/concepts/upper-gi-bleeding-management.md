@@ -1,7 +1,9 @@
 ---
-concepts: [upper-gi-bleeding-management]
+concepts:
+  - upper-gi-bleeding-management
 name: Acute Upper GI Bleeding — First-line Treatment
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - upper GI bleeding treatment
   - nonvariceal upper GI bleeding

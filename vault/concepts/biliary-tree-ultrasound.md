@@ -1,7 +1,10 @@
 ---
-concepts: [biliary-tree-ultrasound]
+concepts:
+  - biliary-tree-ultrasound
 name: Biliary Tree Ultrasound Findings
-subspecialty: [US, GI]
+subspecialty:
+  - US
+  - GI
 aliases:
   - parallel channel sign
   - central dot sign

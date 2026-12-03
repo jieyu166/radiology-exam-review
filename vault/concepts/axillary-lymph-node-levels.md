@@ -1,7 +1,9 @@
 ---
-concepts: [axillary-lymph-node-levels]
+concepts:
+  - axillary-lymph-node-levels
 name: Axillary Lymph Node Levels (Relative to Pectoralis Minor)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - axillary node levels
   - axillary lymph node level I II III

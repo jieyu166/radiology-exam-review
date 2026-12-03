@@ -1,7 +1,9 @@
 ---
-concepts: [mammography-artifact]
+concepts:
+  - mammography-artifact
 name: Mammography Artifact
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - 乳房攝影假影
 dateRev: 2026-07-02

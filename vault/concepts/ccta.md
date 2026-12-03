@@ -1,12 +1,14 @@
 ---
 name: Coronary CT Angiography
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CCTA
   - coronary CT angiography
   - 冠狀動脈 CT 血管攝影
 dateRev: 2026-07-10
-concepts: [ccta]
+concepts:
+  - ccta
 same:
   - "[[calcium-score]]"
 ---

@@ -1,8 +1,12 @@
 ---
-concepts: [mounier-kuhn-syndrome]
+concepts:
+  - mounier-kuhn-syndrome
 name: Mounier-Kuhn Syndrome
-subspecialty: [CH]
-modality: [CT, XR]
+subspecialty:
+  - CH
+modality:
+  - CT
+  - XR
 aliases:
   - tracheobronchomegaly
   - 氣管支氣管巨大症

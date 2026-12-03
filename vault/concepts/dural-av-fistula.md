@@ -1,7 +1,9 @@
 ---
-concepts: [dural-av-fistula]
+concepts:
+  - dural-av-fistula
 name: Dural Arteriovenous Fistula (DAVF)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - DAVF
   - dural AV fistula

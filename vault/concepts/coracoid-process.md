@@ -1,8 +1,13 @@
 ---
-concepts: [coracoid-process]
+concepts:
+  - coracoid-process
 name: Coracoid Process
-subspecialty: [MSK]
-modality: [XR, CT, MR]
+subspecialty:
+  - MSK
+modality:
+  - XR
+  - CT
+  - MR
 aliases:
   - coracoid
   - coracoid process attachments

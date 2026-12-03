@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-infection-imaging]
+concepts:
+  - cardiac-infection-imaging
 name: Cardiac Infections — Modality Selection (CT vs MRI)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - infective endocarditis CT
   - cardiac infection imaging

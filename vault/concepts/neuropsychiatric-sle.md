@@ -1,7 +1,9 @@
 ---
-concepts: [neuropsychiatric-sle]
+concepts:
+  - neuropsychiatric-sle
 name: Neuropsychiatric Systemic Lupus Erythematosus (NPSLE)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - neuropsychiatric SLE
   - NPSLE

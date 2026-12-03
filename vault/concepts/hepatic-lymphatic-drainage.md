@@ -1,7 +1,9 @@
 ---
-concepts: [hepatic-lymphatic-drainage]
+concepts:
+  - hepatic-lymphatic-drainage
 name: Hepatic Lymphatic Drainage (Superficial & Deep Pathways)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - liver lymphatic drainage
   - superficial deep hepatic lymphatics

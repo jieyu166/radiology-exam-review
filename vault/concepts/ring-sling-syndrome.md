@@ -1,7 +1,10 @@
 ---
-concepts: [ring-sling-syndrome]
+concepts:
+  - ring-sling-syndrome
 name: Ring-Sling Syndrome (Congenital Tracheal Stenosis + Pulmonary Artery Sling)
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - ring-sling complex
   - pulmonary artery sling

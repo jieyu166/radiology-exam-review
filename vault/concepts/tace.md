@@ -1,7 +1,10 @@
 ---
-concepts: [tace]
+concepts:
+  - tace
 name: TACE — Contraindications & Risks (HCC)
-subspecialty: [IR, ABD]
+subspecialty:
+  - IR
+  - ABD
 aliases:
   - transarterial chemoembolization
   - TACE contraindication

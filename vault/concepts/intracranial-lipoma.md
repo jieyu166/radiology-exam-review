@@ -1,7 +1,9 @@
 ---
-concepts: [intracranial-lipoma]
+concepts:
+  - intracranial-lipoma
 name: Intracranial Lipoma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intracranial lipoma
   - interhemispheric lipoma

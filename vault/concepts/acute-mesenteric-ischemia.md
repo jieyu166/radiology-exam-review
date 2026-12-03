@@ -1,7 +1,10 @@
 ---
-concepts: [acute-mesenteric-ischemia]
+concepts:
+  - acute-mesenteric-ischemia
 name: Acute Mesenteric Ischemia — SMA Thrombosis Management
-subspecialty: [IR, ABD]
+subspecialty:
+  - IR
+  - ABD
 aliases:
   - SMA thrombosis
   - acute mesenteric ischemia

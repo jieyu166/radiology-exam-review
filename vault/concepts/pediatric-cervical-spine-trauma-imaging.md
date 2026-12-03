@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-cervical-spine-trauma-imaging]
+concepts:
+  - pediatric-cervical-spine-trauma-imaging
 name: Pediatric Cervical Spine Trauma — Imaging Pearls
-subspecialty: [PED, MSK]
+subspecialty:
+  - PED
+  - MSK
 aliases:
   - pediatric cervical spine trauma
   - pseudosubluxation

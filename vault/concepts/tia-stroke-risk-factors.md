@@ -1,7 +1,9 @@
 ---
-concepts: [tia-stroke-risk-factors]
+concepts:
+  - tia-stroke-risk-factors
 name: 短暫性腦缺血發作（TIA）— 影像與風險因子
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - transient ischemic attack
   - TIA imaging

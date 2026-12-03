@@ -1,7 +1,9 @@
 ---
-concepts: [toxic-metabolic-brain-imaging]
+concepts:
+  - toxic-metabolic-brain-imaging
 name: Toxic and Metabolic Brain Disorders — Imaging Patterns
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - toxic metabolic brain disorders
   - Wernicke encephalopathy

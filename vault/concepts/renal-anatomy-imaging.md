@@ -1,7 +1,10 @@
 ---
-concepts: [renal-anatomy-imaging]
+concepts:
+  - renal-anatomy-imaging
 name: Renal Anatomy & Radiographic Technique — Common Facts
-subspecialty: [ABD, Physics]
+subspecialty:
+  - ABD
+  - Physics
 aliases:
   - columns of Bertin
   - kidney size asymmetry

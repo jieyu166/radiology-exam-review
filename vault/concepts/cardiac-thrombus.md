@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-thrombus]
+concepts:
+  - cardiac-thrombus
 name: Cardiac Thrombus (Imaging)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac thrombus
   - intracardiac thrombus

@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-lateral-condyle-fracture]
+concepts:
+  - pediatric-lateral-condyle-fracture
 name: Pediatric Lateral Humeral Condyle Fracture
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - lateral condylar fracture
   - lateral humeral condyle fracture

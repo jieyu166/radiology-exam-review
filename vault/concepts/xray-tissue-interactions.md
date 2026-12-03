@@ -1,7 +1,9 @@
 ---
-concepts: [xray-tissue-interactions]
+concepts:
+  - xray-tissue-interactions
 name: X-ray Photon Interactions with Tissue
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - Compton scattering
   - photoelectric effect
@@ -10,7 +12,7 @@ aliases:
   - X光與組織作用
 dateRev: 2026-07-02
 nonImaging: true
-nonImagingReason: "X光光子與組織作用機轉之物理，非影像判讀"
+nonImagingReason: X光光子與組織作用機轉之物理，非影像判讀
 ---
 
 # xray-tissue-interactions

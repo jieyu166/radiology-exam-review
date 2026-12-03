@@ -1,7 +1,9 @@
 ---
-concepts: [gadolinium-contrast]
+concepts:
+  - gadolinium-contrast
 name: Gadolinium-based Contrast Agents (GBCA)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - gadolinium-based contrast agents
   - GBCA
@@ -12,7 +14,7 @@ aliases:
   - 含釓對比劑
 dateRev: 2026-07-13
 nonImaging: true
-nonImagingReason: "釓對比劑藥理/安全；唯一影像項（腦沉積）已涵蓋"
+nonImagingReason: 釓對比劑藥理/安全；唯一影像項（腦沉積）已涵蓋
 same:
   - "[[nephrogenic-systemic-fibrosis]]"
   - "[[contrast-media-safety]]"

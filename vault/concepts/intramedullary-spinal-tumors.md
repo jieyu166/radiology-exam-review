@@ -1,7 +1,9 @@
 ---
-concepts: [intramedullary-spinal-tumors]
+concepts:
+  - intramedullary-spinal-tumors
 name: Intramedullary Spinal Cord Tumors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intramedullary spinal cord tumor
   - intramedullary tumor

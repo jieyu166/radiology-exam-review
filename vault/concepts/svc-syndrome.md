@@ -1,7 +1,10 @@
 ---
-concepts: [svc-syndrome]
+concepts:
+  - svc-syndrome
 name: Superior Vena Cava (SVC) Syndrome
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - SVC syndrome
   - superior vena cava syndrome

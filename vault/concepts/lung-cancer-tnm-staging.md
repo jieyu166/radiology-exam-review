@@ -1,7 +1,9 @@
 ---
-concepts: [lung-cancer-tnm-staging]
+concepts:
+  - lung-cancer-tnm-staging
 name: Lung Cancer TNM Staging (AJCC 8th)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - AJCC 8th lung cancer
   - TNM 8th lung

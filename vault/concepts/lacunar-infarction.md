@@ -1,7 +1,9 @@
 ---
-concepts: [lacunar-infarction]
+concepts:
+  - lacunar-infarction
 name: Lacunar Infarction
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - lacunar infarct
   - recent small subcortical infarct

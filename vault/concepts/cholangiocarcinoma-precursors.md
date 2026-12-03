@@ -1,7 +1,9 @@
 ---
-concepts: [cholangiocarcinoma-precursors]
+concepts:
+  - cholangiocarcinoma-precursors
 name: Cholangiocarcinoma — Premalignant Precursors
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - cholangiocarcinoma precursors
   - intraductal papillary neoplasm of bile duct

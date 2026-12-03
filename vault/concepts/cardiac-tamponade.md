@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-tamponade]
+concepts:
+  - cardiac-tamponade
 name: Cardiac Tamponade — Hemodynamics and Imaging
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac tamponade physiology
   - 心包填塞

@@ -1,7 +1,9 @@
 ---
-concepts: [iodinated-contrast-media]
+concepts:
+  - iodinated-contrast-media
 name: Iodinated Contrast Media (Classification, Osmolality, Distribution)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - iodinated contrast media
   - ICM
@@ -12,7 +14,7 @@ aliases:
   - 含碘對比劑
 dateRev: 2026-07-10
 nonImaging: true
-nonImagingReason: "含碘對比劑藥理/分類/安全，非影像判讀"
+nonImagingReason: 含碘對比劑藥理/分類/安全，非影像判讀
 same:
   - "[[contrast-media-safety]]"
   - "[[contrast-adverse-reactions]]"

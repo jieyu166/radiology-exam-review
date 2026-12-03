@@ -1,7 +1,9 @@
 ---
-concepts: [bladder-cancer-ajcc8-staging]
+concepts:
+  - bladder-cancer-ajcc8-staging
 name: Urinary Bladder Cancer AJCC 8th T Staging
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - bladder cancer staging
   - VI-RADS

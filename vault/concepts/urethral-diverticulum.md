@@ -1,7 +1,9 @@
 ---
-concepts: [urethral-diverticulum]
+concepts:
+  - urethral-diverticulum
 name: Female Urethral Diverticulum
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - urethral diverticulum
   - periurethral cystic lesions

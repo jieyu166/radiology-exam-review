@@ -1,7 +1,9 @@
 ---
-concepts: [falciform-ligament-artery]
+concepts:
+  - falciform-ligament-artery
 name: Hepatic Falciform Ligament Artery
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - falciform ligament artery
   - HFLA

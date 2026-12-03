@@ -1,7 +1,10 @@
 ---
-concepts: [may-thurner]
+concepts:
+  - may-thurner
 name: May-Thurner Syndrome
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - May-Thurner syndrome
   - iliac vein compression

@@ -1,7 +1,9 @@
 ---
-concepts: [bi-rads-categories]
+concepts:
+  - bi-rads-categories
 name: BI-RADS Assessment Categories & Malignancy Likelihood
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - BI-RADS categories
   - BI-RADS assessment

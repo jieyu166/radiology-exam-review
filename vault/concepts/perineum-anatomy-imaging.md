@@ -1,7 +1,9 @@
 ---
-concepts: [perineum-anatomy-imaging]
+concepts:
+  - perineum-anatomy-imaging
 name: Perineum Anatomy & Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - perineum boundary
   - perineum blood supply

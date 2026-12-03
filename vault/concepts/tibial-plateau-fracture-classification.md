@@ -1,7 +1,9 @@
 ---
-concepts: [tibial-plateau-fracture-classification]
+concepts:
+  - tibial-plateau-fracture-classification
 name: 脛骨平台骨折 — 三柱分型（Three-Column / Luo）
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - tibial plateau fracture three-column classification
   - three-column classification tibial plateau

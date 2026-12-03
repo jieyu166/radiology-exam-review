@@ -1,6 +1,7 @@
 ---
 name: Idiopathic Pulmonary Fibrosis (IPF / UIP)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - idiopathic pulmonary fibrosis
   - IPF
@@ -8,7 +9,8 @@ aliases:
   - UIP
   - 特發性肺纖維化
 dateRev: 2026-07-10
-concepts: [ipf]
+concepts:
+  - ipf
 ---
 
 # ipf

@@ -1,7 +1,9 @@
 ---
-concepts: [carotid-vertebrobasilar-anastomoses]
+concepts:
+  - carotid-vertebrobasilar-anastomoses
 name: Persistent Carotid-Vertebrobasilar Anastomoses
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - carotid-basilar anastomosis
   - persistent trigeminal artery

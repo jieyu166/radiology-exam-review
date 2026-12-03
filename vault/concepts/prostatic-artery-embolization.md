@@ -1,7 +1,9 @@
 ---
-concepts: [prostatic-artery-embolization]
+concepts:
+  - prostatic-artery-embolization
 name: Prostatic Artery Embolization (PAE)
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - PAE
   - 攝護腺動脈栓塞

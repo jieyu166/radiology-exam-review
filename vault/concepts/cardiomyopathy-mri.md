@@ -1,7 +1,9 @@
 ---
-concepts: [cardiomyopathy-mri]
+concepts:
+  - cardiomyopathy-mri
 name: Cardiomyopathy MRI (DCM / HCM / Restrictive)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiomyopathy MRI
   - restrictive cardiomyopathy

@@ -1,7 +1,9 @@
 ---
-concepts: [paraneoplastic-syndromes-brain]
+concepts:
+  - paraneoplastic-syndromes-brain
 name: Paraneoplastic Syndromes of the Brain
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - limbic encephalitis
   - paraneoplastic neurological syndrome

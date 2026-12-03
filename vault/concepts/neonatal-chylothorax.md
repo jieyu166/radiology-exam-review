@@ -1,7 +1,10 @@
 ---
-concepts: [neonatal-chylothorax]
+concepts:
+  - neonatal-chylothorax
 name: Neonatal Chylothorax
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - congenital chylothorax
   - neonatal pleural effusion

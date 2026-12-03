@@ -1,7 +1,9 @@
 ---
-concepts: [hypertensive-hemorrhage]
+concepts:
+  - hypertensive-hemorrhage
 name: Hypertensive Intracerebral Hemorrhage
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - hypertensive intracerebral hemorrhage
   - hypertensive ICH

@@ -1,7 +1,10 @@
 ---
-concepts: [joubert-syndrome]
+concepts:
+  - joubert-syndrome
 name: Joubert Syndrome — Molar Tooth Sign
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - Joubert syndrome
   - molar tooth sign

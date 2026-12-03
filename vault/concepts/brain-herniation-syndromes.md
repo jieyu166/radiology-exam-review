@@ -1,7 +1,9 @@
 ---
-concepts: [brain-herniation-syndromes]
+concepts:
+  - brain-herniation-syndromes
 name: Brain Herniation Syndromes
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - uncal herniation
   - transtentorial herniation

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-clinical-utility]
+concepts:
+  - breast-mri-clinical-utility
 name: Breast MRI — Clinical Utility for Equivocal Mammographic Findings
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast MRI equivocal findings
   - breast MRI negative predictive value

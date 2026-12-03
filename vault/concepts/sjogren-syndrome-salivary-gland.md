@@ -1,7 +1,9 @@
 ---
-concepts: [sjogren-syndrome-salivary-gland]
+concepts:
+  - sjogren-syndrome-salivary-gland
 name: Sjögren Syndrome — Salivary Gland Involvement
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - Sjogren syndrome parotid
   - 修格蘭氏症候群唾液腺表現

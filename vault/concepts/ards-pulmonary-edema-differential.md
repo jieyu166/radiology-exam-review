@@ -1,7 +1,9 @@
 ---
-concepts: [ards-pulmonary-edema-differential]
+concepts:
+  - ards-pulmonary-edema-differential
 name: ARDS vs Cardiogenic vs Renal Pulmonary Edema — Imaging Differential
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - ARDS
   - cardiogenic pulmonary edema

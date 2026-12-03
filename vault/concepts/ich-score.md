@@ -1,7 +1,9 @@
 ---
-concepts: [ich-score]
+concepts:
+  - ich-score
 name: ICH Score — Intracranial Hemorrhage Risk Stratification
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intracranial hemorrhage score
   - Hemphill ICH score

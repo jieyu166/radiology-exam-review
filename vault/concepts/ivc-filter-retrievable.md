@@ -1,7 +1,9 @@
 ---
-concepts: [ivc-filter-retrievable]
+concepts:
+  - ivc-filter-retrievable
 name: Retrievable IVC Filter — Complications & Efficacy
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - IVC filter
   - retrievable inferior vena cava filter

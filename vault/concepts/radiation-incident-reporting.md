@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-incident-reporting]
+concepts:
+  - radiation-incident-reporting
 name: Radiation Protection Law — Incident Reporting (第13條) & Occupational Dose Limits (第7條)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - 游離輻射防護法規事故通報
   - radiation incident notification
@@ -11,7 +13,7 @@ aliases:
   - occupational dose limits
 dateRev: 2026-07-11
 nonImaging: true
-nonImagingReason: "游離輻射防護法規事故通報門檻為法規主題，無可判讀的影像特徵"
+nonImagingReason: 游離輻射防護法規事故通報門檻為法規主題，無可判讀的影像特徵
 ---
 
 # radiation-incident-reporting

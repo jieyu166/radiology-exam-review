@@ -1,7 +1,9 @@
 ---
-concepts: [myocarditis-mri]
+concepts:
+  - myocarditis-mri
 name: Myocarditis — Cardiac MRI (Lake Louise)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - myocarditis MRI
   - Lake Louise criteria

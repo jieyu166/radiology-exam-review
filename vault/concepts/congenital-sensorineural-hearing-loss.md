@@ -1,7 +1,10 @@
 ---
-concepts: [congenital-sensorineural-hearing-loss]
+concepts:
+  - congenital-sensorineural-hearing-loss
 name: Congenital Sensorineural Hearing Loss — Inner Ear Malformations
-subspecialty: [H&N, PED]
+subspecialty:
+  - H&N
+  - PED
 aliases:
   - congenital sensorineural hearing loss
   - Mondini defect

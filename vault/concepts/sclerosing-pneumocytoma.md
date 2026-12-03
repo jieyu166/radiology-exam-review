@@ -1,7 +1,9 @@
 ---
-concepts: [sclerosing-pneumocytoma]
+concepts:
+  - sclerosing-pneumocytoma
 name: Pulmonary Sclerosing Pneumocytoma
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary sclerosing pneumocytoma
   - sclerosing hemangioma

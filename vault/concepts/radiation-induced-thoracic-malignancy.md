@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-induced-thoracic-malignancy]
+concepts:
+  - radiation-induced-thoracic-malignancy
 name: Radiation-induced Thoracic Malignancy
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - radiation-induced thoracic malignancy
   - radiation-induced sarcoma

@@ -1,7 +1,10 @@
 ---
-concepts: [elbow-ossification-centers]
+concepts:
+  - elbow-ossification-centers
 name: Elbow Ossification Centers — CRITOE
-subspecialty: [MSK, PED]
+subspecialty:
+  - MSK
+  - PED
 aliases:
   - CRITOE
   - elbow ossification

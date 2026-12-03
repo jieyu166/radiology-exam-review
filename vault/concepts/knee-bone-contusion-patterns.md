@@ -1,7 +1,9 @@
 ---
-concepts: [knee-bone-contusion-patterns]
+concepts:
+  - knee-bone-contusion-patterns
 name: Knee Bone Contusion Patterns — Mechanism of Injury
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - pivot shift injury
   - clip injury knee

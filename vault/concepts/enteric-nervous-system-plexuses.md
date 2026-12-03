@@ -1,7 +1,9 @@
 ---
-concepts: [enteric-nervous-system-plexuses]
+concepts:
+  - enteric-nervous-system-plexuses
 name: Enteric Nervous System Plexuses (Myenteric / Submucosal)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - myenteric plexus
   - Auerbach plexus

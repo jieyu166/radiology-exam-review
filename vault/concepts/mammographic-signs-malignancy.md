@@ -1,7 +1,9 @@
 ---
-concepts: [mammographic-signs-malignancy]
+concepts:
+  - mammographic-signs-malignancy
 name: Mammographic Signs of Breast Malignancy (Spiculation & Tomosynthesis)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - mammographic signs of malignancy
   - spiculated margins

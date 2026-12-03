@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-artery-enlargement]
+concepts:
+  - pulmonary-artery-enlargement
 name: Enlargement of Main Pulmonary Artery — Etiology
-subspecialty: [CV, CH]
+subspecialty:
+  - CV
+  - CH
 aliases:
   - main pulmonary artery enlargement
   - hilum convergence sign

@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-soft-tissue-tumors]
+concepts:
+  - pediatric-soft-tissue-tumors
 name: Soft Tissue Tumors by Age (Young vs Older)
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - pediatric soft tissue tumors
   - alveolar soft part sarcoma

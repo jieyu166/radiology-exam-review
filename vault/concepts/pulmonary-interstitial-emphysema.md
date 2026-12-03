@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-interstitial-emphysema]
+concepts:
+  - pulmonary-interstitial-emphysema
 name: Pulmonary Interstitial Emphysema (PIE)
-subspecialty: [CH, PED]
+subspecialty:
+  - CH
+  - PED
 aliases:
   - pulmonary interstitial emphysema
   - PIE

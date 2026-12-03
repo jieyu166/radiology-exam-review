@@ -1,7 +1,10 @@
 ---
-concepts: [kawasaki-disease-imaging]
+concepts:
+  - kawasaki-disease-imaging
 name: Kawasaki Disease — Vascular & Cardiac Imaging
-subspecialty: [PED, CV]
+subspecialty:
+  - PED
+  - CV
 aliases:
   - Kawasaki disease
   - mucocutaneous lymph node syndrome

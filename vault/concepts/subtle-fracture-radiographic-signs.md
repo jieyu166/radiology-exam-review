@@ -1,7 +1,9 @@
 ---
-concepts: [subtle-fracture-radiographic-signs]
+concepts:
+  - subtle-fracture-radiographic-signs
 name: Subtle Fracture — Radiographic (Secondary) Signs
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - subtle fracture radiographic signs
   - secondary signs of fracture

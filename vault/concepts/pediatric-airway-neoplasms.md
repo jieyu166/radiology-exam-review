@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-airway-neoplasms]
+concepts:
+  - pediatric-airway-neoplasms
 name: Pediatric Tracheal & Bronchial Neoplasms
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - pediatric airway tumors
   - 兒童氣管支氣管腫瘤

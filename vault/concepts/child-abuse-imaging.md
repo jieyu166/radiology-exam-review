@@ -1,7 +1,9 @@
 ---
-concepts: [child-abuse-imaging]
+concepts:
+  - child-abuse-imaging
 name: Child Abuse (Non-Accidental Trauma) — Clinical & Imaging Clues
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - non-accidental trauma
   - abusive head trauma

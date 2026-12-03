@@ -1,7 +1,9 @@
 ---
-concepts: [paget-disease-nipple]
+concepts:
+  - paget-disease-nipple
 name: Paget Disease of the Nipple
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - Paget disease nipple
   - mammary Paget disease

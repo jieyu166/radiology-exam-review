@@ -1,7 +1,9 @@
 ---
-concepts: [herpes-simplex-encephalitis]
+concepts:
+  - herpes-simplex-encephalitis
 name: Herpes Simplex Virus (HSV) Encephalitis
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - HSV encephalitis
   - temporal lobe encephalitis

@@ -1,7 +1,9 @@
 ---
-concepts: [dural-venous-sinus-thrombosis]
+concepts:
+  - dural-venous-sinus-thrombosis
 name: Dural Venous Sinus Thrombosis
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - dural sinus thrombosis
   - cerebral venous thrombosis

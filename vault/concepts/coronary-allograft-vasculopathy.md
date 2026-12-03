@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-allograft-vasculopathy]
+concepts:
+  - coronary-allograft-vasculopathy
 name: Coronary Allograft Vasculopathy
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac allograft vasculopathy
   - transplant coronary artery disease

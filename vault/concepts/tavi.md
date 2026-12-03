@@ -1,7 +1,9 @@
 ---
-concepts: [tavi]
+concepts:
+  - tavi
 name: TAVI/TAVR — Pre-procedural CT
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - TAVI
   - TAVR

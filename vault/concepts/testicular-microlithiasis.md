@@ -1,7 +1,9 @@
 ---
-concepts: [testicular-microlithiasis]
+concepts:
+  - testicular-microlithiasis
 name: Testicular Microlithiasis
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - testicular microlithiasis
   - starry sky testis

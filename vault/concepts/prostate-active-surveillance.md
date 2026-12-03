@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-active-surveillance]
+concepts:
+  - prostate-active-surveillance
 name: Prostate Cancer Active Surveillance
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - 攝護腺癌主動監測
 dateRev: 2026-07-02

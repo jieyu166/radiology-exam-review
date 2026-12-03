@@ -1,7 +1,9 @@
 ---
-concepts: [splenomegaly]
+concepts:
+  - splenomegaly
 name: Splenomegaly — Causes
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - splenomegaly
   - 脾腫大

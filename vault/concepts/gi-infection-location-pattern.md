@@ -1,7 +1,9 @@
 ---
-concepts: [gi-infection-location-pattern]
+concepts:
+  - gi-infection-location-pattern
 name: GI Infections — Anatomic Location Pattern
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - ileocolonic infection
   - GI infection location

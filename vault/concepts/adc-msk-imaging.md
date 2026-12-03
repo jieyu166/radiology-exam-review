@@ -1,7 +1,9 @@
 ---
-concepts: [adc-msk-imaging]
+concepts:
+  - adc-msk-imaging
 name: ADC / DWI in Musculoskeletal Imaging
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - ADC values musculoskeletal
   - DWI soft tissue tumor

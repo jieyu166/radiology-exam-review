@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-embolism-covid19]
+concepts:
+  - pulmonary-embolism-covid19
 name: 肺栓塞 in COVID-19 — 影像與流行病學
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - COVID-19 pulmonary embolism
   - COVID PE

@@ -1,7 +1,9 @@
 ---
-concepts: [guillain-mollaret-triangle]
+concepts:
+  - guillain-mollaret-triangle
 name: Guillain-Mollaret Triangle & Hypertrophic Olivary Degeneration
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - Guillain-Mollaret triangle
   - hypertrophic olivary degeneration

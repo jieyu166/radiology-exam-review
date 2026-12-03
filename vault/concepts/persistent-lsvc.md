@@ -1,7 +1,9 @@
 ---
-concepts: [persistent-lsvc]
+concepts:
+  - persistent-lsvc
 name: Persistent Left Superior Vena Cava (PLSVC)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - persistent left superior vena cava
   - PLSVC

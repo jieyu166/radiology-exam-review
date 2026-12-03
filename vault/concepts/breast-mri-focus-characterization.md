@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-focus-characterization]
+concepts:
+  - breast-mri-focus-characterization
 name: Breast MRI — Focus Characterization (Benign Predictors)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast MRI focus
   - focus enhancement breast

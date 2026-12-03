@@ -1,7 +1,9 @@
 ---
-concepts: [cardiooncology-imaging]
+concepts:
+  - cardiooncology-imaging
 name: Cardio-oncology Imaging (Chemotherapy Cardiotoxicity)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardio-oncology
   - chemotherapy cardiotoxicity

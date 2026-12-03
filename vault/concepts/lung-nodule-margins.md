@@ -1,7 +1,9 @@
 ---
-concepts: [lung-nodule-margins]
+concepts:
+  - lung-nodule-margins
 name: Lung Nodule Margin Sharpness
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 肺結節邊緣銳利度
   - Sharpness of nodular margins

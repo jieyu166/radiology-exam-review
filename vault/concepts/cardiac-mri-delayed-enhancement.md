@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mri-delayed-enhancement]
+concepts:
+  - cardiac-mri-delayed-enhancement
 name: Cardiac MRI — Delayed Enhancement Patterns
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - LGE
   - late gadolinium enhancement

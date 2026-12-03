@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-attenuation]
+concepts:
+  - ultrasound-attenuation
 name: Ultrasound Attenuation (Absorption + Scattering)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - attenuation
   - ultrasound attenuation

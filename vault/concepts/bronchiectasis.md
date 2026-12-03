@@ -1,7 +1,9 @@
 ---
-concepts: [bronchiectasis]
+concepts:
+  - bronchiectasis
 name: Bronchiectasis — Distribution & Imaging Clues
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - bronchiectasis
   - Williams-Campbell syndrome

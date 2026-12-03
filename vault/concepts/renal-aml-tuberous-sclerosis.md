@@ -1,7 +1,9 @@
 ---
-concepts: [renal-aml-tuberous-sclerosis]
+concepts:
+  - renal-aml-tuberous-sclerosis
 name: Renal Angiomyolipoma & Tuberous Sclerosis
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - renal AML
   - angiomyolipoma

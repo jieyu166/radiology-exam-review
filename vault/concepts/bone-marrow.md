@@ -1,7 +1,9 @@
 ---
-concepts: [bone-marrow]
+concepts:
+  - bone-marrow
 name: Bone Marrow (Red vs Yellow) on MRI
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - red bone marrow
   - yellow marrow

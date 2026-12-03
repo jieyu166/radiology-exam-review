@@ -1,7 +1,9 @@
 ---
-concepts: [hemodialysis-access]
+concepts:
+  - hemodialysis-access
 name: Hemodialysis Vascular Access
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - hemodialysis access
   - AV fistula vs graft

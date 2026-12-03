@@ -1,7 +1,9 @@
 ---
-concepts: [bi-rads-mass-lexicon]
+concepts:
+  - bi-rads-mass-lexicon
 name: BI-RADS Mass Lexicon (Shape, Margin, Density)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - BI-RADS mass
   - mass shape

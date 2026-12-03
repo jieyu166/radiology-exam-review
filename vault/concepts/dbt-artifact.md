@@ -1,9 +1,12 @@
 ---
-concepts: [dbt-artifact]
+concepts:
+  - dbt-artifact
 name: Digital Breast Tomosynthesis (DBT) Artifacts
-subspecialty: [Breast, Physics]
+subspecialty:
+  - Breast
+  - Physics
 nonImaging: true
-nonImagingReason: "數位乳房斷層攝影之成像物理與偽影主題，重點在技術原理而非單一疾病影像判讀。"
+nonImagingReason: 數位乳房斷層攝影之成像物理與偽影主題，重點在技術原理而非單一疾病影像判讀。
 aliases:
   - DBT 偽影
   - tomosynthesis artifact

@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-artery-aneurysm]
+concepts:
+  - coronary-artery-aneurysm
 name: Coronary Artery Aneurysm (CAA)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CAA
   - 冠狀動脈瘤

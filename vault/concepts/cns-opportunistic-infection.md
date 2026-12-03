@@ -1,7 +1,9 @@
 ---
-concepts: [cns-opportunistic-infection]
+concepts:
+  - cns-opportunistic-infection
 name: CNS Opportunistic Infection & Ring-Enhancing Lesions
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - CNS opportunistic infection
   - ring-enhancing lesion DWI

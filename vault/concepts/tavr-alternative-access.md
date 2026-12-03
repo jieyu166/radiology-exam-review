@@ -1,7 +1,9 @@
 ---
-concepts: [tavr-alternative-access]
+concepts:
+  - tavr-alternative-access
 name: TAVR — Alternative Vascular Access Routes
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - transcatheter aortic valve replacement access
   - transapical approach

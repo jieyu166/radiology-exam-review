@@ -1,7 +1,9 @@
 ---
-concepts: [cirrhosis-ultrasound]
+concepts:
+  - cirrhosis-ultrasound
 name: Cirrhosis — Ultrasound Findings
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - liver cirrhosis ultrasound
   - 肝硬化超音波

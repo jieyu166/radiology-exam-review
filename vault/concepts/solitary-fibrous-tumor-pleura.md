@@ -1,7 +1,9 @@
 ---
-concepts: [solitary-fibrous-tumor-pleura]
+concepts:
+  - solitary-fibrous-tumor-pleura
 name: Solitary Fibrous Tumor of the Pleura
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - fibrous tumor of the pleura
   - localized fibrous tumor of pleura

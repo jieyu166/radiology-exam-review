@@ -1,7 +1,9 @@
 ---
-concepts: [acl-reconstruction-tunnel-mri]
+concepts:
+  - acl-reconstruction-tunnel-mri
 name: ACL Reconstruction — Tunnel Position Evaluation on MRI
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - ACL tunnel position
   - Blumensaat line

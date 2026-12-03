@@ -1,14 +1,16 @@
 ---
-concepts: [medical-exposure-quality-assurance]
+concepts:
+  - medical-exposure-quality-assurance
 name: Medical Exposure Quality Assurance (Regulatory)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - 醫療曝露品質保證計畫
   - 輻射醫療曝露品質保證標準
   - 游離輻射防護法
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "醫療輻射法規主題，非影像判讀"
+nonImagingReason: 醫療輻射法規主題，非影像判讀
 ---
 
 # medical-exposure-quality-assurance

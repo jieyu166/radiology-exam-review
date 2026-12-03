@@ -1,7 +1,9 @@
 ---
-concepts: [fnac-vs-core-needle-biopsy]
+concepts:
+  - fnac-vs-core-needle-biopsy
 name: Breast FNAC vs Core Needle Biopsy
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - fine-needle aspiration cytology
   - FNAC

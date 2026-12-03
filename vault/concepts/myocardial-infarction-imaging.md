@@ -1,7 +1,9 @@
 ---
-concepts: [myocardial-infarction-imaging]
+concepts:
+  - myocardial-infarction-imaging
 name: Myocardial Infarction Imaging (Acute vs Chronic)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - myocardial infarction MRI
   - chronic vs acute MI

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-cancer-staging]
+concepts:
+  - breast-cancer-staging
 name: Breast Cancer TNM Staging (AJCC)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast cancer TNM
   - AJCC breast staging

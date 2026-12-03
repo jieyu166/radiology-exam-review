@@ -1,7 +1,9 @@
 ---
-concepts: [spontaneous-abdominal-hemorrhage]
+concepts:
+  - spontaneous-abdominal-hemorrhage
 name: Spontaneous Abdominal Hemorrhage — Common Causes
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - spontaneous hemoperitoneum
   - ruptured hepatoma

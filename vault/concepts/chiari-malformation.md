@@ -1,7 +1,10 @@
 ---
-concepts: [chiari-malformation]
+concepts:
+  - chiari-malformation
 name: Chiari I Malformation
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - Chiari I malformation
   - Chiari 1

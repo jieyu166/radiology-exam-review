@@ -1,7 +1,9 @@
 ---
-concepts: [postpneumonectomy-complications]
+concepts:
+  - postpneumonectomy-complications
 name: Postpneumonectomy Complications
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - postpneumonectomy syndrome
   - bronchopleural fistula

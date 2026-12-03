@@ -1,7 +1,9 @@
 ---
-concepts: [breast-implant-rupture-imaging]
+concepts:
+  - breast-implant-rupture-imaging
 name: Breast Implant Rupture — Imaging Signs
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast implant rupture
   - linguine sign

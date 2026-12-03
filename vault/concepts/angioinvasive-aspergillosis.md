@@ -1,7 +1,10 @@
 ---
-concepts: [angioinvasive-aspergillosis]
+concepts:
+  - angioinvasive-aspergillosis
 name: Angioinvasive / CNS Aspergillosis
-subspecialty: [NR, CH]
+subspecialty:
+  - NR
+  - CH
 aliases:
   - angioinvasive aspergillosis
   - CNS aspergillosis
@@ -12,12 +15,6 @@ dateRev: 2026-10-09
 ---
 
 # angioinvasive-aspergillosis
-
-> [!info] Summary 圖・待醫師覆核
-> ![Summary 圖：Angioinvasive aspergillosis](https://img-hosting.jieyu166.workers.dev/i/3U9AiGQ.png)
-> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/3U9AiGQ.png)
->
-> 教學摘要圖，內容仍待醫師覆核。
 
 
 **麴菌（*Aspergillus*）會鑽進血管壁：腦部病灶的順序是「先阻塞血管造成梗塞 → 再出血 → 最後變成膿瘍」。** 所以影像上常是多發、會出血、擴散受限的病灶[^1][^3]。

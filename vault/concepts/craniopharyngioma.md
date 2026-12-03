@@ -1,7 +1,9 @@
 ---
-concepts: [craniopharyngioma]
+concepts:
+  - craniopharyngioma
 name: Craniopharyngioma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - craniopharyngioma
   - suprasellar mass adult

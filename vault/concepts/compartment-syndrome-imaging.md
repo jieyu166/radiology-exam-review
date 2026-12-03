@@ -1,7 +1,9 @@
 ---
-concepts: [compartment-syndrome-imaging]
+concepts:
+  - compartment-syndrome-imaging
 name: Compartment Syndrome — Diagnosis & Fasciotomy
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - acute compartment syndrome
   - ACS

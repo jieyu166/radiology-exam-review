@@ -1,7 +1,9 @@
 ---
-concepts: [interlobular-septal-thickening]
+concepts:
+  - interlobular-septal-thickening
 name: Interlobular Septal Thickening — Pattern DDx
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - interlobular septal thickening
   - septal thickening HRCT

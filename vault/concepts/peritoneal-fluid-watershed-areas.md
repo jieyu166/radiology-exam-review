@@ -1,7 +1,9 @@
 ---
-concepts: [peritoneal-fluid-watershed-areas]
+concepts:
+  - peritoneal-fluid-watershed-areas
 name: Peritoneal Fluid Flow — Watershed Areas
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - intraperitoneal fluid flow
   - peritoneal watershed

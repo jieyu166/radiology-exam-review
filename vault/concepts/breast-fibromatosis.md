@@ -1,7 +1,9 @@
 ---
-concepts: [breast-fibromatosis]
+concepts:
+  - breast-fibromatosis
 name: Breast Fibromatosis (Desmoid Tumor of the Breast)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast fibromatosis
   - desmoid tumor breast

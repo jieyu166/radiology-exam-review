@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-infection-signs]
+concepts:
+  - pulmonary-infection-signs
 name: Signs in Pulmonary Infection (CXR/CT)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - monad sign
   - monod sign

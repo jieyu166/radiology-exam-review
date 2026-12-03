@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-artery-variants]
+concepts:
+  - coronary-artery-variants
 name: Coronary Artery Variants (Bridging, Dual LAD, Compensation)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - myocardial bridging
   - dual LAD

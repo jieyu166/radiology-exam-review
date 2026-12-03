@@ -1,7 +1,9 @@
 ---
-concepts: [crazy-paving]
+concepts:
+  - crazy-paving
 name: Crazy-Paving Pattern (HRCT)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - crazy paving
   - crazy-paving pattern

@@ -1,14 +1,16 @@
 ---
-concepts: [characteristic-xray-physics]
+concepts:
+  - characteristic-xray-physics
 name: Characteristic X-ray Physics
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - characteristic X-rays
   - 特性輻射
   - K-shell binding energy
 dateRev: 2026-07-10
 nonImaging: true
-nonImagingReason: "X光物理原理主題，非影像判讀"
+nonImagingReason: X光物理原理主題，非影像判讀
 ---
 
 # characteristic-xray-physics

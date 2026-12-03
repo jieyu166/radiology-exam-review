@@ -1,7 +1,10 @@
 ---
-concepts: [ureteral-anomalies-congenital]
+concepts:
+  - ureteral-anomalies-congenital
 name: Congenital Ureteral Anomalies (VUR, Megaureter, Ectopic, Duplex)
-subspecialty: [GU, PED]
+subspecialty:
+  - GU
+  - PED
 aliases:
   - congenital ureteral anomalies
   - vesicoureteral reflux

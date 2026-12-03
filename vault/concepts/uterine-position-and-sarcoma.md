@@ -1,7 +1,9 @@
 ---
-concepts: [uterine-position-and-sarcoma]
+concepts:
+  - uterine-position-and-sarcoma
 name: Uterine Position (Normal) & Mixed Uterine Sarcoma
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - anteverted anteflexed uterus
   - uterine position

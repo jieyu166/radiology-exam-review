@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mri-screening-role]
+concepts:
+  - breast-mri-screening-role
 name: Breast MRI — Screening Role & Limitations
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - abbreviated breast MRI
   - breast MRI DWI

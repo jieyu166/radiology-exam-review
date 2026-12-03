@@ -1,7 +1,10 @@
 ---
-concepts: [esophageal-cancer-staging]
+concepts:
+  - esophageal-cancer-staging
 name: Esophageal Cancer TNM Staging (AJCC)
-subspecialty: [ABD, CH]
+subspecialty:
+  - ABD
+  - CH
 aliases:
   - esophageal cancer staging
   - esophageal TNM

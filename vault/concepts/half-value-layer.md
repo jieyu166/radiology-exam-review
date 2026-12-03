@@ -1,7 +1,9 @@
 ---
-concepts: [half-value-layer]
+concepts:
+  - half-value-layer
 name: Half-Value Layer (HVL)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - half value layer
   - HVL

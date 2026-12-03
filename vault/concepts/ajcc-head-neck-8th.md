@@ -1,7 +1,9 @@
 ---
-concepts: [ajcc-head-neck-8th]
+concepts:
+  - ajcc-head-neck-8th
 name: AJCC 8th Edition Head & Neck Staging
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - AJCC 8th head neck
   - p16 oropharyngeal staging

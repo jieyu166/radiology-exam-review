@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-artifacts]
+concepts:
+  - ultrasound-artifacts
 name: Ultrasound Artifacts (Mirror, Ring-down, Refraction, Aliasing)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - ultrasound artifacts
   - aliasing

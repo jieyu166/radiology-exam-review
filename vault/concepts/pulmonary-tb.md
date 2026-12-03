@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-tb]
+concepts:
+  - pulmonary-tb
 name: Pulmonary Tuberculosis (Primary vs Postprimary)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary tuberculosis
   - TB

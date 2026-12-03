@@ -1,7 +1,9 @@
 ---
-concepts: [air-embolism-ir]
+concepts:
+  - air-embolism-ir
 name: Venous Air Embolism — IR Procedure Risk
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - air embolism
   - venous air embolism

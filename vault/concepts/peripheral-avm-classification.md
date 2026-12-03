@@ -1,7 +1,9 @@
 ---
-concepts: [peripheral-avm-classification]
+concepts:
+  - peripheral-avm-classification
 name: Peripheral AVM Cho-Do Classification
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - Cho-Do classification
   - 周邊動靜脈畸形分類

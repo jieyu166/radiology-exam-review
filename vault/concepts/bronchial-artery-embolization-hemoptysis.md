@@ -1,7 +1,9 @@
 ---
-concepts: [bronchial-artery-embolization-hemoptysis]
+concepts:
+  - bronchial-artery-embolization-hemoptysis
 name: Bronchial Artery Embolization for Hemoptysis
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - BAE hemoptysis
   - bronchial artery embolization

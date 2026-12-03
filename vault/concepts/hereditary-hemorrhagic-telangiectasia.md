@@ -1,7 +1,10 @@
 ---
-concepts: [hereditary-hemorrhagic-telangiectasia]
+concepts:
+  - hereditary-hemorrhagic-telangiectasia
 name: Hereditary Hemorrhagic Telangiectasia (Osler-Weber-Rendu)
-subspecialty: [IR, CH]
+subspecialty:
+  - IR
+  - CH
 aliases:
   - hereditary hemorrhagic telangiectasia
   - HHT

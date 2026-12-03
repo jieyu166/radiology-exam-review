@@ -1,7 +1,10 @@
 ---
-concepts: [vsd-types]
+concepts:
+  - vsd-types
 name: VSD Types (Classification)
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - ventricular septal defect types
   - subarterial VSD

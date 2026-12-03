@@ -1,7 +1,9 @@
 ---
-concepts: [hcc-imaging-diagnosis]
+concepts:
+  - hcc-imaging-diagnosis
 name: HCC Imaging Diagnosis & Transplant Criteria
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - hepatocellular carcinoma imaging
   - LI-RADS major features

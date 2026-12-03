@@ -1,7 +1,9 @@
 ---
-concepts: [postoperative-stomach]
+concepts:
+  - postoperative-stomach
 name: Postoperative Stomach — Complications
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - postoperative stomach
   - dumping syndrome

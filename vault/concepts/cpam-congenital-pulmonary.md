@@ -1,7 +1,10 @@
 ---
-concepts: [cpam-congenital-pulmonary]
+concepts:
+  - cpam-congenital-pulmonary
 name: Congenital Pulmonary Adenomatoid Malformation (CPAM)
-subspecialty: [CH, PED]
+subspecialty:
+  - CH
+  - PED
 aliases:
   - CPAM
   - CCAM

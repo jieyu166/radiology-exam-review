@@ -1,7 +1,9 @@
 ---
-concepts: [medullary-sponge-kidney]
+concepts:
+  - medullary-sponge-kidney
 name: Medullary Sponge Kidney & Medullary Cavity Opacification
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - medullary sponge kidney
   - MSK

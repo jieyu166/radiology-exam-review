@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-malignancy-pearls]
+concepts:
+  - pulmonary-malignancy-pearls
 name: Pulmonary Malignancy Imaging Pearls
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lung malignancy pearls
   - carcinoid calcification

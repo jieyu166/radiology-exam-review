@@ -1,7 +1,9 @@
 ---
-concepts: [peripheral-vascular-immediate-stenting]
+concepts:
+  - peripheral-vascular-immediate-stenting
 name: Indications for Immediate Stenting in Peripheral Vascular Disease
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - immediate stenting indications
   - peripheral arterial stenting

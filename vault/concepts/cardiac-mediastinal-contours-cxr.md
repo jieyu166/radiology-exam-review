@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mediastinal-contours-cxr]
+concepts:
+  - cardiac-mediastinal-contours-cxr
 name: Normal Cardiac & Mediastinal Contours on Chest Radiograph
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - cardiomediastinal contour
   - cardiac silhouette borders

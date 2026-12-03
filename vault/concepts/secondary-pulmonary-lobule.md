@@ -1,7 +1,9 @@
 ---
-concepts: [secondary-pulmonary-lobule]
+concepts:
+  - secondary-pulmonary-lobule
 name: Secondary Pulmonary Lobule
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - SPL
   - pulmonary lobule

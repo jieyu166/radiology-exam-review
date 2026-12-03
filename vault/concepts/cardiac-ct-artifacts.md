@@ -1,7 +1,10 @@
 ---
-concepts: [cardiac-ct-artifacts]
+concepts:
+  - cardiac-ct-artifacts
 name: Cardiac CT Artifacts & Image Quality
-subspecialty: [CV, Physics]
+subspecialty:
+  - CV
+  - Physics
 aliases:
   - cardiac CT artifacts
   - beam hardening

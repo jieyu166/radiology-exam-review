@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-tuberculosis-imaging]
+concepts:
+  - pulmonary-tuberculosis-imaging
 name: Pulmonary Tuberculosis — Imaging Patterns
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - primary tuberculosis
   - postprimary tuberculosis

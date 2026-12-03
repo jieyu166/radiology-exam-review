@@ -1,7 +1,9 @@
 ---
-concepts: [rectal-cancer-mri]
+concepts:
+  - rectal-cancer-mri
 name: Rectal Cancer MRI T-Staging
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - rectal cancer MRI
   - rectal MR staging

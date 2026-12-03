@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-image-orientation]
+concepts:
+  - ultrasound-image-orientation
 name: Ultrasound Image Orientation Convention
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - ultrasound image orientation
   - probe marker convention
@@ -9,7 +12,7 @@ aliases:
   - 超音波影像方向
 dateRev: 2026-06-30
 nonImaging: true
-nonImagingReason: "超音波影像方位屬掃描操作與影像呈現慣例（探頭 marker 對應、螢幕左右、長短軸、深度軸），為技術/慣例知識，無病灶判讀影像特徵可補強"
+nonImagingReason: 超音波影像方位屬掃描操作與影像呈現慣例（探頭 marker 對應、螢幕左右、長短軸、深度軸），為技術/慣例知識，無病灶判讀影像特徵可補強
 ---
 
 # ultrasound-image-orientation

@@ -1,7 +1,10 @@
 ---
-concepts: [gre-hemorrhage-detection]
+concepts:
+  - gre-hemorrhage-detection
 name: Gradient Echo — Superior Hemorrhage Detection
-subspecialty: [NR, Physics]
+subspecialty:
+  - NR
+  - Physics
 aliases:
   - gradient echo hemorrhage
   - GRE blooming

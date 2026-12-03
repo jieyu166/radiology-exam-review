@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-supracondylar-fracture]
+concepts:
+  - pediatric-supracondylar-fracture
 name: Pediatric Supracondylar Humeral Fracture
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - supracondylar fracture
   - supracondylar humeral fracture

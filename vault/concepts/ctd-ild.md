@@ -1,7 +1,9 @@
 ---
-concepts: [ctd-ild]
+concepts:
+  - ctd-ild
 name: Connective Tissue Disease-related ILD (CTD-ILD) & IPAF
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - CTD-ILD
   - connective tissue disease ILD

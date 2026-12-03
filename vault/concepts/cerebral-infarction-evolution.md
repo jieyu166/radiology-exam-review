@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-infarction-evolution]
+concepts:
+  - cerebral-infarction-evolution
 name: Cerebral Infarction — CT/MR Evolution & Fogging Effect
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - fogging effect
   - CT fogging infarct

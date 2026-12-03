@@ -1,7 +1,11 @@
 ---
-concepts: [mucormycosis]
+concepts:
+  - mucormycosis
 name: Mucormycosis (Rhino-orbito-cerebral & Pulmonary)
-subspecialty: [NR, H&N, CH]
+subspecialty:
+  - NR
+  - H&N
+  - CH
 aliases:
   - mucormycosis
   - zygomycosis
@@ -17,12 +21,6 @@ dateRev: 2026-10-09
 ---
 
 # mucormycosis
-
-> [!info] Summary 圖・待醫師覆核
-> ![Summary 圖：Rhino-orbito-cerebral mucormycosis](https://img-hosting.jieyu166.workers.dev/i/IRJpVYg.png)
-> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/IRJpVYg.png)
->
-> 教學摘要圖，內容仍待醫師覆核。
 
 
 **白黴菌（mucor）和麴菌一樣會鑽進血管，把組織弄死。** 最重要的兩型是[^2][^3]：

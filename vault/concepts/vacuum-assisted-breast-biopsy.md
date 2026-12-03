@@ -1,7 +1,9 @@
 ---
-concepts: [vacuum-assisted-breast-biopsy]
+concepts:
+  - vacuum-assisted-breast-biopsy
 name: Stereotactic Vacuum-Assisted Breast Biopsy (VABB)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - vacuum-assisted breast biopsy
   - VABB
@@ -9,7 +11,7 @@ aliases:
   - 真空輔助乳房切片
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "本質為真空輔助乳房切片的手術/介入技術主題（立體定位幾何、取樣、marker clip 置放、術後殘餘癌須再手術），無可判讀的病灶影像特徵／徵象／鑑別。"
+nonImagingReason: 本質為真空輔助乳房切片的手術/介入技術主題（立體定位幾何、取樣、marker clip 置放、術後殘餘癌須再手術），無可判讀的病灶影像特徵／徵象／鑑別。
 ---
 
 # vacuum-assisted-breast-biopsy

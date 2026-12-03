@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-alveolar-microlithiasis]
+concepts:
+  - pulmonary-alveolar-microlithiasis
 name: Pulmonary Alveolar Microlithiasis (PAM)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary alveolar microlithiasis
   - PAM

@@ -1,7 +1,10 @@
 ---
-concepts: [pyloric-stenosis]
+concepts:
+  - pyloric-stenosis
 name: Hypertrophic Pyloric Stenosis — US Criteria
-subspecialty: [PED, US]
+subspecialty:
+  - PED
+  - US
 aliases:
   - hypertrophic pyloric stenosis
   - pyloric stenosis ultrasound

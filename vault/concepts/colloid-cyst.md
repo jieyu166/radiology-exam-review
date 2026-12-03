@@ -1,7 +1,9 @@
 ---
-concepts: [colloid-cyst]
+concepts:
+  - colloid-cyst
 name: Colloid Cyst
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - colloid cyst
   - foramen of Monro cyst

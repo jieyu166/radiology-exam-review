@@ -1,7 +1,9 @@
 ---
-concepts: [percutaneous-nephrostomy-access]
+concepts:
+  - percutaneous-nephrostomy-access
 name: Percutaneous Nephrostomy — Ideal Access Route
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - PCN access
   - Brodel avascular line

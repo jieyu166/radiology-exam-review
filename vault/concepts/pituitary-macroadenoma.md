@@ -1,7 +1,9 @@
 ---
-concepts: [pituitary-macroadenoma]
+concepts:
+  - pituitary-macroadenoma
 name: Pituitary Macroadenoma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - pituitary macroadenoma
   - PitNET

@@ -1,7 +1,9 @@
 ---
-concepts: [tracheoesophageal-fistula]
+concepts:
+  - tracheoesophageal-fistula
 name: Tracheoesophageal Fistula (TEF) — Gross Classification
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - TEF
   - esophageal atresia

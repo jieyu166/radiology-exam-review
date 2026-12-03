@@ -1,7 +1,9 @@
 ---
-concepts: [ovarian-mucinous-cystadenoma]
+concepts:
+  - ovarian-mucinous-cystadenoma
 name: Ovarian Mucinous Cystadenoma
-subspecialty: [OBGYN]
+subspecialty:
+  - OBGYN
 aliases:
   - stained glass appearance
   - 卵巢黏液性囊腺瘤

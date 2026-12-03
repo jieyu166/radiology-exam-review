@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-induced-lung-disease]
+concepts:
+  - radiation-induced-lung-disease
 name: Radiation-induced Lung Disease (RILD)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - RILD
   - radiation pneumonitis

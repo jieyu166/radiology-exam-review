@@ -1,7 +1,9 @@
 ---
-concepts: [breast-implant-rupture]
+concepts:
+  - breast-implant-rupture
 name: Breast Implant Rupture (MRI / Ultrasound)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - silicone implant rupture
   - linguine sign

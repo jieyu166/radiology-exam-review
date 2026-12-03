@@ -1,7 +1,9 @@
 ---
-concepts: [ct-scan-parameters]
+concepts:
+  - ct-scan-parameters
 name: CT Scan Parameters — Pitch, Speed, Motion Artifact
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - CT pitch
   - rotation time

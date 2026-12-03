@@ -1,7 +1,9 @@
 ---
-concepts: [cavernous-sinus-schwannoma]
+concepts:
+  - cavernous-sinus-schwannoma
 name: Cavernous Sinus Schwannoma
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 海綿竇神經鞘瘤
 dateRev: 2026-07-01

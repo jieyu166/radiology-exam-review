@@ -1,7 +1,10 @@
 ---
-concepts: [pterygopalatine-fossa]
+concepts:
+  - pterygopalatine-fossa
 name: Pterygopalatine Fossa — Connections
-subspecialty: [NR, H&N]
+subspecialty:
+  - NR
+  - H&N
 aliases:
   - pterygopalatine fossa
   - sphenopalatine fossa

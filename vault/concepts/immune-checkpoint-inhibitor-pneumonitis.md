@@ -1,7 +1,9 @@
 ---
-concepts: [immune-checkpoint-inhibitor-pneumonitis]
+concepts:
+  - immune-checkpoint-inhibitor-pneumonitis
 name: Immune Checkpoint Inhibitor–Related Pneumonitis & irAEs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - irAE
   - immune-related adverse events

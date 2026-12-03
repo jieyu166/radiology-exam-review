@@ -1,7 +1,9 @@
 ---
-concepts: [testicular-torsion]
+concepts:
+  - testicular-torsion
 name: Testicular Torsion (Doppler US)
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - testicular torsion
   - spermatic cord torsion

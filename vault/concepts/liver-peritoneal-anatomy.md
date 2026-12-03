@@ -1,7 +1,9 @@
 ---
-concepts: [liver-peritoneal-anatomy]
+concepts:
+  - liver-peritoneal-anatomy
 name: Liver — Visceral Peritoneum Coverage
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - liver bare area
   - visceral peritoneum liver

@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-fibrosis-signs]
+concepts:
+  - pulmonary-fibrosis-signs
 name: HRCT Fibrosis Signs (Honeycombing, Traction Bronchiectasis, Gatlin Gun)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - honeycombing
   - traction bronchiectasis

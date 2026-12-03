@@ -1,7 +1,9 @@
 ---
-concepts: [diabetic-mastopathy]
+concepts:
+  - diabetic-mastopathy
 name: Diabetic Mastopathy
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - diabetic mastopathy
   - diabetic fibrous mastopathy

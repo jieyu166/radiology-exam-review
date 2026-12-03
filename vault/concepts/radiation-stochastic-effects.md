@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-stochastic-effects]
+concepts:
+  - radiation-stochastic-effects
 name: Radiation Stochastic Effects (機率效應)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - stochastic effects
   - probabilistic effects
@@ -10,7 +12,7 @@ aliases:
   - 遺傳效應
 dateRev: 2026-07-01
 nonImaging: true
-nonImagingReason: "輻射機率效應為劑量-風險係數與致癌/遺傳統計主題，無可判讀之影像特徵"
+nonImagingReason: 輻射機率效應為劑量-風險係數與致癌/遺傳統計主題，無可判讀之影像特徵
 same:
   - "[[radiation-deterministic-effects]]"
 ---

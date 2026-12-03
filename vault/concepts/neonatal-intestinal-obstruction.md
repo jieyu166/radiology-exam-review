@@ -1,7 +1,9 @@
 ---
-concepts: [neonatal-intestinal-obstruction]
+concepts:
+  - neonatal-intestinal-obstruction
 name: Neonatal Intestinal Obstruction — Causes
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - neonatal bowel obstruction
   - 新生兒腸阻塞

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-sarcoidosis]
+concepts:
+  - breast-sarcoidosis
 name: Breast Sarcoidosis
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - breast sarcoid
   - sarcoidosis of the breast

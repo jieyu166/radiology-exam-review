@@ -1,7 +1,9 @@
 ---
-concepts: [upper-extremity-nerve-entrapment-syndromes]
+concepts:
+  - upper-extremity-nerve-entrapment-syndromes
 name: Upper Extremity Nerve Entrapment Syndromes — Overview
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - suprascapular nerve syndrome
   - quadrilateral space syndrome

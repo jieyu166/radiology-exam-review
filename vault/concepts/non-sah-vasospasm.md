@@ -1,7 +1,9 @@
 ---
-concepts: [non-sah-vasospasm]
+concepts:
+  - non-sah-vasospasm
 name: Non-SAH Causes of Vasospasm
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - vasospasm non-SAH
   - reversible cerebral vasoconstriction

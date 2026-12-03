@@ -1,7 +1,10 @@
 ---
-concepts: [tissue-harmonic-imaging]
+concepts:
+  - tissue-harmonic-imaging
 name: Tissue Harmonic Imaging (THI)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - tissue harmonic imaging
   - THI ultrasound

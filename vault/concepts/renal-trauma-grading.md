@@ -1,7 +1,10 @@
 ---
-concepts: [renal-trauma-grading]
+concepts:
+  - renal-trauma-grading
 name: Renal Trauma — AAST Grading
-subspecialty: [GU, IR]
+subspecialty:
+  - GU
+  - IR
 aliases:
   - renal trauma AAST
   - AAST renal injury scale

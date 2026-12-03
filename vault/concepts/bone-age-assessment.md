@@ -1,8 +1,12 @@
 ---
-concepts: [bone-age-assessment]
+concepts:
+  - bone-age-assessment
 name: Bone Age Assessment
-subspecialty: [PED, MSK]
-modality: [XR]
+subspecialty:
+  - PED
+  - MSK
+modality:
+  - XR
 aliases:
   - skeletal maturity
   - Greulich-Pyle

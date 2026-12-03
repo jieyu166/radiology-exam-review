@@ -1,7 +1,9 @@
 ---
-concepts: [hereditary-renal-cystic-disorders]
+concepts:
+  - hereditary-renal-cystic-disorders
 name: Hereditary Renal Cystic Disorders (ADPKD, ARPKD, TSC, VHL)
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - hereditary renal cystic disorders
   - ADPKD

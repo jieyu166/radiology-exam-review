@@ -1,7 +1,10 @@
 ---
-concepts: [endoleak]
+concepts:
+  - endoleak
 name: Endoleak (after EVAR)
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - endoleak
   - EVAR endoleak

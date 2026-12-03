@@ -1,7 +1,9 @@
 ---
-concepts: [fibrosing-mediastinitis]
+concepts:
+  - fibrosing-mediastinitis
 name: Fibrosing Mediastinitis
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - fibrosing mediastinitis
   - sclerosing mediastinitis

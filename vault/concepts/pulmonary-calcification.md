@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-calcification]
+concepts:
+  - pulmonary-calcification
 name: Pulmonary Calcification & Ossification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary calcification
   - metastatic pulmonary calcification

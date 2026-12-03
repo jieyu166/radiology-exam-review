@@ -1,7 +1,9 @@
 ---
-concepts: [breast-premalignant-lesions]
+concepts:
+  - breast-premalignant-lesions
 name: Breast Premalignant Lesions — ADH, LCIS/ALH, Radial Scar, Papilloma
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - ADH breast
   - LCIS

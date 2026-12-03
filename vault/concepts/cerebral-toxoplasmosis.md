@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-toxoplasmosis]
+concepts:
+  - cerebral-toxoplasmosis
 name: Cerebral Toxoplasmosis
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - cerebral toxoplasmosis
   - neurotoxoplasmosis

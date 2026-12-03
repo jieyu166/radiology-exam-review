@@ -1,7 +1,9 @@
 ---
-concepts: [arvc-diagnostic-criteria]
+concepts:
+  - arvc-diagnostic-criteria
 name: ARVC — 2010 Revised Task Force MRI/Echo Criteria
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - ARVC MRI criteria
   - arrhythmogenic right ventricular cardiomyopathy

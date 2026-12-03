@@ -1,7 +1,9 @@
 ---
-concepts: [ureter-stricture-signs]
+concepts:
+  - ureter-stricture-signs
 name: Ureteral Stricture Radiologic Signs
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - ureteral stricture signs
   - balloon on a string

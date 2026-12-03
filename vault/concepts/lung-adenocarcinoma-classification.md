@@ -1,7 +1,9 @@
 ---
-concepts: [lung-adenocarcinoma-classification]
+concepts:
+  - lung-adenocarcinoma-classification
 name: Lung Adenocarcinoma — 2011 IASLC/ATS/ERS Classification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lung adenocarcinoma classification
   - AAH AIS MIA

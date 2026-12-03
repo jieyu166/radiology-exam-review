@@ -1,7 +1,9 @@
 ---
-concepts: [dementia-neuroimaging-overview]
+concepts:
+  - dementia-neuroimaging-overview
 name: Dementia — Proteinopathy Classification & Vascular Dementia Imaging Markers
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - tauopathy
   - synucleinopathy

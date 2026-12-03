@@ -1,7 +1,9 @@
 ---
-concepts: [brain-tumor-imaging]
+concepts:
+  - brain-tumor-imaging
 name: Brain Tumor Imaging Pearls
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - brain tumor
   - ganglioglioma

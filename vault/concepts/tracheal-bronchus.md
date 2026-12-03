@@ -1,7 +1,10 @@
 ---
-concepts: [tracheal-bronchus]
+concepts:
+  - tracheal-bronchus
 name: Tracheal Bronchus
-subspecialty: [CH, PED]
+subspecialty:
+  - CH
+  - PED
 aliases:
   - tracheal bronchus
   - bronchus suis

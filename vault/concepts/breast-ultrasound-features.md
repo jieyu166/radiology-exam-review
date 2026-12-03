@@ -1,7 +1,10 @@
 ---
-concepts: [breast-ultrasound-features]
+concepts:
+  - breast-ultrasound-features
 name: Breast Ultrasound — Benign vs Malignant Features
-subspecialty: [Breast, US]
+subspecialty:
+  - Breast
+  - US
 aliases:
   - breast ultrasound malignant features
   - breast nodule sonography

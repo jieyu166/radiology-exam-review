@@ -1,7 +1,9 @@
 ---
-concepts: [mammography-medical-audit-ppv]
+concepts:
+  - mammography-medical-audit-ppv
 name: Mammography Medical Audit — PPV1/PPV2/PPV3
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - mammography medical audit
   - positive predictive value PPV1 PPV2 PPV3

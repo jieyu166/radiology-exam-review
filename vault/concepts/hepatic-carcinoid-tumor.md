@@ -1,7 +1,9 @@
 ---
-concepts: [hepatic-carcinoid-tumor]
+concepts:
+  - hepatic-carcinoid-tumor
 name: Hepatic Carcinoid Tumor (Primary & Metastatic)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - primary hepatic carcinoid
   - liver carcinoid metastasis

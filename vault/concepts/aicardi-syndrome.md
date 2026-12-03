@@ -1,7 +1,10 @@
 ---
-concepts: [aicardi-syndrome]
+concepts:
+  - aicardi-syndrome
 name: Aicardi Syndrome
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - Aicardi syndrome
   - chorioretinal lacunae

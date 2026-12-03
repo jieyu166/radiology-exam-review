@@ -1,7 +1,9 @@
 ---
-concepts: [hepatobiliary-mri-contrast]
+concepts:
+  - hepatobiliary-mri-contrast
 name: Hepatobiliary MRI Contrast Agents (Gd-EOB-DTPA / Gd-BOPTA)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - hepatobiliary contrast
   - gadoxetate

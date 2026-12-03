@@ -1,9 +1,11 @@
 ---
-concepts: [cbct-vs-mdct]
+concepts:
+  - cbct-vs-mdct
 name: Cone Beam CT vs MDCT
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 nonImaging: true
-nonImagingReason: "CBCT 與 MDCT 之成像物理比較主題，重點在硬體/幾何與解析度差異而非單一疾病影像判讀。"
+nonImagingReason: CBCT 與 MDCT 之成像物理比較主題，重點在硬體/幾何與解析度差異而非單一疾病影像判讀。
 aliases:
   - CBCT
   - cone beam CT

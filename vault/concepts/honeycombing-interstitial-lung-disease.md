@@ -1,7 +1,9 @@
 ---
-concepts: [honeycombing-interstitial-lung-disease]
+concepts:
+  - honeycombing-interstitial-lung-disease
 name: Honeycombing — Pattern Recognition & UIP
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - honeycombing
   - honeycomb lung

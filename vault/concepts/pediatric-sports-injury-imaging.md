@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-sports-injury-imaging]
+concepts:
+  - pediatric-sports-injury-imaging
 name: Pediatric/Adolescent Sports Injury — Imaging Considerations
-subspecialty: [MSK, PED]
+subspecialty:
+  - MSK
+  - PED
 aliases:
   - pediatric sports injury imaging
   - physeal injury imaging

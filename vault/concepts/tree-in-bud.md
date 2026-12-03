@@ -1,7 +1,9 @@
 ---
-concepts: [tree-in-bud]
+concepts:
+  - tree-in-bud
 name: Tree-in-Bud Pattern — DDx
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - tree-in-bud
   - tree in bud sign

@@ -1,7 +1,9 @@
 ---
-concepts: [cerebrovascular-malformations]
+concepts:
+  - cerebrovascular-malformations
 name: Cerebrovascular Malformations — AV Shunting & Fistula Classification
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - sinus pericranii
   - dural AV fistula

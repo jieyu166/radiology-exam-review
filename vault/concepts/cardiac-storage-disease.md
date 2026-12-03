@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-storage-disease]
+concepts:
+  - cardiac-storage-disease
 name: Cardiac Storage Diseases (Fabry / Danon / Gaucher)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - storage disease cardiomyopathy
   - Fabry disease heart

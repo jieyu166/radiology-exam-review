@@ -1,7 +1,9 @@
 ---
-concepts: [mycobacterial-infection-imaging]
+concepts:
+  - mycobacterial-infection-imaging
 name: Mycobacterial Infection Imaging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 分枝桿菌感染影像
   - mycobacterial imaging

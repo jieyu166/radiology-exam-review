@@ -1,7 +1,9 @@
 ---
-concepts: [nephrogenic-systemic-fibrosis]
+concepts:
+  - nephrogenic-systemic-fibrosis
 name: Nephrogenic Systemic Fibrosis (NSF)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - nephrogenic systemic fibrosis
   - NSF
@@ -9,7 +11,7 @@ aliases:
   - 腎源性全身性纖維化
 dateRev: 2026-07-10
 nonImaging: true
-nonImagingReason: "NSF 臨床/安全主題，診斷靠皮膚病理非影像"
+nonImagingReason: NSF 臨床/安全主題，診斷靠皮膚病理非影像
 ---
 
 # nephrogenic-systemic-fibrosis

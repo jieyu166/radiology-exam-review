@@ -1,7 +1,9 @@
 ---
-concepts: [sternalis-muscle]
+concepts:
+  - sternalis-muscle
 name: Sternalis Muscle (Mammography)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - sternalis muscle
   - 胸骨肌

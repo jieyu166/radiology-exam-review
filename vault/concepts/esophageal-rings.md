@@ -1,7 +1,9 @@
 ---
-concepts: [esophageal-rings]
+concepts:
+  - esophageal-rings
 name: Esophageal Rings (A ring & B ring)
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - Schatzki ring
   - esophageal A ring

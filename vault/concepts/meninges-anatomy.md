@@ -1,7 +1,9 @@
 ---
-concepts: [meninges-anatomy]
+concepts:
+  - meninges-anatomy
 name: Meninges Anatomy — Pachymeninges vs Leptomeninges
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - pachymeninges
   - leptomeninges

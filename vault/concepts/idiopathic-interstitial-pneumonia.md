@@ -1,7 +1,9 @@
 ---
-concepts: [idiopathic-interstitial-pneumonia]
+concepts:
+  - idiopathic-interstitial-pneumonia
 name: Idiopathic Interstitial Pneumonias (IIP) — Classification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - idiopathic interstitial pneumonia
   - IIP

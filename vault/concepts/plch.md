@@ -1,13 +1,15 @@
 ---
 name: Pulmonary Langerhans Cell Histiocytosis (PLCH)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary Langerhans cell histiocytosis
   - PLCH
   - histiocytosis X
   - 肺朗格漢斯細胞組織增生症
 dateRev: 2026-06-29
-concepts: [plch]
+concepts:
+  - plch
 same:
   - "[[lam]]"
 ---

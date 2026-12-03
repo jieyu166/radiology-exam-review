@@ -1,12 +1,14 @@
 ---
 name: Lymphangioleiomyomatosis (LAM)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lymphangioleiomyomatosis
   - LAM
   - 淋巴管平滑肌增生症
 dateRev: 2026-06-14
-concepts: [lam]
+concepts:
+  - lam
 same:
   - "[[plch]]"
 ---

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-tomosynthesis]
+concepts:
+  - breast-tomosynthesis
 name: Digital Breast Tomosynthesis (DBT)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - digital breast tomosynthesis
   - DBT

@@ -1,7 +1,9 @@
 ---
-concepts: [gadolinium-reinjection-interval-esur]
+concepts:
+  - gadolinium-reinjection-interval-esur
 name: Gadolinium Re-injection Interval (ESUR / NSF risk)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - GBCA re-injection interval
   - ESUR gadolinium interval

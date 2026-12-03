@@ -1,7 +1,9 @@
 ---
-concepts: [basilar-artery-occlusion]
+concepts:
+  - basilar-artery-occlusion
 name: Basilar Artery Occlusion
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - BAO
   - basilar artery thrombosis

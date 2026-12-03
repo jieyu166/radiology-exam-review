@@ -1,7 +1,9 @@
 ---
-concepts: [cad-rads]
+concepts:
+  - cad-rads
 name: CAD-RADS (Coronary Artery Disease Reporting and Data System)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CAD-RADS
   - coronary CT reporting

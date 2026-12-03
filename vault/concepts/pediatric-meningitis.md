@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-meningitis]
+concepts:
+  - pediatric-meningitis
 name: Pediatric Bacterial Meningitis (Imaging Indications)
-subspecialty: [PED, NR]
+subspecialty:
+  - PED
+  - NR
 aliases:
   - pediatric bacterial meningitis
   - meningitis imaging

@@ -1,7 +1,9 @@
 ---
-concepts: [male-breast-cancer]
+concepts:
+  - male-breast-cancer
 name: Male Breast Cancer
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - male breast cancer
   - 男性乳癌

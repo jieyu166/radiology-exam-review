@@ -1,7 +1,9 @@
 ---
-concepts: [hepatic-vein-variants]
+concepts:
+  - hepatic-vein-variants
 name: Right Inferior (Accessory) Hepatic Vein
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - accessory right inferior hepatic vein
   - right inferior hepatic vein

@@ -1,14 +1,16 @@
 ---
-concepts: [lead-apron-lead-equivalent]
+concepts:
+  - lead-apron-lead-equivalent
 name: Lead Apron — Lead Equivalent
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - lead apron
   - lead equivalent
   - 0.5 mm Pb
   - 鉛衣鉛當量
 nonImaging: true
-nonImagingReason: "輻射防護器材物理規格，非個案影像判讀"
+nonImagingReason: 輻射防護器材物理規格，非個案影像判讀
 dateRev: 2026-07-05
 ---
 

@@ -1,13 +1,15 @@
 ---
 name: Coronary Artery Calcium (CAC) Score
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - coronary artery calcium score
   - CAC score
   - Agatston score
   - 冠狀動脈鈣化分數
 dateRev: 2026-07-10
-concepts: [calcium-score]
+concepts:
+  - calcium-score
 same:
   - "[[ccta]]"
 ---

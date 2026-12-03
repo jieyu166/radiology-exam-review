@@ -1,7 +1,9 @@
 ---
-concepts: [abdominal-sarcoidosis]
+concepts:
+  - abdominal-sarcoidosis
 name: Abdominal Sarcoidosis — Spleen & Liver
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - abdominal sarcoidosis
   - splenic sarcoidosis

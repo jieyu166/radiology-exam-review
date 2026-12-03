@@ -1,7 +1,9 @@
 ---
-concepts: [pinch-off-syndrome]
+concepts:
+  - pinch-off-syndrome
 name: Pinch-Off Syndrome
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - catheter pinch-off
   - 導管夾擠症候群

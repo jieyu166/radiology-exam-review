@@ -1,8 +1,12 @@
 ---
-concepts: [ischemic-stroke-imaging-timeline]
+concepts:
+  - ischemic-stroke-imaging-timeline
 name: Ischemic Stroke Imaging Timeline
-subspecialty: [NR]
-modality: [CT, MR]
+subspecialty:
+  - NR
+modality:
+  - CT
+  - MR
 aliases:
   - stroke imaging timeline
   - DWI FLAIR mismatch

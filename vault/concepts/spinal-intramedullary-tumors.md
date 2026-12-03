@@ -1,7 +1,9 @@
 ---
-concepts: [spinal-intramedullary-tumors]
+concepts:
+  - spinal-intramedullary-tumors
 name: Congenital Spinal Intramedullary Tumors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - spinal intramedullary tumor
   - spinal epidermoid

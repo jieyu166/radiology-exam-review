@@ -1,7 +1,9 @@
 ---
-concepts: [branchial-cleft-cyst]
+concepts:
+  - branchial-cleft-cyst
 name: Second Branchial Cleft Cyst
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - branchial cleft cyst
   - beak sign branchial cleft cyst

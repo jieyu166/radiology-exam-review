@@ -1,7 +1,9 @@
 ---
-concepts: [acute-aortic-syndrome]
+concepts:
+  - acute-aortic-syndrome
 name: Acute Aortic Syndrome (AAS)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - acute aortic syndrome
   - AAS

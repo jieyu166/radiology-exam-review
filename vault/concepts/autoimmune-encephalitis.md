@@ -1,7 +1,9 @@
 ---
-concepts: [autoimmune-encephalitis]
+concepts:
+  - autoimmune-encephalitis
 name: Autoimmune Encephalitis — Overview
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - autoimmune encephalitis
   - paraneoplastic limbic encephalitis

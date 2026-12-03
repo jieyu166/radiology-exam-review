@@ -1,7 +1,10 @@
 ---
-concepts: [adult-congenital-heart-disease-followup]
+concepts:
+  - adult-congenital-heart-disease-followup
 name: Adult Congenital Heart Disease (ACHD) — Epidemiology & Imaging Follow-up
-subspecialty: [PED, CV]
+subspecialty:
+  - PED
+  - CV
 aliases:
   - ACHD
   - adult congenital heart disease

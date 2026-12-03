@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-reflection-scatter]
+concepts:
+  - ultrasound-reflection-scatter
 name: Ultrasound Reflection, Scatter, and Turbulent Flow
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - specular reflection
   - Rayleigh scatter

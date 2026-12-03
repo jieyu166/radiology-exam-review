@@ -1,7 +1,9 @@
 ---
-concepts: [metabolic-bone-disease-imaging]
+concepts:
+  - metabolic-bone-disease-imaging
 name: Metabolic Bone Disease — Imaging Overview
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - osteoporosis
   - osteomalacia

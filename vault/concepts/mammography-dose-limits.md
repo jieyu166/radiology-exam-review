@@ -1,7 +1,10 @@
 ---
-concepts: [mammography-dose-limits]
+concepts:
+  - mammography-dose-limits
 name: Mammography Mean Glandular Dose (MGD) Limits
-subspecialty: [Breast, Physics]
+subspecialty:
+  - Breast
+  - Physics
 aliases:
   - mean glandular dose
   - MGD limit

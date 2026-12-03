@@ -1,7 +1,9 @@
 ---
-concepts: [septic-pulmonary-emboli]
+concepts:
+  - septic-pulmonary-emboli
 name: Septic Pulmonary Emboli
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - septic pulmonary emboli
   - septic emboli lung

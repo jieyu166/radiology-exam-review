@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-deep-venous-cortex]
+concepts:
+  - cerebral-deep-venous-cortex
 name: Deep Cerebral Venous Drainage — Cortical Territory
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - deep cerebral venous system
   - basal vein of Rosenthal territory

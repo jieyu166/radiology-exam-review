@@ -1,7 +1,9 @@
 ---
-concepts: [optic-nerve-meningioma]
+concepts:
+  - optic-nerve-meningioma
 name: Optic Nerve Sheath Meningioma — Tram-Track Sign
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - optic nerve sheath meningioma
   - tram-track sign

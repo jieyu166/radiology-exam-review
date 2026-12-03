@@ -1,7 +1,9 @@
 ---
-concepts: [bosniak-classification]
+concepts:
+  - bosniak-classification
 name: Bosniak Classification of Cystic Renal Masses (v2019)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - Bosniak classification
   - Bosniak v2019

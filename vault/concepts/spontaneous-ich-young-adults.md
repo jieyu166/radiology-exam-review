@@ -1,7 +1,9 @@
 ---
-concepts: [spontaneous-ich-young-adults]
+concepts:
+  - spontaneous-ich-young-adults
 name: Spontaneous Intracranial Hemorrhage — Etiology in Young Adults
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - spontaneous ICH young adults
   - vascular malformation hemorrhage

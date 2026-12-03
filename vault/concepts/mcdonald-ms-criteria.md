@@ -1,7 +1,9 @@
 ---
-concepts: [mcdonald-ms-criteria]
+concepts:
+  - mcdonald-ms-criteria
 name: McDonald Criteria for MS — DIS/DIT
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - McDonald criteria
   - dissemination in space

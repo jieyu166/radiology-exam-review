@@ -1,7 +1,9 @@
 ---
-concepts: [progressive-fibrosing-ild]
+concepts:
+  - progressive-fibrosing-ild
 name: Progressive Fibrosing ILD / Progressive Pulmonary Fibrosis (PF-ILD / PPF)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - progressive fibrosing ILD
   - PF-ILD

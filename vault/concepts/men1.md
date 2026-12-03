@@ -1,7 +1,10 @@
 ---
-concepts: [men1]
+concepts:
+  - men1
 name: MEN 1 (Wermer Syndrome)
-subspecialty: [ABD, NR]
+subspecialty:
+  - ABD
+  - NR
 aliases:
   - MEN 1
   - MEN1

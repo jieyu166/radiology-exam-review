@@ -1,7 +1,10 @@
 ---
-concepts: [hepatic-tumor-blood-supply-embolization]
+concepts:
+  - hepatic-tumor-blood-supply-embolization
 name: Hepatic Tumor Blood Supply — Arterioportal Communications & TAE
-subspecialty: [IR, ABD]
+subspecialty:
+  - IR
+  - ABD
 aliases:
   - liver tumor blood supply
   - arterioportal communication

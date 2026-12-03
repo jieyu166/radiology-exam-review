@@ -1,7 +1,10 @@
 ---
-concepts: [retropharyngeal-abscess]
+concepts:
+  - retropharyngeal-abscess
 name: Retropharyngeal Abscess & Deep Neck Space Infections
-subspecialty: [H&N, PED]
+subspecialty:
+  - H&N
+  - PED
 aliases:
   - retropharyngeal abscess
   - deep neck infection

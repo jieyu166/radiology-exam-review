@@ -1,7 +1,9 @@
 ---
-concepts: [congenital-syphilis-skeletal]
+concepts:
+  - congenital-syphilis-skeletal
 name: Congenital Syphilis — Skeletal Manifestations
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - congenital syphilis
   - Wimberger sign

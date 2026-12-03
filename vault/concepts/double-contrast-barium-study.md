@@ -1,7 +1,9 @@
 ---
-concepts: [double-contrast-barium-study]
+concepts:
+  - double-contrast-barium-study
 name: Double-Contrast Barium Study — 雙重對比鋇劑攝影
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - double contrast GI study
   - double-contrast barium enema

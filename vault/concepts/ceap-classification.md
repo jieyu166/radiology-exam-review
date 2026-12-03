@@ -1,7 +1,10 @@
 ---
-concepts: [ceap-classification]
+concepts:
+  - ceap-classification
 name: CEAP Classification (Chronic Venous Disorders)
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - CEAP
   - CEAP classification

@@ -1,7 +1,9 @@
 ---
-concepts: [corona-mortis]
+concepts:
+  - corona-mortis
 name: Corona Mortis ("Crown of Death")
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - corona mortis
   - crown of death

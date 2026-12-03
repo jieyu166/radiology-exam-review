@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-bulla-cyst-definitions]
+concepts:
+  - pulmonary-bulla-cyst-definitions
 name: Bulla vs Cyst vs Bleb vs Pneumatocele — Definitions
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary bulla
   - lung cyst wall thickness

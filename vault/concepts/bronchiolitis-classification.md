@@ -1,7 +1,9 @@
 ---
-concepts: [bronchiolitis-classification]
+concepts:
+  - bronchiolitis-classification
 name: Bronchiolitis — CT Features & Clinical/Pathological Causes
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - bronchiolitis CT
   - follicular bronchiolitis

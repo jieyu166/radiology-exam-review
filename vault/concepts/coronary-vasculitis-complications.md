@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-vasculitis-complications]
+concepts:
+  - coronary-vasculitis-complications
 name: Coronary Vasculitis — Complications & Etiology
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - coronary vasculitis
   - Kawasaki disease coronary

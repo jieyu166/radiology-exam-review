@@ -1,7 +1,9 @@
 ---
-concepts: [adrenal-lesions]
+concepts:
+  - adrenal-lesions
 name: Adrenal Lesions (Hyperplasia, Pseudocyst, Pheochromocytoma)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - adrenal nodular hyperplasia
   - adrenal pseudocyst

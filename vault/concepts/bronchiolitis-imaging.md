@@ -1,7 +1,9 @@
 ---
-concepts: [bronchiolitis-imaging]
+concepts:
+  - bronchiolitis-imaging
 name: Bronchiolitis Imaging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 細支氣管炎影像
 dateRev: 2026-07-02

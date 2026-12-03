@@ -1,7 +1,9 @@
 ---
-concepts: [abdominopelvic-abscess-mimics]
+concepts:
+  - abdominopelvic-abscess-mimics
 name: Abdominopelvic Abscess Mimics
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - 腹骨盆膿瘍模擬病灶
 ---

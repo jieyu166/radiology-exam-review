@@ -1,7 +1,9 @@
 ---
-concepts: [thyroid-rfa]
+concepts:
+  - thyroid-rfa
 name: Thyroid Radiofrequency Ablation (RFA)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 甲狀腺射頻消融
 dateRev: 2026-07-02

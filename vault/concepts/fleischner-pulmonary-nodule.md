@@ -1,7 +1,9 @@
 ---
-concepts: [fleischner-pulmonary-nodule]
+concepts:
+  - fleischner-pulmonary-nodule
 name: Fleischner Society — Incidental Pulmonary Nodule Follow-up
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - Fleischner Society guidelines
   - pulmonary nodule follow-up

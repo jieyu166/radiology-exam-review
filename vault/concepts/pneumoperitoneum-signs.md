@@ -1,7 +1,9 @@
 ---
-concepts: [pneumoperitoneum-signs]
+concepts:
+  - pneumoperitoneum-signs
 name: Pneumoperitoneum — Radiologic Signs
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - pneumoperitoneum
   - Rigler sign

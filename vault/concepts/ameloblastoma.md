@@ -1,7 +1,9 @@
 ---
-concepts: [ameloblastoma]
+concepts:
+  - ameloblastoma
 name: Ameloblastoma
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - 造釉細胞瘤
   - 成釉細胞瘤

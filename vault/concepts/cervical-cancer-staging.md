@@ -1,7 +1,9 @@
 ---
-concepts: [cervical-cancer-staging]
+concepts:
+  - cervical-cancer-staging
 name: Cervical Cancer — MRI & FIGO 2018 Staging
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - cervical cancer staging
   - uterine cervical cancer MRI

@@ -1,7 +1,9 @@
 ---
-concepts: [von-hippel-lindau-disease]
+concepts:
+  - von-hippel-lindau-disease
 name: Von Hippel-Lindau Disease (VHL) — Abdominal Manifestations
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - VHL disease
   - von Hippel-Lindau syndrome

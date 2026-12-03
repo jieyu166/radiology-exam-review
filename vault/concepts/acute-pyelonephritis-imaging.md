@@ -1,7 +1,9 @@
 ---
-concepts: [acute-pyelonephritis-imaging]
+concepts:
+  - acute-pyelonephritis-imaging
 name: Acute Pyelonephritis Imaging
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - APN imaging strategy
   - 急性腎盂腎炎影像策略

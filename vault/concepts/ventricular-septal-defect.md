@@ -1,7 +1,9 @@
 ---
-concepts: [ventricular-septal-defect]
+concepts:
+  - ventricular-septal-defect
 name: Ventricular Septal Defect (Types)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - ventricular septal defect
   - VSD

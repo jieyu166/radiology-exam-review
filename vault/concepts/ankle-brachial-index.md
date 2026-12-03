@@ -1,7 +1,9 @@
 ---
-concepts: [ankle-brachial-index]
+concepts:
+  - ankle-brachial-index
 name: Ankle-Brachial Index (ABI)
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - ABI
   - 踝肱指數

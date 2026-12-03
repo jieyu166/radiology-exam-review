@@ -1,7 +1,9 @@
 ---
-concepts: [ureteritis-cystica]
+concepts:
+  - ureteritis-cystica
 name: Ureteritis Cystica
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - ureteritis cystica
   - pyeloureteritis cystica

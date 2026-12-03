@@ -1,7 +1,9 @@
 ---
-concepts: [hepatic-lymphoma-myeloma]
+concepts:
+  - hepatic-lymphoma-myeloma
 name: Hematological Malignancy of the Liver (PHL / Secondary Lymphoma / Myeloma)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - primary hepatic lymphoma
   - PHL

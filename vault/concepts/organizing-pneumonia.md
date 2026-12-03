@@ -1,7 +1,9 @@
 ---
-concepts: [organizing-pneumonia]
+concepts:
+  - organizing-pneumonia
 name: Organizing Pneumonia (OP / COP) & Fibrosing OP
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - organizing pneumonia
   - cryptogenic organizing pneumonia

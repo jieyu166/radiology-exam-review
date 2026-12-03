@@ -1,7 +1,9 @@
 ---
-concepts: [lung-cystic-airspace-malignancy]
+concepts:
+  - lung-cystic-airspace-malignancy
 name: Lung Cancer Associated with Cystic Airspaces
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - cystic lung cancer
   - Maschlchi classification

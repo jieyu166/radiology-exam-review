@@ -1,7 +1,9 @@
 ---
-concepts: [appendix-anatomy]
+concepts:
+  - appendix-anatomy
 name: Appendix — Anatomy & Position
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - appendix anatomy
   - retrocecal appendix

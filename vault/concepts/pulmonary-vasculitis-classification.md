@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-vasculitis-classification]
+concepts:
+  - pulmonary-vasculitis-classification
 name: Pulmonary Vasculitis — Vessel-Size Classification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - Chapel Hill classification
   - vasculitis vessel size

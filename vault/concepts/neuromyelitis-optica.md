@@ -1,7 +1,9 @@
 ---
-concepts: [neuromyelitis-optica]
+concepts:
+  - neuromyelitis-optica
 name: Neuromyelitis Optica (NMOSD) & MS vs NMO
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - neuromyelitis optica
   - NMO

@@ -1,7 +1,9 @@
 ---
-concepts: [aspergilloma]
+concepts:
+  - aspergilloma
 name: Aspergilloma (Fungus Ball, Monod Sign)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - aspergilloma
   - mycetoma

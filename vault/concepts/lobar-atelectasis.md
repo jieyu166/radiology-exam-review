@@ -1,7 +1,9 @@
 ---
-concepts: [lobar-atelectasis]
+concepts:
+  - lobar-atelectasis
 name: Lobar Atelectasis (Patterns & Signs)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lobar atelectasis
   - lobar collapse

@@ -1,7 +1,9 @@
 ---
-concepts: [congenital-aural-atresia]
+concepts:
+  - congenital-aural-atresia
 name: Congenital Aural Atresia (External & Middle Ear Malformation)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - external auditory canal atresia
   - congenital external and middle ear malformation

@@ -1,7 +1,10 @@
 ---
-concepts: [pelvic-fracture-hemorrhage-management]
+concepts:
+  - pelvic-fracture-hemorrhage-management
 name: Pelvic Fracture with Hemorrhagic Shock — Management
-subspecialty: [IR, MSK]
+subspecialty:
+  - IR
+  - MSK
 aliases:
   - pelvic fracture hemorrhage
   - pelvic angioembolization

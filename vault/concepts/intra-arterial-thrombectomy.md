@@ -1,7 +1,9 @@
 ---
-concepts: [intra-arterial-thrombectomy]
+concepts:
+  - intra-arterial-thrombectomy
 name: Intra-Arterial Thrombectomy — Indications & Contraindications
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - mechanical thrombectomy
   - EVT

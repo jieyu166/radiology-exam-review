@@ -1,7 +1,9 @@
 ---
-concepts: [solitary-pulmonary-nodule]
+concepts:
+  - solitary-pulmonary-nodule
 name: Solitary Pulmonary Nodule (SPN) — Key Concepts
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - solitary pulmonary nodule
   - SPN

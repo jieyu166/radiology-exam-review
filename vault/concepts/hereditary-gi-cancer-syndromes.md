@@ -1,7 +1,9 @@
 ---
-concepts: [hereditary-gi-cancer-syndromes]
+concepts:
+  - hereditary-gi-cancer-syndromes
 name: Hereditary GI Cancer Syndromes — Lynch, FAP, JPS, PJS
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - Lynch syndrome
   - familial adenomatous polyposis

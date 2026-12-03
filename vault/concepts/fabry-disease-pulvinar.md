@@ -1,7 +1,9 @@
 ---
-concepts: [fabry-disease-pulvinar]
+concepts:
+  - fabry-disease-pulvinar
 name: Fabry Disease — Pulvinar Sign (T1 Hyperintensity)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - Fabry disease
   - Anderson-Fabry disease

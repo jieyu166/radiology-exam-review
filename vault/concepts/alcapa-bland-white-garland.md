@@ -1,7 +1,9 @@
 ---
-concepts: [alcapa-bland-white-garland]
+concepts:
+  - alcapa-bland-white-garland
 name: ALCAPA (Bland-White-Garland Syndrome)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - Bland-White-Garland syndrome
   - anomalous left coronary artery from pulmonary artery

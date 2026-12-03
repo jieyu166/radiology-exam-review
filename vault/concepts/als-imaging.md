@@ -1,7 +1,9 @@
 ---
-concepts: [als-imaging]
+concepts:
+  - als-imaging
 name: Amyotrophic Lateral Sclerosis (ALS) Imaging Signs
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - amyotrophic lateral sclerosis
   - ALS

@@ -1,7 +1,9 @@
 ---
-concepts: [ica-dissection-sites]
+concepts:
+  - ica-dissection-sites
 name: Internal Carotid Artery (ICA) Dissection — Predilection Sites
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - ICA dissection location
   - carotid dissection predilection

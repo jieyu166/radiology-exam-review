@@ -1,7 +1,9 @@
 ---
-concepts: [bone-lesion-sclerotic-border]
+concepts:
+  - bone-lesion-sclerotic-border
 name: Bone Lesions — Sclerotic Border Presence/Absence
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - sclerotic border bone lesion
   - geographic lytic lesion

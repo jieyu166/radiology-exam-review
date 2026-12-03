@@ -1,7 +1,9 @@
 ---
-concepts: [xray-tube-output]
+concepts:
+  - xray-tube-output
 name: X-ray Tube Output — kVp & mAs Relationships
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - x-ray intensity kVp
   - tube output
@@ -9,7 +11,7 @@ aliases:
   - X光強度電壓關係
 dateRev: 2026-07-02
 nonImaging: true
-nonImagingReason: "X光管輸出/曝光量與kVp/mAs關係之物理計算，非影像判讀"
+nonImagingReason: X光管輸出/曝光量與kVp/mAs關係之物理計算，非影像判讀
 ---
 
 # xray-tube-output

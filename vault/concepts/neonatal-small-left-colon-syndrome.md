@@ -1,7 +1,9 @@
 ---
-concepts: [neonatal-small-left-colon-syndrome]
+concepts:
+  - neonatal-small-left-colon-syndrome
 name: Neonatal Small Left Colon Syndrome (Meconium Plug Syndrome)
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - neonatal small left colon
   - meconium plug syndrome

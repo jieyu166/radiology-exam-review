@@ -1,7 +1,9 @@
 ---
-concepts: [talus-anatomy]
+concepts:
+  - talus-anatomy
 name: Talus — Anatomy, Blood Supply & Talar Neck Fracture (Hawkins)
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - talus
   - tarsal bone anatomy

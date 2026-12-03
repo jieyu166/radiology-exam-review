@@ -1,7 +1,10 @@
 ---
-concepts: [artery-of-adamkiewicz]
+concepts:
+  - artery-of-adamkiewicz
 name: Artery of Adamkiewicz
-subspecialty: [NR, CV]
+subspecialty:
+  - NR
+  - CV
 aliases:
   - artery of Adamkiewicz
   - great anterior radiculomedullary artery

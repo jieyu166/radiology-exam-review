@@ -1,7 +1,10 @@
 ---
-concepts: [neonatal-chest-disease]
+concepts:
+  - neonatal-chest-disease
 name: Neonatal Chest Disease — Term vs Preterm Distribution
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - infantile respiratory distress syndrome
   - hyaline membrane disease

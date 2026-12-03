@@ -1,7 +1,10 @@
 ---
-concepts: [retropharyngeal-space]
+concepts:
+  - retropharyngeal-space
 name: Retropharyngeal Space — Normal Content & Edema Causes
-subspecialty: [NR, H&N]
+subspecialty:
+  - NR
+  - H&N
 aliases:
   - retropharyngeal space
   - danger space

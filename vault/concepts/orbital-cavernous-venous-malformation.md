@@ -1,7 +1,9 @@
 ---
-concepts: [orbital-cavernous-venous-malformation]
+concepts:
+  - orbital-cavernous-venous-malformation
 name: Orbital Cavernous Venous Malformation (Cavernous Haemangioma)
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - orbital cavernous venous malformation
   - orbital cavernous hemangioma

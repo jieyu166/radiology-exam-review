@@ -1,7 +1,10 @@
 ---
-concepts: [liver-elastography]
+concepts:
+  - liver-elastography
 name: Liver Elastography (Shear Wave / Strain)
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - liver elastography
   - shear wave elastography

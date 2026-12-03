@@ -1,14 +1,17 @@
 ---
-concepts: [mri-scan-time-parameters]
+concepts:
+  - mri-scan-time-parameters
 name: MRI Scan Time — Governing Parameters
-subspecialty: [Physics, MRI]
+subspecialty:
+  - Physics
+  - MRI
 aliases:
   - MRI scan time
   - MRI acquisition time formula
   - MRI掃描時間參數
 dateRev: 2026-07-02
 nonImaging: true
-nonImagingReason: "MRI掃描時間之物理參數公式，非影像判讀"
+nonImagingReason: MRI掃描時間之物理參數公式，非影像判讀
 ---
 
 # mri-scan-time-parameters

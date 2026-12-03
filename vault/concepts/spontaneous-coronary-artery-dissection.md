@@ -1,7 +1,9 @@
 ---
-concepts: [spontaneous-coronary-artery-dissection]
+concepts:
+  - spontaneous-coronary-artery-dissection
 name: Spontaneous Coronary Artery Dissection (SCAD)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - SCAD
   - 自發性冠狀動脈剝離

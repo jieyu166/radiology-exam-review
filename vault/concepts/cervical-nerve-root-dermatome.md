@@ -1,7 +1,10 @@
 ---
-concepts: [cervical-nerve-root-dermatome]
+concepts:
+  - cervical-nerve-root-dermatome
 name: Cervical Nerve Root Dermatome
-subspecialty: [NR, MSK]
+subspecialty:
+  - NR
+  - MSK
 aliases:
   - cervical dermatome
   - nerve root compression dermatome

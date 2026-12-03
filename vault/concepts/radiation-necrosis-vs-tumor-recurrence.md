@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-necrosis-vs-tumor-recurrence]
+concepts:
+  - radiation-necrosis-vs-tumor-recurrence
 name: Radiation Necrosis vs Brain Tumor Recurrence
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - lesion quotient
   - cut green pepper sign

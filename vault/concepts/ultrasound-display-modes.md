@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-display-modes]
+concepts:
+  - ultrasound-display-modes
 name: Ultrasound Pulse-Echo Display Modes (A/B/M-mode)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - A-mode
   - B-mode
@@ -10,7 +13,7 @@ aliases:
   - 超音波顯示模式
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "超音波顯示模式基本原理定義題，無特定病例影像特徵"
+nonImagingReason: 超音波顯示模式基本原理定義題，無特定病例影像特徵
 ---
 
 # ultrasound-display-modes

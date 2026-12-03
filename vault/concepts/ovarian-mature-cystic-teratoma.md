@@ -1,8 +1,15 @@
 ---
-concepts: [ovarian-mature-cystic-teratoma]
-subspecialty: [OBGYN, ABD]
-tags: [radiology-concept, GU]
-aliases: [dermoid cyst, mature cystic teratoma]
+concepts:
+  - ovarian-mature-cystic-teratoma
+subspecialty:
+  - OBGYN
+  - ABD
+tags:
+  - radiology-concept
+  - GU
+aliases:
+  - dermoid cyst
+  - mature cystic teratoma
 dateCreated: 2026-07-02
 dateRev: 2026-07-02
 see: "[[ovarian-lesion-t2-signal]]"

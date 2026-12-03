@@ -1,7 +1,9 @@
 ---
-concepts: [bronchial-atresia]
+concepts:
+  - bronchial-atresia
 name: Bronchial Atresia
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - bronchial atresia
   - finger-in-glove sign

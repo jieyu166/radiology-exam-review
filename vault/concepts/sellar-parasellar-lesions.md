@@ -1,7 +1,9 @@
 ---
-concepts: [sellar-parasellar-lesions]
+concepts:
+  - sellar-parasellar-lesions
 name: Sellar & Parasellar Lesions — Differential Diagnosis
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - pituitary gland MRI
   - hypothalamic hamartoma

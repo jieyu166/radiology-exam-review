@@ -1,7 +1,9 @@
 ---
-concepts: [relapsing-remitting-cns]
+concepts:
+  - relapsing-remitting-cns
 name: CNS Diseases with Relapsing-Remitting Course
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 反覆緩解復發型中樞神經疾病
 dateRev: 2026-07-02

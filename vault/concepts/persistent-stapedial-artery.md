@@ -1,7 +1,9 @@
 ---
-concepts: [persistent-stapedial-artery]
+concepts:
+  - persistent-stapedial-artery
 name: Persistent Stapedial Artery (PSA)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - PSA
   - persistent stapedial artery

@@ -1,7 +1,9 @@
 ---
-concepts: [thyroid-cancer-tnm-staging]
+concepts:
+  - thyroid-cancer-tnm-staging
 name: Differentiated Thyroid Cancer TNM Staging (AJCC 8th)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - differentiated thyroid cancer staging
   - papillary thyroid cancer T staging

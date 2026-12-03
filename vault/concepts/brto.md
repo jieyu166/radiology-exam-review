@@ -1,7 +1,9 @@
 ---
-concepts: [brto]
+concepts:
+  - brto
 name: BRTO (Balloon-occluded Retrograde Transvenous Obliteration)
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - BRTO
   - balloon-occluded retrograde transvenous obliteration

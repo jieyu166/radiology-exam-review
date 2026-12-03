@@ -1,7 +1,10 @@
 ---
-concepts: [wyburn-mason-syndrome]
+concepts:
+  - wyburn-mason-syndrome
 name: Wyburn-Mason syndrome (cerebrofacial arteriovenous metameric syndrome, CAMS)
-subspecialty: [PED, NR]
+subspecialty:
+  - PED
+  - NR
 aliases:
   - Wyburn-Mason syndrome
   - Bonnet-Dechaume-Blanc syndrome

@@ -1,7 +1,9 @@
 ---
-concepts: [siderotic-nodules-liver]
+concepts:
+  - siderotic-nodules-liver
 name: Siderotic Nodules (Liver)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - siderotic nodules
   - iron-containing hepatocellular nodules

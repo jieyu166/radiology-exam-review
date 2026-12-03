@@ -1,7 +1,9 @@
 ---
-concepts: [ti-rads]
+concepts:
+  - ti-rads
 name: ACR TI-RADS
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - Thyroid Imaging Reporting and Data System
   - 甲狀腺影像報告與數據系統

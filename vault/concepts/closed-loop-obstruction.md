@@ -1,7 +1,9 @@
 ---
-concepts: [closed-loop-obstruction]
+concepts:
+  - closed-loop-obstruction
 name: Closed-Loop Small Bowel Obstruction
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - 閉合迴路阻塞
 ---

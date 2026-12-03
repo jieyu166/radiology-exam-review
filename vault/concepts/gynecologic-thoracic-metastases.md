@@ -1,7 +1,10 @@
 ---
-concepts: [gynecologic-thoracic-metastases]
+concepts:
+  - gynecologic-thoracic-metastases
 name: Thoracic Metastases from Gynecologic Neoplasms
-subspecialty: [CH, ABD]
+subspecialty:
+  - CH
+  - ABD
 aliases:
   - gynecologic thoracic metastasis
   - ovarian cancer pleural metastasis

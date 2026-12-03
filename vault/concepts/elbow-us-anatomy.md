@@ -1,7 +1,9 @@
 ---
-concepts: [elbow-us-anatomy]
+concepts:
+  - elbow-us-anatomy
 name: Elbow Ultrasound Anatomy
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - 肘關節超音波解剖
   - lacertus fibrosus

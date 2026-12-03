@@ -1,7 +1,9 @@
 ---
-concepts: [mri-snr]
+concepts:
+  - mri-snr
 name: MRI Signal-to-Noise Ratio (Bandwidth & Parameters)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - MRI SNR
   - receiver bandwidth
@@ -9,7 +11,7 @@ aliases:
   - 磁振訊雜比
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "純 MRI 物理（SNR 公式/參數權衡），無可判讀影像特徵"
+nonImagingReason: 純 MRI 物理（SNR 公式/參數權衡），無可判讀影像特徵
 ---
 
 # mri-snr

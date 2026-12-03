@@ -1,7 +1,9 @@
 ---
-concepts: [pregnancy-breast-cancer]
+concepts:
+  - pregnancy-breast-cancer
 name: Pregnancy-Associated Breast Cancer
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - pregnancy-associated breast cancer
   - PABC

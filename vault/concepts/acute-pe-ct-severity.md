@@ -1,7 +1,9 @@
 ---
-concepts: [acute-pe-ct-severity]
+concepts:
+  - acute-pe-ct-severity
 name: Acute Pulmonary Embolism — CT Severity Signs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - RV/LV ratio
   - high risk pulmonary embolism CT

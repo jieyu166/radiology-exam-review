@@ -1,7 +1,9 @@
 ---
-concepts: [mri-pulse-sequence-identification]
+concepts:
+  - mri-pulse-sequence-identification
 name: MRI Pulse Sequence Identification — RF Pulse Diagrams
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - gradient echo sequence
   - spin echo sequence

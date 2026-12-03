@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-harmonics]
+concepts:
+  - ultrasound-harmonics
 name: Ultrasound Tissue Harmonic Imaging
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - tissue harmonic imaging
   - ultrasound harmonics

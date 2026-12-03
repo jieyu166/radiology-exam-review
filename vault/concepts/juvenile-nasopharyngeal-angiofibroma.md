@@ -1,7 +1,10 @@
 ---
-concepts: [juvenile-nasopharyngeal-angiofibroma]
+concepts:
+  - juvenile-nasopharyngeal-angiofibroma
 name: Juvenile Nasopharyngeal Angiofibroma (JNA)
-subspecialty: [H&N, IR]
+subspecialty:
+  - H&N
+  - IR
 aliases:
   - JNA
   - nasopharyngeal angiofibroma

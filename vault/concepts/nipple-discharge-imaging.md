@@ -1,7 +1,9 @@
 ---
-concepts: [nipple-discharge-imaging]
+concepts:
+  - nipple-discharge-imaging
 name: Pathologic Nipple Discharge — Imaging Workup
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - nipple discharge imaging
   - pathologic nipple discharge

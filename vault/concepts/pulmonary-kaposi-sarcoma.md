@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-kaposi-sarcoma]
+concepts:
+  - pulmonary-kaposi-sarcoma
 name: Pulmonary Kaposi Sarcoma
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary Kaposi sarcoma
   - flame-shaped nodules

@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mri-safety]
+concepts:
+  - cardiac-mri-safety
 name: Cardiac MRI (CMR) Safety with Implants & Devices
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CMR safety
   - MRI safety cardiovascular devices

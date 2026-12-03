@@ -1,7 +1,10 @@
 ---
-concepts: [bladder-anomalies]
+concepts:
+  - bladder-anomalies
 name: Congenital Bladder Anomalies
-subspecialty: [GU, PED]
+subspecialty:
+  - GU
+  - PED
 aliases:
   - bladder anomalies
   - patent urachus

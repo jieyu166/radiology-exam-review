@@ -1,7 +1,10 @@
 ---
-concepts: [urolithiasis-ultrasound]
+concepts:
+  - urolithiasis-ultrasound
 name: Urolithiasis — Ultrasound Findings
-subspecialty: [US, GU]
+subspecialty:
+  - US
+  - GU
 aliases:
   - urolithiasis ultrasound
   - ureteral jet

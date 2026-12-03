@@ -1,7 +1,11 @@
 ---
-concepts: [scimitar-syndrome]
+concepts:
+  - scimitar-syndrome
 name: Scimitar Syndrome
-subspecialty: [CV, CH, PED]
+subspecialty:
+  - CV
+  - CH
+  - PED
 aliases:
   - scimitar sign
   - anomalous pulmonary venous return

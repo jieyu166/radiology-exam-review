@@ -1,7 +1,9 @@
 ---
-concepts: [ultrasound-fusion-imaging]
+concepts:
+  - ultrasound-fusion-imaging
 name: Ultrasound Fusion Imaging
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - US fusion
   - 超音波融合影像

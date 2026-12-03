@@ -1,7 +1,9 @@
 ---
-concepts: [pad-peripheral-arterial]
+concepts:
+  - pad-peripheral-arterial
 name: Peripheral Arterial Disease (PAD)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - PAD
   - 周邊動脈疾病

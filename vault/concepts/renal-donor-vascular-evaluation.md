@@ -1,7 +1,9 @@
 ---
-concepts: [renal-donor-vascular-evaluation]
+concepts:
+  - renal-donor-vascular-evaluation
 name: Living Renal Donor Vascular Evaluation
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - renal donor vascular assessment
   - donor nephrectomy contraindication

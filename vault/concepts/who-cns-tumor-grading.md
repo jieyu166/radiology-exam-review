@@ -1,7 +1,9 @@
 ---
-concepts: [who-cns-tumor-grading]
+concepts:
+  - who-cns-tumor-grading
 name: WHO 2016 CNS Tumor Classification — Grade I Tumors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - WHO CNS 2016
   - angiocentric glioma

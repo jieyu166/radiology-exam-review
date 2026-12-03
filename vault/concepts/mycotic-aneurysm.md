@@ -1,7 +1,9 @@
 ---
-concepts: [mycotic-aneurysm]
+concepts:
+  - mycotic-aneurysm
 name: Mycotic (Infected) Aortic Aneurysm
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - mycotic aneurysm
   - infected aortic aneurysm

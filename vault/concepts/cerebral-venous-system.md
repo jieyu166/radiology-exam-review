@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-venous-system]
+concepts:
+  - cerebral-venous-system
 name: Cerebral Venous System (Sinuses & Deep/Superficial Veins)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - cerebral venous system
   - dural venous sinuses

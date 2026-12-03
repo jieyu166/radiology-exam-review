@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-deterministic-effects]
+concepts:
+  - radiation-deterministic-effects
 name: Radiation Deterministic (Tissue) Effects
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - deterministic effects
   - tissue reactions
@@ -10,7 +12,7 @@ aliases:
   - 確定效應
 dateRev: 2026-06-29
 nonImaging: true
-nonImagingReason: "輻射確定性效應為劑量閾值與生物效應（ARS、白內障、不孕）主題，無可判讀的影像特徵"
+nonImagingReason: 輻射確定性效應為劑量閾值與生物效應（ARS、白內障、不孕）主題，無可判讀的影像特徵
 same:
   - "[[radiation-dose-reference]]"
 ---

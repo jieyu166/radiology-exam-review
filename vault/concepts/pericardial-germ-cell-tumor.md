@@ -1,7 +1,9 @@
 ---
-concepts: [pericardial-germ-cell-tumor]
+concepts:
+  - pericardial-germ-cell-tumor
 name: Pericardial Germ Cell Tumor
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pericardial teratoma
   - intrapericardial teratoma

@@ -1,7 +1,9 @@
 ---
-concepts: [lateral-ankle-ligaments]
+concepts:
+  - lateral-ankle-ligaments
 name: Lateral Collateral Ligaments of the Ankle
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - lateral ankle ligaments
   - lateral collateral ligament complex ankle

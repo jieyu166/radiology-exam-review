@@ -1,7 +1,9 @@
 ---
-concepts: [pancreatic-cancer-resectability-nccn]
+concepts:
+  - pancreatic-cancer-resectability-nccn
 name: Pancreatic Cancer — NCCN Resectability (Tumor-Vessel Relationship)
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - abutment encasement
   - pancreatic cancer resectability

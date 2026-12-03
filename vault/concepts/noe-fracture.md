@@ -1,7 +1,9 @@
 ---
-concepts: [noe-fracture]
+concepts:
+  - noe-fracture
 name: Naso-Orbito-Ethmoidal (NOE) Fracture
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - NOE fracture
   - 鼻-眼眶-篩骨骨折

@@ -1,7 +1,9 @@
 ---
-concepts: [lung-cancer-screening-trials]
+concepts:
+  - lung-cancer-screening-trials
 name: Lung Cancer Screening — Landmark RCTs & Lung-RADS
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - NLST
   - National Lung Screening Trial

@@ -1,7 +1,10 @@
 ---
-concepts: [vascular-rings-slings]
+concepts:
+  - vascular-rings-slings
 name: Vascular Rings and Pulmonary Sling
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - vascular ring
   - pulmonary sling

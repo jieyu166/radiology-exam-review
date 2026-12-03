@@ -1,7 +1,9 @@
 ---
-concepts: [pancreatic-adenocarcinoma-mdct-phases]
+concepts:
+  - pancreatic-adenocarcinoma-mdct-phases
 name: Pancreatic Ductal Adenocarcinoma — Multi-phasic MDCT
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - pancreatic phase CT
   - pancreatic parenchymal phase

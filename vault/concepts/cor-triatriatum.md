@@ -1,7 +1,9 @@
 ---
-concepts: [cor-triatriatum]
+concepts:
+  - cor-triatriatum
 name: Cor Triatriatum (Sinister & Dexter)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cor triatriatum
   - cor triatriatum sinister

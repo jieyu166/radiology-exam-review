@@ -1,7 +1,9 @@
 ---
-concepts: [chest-trauma-imaging]
+concepts:
+  - chest-trauma-imaging
 name: Chest Trauma — Imaging Patterns
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - chest trauma
   - tracheobronchial injury

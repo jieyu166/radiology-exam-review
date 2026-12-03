@@ -1,7 +1,9 @@
 ---
-concepts: [peritoneal-ligaments-and-spaces]
+concepts:
+  - peritoneal-ligaments-and-spaces
 name: Peritoneal Ligaments & Intraperitoneal Spaces
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - lesser omentum
   - phrenicocolic ligament

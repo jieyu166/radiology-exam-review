@@ -1,7 +1,9 @@
 ---
-concepts: [lymphangitic-carcinomatosis]
+concepts:
+  - lymphangitic-carcinomatosis
 name: Pulmonary Lymphangitic Carcinomatosis — Tumor Origins
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lymphangitic carcinomatosis
   - 肺淋巴管癌病

@@ -1,7 +1,9 @@
 ---
-concepts: [superior-orbital-fissure]
+concepts:
+  - superior-orbital-fissure
 name: Superior Orbital Fissure Contents
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - SOF
   - 上眶裂

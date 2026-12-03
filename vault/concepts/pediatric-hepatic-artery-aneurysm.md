@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-hepatic-artery-aneurysm]
+concepts:
+  - pediatric-hepatic-artery-aneurysm
 name: Pediatric Hepatic Artery Aneurysm / Pseudoaneurysm — Etiology & Imaging
-subspecialty: [PED, IR]
+subspecialty:
+  - PED
+  - IR
 aliases:
   - pediatric hepatic artery aneurysm
   - hepatic arterial pseudoaneurysm children

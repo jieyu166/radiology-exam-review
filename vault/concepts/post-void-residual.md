@@ -1,7 +1,9 @@
 ---
-concepts: [post-void-residual]
+concepts:
+  - post-void-residual
 name: Post-Void Residual (PVR) Bladder Volume
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - post-void residual
   - PVR

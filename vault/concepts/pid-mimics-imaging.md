@@ -1,7 +1,9 @@
 ---
-concepts: [pid-mimics-imaging]
+concepts:
+  - pid-mimics-imaging
 name: Pelvic Inflammatory Disease — Imaging Mimics
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - PID mimics
   - cogwheel sign

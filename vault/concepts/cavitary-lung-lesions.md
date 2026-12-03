@@ -1,7 +1,9 @@
 ---
-concepts: [cavitary-lung-lesions]
+concepts:
+  - cavitary-lung-lesions
 name: Cavitary Lung Nodules/Lesions — Causes
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - cavitary lung nodule
   - cavitating lung lesion

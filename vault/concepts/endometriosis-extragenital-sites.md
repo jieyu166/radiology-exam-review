@@ -1,7 +1,9 @@
 ---
-concepts: [endometriosis-extragenital-sites]
+concepts:
+  - endometriosis-extragenital-sites
 name: Endometriosis — Extragenital & GI Involvement
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - extragenital endometriosis
   - bowel endometriosis

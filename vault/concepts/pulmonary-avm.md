@@ -1,7 +1,10 @@
 ---
-concepts: [pulmonary-avm]
+concepts:
+  - pulmonary-avm
 name: Pulmonary Arteriovenous Malformation (AVM)
-subspecialty: [CV, CH]
+subspecialty:
+  - CV
+  - CH
 aliases:
   - pulmonary AVM
   - PAVM

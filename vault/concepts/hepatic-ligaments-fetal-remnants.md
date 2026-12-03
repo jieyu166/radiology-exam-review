@@ -1,7 +1,10 @@
 ---
-concepts: [hepatic-ligaments-fetal-remnants]
+concepts:
+  - hepatic-ligaments-fetal-remnants
 name: Hepatic Ligaments — Fetal Vascular Remnants
-subspecialty: [ABD, US]
+subspecialty:
+  - ABD
+  - US
 aliases:
   - ligamentum venosum
   - ligamentum teres

@@ -1,7 +1,9 @@
 ---
-concepts: [renal-av-shunt-classification]
+concepts:
+  - renal-av-shunt-classification
 name: Renal Arteriovenous (AV) Shunt Classification
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - renal AV fistula
   - traumatic renal AV shunt

@@ -1,7 +1,9 @@
 ---
-concepts: [periprocedural-coagulopathy-correction]
+concepts:
+  - periprocedural-coagulopathy-correction
 name: Periprocedural Coagulopathy Correction — FFP Timing
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - fresh frozen plasma timing
   - vascular intervention coagulopathy

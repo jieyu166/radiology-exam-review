@@ -1,7 +1,9 @@
 ---
-concepts: [allergic-bronchopulmonary-aspergillosis]
+concepts:
+  - allergic-bronchopulmonary-aspergillosis
 name: Allergic Bronchopulmonary Aspergillosis (ABPA)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - ABPA
   - allergic bronchopulmonary aspergillosis

@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-venous-hypertension]
+concepts:
+  - pulmonary-venous-hypertension
 name: Pulmonary Venous Hypertension Stages (Mitral Stenosis)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pulmonary venous hypertension
   - mitral stenosis stages

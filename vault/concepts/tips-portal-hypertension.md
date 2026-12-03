@@ -1,7 +1,10 @@
 ---
-concepts: [tips-portal-hypertension]
+concepts:
+  - tips-portal-hypertension
 name: TIPS — Indications in Portal Hypertension
-subspecialty: [IR, ABD]
+subspecialty:
+  - IR
+  - ABD
 aliases:
   - TIPS indications
   - transjugular intrahepatic portosystemic shunt

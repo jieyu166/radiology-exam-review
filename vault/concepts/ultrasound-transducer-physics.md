@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-transducer-physics]
+concepts:
+  - ultrasound-transducer-physics
 name: Ultrasound Transducer Physics (Piezoelectric Effect)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - piezoelectric effect
   - ultrasound transducer

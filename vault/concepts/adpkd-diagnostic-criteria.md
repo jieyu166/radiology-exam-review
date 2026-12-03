@@ -1,7 +1,9 @@
 ---
-concepts: [adpkd-diagnostic-criteria]
+concepts:
+  - adpkd-diagnostic-criteria
 name: ADPKD — Ultrasound Diagnostic Criteria (Pei/Ravine Unified Criteria)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - Ravine criteria
   - Pei criteria ADPKD

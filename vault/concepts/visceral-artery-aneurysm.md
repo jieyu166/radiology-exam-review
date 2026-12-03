@@ -1,7 +1,9 @@
 ---
-concepts: [visceral-artery-aneurysm]
+concepts:
+  - visceral-artery-aneurysm
 name: Visceral Artery Aneurysm
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - splenic artery aneurysm
   - visceral aneurysm

@@ -1,7 +1,9 @@
 ---
-concepts: [ankle-mortise-view]
+concepts:
+  - ankle-mortise-view
 name: Ankle Radiograph — Mortise View Technique
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - ankle mortise view
   - mortise view radiograph

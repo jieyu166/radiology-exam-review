@@ -1,7 +1,9 @@
 ---
-concepts: [thymic-hyperplasia]
+concepts:
+  - thymic-hyperplasia
 name: 胸腺增生（Thymic hyperplasia）與正常胸腺
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - thymic hyperplasia
   - thymic rebound hyperplasia

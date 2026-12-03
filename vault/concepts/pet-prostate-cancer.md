@@ -1,7 +1,9 @@
 ---
-concepts: [pet-prostate-cancer]
+concepts:
+  - pet-prostate-cancer
 name: PET Imaging in Prostate Cancer
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - choline PET
   - PSMA PET

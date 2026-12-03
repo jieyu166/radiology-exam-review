@@ -1,7 +1,9 @@
 ---
-concepts: [ia-thrombectomy-stroke-window]
+concepts:
+  - ia-thrombectomy-stroke-window
 name: Intra-arterial Thrombectomy — Treatment Window & Taiwan NHI Criteria
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - mechanical thrombectomy window
   - IAT window

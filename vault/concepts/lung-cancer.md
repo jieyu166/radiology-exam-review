@@ -1,6 +1,7 @@
 ---
 name: Lung Adenocarcinoma — 2011 Classification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lung adenocarcinoma classification
   - IASLC/ATS/ERS 2011
@@ -8,7 +9,8 @@ aliases:
   - AIS
   - MIA
 dateRev: 2026-06-14
-concepts: [lung-cancer]
+concepts:
+  - lung-cancer
 ---
 
 # lung-cancer

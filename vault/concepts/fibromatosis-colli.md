@@ -1,7 +1,9 @@
 ---
-concepts: [fibromatosis-colli]
+concepts:
+  - fibromatosis-colli
 name: Fibromatosis Colli (Sternocleidomastoid Pseudotumor of Infancy)
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - fibromatosis colli
   - sternocleidomastoid tumor of infancy

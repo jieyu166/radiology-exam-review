@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-cancer-mri-treatment]
+concepts:
+  - prostate-cancer-mri-treatment
 name: Prostate Cancer — MRI After Treatment & Active Surveillance Criteria
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - transitional zone prostate cancer
   - Epstein criteria

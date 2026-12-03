@@ -1,7 +1,9 @@
 ---
-concepts: [cmr-vs-spect-mpi]
+concepts:
+  - cmr-vs-spect-mpi
 name: CMR vs SPECT Myocardial Perfusion Imaging
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CMR MPI
   - stress perfusion CMR

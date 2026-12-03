@@ -1,7 +1,9 @@
 ---
-concepts: [contrast-adverse-reactions]
+concepts:
+  - contrast-adverse-reactions
 name: Contrast Adverse Reactions (Types, Timing, Risk Factors, Premedication)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - contrast adverse reactions
   - allergic-like reaction
@@ -14,7 +16,7 @@ aliases:
   - 對比劑過敏反應分級
 dateRev: 2026-07-11
 nonImaging: true
-nonImagingReason: "對比劑不良反應臨床分類/處置，無影像徵象"
+nonImagingReason: 對比劑不良反應臨床分類/處置，無影像徵象
 same:
   - "[[contrast-media-safety]]"
   - "[[iodinated-contrast-media]]"

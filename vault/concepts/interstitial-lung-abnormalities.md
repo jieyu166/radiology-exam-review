@@ -1,7 +1,9 @@
 ---
-concepts: [interstitial-lung-abnormalities]
+concepts:
+  - interstitial-lung-abnormalities
 name: Interstitial Lung Abnormalities (ILA)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - interstitial lung abnormalities
   - ILA

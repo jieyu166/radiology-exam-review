@@ -1,7 +1,9 @@
 ---
-concepts: [evali-vaping-lung-injury]
+concepts:
+  - evali-vaping-lung-injury
 name: EVALI (E-cigarette/Vaping Product Use-Associated Lung Injury)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - EVALI
   - vaping lung injury

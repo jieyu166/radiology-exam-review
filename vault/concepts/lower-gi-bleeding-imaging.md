@@ -1,7 +1,9 @@
 ---
-concepts: [lower-gi-bleeding-imaging]
+concepts:
+  - lower-gi-bleeding-imaging
 name: Lower GI Bleeding Imaging
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - acute lower GI bleeding
   - 下消化道出血影像

@@ -1,7 +1,9 @@
 ---
-concepts: [retroperitoneal-tumors]
+concepts:
+  - retroperitoneal-tumors
 name: Primary Retroperitoneal Tumors
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - retroperitoneal sarcoma
   - 後腹腔腫瘤

@@ -1,7 +1,9 @@
 ---
-concepts: [penile-fracture]
+concepts:
+  - penile-fracture
 name: Penile Fracture
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - penile fracture
   - tunica albuginea rupture

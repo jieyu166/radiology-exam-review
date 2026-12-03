@@ -1,7 +1,9 @@
 ---
-concepts: [cirrhotic-liver-nodules]
+concepts:
+  - cirrhotic-liver-nodules
 name: Cirrhosis-associated Hepatocellular Nodules
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - cirrhotic liver nodules
   - regenerative nodule

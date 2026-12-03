@@ -1,7 +1,9 @@
 ---
-concepts: [multiple-hypodense-brain-lesions]
+concepts:
+  - multiple-hypodense-brain-lesions
 name: Multiple Hypodense Brain Lesions on NECT (DDx)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - multiple hypodense lesions
   - multiple low-density brain lesions

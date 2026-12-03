@@ -1,7 +1,9 @@
 ---
-concepts: [pancreatitis-severity]
+concepts:
+  - pancreatitis-severity
 name: Acute Pancreatitis — Revised Atlanta & CTSI
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - revised Atlanta classification
   - CT severity index

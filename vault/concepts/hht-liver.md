@@ -1,7 +1,9 @@
 ---
-concepts: [hht-liver]
+concepts:
+  - hht-liver
 name: HHT Liver Involvement
-subspecialty: [GI]
+subspecialty:
+  - GI
 aliases:
   - hereditary hemorrhagic telangiectasia liver
   - Osler-Weber-Rendu liver

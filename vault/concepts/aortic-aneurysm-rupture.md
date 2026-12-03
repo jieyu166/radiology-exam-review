@@ -1,7 +1,10 @@
 ---
-concepts: [aortic-aneurysm-rupture]
+concepts:
+  - aortic-aneurysm-rupture
 name: Impending/Contained Aortic Aneurysm Rupture Signs
-subspecialty: [CV, IR]
+subspecialty:
+  - CV
+  - IR
 aliases:
   - impending aneurysm rupture
   - crescent sign

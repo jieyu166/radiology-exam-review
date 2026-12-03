@@ -1,7 +1,9 @@
 ---
-concepts: [tace-extrahepatic-collateral]
+concepts:
+  - tace-extrahepatic-collateral
 name: TACE — Extrahepatic Collateral (EHC) Arteries to HCC
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - extrahepatic collateral artery
   - TACE parasitic supply

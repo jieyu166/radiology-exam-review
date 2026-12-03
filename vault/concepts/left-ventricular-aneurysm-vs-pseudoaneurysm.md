@@ -1,7 +1,9 @@
 ---
-concepts: [left-ventricular-aneurysm-vs-pseudoaneurysm]
+concepts:
+  - left-ventricular-aneurysm-vs-pseudoaneurysm
 name: 左心室真性動脈瘤 vs 假性動脈瘤（LV true aneurysm vs pseudoaneurysm）
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - LV pseudoaneurysm
   - LV aneurysm

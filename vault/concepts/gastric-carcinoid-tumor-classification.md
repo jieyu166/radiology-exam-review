@@ -1,7 +1,9 @@
 ---
-concepts: [gastric-carcinoid-tumor-classification]
+concepts:
+  - gastric-carcinoid-tumor-classification
 name: Gastric Carcinoid Tumor — Type 1/2/3 Classification
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - gastric carcinoid
   - type 3 gastric carcinoid

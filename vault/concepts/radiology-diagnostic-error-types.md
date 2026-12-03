@@ -1,7 +1,10 @@
 ---
-concepts: [radiology-diagnostic-error-types]
+concepts:
+  - radiology-diagnostic-error-types
 name: Diagnostic Error Types in Radiology (Perceptual vs Cognitive)
-subspecialty: [Breast, General]
+subspecialty:
+  - Breast
+  - General
 aliases:
   - perceptual error
   - cognitive error

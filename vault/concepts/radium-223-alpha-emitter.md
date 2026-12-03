@@ -1,7 +1,9 @@
 ---
-concepts: [radium-223-alpha-emitter]
+concepts:
+  - radium-223-alpha-emitter
 name: Radium-223 — Alpha-Emitting Radiopharmaceutical
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - radium-223
   - Ra-223 dichloride
@@ -9,7 +11,7 @@ aliases:
   - alpha emitter radiopharmaceutical
   - 鐳-223
 nonImaging: true
-nonImagingReason: "核醫治療用放射藥物物理特性，非個案影像判讀"
+nonImagingReason: 核醫治療用放射藥物物理特性，非個案影像判讀
 dateRev: 2026-07-05
 ---
 

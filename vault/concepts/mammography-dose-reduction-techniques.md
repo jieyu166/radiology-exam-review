@@ -1,8 +1,12 @@
 ---
-concepts: [mammography-dose-reduction-techniques]
+concepts:
+  - mammography-dose-reduction-techniques
 name: Mammography Dose Reduction Techniques
-subspecialty: [Breast, Physics]
-modality: [MG]
+subspecialty:
+  - Breast
+  - Physics
+modality:
+  - MG
 aliases:
   - mammography dose reduction
   - film-screen mammography dose

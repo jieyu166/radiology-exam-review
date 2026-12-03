@@ -1,7 +1,9 @@
 ---
-concepts: [thoracic-lymphoma-hd-nhl]
+concepts:
+  - thoracic-lymphoma-hd-nhl
 name: Thoracic Lymphoma — Hodgkin vs Non-Hodgkin Disease
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - Hodgkin disease chest
   - Non-Hodgkin lymphoma chest

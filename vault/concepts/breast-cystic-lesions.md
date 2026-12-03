@@ -1,7 +1,9 @@
 ---
-concepts: [breast-cystic-lesions]
+concepts:
+  - breast-cystic-lesions
 name: Benign Cystic Breast Lesions
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - benign breast cyst
   - galactocele

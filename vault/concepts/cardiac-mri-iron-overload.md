@@ -1,7 +1,9 @@
 ---
-concepts: [cardiac-mri-iron-overload]
+concepts:
+  - cardiac-mri-iron-overload
 name: Cardiac MRI — Iron Overload (T2*)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - cardiac T2*
   - iron overload MRI

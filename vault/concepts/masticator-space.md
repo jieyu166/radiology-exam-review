@@ -1,7 +1,10 @@
 ---
-concepts: [masticator-space]
+concepts:
+  - masticator-space
 name: Masticator Space
-subspecialty: [NR, H&N]
+subspecialty:
+  - NR
+  - H&N
 aliases:
   - masticator space
   - 咀嚼肌間隙

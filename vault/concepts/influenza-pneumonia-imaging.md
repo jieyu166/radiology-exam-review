@@ -1,7 +1,9 @@
 ---
-concepts: [influenza-pneumonia-imaging]
+concepts:
+  - influenza-pneumonia-imaging
 name: Influenza Pneumonia — Imaging Pattern
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - influenza pneumonia
   - viral pneumonia imaging

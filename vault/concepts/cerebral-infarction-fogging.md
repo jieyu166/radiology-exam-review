@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-infarction-fogging]
+concepts:
+  - cerebral-infarction-fogging
 name: Fogging of a Cerebral Infarction
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - fogging phenomenon
   - fogging sign

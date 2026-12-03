@@ -1,7 +1,9 @@
 ---
-concepts: [acute-stroke-management]
+concepts:
+  - acute-stroke-management
 name: Acute Ischemic Stroke — 2015 AHA/ASA Endovascular Update
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - acute ischemic stroke endovascular
   - 2015 AHA ASA stroke guideline

@@ -1,7 +1,9 @@
 ---
-concepts: [uvc-catheter-route]
+concepts:
+  - uvc-catheter-route
 name: Umbilical Venous Catheter Route
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - UVC
   - 臍靜脈導管路徑

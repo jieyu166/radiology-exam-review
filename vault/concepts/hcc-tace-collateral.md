@@ -1,7 +1,9 @@
 ---
-concepts: [hcc-tace-collateral]
+concepts:
+  - hcc-tace-collateral
 name: HCC TACE Extrahepatic Collateral Arteries
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - extrahepatic collateral artery
   - TACE collateral

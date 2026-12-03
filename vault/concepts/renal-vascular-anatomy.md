@@ -1,7 +1,9 @@
 ---
-concepts: [renal-vascular-anatomy]
+concepts:
+  - renal-vascular-anatomy
 name: Renal Arterial & Venous Segmental Anatomy
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - arcuate arteries
   - interlobar arteries

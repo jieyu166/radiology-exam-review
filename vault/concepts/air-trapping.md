@@ -1,7 +1,9 @@
 ---
-concepts: [air-trapping]
+concepts:
+  - air-trapping
 name: Air Trapping
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - air trapping
   - gas trapping

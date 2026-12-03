@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-ossification]
+concepts:
+  - pulmonary-ossification
 name: Diffuse Pulmonary Ossification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary ossification
   - dendriform pulmonary ossification

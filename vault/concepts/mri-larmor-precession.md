@@ -1,7 +1,9 @@
 ---
-concepts: [mri-larmor-precession]
+concepts:
+  - mri-larmor-precession
 name: MRI Physics — Larmor Precession Direction
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - Larmor equation
   - precession direction

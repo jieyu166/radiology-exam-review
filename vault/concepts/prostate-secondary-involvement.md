@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-secondary-involvement]
+concepts:
+  - prostate-secondary-involvement
 name: Beyond Prostate Adenocarcinoma — Secondary & Rare Prostate Tumors
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - prostate sarcoma
   - prostate paraganglioma

@@ -1,7 +1,10 @@
 ---
-concepts: [prostate-lesions-imaging]
+concepts:
+  - prostate-lesions-imaging
 name: Prostate Lesions — Imaging Spectrum (Non-Cancer & Mimics)
-subspecialty: [MRI, ABD]
+subspecialty:
+  - MRI
+  - ABD
 aliases:
   - prostatic mucinous adenocarcinoma
   - prostatic abscess

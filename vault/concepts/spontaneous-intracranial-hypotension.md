@@ -1,7 +1,9 @@
 ---
-concepts: [spontaneous-intracranial-hypotension]
+concepts:
+  - spontaneous-intracranial-hypotension
 name: Spontaneous Intracranial Hypotension (SIH)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - SIH
   - CSF leak

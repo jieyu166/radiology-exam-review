@@ -1,7 +1,9 @@
 ---
-concepts: [hypothalamic-anatomy]
+concepts:
+  - hypothalamic-anatomy
 name: Hypothalamic Anatomy
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - tuber cinereum
   - hypothalamic boundaries

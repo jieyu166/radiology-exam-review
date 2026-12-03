@@ -1,7 +1,10 @@
 ---
-concepts: [iatrogenic-femoral-pseudoaneurysm]
+concepts:
+  - iatrogenic-femoral-pseudoaneurysm
 name: Iatrogenic Femoral Artery Pseudoaneurysm (post-catheterisation)
-subspecialty: [NR, IR]
+subspecialty:
+  - NR
+  - IR
 aliases:
   - iatrogenic pseudoaneurysm
   - IPA

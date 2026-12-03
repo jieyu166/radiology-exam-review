@@ -1,7 +1,9 @@
 ---
-concepts: [acute-interstitial-pneumonia]
+concepts:
+  - acute-interstitial-pneumonia
 name: Acute Interstitial Pneumonia (AIP)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - AIP
   - Hamman-Rich syndrome

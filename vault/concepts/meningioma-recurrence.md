@@ -1,7 +1,9 @@
 ---
-concepts: [meningioma-recurrence]
+concepts:
+  - meningioma-recurrence
 name: Meningioma Recurrence Risk Factors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 腦膜瘤復發因子
 dateRev: 2026-07-10

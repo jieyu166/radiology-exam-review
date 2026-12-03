@@ -1,7 +1,9 @@
 ---
-concepts: [buerger-disease]
+concepts:
+  - buerger-disease
 name: Buerger Disease
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - Thromboangiitis obliterans
   - 柏格氏病

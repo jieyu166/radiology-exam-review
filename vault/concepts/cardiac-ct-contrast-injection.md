@@ -1,7 +1,10 @@
 ---
-concepts: [cardiac-ct-contrast-injection]
+concepts:
+  - cardiac-ct-contrast-injection
 name: Cardiac CT — Contrast Injection Protocol
-subspecialty: [CV, Physics]
+subspecialty:
+  - CV
+  - Physics
 aliases:
   - cardiac CT contrast injection
   - coronary CTA flow rate

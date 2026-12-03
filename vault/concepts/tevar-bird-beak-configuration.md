@@ -1,7 +1,9 @@
 ---
-concepts: [tevar-bird-beak-configuration]
+concepts:
+  - tevar-bird-beak-configuration
 name: Bird-Beak Configuration after TEVAR
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - bird-beak sign TEVAR
   - incomplete endograft apposition aortic arch

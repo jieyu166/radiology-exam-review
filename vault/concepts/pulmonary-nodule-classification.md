@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-nodule-classification]
+concepts:
+  - pulmonary-nodule-classification
 name: Pulmonary Nodule Classification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 肺結節分類
   - subsolid nodule definition

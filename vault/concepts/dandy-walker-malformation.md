@@ -1,7 +1,10 @@
 ---
-concepts: [dandy-walker-malformation]
+concepts:
+  - dandy-walker-malformation
 name: Dandy-Walker Malformation (DWM)
-subspecialty: [PED, NR]
+subspecialty:
+  - PED
+  - NR
 aliases:
   - Dandy-Walker malformation
   - DWM

@@ -1,8 +1,13 @@
 ---
-concepts: [portal-venous-gas]
+concepts:
+  - portal-venous-gas
 name: Portal Venous Gas
-subspecialty: [GI]
-modality: [XR, CT, US]
+subspecialty:
+  - GI
+modality:
+  - XR
+  - CT
+  - US
 aliases:
   - hepatic portal venous gas
   - portal vein gas

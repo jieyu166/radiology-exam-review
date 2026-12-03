@@ -1,7 +1,9 @@
 ---
-concepts: [mri-tissue-signal-t1-t2-basics]
+concepts:
+  - mri-tissue-signal-t1-t2-basics
 name: MRI Tissue Signal Basics (T1/T2)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - T1 T2 signal
   - MRI tissue signal

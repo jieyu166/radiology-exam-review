@@ -1,7 +1,11 @@
 ---
-concepts: [marfan-syndrome]
+concepts:
+  - marfan-syndrome
 name: Marfan Syndrome — Diagnostic Criteria (Ghent)
-subspecialty: [CH, CV, MSK]
+subspecialty:
+  - CH
+  - CV
+  - MSK
 aliases:
   - Marfan syndrome
   - Ghent criteria

@@ -1,7 +1,9 @@
 ---
-concepts: [breast-cancer-genetics]
+concepts:
+  - breast-cancer-genetics
 name: Breast Cancer — High-Risk Genetic Mutations
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - BRCA1
   - BRCA2

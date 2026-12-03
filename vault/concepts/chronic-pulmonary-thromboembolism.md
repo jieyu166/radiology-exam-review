@@ -1,7 +1,9 @@
 ---
-concepts: [chronic-pulmonary-thromboembolism]
+concepts:
+  - chronic-pulmonary-thromboembolism
 name: Chronic Pulmonary Thromboembolism CT Signs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - CTEPH
   - 慢性肺栓塞

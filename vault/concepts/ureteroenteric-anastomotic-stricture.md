@@ -1,7 +1,9 @@
 ---
-concepts: [ureteroenteric-anastomotic-stricture]
+concepts:
+  - ureteroenteric-anastomotic-stricture
 name: Ureteroenteric Anastomotic Stricture (Post-Cystectomy)
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - ureteroenteric stricture
   - ureteroileal anastomotic stricture

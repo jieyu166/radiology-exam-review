@@ -1,7 +1,10 @@
 ---
-concepts: [chest-wall-tumors]
+concepts:
+  - chest-wall-tumors
 name: Chest Wall Tumors
-subspecialty: [CH, MSK]
+subspecialty:
+  - CH
+  - MSK
 aliases:
   - chest wall tumor
   - chest wall chondrosarcoma

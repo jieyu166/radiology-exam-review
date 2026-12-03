@@ -1,7 +1,10 @@
 ---
-concepts: [doppler-ultrasound-physics]
+concepts:
+  - doppler-ultrasound-physics
 name: Doppler Ultrasound — Sensitivity to Doppler Shift
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - Doppler shift sensitivity
   - Doppler angle

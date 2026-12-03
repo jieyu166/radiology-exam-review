@@ -1,7 +1,10 @@
 ---
-concepts: [congenital-diaphragmatic-hernia]
+concepts:
+  - congenital-diaphragmatic-hernia
 name: Congenital Diaphragmatic Hernia (Bochdalek vs Morgagni)
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - CDH
   - Bochdalek hernia

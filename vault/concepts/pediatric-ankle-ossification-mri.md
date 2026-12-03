@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-ankle-ossification-mri]
+concepts:
+  - pediatric-ankle-ossification-mri
 name: Pediatric Ankle/Foot Ossification — Normal MRI Variants
-subspecialty: [MSK, PED]
+subspecialty:
+  - MSK
+  - PED
 aliases:
   - pediatric ankle ossification MRI
   - preossification center

@@ -1,7 +1,9 @@
 ---
-concepts: [mediastinal-germ-cell-tumors]
+concepts:
+  - mediastinal-germ-cell-tumors
 name: Mediastinal Germ Cell Tumors
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - mediastinal seminoma
   - 縱膈腔生殖細胞瘤

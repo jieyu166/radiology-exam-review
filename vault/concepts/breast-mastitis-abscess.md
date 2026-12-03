@@ -1,7 +1,9 @@
 ---
-concepts: [breast-mastitis-abscess]
+concepts:
+  - breast-mastitis-abscess
 name: Mastitis & Breast Abscess
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - mastitis
   - breast abscess

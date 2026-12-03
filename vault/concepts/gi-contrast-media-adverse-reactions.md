@@ -1,14 +1,17 @@
 ---
-concepts: [gi-contrast-media-adverse-reactions]
+concepts:
+  - gi-contrast-media-adverse-reactions
 name: GI Tract Water-Soluble Contrast Media — Adverse Reactions
-subspecialty: [Physics, ABD]
+subspecialty:
+  - Physics
+  - ABD
 aliases:
   - GI water-soluble contrast
   - gastrografin adverse reaction
   - 腸胃道水溶性顯影劑不良反應
 dateRev: 2026-07-01
 nonImaging: true
-nonImagingReason: "腸胃道水溶性對比劑不良反應為藥理/安全主題，無可判讀之影像特徵"
+nonImagingReason: 腸胃道水溶性對比劑不良反應為藥理/安全主題，無可判讀之影像特徵
 ---
 
 # gi-contrast-media-adverse-reactions

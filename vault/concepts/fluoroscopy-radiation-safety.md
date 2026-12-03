@@ -1,7 +1,10 @@
 ---
-concepts: [fluoroscopy-radiation-safety]
+concepts:
+  - fluoroscopy-radiation-safety
 name: Fluoroscopy / C-arm Radiation Safety
-subspecialty: [Physics, IR]
+subspecialty:
+  - Physics
+  - IR
 aliases:
   - fluoroscopy dose
   - C-arm radiation safety
@@ -9,7 +12,7 @@ aliases:
   - 透視輻射防護
 dateRev: 2026-07-12
 nonImaging: true
-nonImagingReason: "透視輻射安全/劑量主題（frame rate、distance/time/shielding、ALARA、皮膚劑量），非影像判讀"
+nonImagingReason: 透視輻射安全/劑量主題（frame rate、distance/time/shielding、ALARA、皮膚劑量），非影像判讀
 ---
 
 # fluoroscopy-radiation-safety

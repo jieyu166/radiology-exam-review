@@ -1,7 +1,10 @@
 ---
-concepts: [bowel-wall-layers]
+concepts:
+  - bowel-wall-layers
 name: Bowel Wall Layers on US (Gut Signature)
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - gut signature
   - bowel wall layers ultrasound

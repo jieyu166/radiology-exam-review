@@ -1,7 +1,9 @@
 ---
-concepts: [coronary-av-fistula]
+concepts:
+  - coronary-av-fistula
 name: Coronary Arteriovenous Fistula (AVF)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - coronary arteriovenous fistula
   - coronary artery steal

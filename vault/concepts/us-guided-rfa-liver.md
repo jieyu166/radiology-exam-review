@@ -1,7 +1,9 @@
 ---
-concepts: [us-guided-rfa-liver]
+concepts:
+  - us-guided-rfa-liver
 name: US-Guided RFA — Liver (Hepatic Dome)
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - RFA liver
   - artificial ascites

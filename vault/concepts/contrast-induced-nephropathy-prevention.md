@@ -1,7 +1,10 @@
 ---
-concepts: [contrast-induced-nephropathy-prevention]
+concepts:
+  - contrast-induced-nephropathy-prevention
 name: Contrast-Induced Nephropathy (CIN) Prevention
-subspecialty: [IR, Physics]
+subspecialty:
+  - IR
+  - Physics
 aliases:
   - CIN prevention
   - contrast-induced nephropathy

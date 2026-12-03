@@ -1,7 +1,10 @@
 ---
-concepts: [hepatic-hilum-anatomy]
+concepts:
+  - hepatic-hilum-anatomy
 name: Hepatic Hilum — Anterior to Posterior Anatomy
-subspecialty: [ABD, US]
+subspecialty:
+  - ABD
+  - US
 aliases:
   - porta hepatis anatomy
   - biliary sonography hilum

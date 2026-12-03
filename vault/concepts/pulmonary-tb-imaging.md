@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-tb-imaging]
+concepts:
+  - pulmonary-tb-imaging
 name: Pulmonary Tuberculosis Imaging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 肺結核影像
   - TB imaging

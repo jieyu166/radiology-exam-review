@@ -1,7 +1,9 @@
 ---
-concepts: [orbital-subperiosteal-abscess]
+concepts:
+  - orbital-subperiosteal-abscess
 name: Orbital Subperiosteal Abscess
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - subperiosteal abscess
   - orbital cellulitis

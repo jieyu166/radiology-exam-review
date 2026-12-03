@@ -1,7 +1,9 @@
 ---
-concepts: [posttreatment-head-neck-cancer]
+concepts:
+  - posttreatment-head-neck-cancer
 name: Posttreatment Head and Neck Cancer Imaging
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 頭頸癌治療後影像
 ---

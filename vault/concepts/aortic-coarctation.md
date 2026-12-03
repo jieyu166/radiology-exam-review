@@ -1,7 +1,10 @@
 ---
-concepts: [aortic-coarctation]
+concepts:
+  - aortic-coarctation
 name: Coarctation of the Aorta
-subspecialty: [PED, CV]
+subspecialty:
+  - PED
+  - CV
 aliases:
   - aortic coarctation
   - coarctation of the aorta

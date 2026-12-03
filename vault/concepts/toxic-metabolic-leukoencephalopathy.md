@@ -1,7 +1,9 @@
 ---
-concepts: [toxic-metabolic-leukoencephalopathy]
+concepts:
+  - toxic-metabolic-leukoencephalopathy
 name: Toxic-Metabolic Leukoencephalopathy — Drug & Nutritional Causes
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - toxic leukoencephalopathy
   - chasing the dragon

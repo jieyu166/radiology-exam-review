@@ -1,7 +1,9 @@
 ---
-concepts: [anterior-mediastinal-masses]
+concepts:
+  - anterior-mediastinal-masses
 name: Anterior Mediastinal Masses (4 T's)
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - anterior mediastinal mass
   - 4 T's mediastinum

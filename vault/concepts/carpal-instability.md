@@ -1,7 +1,9 @@
 ---
-concepts: [carpal-instability]
+concepts:
+  - carpal-instability
 name: Carpal Instability and Scaphoid Fracture Classification
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - 腕骨不穩定
   - scapholunate dissociation

@@ -1,7 +1,10 @@
 ---
-concepts: [machine-learning-radiomics-basics]
+concepts:
+  - machine-learning-radiomics-basics
 name: Machine Learning — Basic Techniques (Radiomics)
-subspecialty: [NR, Physics]
+subspecialty:
+  - NR
+  - Physics
 aliases:
   - machine learning technique
   - neural networks
@@ -9,7 +12,7 @@ aliases:
   - radiomics workflow
   - 機器學習技術
 nonImaging: true
-nonImagingReason: "機器學習技術分類主題，非影像判讀"
+nonImagingReason: 機器學習技術分類主題，非影像判讀
 dateRev: 2026-07-03
 ---
 

@@ -1,7 +1,9 @@
 ---
-concepts: [invasive-lobular-carcinoma]
+concepts:
+  - invasive-lobular-carcinoma
 name: Invasive Lobular Carcinoma (ILC)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - invasive lobular carcinoma
   - ILC

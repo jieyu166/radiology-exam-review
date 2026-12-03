@@ -1,7 +1,9 @@
 ---
-concepts: [musculoskeletal-ultrasound-intervention]
+concepts:
+  - musculoskeletal-ultrasound-intervention
 name: Ultrasound-Guided Musculoskeletal Intervention
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - US-guided MSK injection
   - ultrasound-guided arthrocentesis

@@ -1,7 +1,9 @@
 ---
-concepts: [traumatic-aortic-injury]
+concepts:
+  - traumatic-aortic-injury
 name: Acute Traumatic Aortic Injury — Imaging Workup
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - traumatic aortic injury
   - blunt aortic injury

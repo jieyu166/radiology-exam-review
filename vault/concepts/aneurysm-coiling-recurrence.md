@@ -1,7 +1,9 @@
 ---
-concepts: [aneurysm-coiling-recurrence]
+concepts:
+  - aneurysm-coiling-recurrence
 name: Intracranial Aneurysm Recurrence After Coiling — Risk Factors
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - aneurysm recurrence coiling
   - packing density

@@ -1,7 +1,10 @@
 ---
-concepts: [posterior-fossa-malformations]
+concepts:
+  - posterior-fossa-malformations
 name: Congenital Posterior Fossa Malformations
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - Dandy-Walker malformation
   - Blake pouch cyst

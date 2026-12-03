@@ -1,7 +1,9 @@
 ---
-concepts: [calcified-pulmonary-metastases]
+concepts:
+  - calcified-pulmonary-metastases
 name: Calcifying Pulmonary Metastases
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - calcified pulmonary metastases
   - calcifying pulmonary metastases

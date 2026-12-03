@@ -1,7 +1,10 @@
 ---
-concepts: [rib-congenital-anomalies]
+concepts:
+  - rib-congenital-anomalies
 name: Rib Congenital Malformations
-subspecialty: [MSK, CH]
+subspecialty:
+  - MSK
+  - CH
 aliases:
   - bifid rib
   - supernumerary rib

@@ -1,7 +1,9 @@
 ---
-concepts: [incomplete-spinal-cord-syndrome]
+concepts:
+  - incomplete-spinal-cord-syndrome
 name: Incomplete Spinal Cord Syndromes
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - ISCS
   - 不完全脊髓損傷症候群

@@ -1,7 +1,9 @@
 ---
-concepts: [skene-gland-cyst]
+concepts:
+  - skene-gland-cyst
 name: Skene Gland Cyst
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - Skene 腺囊腫
   - periurethral cyst

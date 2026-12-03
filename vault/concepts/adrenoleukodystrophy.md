@@ -1,7 +1,10 @@
 ---
-concepts: [adrenoleukodystrophy]
+concepts:
+  - adrenoleukodystrophy
 name: X-linked Adrenoleukodystrophy
-subspecialty: [NR, PED]
+subspecialty:
+  - NR
+  - PED
 aliases:
   - X-linked adrenoleukodystrophy
   - X-ALD

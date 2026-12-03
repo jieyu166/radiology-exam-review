@@ -1,7 +1,9 @@
 ---
-concepts: [dural-based-masses-aids]
+concepts:
+  - dural-based-masses-aids
 name: Dural-Based Masses — Differential in AIDS Patients
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - EBV-associated smooth muscle tumor
   - EBV-SMT

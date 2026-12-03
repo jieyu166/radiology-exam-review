@@ -1,7 +1,9 @@
 ---
-concepts: [le-fort-fracture]
+concepts:
+  - le-fort-fracture
 name: Le Fort Fractures (Facial)
-subspecialty: [H&N]
+subspecialty:
+  - H&N
 aliases:
   - Le Fort fracture
   - facial fracture classification

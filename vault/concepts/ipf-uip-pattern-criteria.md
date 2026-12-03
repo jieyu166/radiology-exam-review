@@ -1,7 +1,9 @@
 ---
-concepts: [ipf-uip-pattern-criteria]
+concepts:
+  - ipf-uip-pattern-criteria
 name: IPF / UIP Pattern Criteria
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - IPF UIP 診斷標準
   - ATS ERS JRS ALAT diagnostic criteria

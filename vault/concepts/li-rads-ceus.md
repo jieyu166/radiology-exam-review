@@ -1,7 +1,10 @@
 ---
-concepts: [li-rads-ceus]
+concepts:
+  - li-rads-ceus
 name: LI-RADS CEUS — Indications for Contrast-Enhanced Ultrasound on FLL
-subspecialty: [ABD, US]
+subspecialty:
+  - ABD
+  - US
 aliases:
   - CEUS liver
   - LI-RADS CEUS

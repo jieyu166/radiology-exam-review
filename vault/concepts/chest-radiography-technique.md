@@ -1,7 +1,10 @@
 ---
-concepts: [chest-radiography-technique]
+concepts:
+  - chest-radiography-technique
 name: Chest Radiography Technique
-subspecialty: [CH, Physics]
+subspecialty:
+  - CH
+  - Physics
 aliases:
   - chest radiograph technique
   - high kVp chest
@@ -10,7 +13,7 @@ aliases:
   - 胸部X光技術
 dateRev: 2026-06-29
 nonImaging: true
-nonImagingReason: "胸部X光技術/品質參數（高kVp穿透、SID放大率、grid散射、呼氣片/前凸位擺位選擇），無病灶判讀影像特徵或CXR adequacy判讀準則"
+nonImagingReason: 胸部X光技術/品質參數（高kVp穿透、SID放大率、grid散射、呼氣片/前凸位擺位選擇），無病灶判讀影像特徵或CXR adequacy判讀準則
 ---
 
 # chest-radiography-technique

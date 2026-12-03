@@ -1,7 +1,9 @@
 ---
-concepts: [mrcp]
+concepts:
+  - mrcp
 name: MR Cholangiopancreatography (MRCP)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - MRCP
   - MR cholangiopancreatography

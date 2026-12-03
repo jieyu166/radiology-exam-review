@@ -1,7 +1,10 @@
 ---
-concepts: [scrotal-emergencies]
+concepts:
+  - scrotal-emergencies
 name: Scrotal Emergencies (Torsion, Epididymitis, Fournier)
-subspecialty: [GU, US]
+subspecialty:
+  - GU
+  - US
 aliases:
   - scrotal emergencies
   - epididymitis

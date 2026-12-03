@@ -1,7 +1,9 @@
 ---
-concepts: [alara-principle]
+concepts:
+  - alara-principle
 name: ALARA Principle (As Low As Reasonably Achievable)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - ALARA
   - As Low As Reasonably Achievable

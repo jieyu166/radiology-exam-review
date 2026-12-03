@@ -1,7 +1,10 @@
 ---
-concepts: [renal-ultrasound-normal-anatomy]
+concepts:
+  - renal-ultrasound-normal-anatomy
 name: Normal Renal Ultrasound Appearance (Adult)
-subspecialty: [US, GU]
+subspecialty:
+  - US
+  - GU
 aliases:
   - normal kidney ultrasound
   - renal cortex echogenicity

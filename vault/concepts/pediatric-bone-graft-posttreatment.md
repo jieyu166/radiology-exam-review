@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-bone-graft-posttreatment]
+concepts:
+  - pediatric-bone-graft-posttreatment
 name: Pediatric MSK Tumor — Posttreatment Graft Imaging
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - posttreatment imaging pediatric musculoskeletal tumor
   - bone graft radiolucency

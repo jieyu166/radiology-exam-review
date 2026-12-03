@@ -1,7 +1,9 @@
 ---
-concepts: [posterior-fossa-neoplasm-by-age]
+concepts:
+  - posterior-fossa-neoplasm-by-age
 name: Posterior Fossa Neoplasms — Adult vs Child
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - intra-axial posterior fossa tumor
   - posterior fossa tumor differential

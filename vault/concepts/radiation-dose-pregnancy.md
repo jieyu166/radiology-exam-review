@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-dose-pregnancy]
+concepts:
+  - radiation-dose-pregnancy
 name: Radiation Dose Thresholds in Pregnancy
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - 懷孕輻射劑量
   - pregnancy radiation dose

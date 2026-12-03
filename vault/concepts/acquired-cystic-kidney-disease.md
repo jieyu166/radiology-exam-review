@@ -1,7 +1,9 @@
 ---
-concepts: [acquired-cystic-kidney-disease]
+concepts:
+  - acquired-cystic-kidney-disease
 name: Acquired Cystic Kidney Disease (ACKD)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - acquired cystic kidney disease
   - ACKD

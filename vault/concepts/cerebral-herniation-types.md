@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-herniation-types]
+concepts:
+  - cerebral-herniation-types
 name: Cerebral Herniation Types — Vascular Compression Patterns
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - subfalcine herniation
   - transtentorial herniation

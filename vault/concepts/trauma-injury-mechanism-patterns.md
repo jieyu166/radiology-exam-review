@@ -1,7 +1,11 @@
 ---
-concepts: [trauma-injury-mechanism-patterns]
+concepts:
+  - trauma-injury-mechanism-patterns
 name: Motor Vehicle Collision — Injury Mechanism Patterns
-subspecialty: [MSK, CH, ABD]
+subspecialty:
+  - MSK
+  - CH
+  - ABD
 aliases:
   - seat belt injury
   - dashboard injury

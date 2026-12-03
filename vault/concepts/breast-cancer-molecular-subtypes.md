@@ -1,7 +1,9 @@
 ---
-concepts: [breast-cancer-molecular-subtypes]
+concepts:
+  - breast-cancer-molecular-subtypes
 name: Breast Cancer Molecular Subtypes — Imaging & Prognosis
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - luminal A B breast cancer
   - HER2-enriched

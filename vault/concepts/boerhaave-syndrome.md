@@ -1,7 +1,9 @@
 ---
-concepts: [boerhaave-syndrome]
+concepts:
+  - boerhaave-syndrome
 name: Boerhaave Syndrome
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 自發性食道破裂
   - Spontaneous esophageal rupture

@@ -1,7 +1,9 @@
 ---
-concepts: [lv-hypertrophy-ddx]
+concepts:
+  - lv-hypertrophy-ddx
 name: Left Ventricular Hypertrophy — Differential Diagnosis
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - LV hypertrophy differential
   - LVH causes

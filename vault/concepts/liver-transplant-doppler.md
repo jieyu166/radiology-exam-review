@@ -1,7 +1,10 @@
 ---
-concepts: [liver-transplant-doppler]
+concepts:
+  - liver-transplant-doppler
 name: Liver Transplant — Graft Vessel Doppler US
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - liver transplant Doppler
   - graft liver vessels ultrasound

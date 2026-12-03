@@ -1,7 +1,9 @@
 ---
-concepts: [medulloblastoma-molecular-subgroups]
+concepts:
+  - medulloblastoma-molecular-subgroups
 name: Medulloblastoma — Molecular Subgroups (WHO 2021)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - medulloblastoma molecular subtype
   - WNT group
@@ -15,6 +17,7 @@ dateRev: 2026-07-12
 **髓母細胞瘤四分子亞型預後記憶「WNT 最好、Group 3 最差」——WNT group 頻率最低但存活率最佳（CTNNB1 突變、好發 CP angle）；non-WNT/non-SHH（Group 3、Group 4）最常見，其中 Group 3（MYC 擴增）存活最差、轉移常見；SHH 依 TP53 狀態再分（wildtype 較 mutant 佳）。** 判讀分水嶺：**「位置＝分子亞型的影像生物標記」——小腦半球→SHH、CP angle→WNT、中線/第四腦室→Group 3 與 Group 4（此兩型幾乎只在中線）。CT 高密度(90%)＋DWI 限制擴散＋95% 阻塞性水腦是共通影像特徵。**
 
 ## Summary
+![Pasted image 20260711235538](https://img-hosting.jieyu166.workers.dev/i/0Gm0yj7.png)
 - **WNT group（最少見，~10%）**：**CTNNB1 突變**；好發**較大兒童/青少年至成人**；常位於 **CP angle（cerebellopontine angle cistern）**；**存活最佳、風險最低**、轉移少見。[^1][^2]
 - **SHH activated（~30%，依 TP53 分兩型）**：好發**嬰兒(0–3)與較大兒童**；常位**小腦半球**；**TP53-wildtype（PTCH1/SUFU 突變、常 nodular/desmoplastic）預後較佳**；**TP53-mutant（GLI2 等）預後較差**。[^1][^2]
 - **Group 3（non-WNT/non-SHH，~20%）**：好發**幼童**；**MYC 擴增**；**幾乎只在中線/第四腦室**；**存活最差、轉移常見**。[^1][^2]

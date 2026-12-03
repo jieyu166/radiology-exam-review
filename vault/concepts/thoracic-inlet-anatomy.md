@@ -1,7 +1,10 @@
 ---
-concepts: [thoracic-inlet-anatomy]
+concepts:
+  - thoracic-inlet-anatomy
 name: Thoracic Inlet Anatomy & Cervical Rib
-subspecialty: [CH, H&N]
+subspecialty:
+  - CH
+  - H&N
 aliases:
   - thoracic inlet
   - superior thoracic aperture

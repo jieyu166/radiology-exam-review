@@ -1,7 +1,9 @@
 ---
-concepts: [internal-thoracic-lymphadenopathy]
+concepts:
+  - internal-thoracic-lymphadenopathy
 name: Internal Thoracic (Internal Mammary) Lymphadenopathy in Breast Cancer
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - internal mammary lymph node
   - ITN metastasis

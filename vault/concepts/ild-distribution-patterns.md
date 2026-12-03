@@ -1,7 +1,9 @@
 ---
-concepts: [ild-distribution-patterns]
+concepts:
+  - ild-distribution-patterns
 name: Interstitial Lung Disease — Distribution Patterns
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - basilar peripheral lung distribution
   - upper lung predominant ILD

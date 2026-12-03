@@ -1,7 +1,9 @@
 ---
-concepts: [cerebral-border-zone-infarct-arteries]
+concepts:
+  - cerebral-border-zone-infarct-arteries
 name: Cerebral Border Zone (Watershed) Infarct — Arterial Supply
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - watershed infarct
   - internal border zone infarct

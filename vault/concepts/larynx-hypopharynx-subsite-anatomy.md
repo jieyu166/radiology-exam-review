@@ -1,7 +1,9 @@
 ---
-concepts: [larynx-hypopharynx-subsite-anatomy]
+concepts:
+  - larynx-hypopharynx-subsite-anatomy
 name: Larynx & Hypopharynx Subsite Anatomy
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - supraglottis glottis subglottis
   - larynx subsites

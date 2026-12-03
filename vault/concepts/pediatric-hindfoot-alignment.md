@@ -1,7 +1,10 @@
 ---
-concepts: [pediatric-hindfoot-alignment]
+concepts:
+  - pediatric-hindfoot-alignment
 name: Pediatric Hindfoot Alignment — Varus vs Valgus
-subspecialty: [MSK, PED]
+subspecialty:
+  - MSK
+  - PED
 aliases:
   - hindfoot varus
   - hindfoot valgus

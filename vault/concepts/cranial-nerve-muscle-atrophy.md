@@ -1,8 +1,12 @@
 ---
-concepts: [cranial-nerve-muscle-atrophy]
+concepts:
+  - cranial-nerve-muscle-atrophy
 name: Cranial Nerve Injury — Denervation Muscle Atrophy
-subspecialty: [NR]
-modality: [CT, MR]
+subspecialty:
+  - NR
+modality:
+  - CT
+  - MR
 aliases:
   - cranial nerve denervation atrophy
   - motor cranial nerve

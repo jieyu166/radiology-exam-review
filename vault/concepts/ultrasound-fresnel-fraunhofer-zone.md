@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-fresnel-fraunhofer-zone]
+concepts:
+  - ultrasound-fresnel-fraunhofer-zone
 name: Ultrasound Beam — Fresnel (Near) vs Fraunhofer (Far) Zone
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - Fraunhofer zone
   - Fresnel zone

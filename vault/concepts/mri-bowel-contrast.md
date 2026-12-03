@@ -1,7 +1,10 @@
 ---
-concepts: [mri-bowel-contrast]
+concepts:
+  - mri-bowel-contrast
 name: MRI Bowel / Oral Contrast Agents (Positive / Negative / Biphasic)
-subspecialty: [Physics, ABD]
+subspecialty:
+  - Physics
+  - ABD
 aliases:
   - MRI bowel contrast
   - oral MR contrast

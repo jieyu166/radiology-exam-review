@@ -1,7 +1,9 @@
 ---
-concepts: [pca-branches]
+concepts:
+  - pca-branches
 name: Posterior Cerebral Artery — Branches
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - posterior cerebral artery branches
   - PCA branches

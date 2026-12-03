@@ -1,7 +1,9 @@
 ---
-concepts: [male-urethra-anatomy]
+concepts:
+  - male-urethra-anatomy
 name: Male Urethra — Segmental Anatomy
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - Pars Nuda
   - prostatic urethra

@@ -1,7 +1,10 @@
 ---
-concepts: [atlantodental-interval]
+concepts:
+  - atlantodental-interval
 name: Atlantodental Interval (ADI)
-subspecialty: [MSK, NR]
+subspecialty:
+  - MSK
+  - NR
 aliases:
   - atlantodental interval
   - ADI

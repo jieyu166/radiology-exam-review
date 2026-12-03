@@ -1,7 +1,9 @@
 ---
-concepts: [ovarian-lesion-t2-signal]
+concepts:
+  - ovarian-lesion-t2-signal
 name: Ovarian Lesions — T2 Signal Intensity Classification
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - T2 hypointense ovarian lesion
   - T2 shading sign

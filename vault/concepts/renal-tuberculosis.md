@@ -1,7 +1,9 @@
 ---
-concepts: [renal-tuberculosis]
+concepts:
+  - renal-tuberculosis
 name: Renal Tuberculosis — Characteristic Findings
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - renal TB
   - genitourinary tuberculosis

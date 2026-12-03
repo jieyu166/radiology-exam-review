@@ -1,7 +1,9 @@
 ---
-concepts: [chronic-venous-insufficiency]
+concepts:
+  - chronic-venous-insufficiency
 name: Chronic Venous Insufficiency (CVI)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - CVI
   - 慢性靜脈功能不全

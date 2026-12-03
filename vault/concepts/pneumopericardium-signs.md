@@ -1,7 +1,9 @@
 ---
-concepts: [pneumopericardium-signs]
+concepts:
+  - pneumopericardium-signs
 name: Air-related Chest Radiograph Signs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - continuous diaphragm sign
   - pneumopericardium

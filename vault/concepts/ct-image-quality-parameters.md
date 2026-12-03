@@ -1,7 +1,9 @@
 ---
-concepts: [ct-image-quality-parameters]
+concepts:
+  - ct-image-quality-parameters
 name: CT Image Quality — Low Contrast, Noise & Spatial Resolution
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - CT low contrast detectability
   - CT noise SNR
@@ -9,7 +11,7 @@ aliases:
   - 電腦斷層影像品質
 dateRev: 2026-07-02
 nonImaging: true
-nonImagingReason: "CT影像品質物理參數（低對比/雜訊/解析度取捨），非影像判讀"
+nonImagingReason: CT影像品質物理參數（低對比/雜訊/解析度取捨），非影像判讀
 ---
 
 # ct-image-quality-parameters

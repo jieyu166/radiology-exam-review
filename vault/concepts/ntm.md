@@ -1,7 +1,9 @@
 ---
-concepts: [ntm]
+concepts:
+  - ntm
 name: Nontuberculous Mycobacterial (NTM/MAC) Pulmonary Infection
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - nontuberculous mycobacteria
   - NTM

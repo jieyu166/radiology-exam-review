@@ -1,7 +1,9 @@
 ---
-concepts: [pleural-calcification]
+concepts:
+  - pleural-calcification
 name: Causes of Pleural Calcification
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pleural plaque calcification
   - talcosis

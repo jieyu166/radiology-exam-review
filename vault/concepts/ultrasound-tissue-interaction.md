@@ -1,7 +1,10 @@
 ---
-concepts: [ultrasound-tissue-interaction]
+concepts:
+  - ultrasound-tissue-interaction
 name: Ultrasound–Tissue Interaction (Impedance / Scattering)
-subspecialty: [US, Physics]
+subspecialty:
+  - US
+  - Physics
 aliases:
   - acoustic impedance
   - scattering echogenicity

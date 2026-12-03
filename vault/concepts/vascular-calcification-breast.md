@@ -1,7 +1,9 @@
 ---
-concepts: [vascular-calcification-breast]
+concepts:
+  - vascular-calcification-breast
 name: Vascular Calcification (Breast)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - 乳房血管鈣化
 dateRev: 2026-07-02

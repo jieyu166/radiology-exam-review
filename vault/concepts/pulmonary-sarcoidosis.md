@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-sarcoidosis]
+concepts:
+  - pulmonary-sarcoidosis
 name: Pulmonary Sarcoidosis
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - pulmonary sarcoidosis
   - thoracic sarcoidosis

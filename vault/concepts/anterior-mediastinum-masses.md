@@ -1,7 +1,9 @@
 ---
-concepts: [anterior-mediastinum-masses]
+concepts:
+  - anterior-mediastinum-masses
 name: Anterior Mediastinum Masses
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 前縱膈腔腫塊
   - prevascular mediastinal masses

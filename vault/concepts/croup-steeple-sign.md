@@ -1,7 +1,9 @@
 ---
-concepts: [croup-steeple-sign]
+concepts:
+  - croup-steeple-sign
 name: Croup — Steeple Sign
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - steeple sign
   - croup radiograph

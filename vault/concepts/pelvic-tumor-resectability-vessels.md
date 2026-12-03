@@ -1,7 +1,9 @@
 ---
-concepts: [pelvic-tumor-resectability-vessels]
+concepts:
+  - pelvic-tumor-resectability-vessels
 name: Pelvic Tumor Resectability — Iliac Vessel Involvement
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - pelvic tumor resectability
   - iliac vessel encasement

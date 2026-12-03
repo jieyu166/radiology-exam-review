@@ -1,7 +1,10 @@
 ---
-concepts: [standing-arterial-wave]
+concepts:
+  - standing-arterial-wave
 name: Standing (Stationary) Arterial Wave — Angiographic Artifact
-subspecialty: [IR, CV]
+subspecialty:
+  - IR
+  - CV
 aliases:
   - standing arterial wave
   - stationary wave artifact

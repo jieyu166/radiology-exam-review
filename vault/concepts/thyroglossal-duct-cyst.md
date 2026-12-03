@@ -1,7 +1,10 @@
 ---
-concepts: [thyroglossal-duct-cyst]
+concepts:
+  - thyroglossal-duct-cyst
 name: Thyroglossal Duct Cyst (TDC) — Ultrasound Features
-subspecialty: [US, H&N]
+subspecialty:
+  - US
+  - H&N
 aliases:
   - thyroglossal duct cyst
   - TDC

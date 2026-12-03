@@ -1,7 +1,9 @@
 ---
-concepts: [transcatheter-mitral-valve-replacement]
+concepts:
+  - transcatheter-mitral-valve-replacement
 name: Transcatheter Mitral Valve Replacement (TMVR) — Pre-procedural CT
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - TMVR
   - transcatheter mitral valve replacement

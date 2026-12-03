@@ -1,7 +1,9 @@
 ---
-concepts: [mri-flow-and-diffusion-artifacts]
+concepts:
+  - mri-flow-and-diffusion-artifacts
 name: MRI Diffusion Artifacts & Flow-Related Enhancement
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - diffusion MRI artifacts
   - flow-related enhancement

@@ -1,7 +1,9 @@
 ---
-concepts: [tumor-ablation]
+concepts:
+  - tumor-ablation
 name: Percutaneous Tumor Ablation — Principles
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - percutaneous tumor ablation
   - cryoablation

@@ -1,7 +1,9 @@
 ---
-concepts: [pediatric-lgg-genetics]
+concepts:
+  - pediatric-lgg-genetics
 name: Pediatric Low-Grade Glioma Genetics
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - LGG genetics
   - BRAF mutation glioma

@@ -1,7 +1,9 @@
 ---
-concepts: [mri-vessel-wall-imaging]
+concepts:
+  - mri-vessel-wall-imaging
 name: MR Vessel Wall Imaging (Intracranial VW-MRI)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - vessel wall imaging
   - VW-MRI

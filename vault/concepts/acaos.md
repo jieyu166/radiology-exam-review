@@ -1,7 +1,9 @@
 ---
-concepts: [acaos]
+concepts:
+  - acaos
 name: Anomalous Coronary Artery from Opposite Sinus (ACAOS)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - ACAOS
   - anomalous origin coronary artery

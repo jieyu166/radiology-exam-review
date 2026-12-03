@@ -1,7 +1,9 @@
 ---
-concepts: [adnexal-tumor-claw-sign]
+concepts:
+  - adnexal-tumor-claw-sign
 name: Adnexal Tumor — Ovarian vs Uterine Origin
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - claw sign
   - beak sign

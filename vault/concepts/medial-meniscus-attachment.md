@@ -1,7 +1,9 @@
 ---
-concepts: [medial-meniscus-attachment]
+concepts:
+  - medial-meniscus-attachment
 name: Medial Meniscus — Attachment & Vulnerability
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - medial meniscus tear
   - tibial collateral ligament meniscus

@@ -1,7 +1,9 @@
 ---
-concepts: [myocardial-t1-mapping]
+concepts:
+  - myocardial-t1-mapping
 name: Myocardial T1 Mapping & ECV
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - native T1
   - postcontrast T1

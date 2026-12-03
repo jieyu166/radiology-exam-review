@@ -1,9 +1,12 @@
 ---
-concepts: [synthetic-mammography]
+concepts:
+  - synthetic-mammography
 name: Synthetic Mammography (SM)
-subspecialty: [Breast, Physics]
+subspecialty:
+  - Breast
+  - Physics
 nonImaging: true
-nonImagingReason: "合成乳房攝影之影像重建技術與優缺點主題，重點在成像原理而非單一疾病影像判讀。"
+nonImagingReason: 合成乳房攝影之影像重建技術與優缺點主題，重點在成像原理而非單一疾病影像判讀。
 aliases:
   - SM
   - synthesized 2D mammogram

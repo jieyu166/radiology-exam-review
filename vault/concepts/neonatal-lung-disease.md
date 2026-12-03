@@ -1,7 +1,10 @@
 ---
-concepts: [neonatal-lung-disease]
+concepts:
+  - neonatal-lung-disease
 name: Neonatal Lung Disease — HMD, TTN, MAS
-subspecialty: [PED, CH]
+subspecialty:
+  - PED
+  - CH
 aliases:
   - hyaline membrane disease
   - transient tachypnea of newborn

@@ -1,7 +1,10 @@
 ---
-concepts: [varicocele]
+concepts:
+  - varicocele
 name: Varicocele
-subspecialty: [GU, US]
+subspecialty:
+  - GU
+  - US
 aliases:
   - varicocele
   - pampiniform plexus dilatation

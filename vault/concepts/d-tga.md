@@ -1,7 +1,10 @@
 ---
-concepts: [d-tga]
+concepts:
+  - d-tga
 name: D-Transposition of the Great Arteries
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - D-transposition
   - d-TGA

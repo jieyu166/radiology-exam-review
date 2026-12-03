@@ -1,7 +1,10 @@
 ---
-concepts: [innominate-artery-compression]
+concepts:
+  - innominate-artery-compression
 name: Innominate Artery Compression Syndrome
-subspecialty: [CH, PED]
+subspecialty:
+  - CH
+  - PED
 aliases:
   - innominate artery compression syndrome
   - brachiocephalic artery compression syndrome

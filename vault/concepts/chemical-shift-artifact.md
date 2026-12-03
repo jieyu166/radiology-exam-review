@@ -1,7 +1,10 @@
 ---
-concepts: [chemical-shift-artifact]
+concepts:
+  - chemical-shift-artifact
 name: MRI Chemical Shift Artifact
-subspecialty: [NR, ABD]
+subspecialty:
+  - NR
+  - ABD
 aliases:
   - chemical shift artifact
   - India ink artifact

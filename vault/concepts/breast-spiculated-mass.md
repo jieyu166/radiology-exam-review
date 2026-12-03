@@ -1,7 +1,9 @@
 ---
-concepts: [breast-spiculated-mass]
+concepts:
+  - breast-spiculated-mass
 name: Spiculated Breast Mass (Differential Diagnosis)
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - spiculated mass
   - radial scar

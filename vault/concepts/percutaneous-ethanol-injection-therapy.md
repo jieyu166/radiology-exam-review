@@ -1,7 +1,9 @@
 ---
-concepts: [percutaneous-ethanol-injection-therapy]
+concepts:
+  - percutaneous-ethanol-injection-therapy
 name: Percutaneous Ethanol Injection Therapy (PEIT) for Hepatic Tumors
-subspecialty: [IR]
+subspecialty:
+  - IR
 aliases:
   - PEIT
   - ethanol ablation liver

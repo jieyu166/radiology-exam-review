@@ -1,7 +1,9 @@
 ---
-concepts: [small-bowel-disease-distribution]
+concepts:
+  - small-bowel-disease-distribution
 name: Small Bowel Disease — Segmental Distribution
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - small bowel disease distribution
   - giardiasis duodenum jejunum

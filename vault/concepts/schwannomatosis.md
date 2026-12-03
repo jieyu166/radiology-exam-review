@@ -1,7 +1,9 @@
 ---
-concepts: [schwannomatosis]
+concepts:
+  - schwannomatosis
 name: Schwannomatosis (vs NF2)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - schwannomatosis
   - SMARCB1

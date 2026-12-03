@@ -1,7 +1,9 @@
 ---
-concepts: [extrapulmonary-lesion-signs]
+concepts:
+  - extrapulmonary-lesion-signs
 name: Extrapulmonary (Pleural/Chest Wall) Lesion Signs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - extrapulmonary lesion
   - incomplete border sign

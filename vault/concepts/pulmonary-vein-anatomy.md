@@ -1,7 +1,9 @@
 ---
-concepts: [pulmonary-vein-anatomy]
+concepts:
+  - pulmonary-vein-anatomy
 name: Normal Pulmonary Vein Anatomy
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pulmonary venous anatomy
   - normal pulmonary vein anatomy

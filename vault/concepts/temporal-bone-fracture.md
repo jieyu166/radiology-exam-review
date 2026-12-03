@@ -1,7 +1,9 @@
 ---
-concepts: [temporal-bone-fracture]
+concepts:
+  - temporal-bone-fracture
 name: Temporal Bone Fracture
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - temporal bone fracture
   - 顳骨骨折

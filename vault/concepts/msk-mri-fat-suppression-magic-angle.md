@@ -1,7 +1,9 @@
 ---
-concepts: [msk-mri-fat-suppression-magic-angle]
+concepts:
+  - msk-mri-fat-suppression-magic-angle
 name: MSK MRI — Fat Suppression & Magic Angle
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - magic angle artifact
   - fat suppression MRI

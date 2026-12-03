@@ -1,7 +1,9 @@
 ---
-concepts: [liver-living-donor-imaging]
+concepts:
+  - liver-living-donor-imaging
 name: Living Liver Donor — Preoperative Imaging Evaluation
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - living liver donor imaging
   - liver donor evaluation

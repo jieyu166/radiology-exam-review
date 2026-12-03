@@ -1,7 +1,10 @@
 ---
-concepts: [ceus-microbubble-agents]
+concepts:
+  - ceus-microbubble-agents
 name: CEUS Microbubble Contrast Agents
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - CEUS microbubbles
   - ultrasound contrast agent

@@ -1,7 +1,9 @@
 ---
-concepts: [fracture-terminology]
+concepts:
+  - fracture-terminology
 name: Fracture Terminology — Definitions
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - open fracture definition
   - fatigue fracture vs insufficiency fracture

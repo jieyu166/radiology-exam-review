@@ -1,7 +1,10 @@
 ---
-concepts: [acute-chest-pain-ct]
+concepts:
+  - acute-chest-pain-ct
 name: Acute Chest Pain — CT Causes & Triple Rule-Out
-subspecialty: [CH, CV]
+subspecialty:
+  - CH
+  - CV
 aliases:
   - acute chest pain CT
   - triple rule-out CT

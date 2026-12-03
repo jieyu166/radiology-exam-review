@@ -1,7 +1,9 @@
 ---
-concepts: [prostate-mpmri]
+concepts:
+  - prostate-mpmri
 name: Multiparametric Prostate MRI (mpMRI / PI-RADS)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - multiparametric prostate MRI
   - mpMRI

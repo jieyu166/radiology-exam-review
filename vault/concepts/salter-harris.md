@@ -1,7 +1,10 @@
 ---
-concepts: [salter-harris]
+concepts:
+  - salter-harris
 name: Salter-Harris Classification
-subspecialty: [MSK, PED]
+subspecialty:
+  - MSK
+  - PED
 aliases:
   - Salter-Harris classification
   - growth plate fracture

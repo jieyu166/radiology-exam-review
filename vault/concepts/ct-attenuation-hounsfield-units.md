@@ -1,7 +1,9 @@
 ---
-concepts: [ct-attenuation-hounsfield-units]
+concepts:
+  - ct-attenuation-hounsfield-units
 name: CT Attenuation — Hounsfield Units
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - Hounsfield units
   - HU
@@ -9,7 +11,7 @@ aliases:
   - normal lung parenchyma HU
   - 電腦斷層衰減值
 nonImaging: true
-nonImagingReason: "CT物理基礎原理，非個案影像判讀"
+nonImagingReason: CT物理基礎原理，非個案影像判讀
 dateRev: 2026-07-10
 ---
 

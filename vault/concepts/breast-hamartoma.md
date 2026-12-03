@@ -1,7 +1,9 @@
 ---
-concepts: [breast-hamartoma]
+concepts:
+  - breast-hamartoma
 name: Breast Hamartoma
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - fibroadenolipoma
   - breast within a breast

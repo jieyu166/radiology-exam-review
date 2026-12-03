@@ -1,7 +1,9 @@
 ---
-concepts: [small-airway-disease-imaging]
+concepts:
+  - small-airway-disease-imaging
 name: Small Airway Disease Imaging
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - 小氣道疾病影像
   - air trapping mosaic

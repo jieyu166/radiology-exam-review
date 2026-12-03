@@ -1,8 +1,13 @@
 ---
-concepts: [rotator-cuff-interval]
+concepts:
+  - rotator-cuff-interval
 name: Rotator Cuff Interval
-subspecialty: [MSK]
-aliases: [rotator cuff interval, rotator interval, 旋轉肌間隙]
+subspecialty:
+  - MSK
+aliases:
+  - rotator cuff interval
+  - rotator interval
+  - 旋轉肌間隙
 dateRev: 2026-07-01
 ---
 

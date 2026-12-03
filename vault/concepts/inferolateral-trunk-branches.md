@@ -1,7 +1,9 @@
 ---
-concepts: [inferolateral-trunk-branches]
+concepts:
+  - inferolateral-trunk-branches
 name: Inferolateral Trunk (ILT) — Branches & Anastomoses
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - inferolateral trunk
   - ILT

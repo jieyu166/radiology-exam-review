@@ -1,7 +1,10 @@
 ---
-concepts: [dvt-management-thrombolysis]
+concepts:
+  - dvt-management-thrombolysis
 name: Deep Vein Thrombosis — Catheter-Directed Thrombolysis Management
-subspecialty: [IR, CV]
+subspecialty:
+  - IR
+  - CV
 aliases:
   - DVT thrombolysis
   - catheter-directed thrombolysis

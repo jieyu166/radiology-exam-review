@@ -1,7 +1,10 @@
 ---
-concepts: [contrast-enhanced-ultrasound]
+concepts:
+  - contrast-enhanced-ultrasound
 name: Contrast-Enhanced Ultrasound (CEUS) & Microbubbles
-subspecialty: [Physics, ABD]
+subspecialty:
+  - Physics
+  - ABD
 aliases:
   - contrast-enhanced ultrasound
   - CEUS

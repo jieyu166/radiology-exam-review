@@ -1,7 +1,9 @@
 ---
-concepts: [hypertrophic-cardiomyopathy]
+concepts:
+  - hypertrophic-cardiomyopathy
 name: Hypertrophic Cardiomyopathy (HCM)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - hypertrophic cardiomyopathy
   - HCM

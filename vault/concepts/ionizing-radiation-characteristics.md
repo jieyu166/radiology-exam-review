@@ -1,7 +1,9 @@
 ---
-concepts: [ionizing-radiation-characteristics]
+concepts:
+  - ionizing-radiation-characteristics
 name: Ionizing Radiation — Basic Characteristics
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - ionizing radiation characteristics
   - 游離輻射特性

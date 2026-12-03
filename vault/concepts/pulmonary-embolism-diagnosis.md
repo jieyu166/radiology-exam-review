@@ -1,8 +1,12 @@
 ---
-concepts: [pulmonary-embolism-diagnosis]
+concepts:
+  - pulmonary-embolism-diagnosis
 name: Pulmonary Embolism Diagnosis
-subspecialty: [CH]
-modality: [CT, XR]
+subspecialty:
+  - CH
+modality:
+  - CT
+  - XR
 aliases:
   - PE diagnosis
   - CTPA

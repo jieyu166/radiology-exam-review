@@ -1,7 +1,10 @@
 ---
-concepts: [liver-ultrasound-findings]
+concepts:
+  - liver-ultrasound-findings
 name: Liver Ultrasound — Key Findings
-subspecialty: [US, ABD]
+subspecialty:
+  - US
+  - ABD
 aliases:
   - liver ultrasound
   - Morrison pouch

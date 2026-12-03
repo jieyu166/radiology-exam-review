@@ -1,7 +1,9 @@
 ---
-concepts: [dce-mri-perfusion]
+concepts:
+  - dce-mri-perfusion
 name: Dynamic Contrast-Enhanced (DCE) MR Perfusion
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - DCE-MRI
   - dynamic contrast enhanced MRI

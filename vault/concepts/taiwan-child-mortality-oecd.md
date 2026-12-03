@@ -1,14 +1,16 @@
 ---
-concepts: [taiwan-child-mortality-oecd]
+concepts:
+  - taiwan-child-mortality-oecd
 name: Taiwan 1-4y Child Mortality — OECD Comparison
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - Taiwan child mortality rank
   - OECD health safety 2012
   - 台灣兒童死亡率OECD排名
 dateRev: 2026-07-01
 nonImaging: true
-nonImagingReason: "公共衛生統計題，非影像診斷內容"
+nonImagingReason: 公共衛生統計題，非影像診斷內容
 ---
 
 # taiwan-child-mortality-oecd

@@ -1,7 +1,9 @@
 ---
-concepts: [adrenal-imaging]
+concepts:
+  - adrenal-imaging
 name: Adrenal Lesions — Tumor-like & Misc (RG 2014)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - adrenal nodular hyperplasia
   - adrenal pseudocyst

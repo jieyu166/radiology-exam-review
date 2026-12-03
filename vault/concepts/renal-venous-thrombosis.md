@@ -1,7 +1,9 @@
 ---
-concepts: [renal-venous-thrombosis]
+concepts:
+  - renal-venous-thrombosis
 name: Renal Venous Thrombosis
-subspecialty: [GU]
+subspecialty:
+  - GU
 aliases:
   - renal vein thrombosis
   - RVT

@@ -1,7 +1,9 @@
 ---
-concepts: [rapidly-progressive-dementia]
+concepts:
+  - rapidly-progressive-dementia
 name: Rapidly Progressive Dementia
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - RPD
   - 快速進展性失智

@@ -1,7 +1,9 @@
 ---
-concepts: [lung-disease-distribution]
+concepts:
+  - lung-disease-distribution
 name: Lung Disease Zonal Distribution
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - lung zonal distribution
   - upper vs lower zone lung disease

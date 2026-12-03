@@ -1,7 +1,9 @@
 ---
-concepts: [ct-urography]
+concepts:
+  - ct-urography
 name: CT Urography (CTU)
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - CT urography
   - CTU

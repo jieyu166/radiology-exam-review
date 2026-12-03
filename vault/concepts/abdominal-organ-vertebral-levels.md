@@ -1,7 +1,9 @@
 ---
-concepts: [abdominal-organ-vertebral-levels]
+concepts:
+  - abdominal-organ-vertebral-levels
 name: Abdominal Organ Vertebral Level Landmarks
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - vertebral level anatomy
   - transpyloric plane

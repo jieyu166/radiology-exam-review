@@ -1,7 +1,9 @@
 ---
-concepts: [dysmyelinating-u-fiber]
+concepts:
+  - dysmyelinating-u-fiber
 name: Dysmyelinating Disorders and U-fibers
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - 脫髓鞘疾病 U-fiber
   - subcortical U-fiber sparing

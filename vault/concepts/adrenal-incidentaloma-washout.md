@@ -1,7 +1,9 @@
 ---
-concepts: [adrenal-incidentaloma-washout]
+concepts:
+  - adrenal-incidentaloma-washout
 name: Adrenal Incidentaloma — CT Washout Protocol
-subspecialty: [ABD]
+subspecialty:
+  - ABD
 aliases:
   - adrenal washout
   - adrenal adenoma CT

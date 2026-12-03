@@ -1,7 +1,9 @@
 ---
-concepts: [axillary-adenopathy-mammography]
+concepts:
+  - axillary-adenopathy-mammography
 name: Axillary Adenopathy at Mammography — BI-RADS Assessment
-subspecialty: [Breast]
+subspecialty:
+  - Breast
 aliases:
   - axillary adenopathy mammography
   - axillary lymphadenopathy BI-RADS

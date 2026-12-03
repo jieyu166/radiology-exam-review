@@ -1,7 +1,9 @@
 ---
-concepts: [pericardial-calcification]
+concepts:
+  - pericardial-calcification
 name: Pericardial Calcification (Causes)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pericardial calcification
   - calcified pericardium

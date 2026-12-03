@@ -1,7 +1,10 @@
 ---
-concepts: [aortic-arch-anomalies]
+concepts:
+  - aortic-arch-anomalies
 name: Aortic Arch Anomalies
-subspecialty: [CV, PED]
+subspecialty:
+  - CV
+  - PED
 aliases:
   - aortic arch anomalies
   - aberrant subclavian artery

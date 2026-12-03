@@ -1,7 +1,9 @@
 ---
-concepts: [primary-pericardial-malignancy]
+concepts:
+  - primary-pericardial-malignancy
 name: Primary Malignant Pericardial Neoplasm (Pericardial Mesothelioma)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - pericardial mesothelioma
   - primary pericardial tumor

@@ -1,7 +1,10 @@
 ---
-concepts: [postpartum-hemorrhage-embolization]
+concepts:
+  - postpartum-hemorrhage-embolization
 name: Transarterial Embolization (TAE) for Postpartum Hemorrhage
-subspecialty: [IR, ABD]
+subspecialty:
+  - IR
+  - ABD
 aliases:
   - TAE for PPH
   - uterine artery embolization postpartum

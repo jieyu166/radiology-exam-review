@@ -1,7 +1,10 @@
 ---
-concepts: [cervical-radiculopathy]
+concepts:
+  - cervical-radiculopathy
 name: Cervical Radiculopathy — Dermatomal Localization
-subspecialty: [MSK, NR]
+subspecialty:
+  - MSK
+  - NR
 aliases:
   - cervical nerve root compression
   - dermatome

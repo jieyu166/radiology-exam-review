@@ -1,14 +1,16 @@
 ---
-concepts: [intrathecal-contrast-media]
+concepts:
+  - intrathecal-contrast-media
 name: Intrathecal Contrast Media (Iodinated)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - intrathecal contrast
   - myelography contrast
   - 脊髓造影對比劑
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "碘對比劑核准適應症/法規主題，非影像判讀"
+nonImagingReason: 碘對比劑核准適應症/法規主題，非影像判讀
 ---
 
 # intrathecal-contrast-media

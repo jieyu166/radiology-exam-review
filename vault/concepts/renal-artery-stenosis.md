@@ -1,7 +1,10 @@
 ---
-concepts: [renal-artery-stenosis]
+concepts:
+  - renal-artery-stenosis
 name: Renal Artery Stenosis (Doppler & Revascularization)
-subspecialty: [US, IR]
+subspecialty:
+  - US
+  - IR
 aliases:
   - renal artery stenosis
   - RAS

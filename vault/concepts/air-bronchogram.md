@@ -1,7 +1,9 @@
 ---
-concepts: [air-bronchogram]
+concepts:
+  - air-bronchogram
 name: Air Bronchogram — Causes
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - air bronchogram
   - 支氣管充氣徵

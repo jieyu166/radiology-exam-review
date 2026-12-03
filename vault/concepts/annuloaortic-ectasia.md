@@ -1,7 +1,9 @@
 ---
-concepts: [annuloaortic-ectasia]
+concepts:
+  - annuloaortic-ectasia
 name: Annuloaortic Ectasia
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - annuloaortic ectasia
   - tulip bulb aorta

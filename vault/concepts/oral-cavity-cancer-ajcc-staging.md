@@ -1,7 +1,9 @@
 ---
-concepts: [oral-cavity-cancer-ajcc-staging]
+concepts:
+  - oral-cavity-cancer-ajcc-staging
 name: Oral Cavity Cancer — AJCC 8th Edition T/N Staging
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - AJCC 8th oral cavity
   - oral tongue SCC

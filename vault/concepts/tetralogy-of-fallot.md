@@ -1,7 +1,9 @@
 ---
-concepts: [tetralogy-of-fallot]
+concepts:
+  - tetralogy-of-fallot
 name: Tetralogy of Fallot (Associated Anomalies)
-subspecialty: [CV]
+subspecialty:
+  - CV
 aliases:
   - tetralogy of Fallot
   - TOF

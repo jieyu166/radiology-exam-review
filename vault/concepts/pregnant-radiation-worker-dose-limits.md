@@ -1,14 +1,16 @@
 ---
-concepts: [pregnant-radiation-worker-dose-limits]
+concepts:
+  - pregnant-radiation-worker-dose-limits
 name: Pregnant Radiation Worker — Dose Limits (游離輻射防護安全標準第11條)
-subspecialty: [Physics]
+subspecialty:
+  - Physics
 aliases:
   - 懷孕輻射工作人員劑量限度
   - fetal dose limit
   - 游離輻射防護安全標準第11條
 dateRev: 2026-07-03
 nonImaging: true
-nonImagingReason: "輻射防護法規主題，非影像判讀"
+nonImagingReason: 輻射防護法規主題，非影像判讀
 same:
   - "[[radiation-deterministic-effects]]"
 ---

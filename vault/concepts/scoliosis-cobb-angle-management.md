@@ -1,7 +1,9 @@
 ---
-concepts: [scoliosis-cobb-angle-management]
+concepts:
+  - scoliosis-cobb-angle-management
 name: Scoliosis — Cobb Angle Treatment Thresholds (Observation / Bracing / Surgery)
-subspecialty: [MSK]
+subspecialty:
+  - MSK
 aliases:
   - scoliosis management
   - scoliosis Cobb angle treatment

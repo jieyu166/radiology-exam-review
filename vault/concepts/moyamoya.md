@@ -1,7 +1,9 @@
 ---
-concepts: [moyamoya]
+concepts:
+  - moyamoya
 name: Moyamoya Disease (Suzuki Staging)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - moyamoya disease
   - Suzuki staging

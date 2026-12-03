@@ -1,7 +1,10 @@
 ---
-concepts: [brachial-plexus-anatomy]
+concepts:
+  - brachial-plexus-anatomy
 name: Brachial Plexus Anatomy
-subspecialty: [MSK, NR]
+subspecialty:
+  - MSK
+  - NR
 aliases:
   - brachial plexus
   - roots trunks divisions cords

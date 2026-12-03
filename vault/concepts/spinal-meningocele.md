@@ -1,7 +1,9 @@
 ---
-concepts: [spinal-meningocele]
+concepts:
+  - spinal-meningocele
 name: Spinal Meningocele
-subspecialty: [PED]
+subspecialty:
+  - PED
 aliases:
   - spinal meningocele
   - dorsal meningocele

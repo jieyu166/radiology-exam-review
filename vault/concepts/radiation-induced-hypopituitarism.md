@@ -1,7 +1,9 @@
 ---
-concepts: [radiation-induced-hypopituitarism]
+concepts:
+  - radiation-induced-hypopituitarism
 name: Radiation-induced Hypopituitarism (Neuroendocrine Sequelae)
-subspecialty: [NR]
+subspecialty:
+  - NR
 aliases:
   - radiation-induced hypopituitarism
   - radiation-induced endocrinopathy

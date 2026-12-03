@@ -1,7 +1,9 @@
 ---
-concepts: [fast-exam]
+concepts:
+  - fast-exam
 name: FAST / E-FAST Ultrasound (Free Fluid in Trauma)
-subspecialty: [US]
+subspecialty:
+  - US
 aliases:
   - FAST
   - FAST scan

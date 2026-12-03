@@ -1,7 +1,9 @@
 ---
-concepts: [chest-radiographic-signs]
+concepts:
+  - chest-radiographic-signs
 name: Chest Radiographic Signs — Sign/Etiology Pairs
-subspecialty: [CH]
+subspecialty:
+  - CH
 aliases:
   - hilum convergence sign
   - Luftsichel sign
