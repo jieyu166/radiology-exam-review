@@ -73,3 +73,23 @@ assert(configured.includes('#/card?qid=2018-419') && configured.includes('#/conc
 context.NoteRenderer.setLinkIndexes(null);
 assert(context.NoteRenderer.render('[[2018-419]]').includes('href="#/concept/2018-419"'), 'without indexes the legacy behaviour is retained');
 console.log('note renderer wikilink tests passed');
+
+// Reviewed summary figures are labelled as AI illustrations below the image.
+const aiCaption = 'AI 示意圖，非真實影像';
+const reviewed = context.NoteRenderer.render('> [!info] Summary 圖・醫師已覆核（v2）\n> ![Summary 圖：腹部 Sarcoidosis](https://img-hosting.jieyu166.workers.dev/i/f0uggmc.png)\n> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/f0uggmc.png)');
+assert(reviewed.includes('<span class="note-ai-figure"><img class="note-image" src="https://img-hosting.jieyu166.workers.dev/i/f0uggmc.png"'), 'reviewed summary image is wrapped');
+assert(reviewed.includes(`<small class="note-ai-caption">${aiCaption}</small></span>`), 'caption follows the image');
+assert((reviewed.match(/note-ai-caption/g) || []).length === 1, 'link to the full-size image is not captioned');
+const reviewedEmbed = context.NoteRenderer.render('> [!INFO] Summary 圖・醫師已覆核\n> ![[sum.png]]', { record: { embeds: [{ target: 'sum.png', resolvedPath: 'assets/sum.png' }] }, assetBase: '' });
+assert(reviewedEmbed.includes('src="assets/sum.png"') && reviewedEmbed.includes(aiCaption), 'embedded reviewed summary image is captioned');
+for (const plain of [
+  '![一般圖](https://example.com/a.png)',
+  '> [!info] 參考圖\n> ![x](https://example.com/a.png)',
+  '> [!info] Summary 圖・待覆核\n> ![x](https://example.com/a.png)',
+  '> [!note] Summary 圖・醫師已覆核\n> ![x](https://example.com/a.png)',
+]) {
+  assert(!context.NoteRenderer.render(plain).includes('note-ai-caption'), 'no caption outside reviewed summary callouts: ' + plain);
+}
+const after = context.NoteRenderer.render('> [!info] Summary 圖・醫師已覆核\n> ![a](https://example.com/a.png)\n\n![b](https://example.com/b.png)');
+assert((after.match(/note-ai-caption/g) || []).length === 1, 'images after the callout are not captioned');
+console.log('note renderer summary figure tests passed');

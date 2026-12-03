@@ -11,17 +11,53 @@ const ContentStore = (function () {
     relations: 'indexes/relations.json',
     search: 'indexes/search.json',
   };
+  // Revalidate with ETag/Last-Modified instead of re-downloading unchanged JSON.
+  const FETCH_OPTIONS = { cache: 'no-cache' };
   let _base = null;
+  let _allowFallback = false;
   let _manifestPromise = null;
   let _indexesPromise = null;
+  let _searchPromise = null;
   const _recordCache = new Map();
   const _rawCache = new Map();
 
+  function _normalizeBase(value) {
+    const trimmed = String(value).trim().replace(/\\/g, '/').replace(/^\/*/, '').replace(/\/*$/, '');
+    return trimmed ? trimmed + '/' : '';
+  }
+
+  /**
+   * Pure: decide the publication base from the deployment shape.
+   * `configured` is window.REX_PUBLICATION_BASE; `meta` is the content of
+   * <meta name="rex-publication-base"> (null when the tag is absent).
+   * build_static_site.py rewrites the meta to "" for the Pages/dist root, while the
+   * source index.html keeps "dist/" for a server started at the repository root.
+   */
+  function resolvePublicationBase(input) {
+    const options = input || {};
+    if (typeof options.configured === 'string' && options.configured.trim()) {
+      return { base: _normalizeBase(options.configured), allowFallback: false };
+    }
+    if (typeof options.meta === 'string') {
+      return { base: _normalizeBase(options.meta), allowFallback: false };
+    }
+    return { base: 'dist/', allowFallback: true };
+  }
+
+  function _readMeta() {
+    if (typeof document === 'undefined' || !document || typeof document.querySelector !== 'function') return null;
+    const tag = document.querySelector('meta[name="rex-publication-base"]');
+    return tag ? (tag.getAttribute('content') || '') : null;
+  }
+
   function _publicationBase() {
     if (_base !== null) return _base;
-    const configured = typeof window !== 'undefined' && window.REX_PUBLICATION_BASE;
-    const value = typeof configured === 'string' && configured.trim() ? configured.trim() : 'dist/';
-    _base = value.replace(/\\/g, '/').replace(/^\/*/, '').replace(/\/*$/, '') + '/';
+    const resolved = resolvePublicationBase({
+      configured: typeof window !== 'undefined' ? window.REX_PUBLICATION_BASE : undefined,
+      meta: _readMeta(),
+    });
+    _base = resolved.base;
+    _allowFallback = resolved.allowFallback;
     return _base;
   }
 
@@ -35,55 +71,80 @@ const ContentStore = (function () {
     return _publicationBase() + path;
   }
 
-  async function _json(path) {
+  async function _fetch(path) {
     const requestedBase = _publicationBase();
-    let response = await fetch(_url(path), { cache: 'no-store' });
-    if (!response.ok && response.status === 404 && requestedBase === 'dist/') {
+    const mayProbe = _allowFallback;
+    let response = await fetch(_url(path), FETCH_OPTIONS);
+    // Legacy probe: only when no deployment marker exists (e.g. an old index.html).
+    // Captured per request so concurrent index loads all retry at the root.
+    if (!response.ok && response.status === 404 && mayProbe && requestedBase === 'dist/') {
       _base = '';
-      response = await fetch(_url(path), { cache: 'no-store' });
+      response = await fetch(_url(path), FETCH_OPTIONS);
+      if (response.ok) _allowFallback = false;
     }
-    if (!response.ok) throw new Error('無法載入 publication JSON：' + path + ' (' + response.status + ')');
+    return response;
+  }
+
+  function _failure(kind, path, response) {
+    // 503 comes from the service worker when offline and the file was never cached.
+    if (response.status === 503) return new Error('目前離線，此內容尚未快取：' + path);
+    return new Error('無法載入 publication ' + kind + '：' + path + ' (' + response.status + ')');
+  }
+
+  async function _json(path) {
+    const response = await _fetch(path);
+    if (!response.ok) throw _failure('JSON', path, response);
     return response.json();
   }
 
   async function _text(path) {
-    const requestedBase = _publicationBase();
-    let response = await fetch(_url(path), { cache: 'no-store' });
-    if (!response.ok && response.status === 404 && requestedBase === 'dist/') {
-      _base = '';
-      response = await fetch(_url(path), { cache: 'no-store' });
-    }
-    if (!response.ok) throw new Error('無法載入 publication note：' + path + ' (' + response.status + ')');
+    const response = await _fetch(path);
+    if (!response.ok) throw _failure('note', path, response);
     return response.text();
   }
 
+  /** Manifest is only a fallback lookup now: index entries already carry recordPath/rawPath. */
   async function loadManifest() {
-    if (!_manifestPromise) _manifestPromise = _json('manifest.json');
+    if (!_manifestPromise) _manifestPromise = _json('manifest.json').catch(error => { _manifestPromise = null; throw error; });
     return _manifestPromise;
   }
 
   async function loadIndexes() {
     if (!_indexesPromise) {
       _indexesPromise = Promise.all([
-        loadManifest(),
         _json(INDEX_FILES.concepts),
         _json(INDEX_FILES.questions),
         _json(INDEX_FILES.relations),
-        _json(INDEX_FILES.search),
-      ]).then(([manifest, concepts, questions, relations, search]) => ({
-        manifest,
+      ]).then(([concepts, questions, relations]) => ({
         concepts,
         questions,
         relations,
-        search,
-      }));
+      })).catch(error => { _indexesPromise = null; throw error; });
     }
     return _indexesPromise;
   }
 
+  /** Search index is not needed for the first screen; load it on demand. */
+  async function loadSearchIndex() {
+    if (!_searchPromise) _searchPromise = _json(INDEX_FILES.search).catch(error => { _searchPromise = null; throw error; });
+    return _searchPromise;
+  }
+
+  function _findEntry(entries, id, kind) {
+    return (entries || []).find(item => item && item.id === id && (!kind || item.kind === kind)) || null;
+  }
+
   async function _entry(id, kind) {
     const data = await loadIndexes();
-    const entry = (data.manifest.entries || []).find(item => item && item.id === id && (!kind || item.kind === kind));
+    let entry = null;
+    if (!kind || kind === 'question') entry = _findEntry(data.questions && data.questions.entries, id, kind);
+    if (!entry && (!kind || kind === 'concept')) entry = _findEntry(data.concepts && data.concepts.entries, id, kind);
+    // Index entries normally carry recordPath/rawPath; consult the manifest only for an
+    // indexed entry without paths (older packages). Unknown ids never pull the manifest.
+    if (entry && (!entry.recordPath || !entry.rawPath)) {
+      const manifest = await loadManifest();
+      entry = _findEntry(manifest.entries, id, kind);
+    }
     if (!entry) return null;
     if (!_safePackagePath(entry.recordPath) || !_safePackagePath(entry.rawPath)) {
       throw new Error('publication entry path invalid：' + id);
@@ -136,16 +197,16 @@ const ContentStore = (function () {
   }
 
   async function search(query) {
-    const data = await loadIndexes();
+    const data = await loadSearchIndex();
     const needle = String(query || '').trim().toLowerCase();
-    if (!needle) return data.search.entries || [];
-    return (data.search.entries || []).filter(item => JSON.stringify(item).toLowerCase().includes(needle));
+    if (!needle) return data.entries || [];
+    return (data.entries || []).filter(item => JSON.stringify(item).toLowerCase().includes(needle));
   }
 
   function configure(options) {
     if (options && typeof options.base === 'string') {
-      _base = options.base;
-      _base = _base.replace(/\\/g, '/').replace(/^\/*/, '').replace(/\/*$/, '') + '/';
+      _base = _normalizeBase(options.base);
+      _allowFallback = false;
     }
     clearCache();
   }
@@ -153,6 +214,7 @@ const ContentStore = (function () {
   function clearCache() {
     _manifestPromise = null;
     _indexesPromise = null;
+    _searchPromise = null;
     _recordCache.clear();
     _rawCache.clear();
   }
@@ -160,6 +222,7 @@ const ContentStore = (function () {
   return {
     loadManifest,
     loadIndexes,
+    loadSearchIndex,
     getIndexes,
     getRecord,
     getRawNote,
@@ -169,6 +232,7 @@ const ContentStore = (function () {
     getRelations,
     search,
     getPublicationBase: _publicationBase,
+    resolvePublicationBase,
     configure,
     clearCache,
   };

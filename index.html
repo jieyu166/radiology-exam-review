@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://*.workers.dev http://127.0.0.1:8787 http://localhost:8787; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://rex-api.jieyu166.workers.dev http://127.0.0.1:8787 http://localhost:8787; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="rex-publication-base" content="dist/" />
   <title>放射科交換考題複習</title>
-  <link rel="stylesheet" href="css/main.css?v=wave2-20261204" />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="css/main.css?v=perf-20261204" />
 </head>
 <body>
 
@@ -200,6 +202,13 @@
         <input type="file" id="progress-import-file" accept="application/json" hidden />
       </div>
     </div>
+    <div class="settings-section" id="offline-section">
+      <h3 class="settings-subtitle">關於／快取</h3>
+      <div class="settings-row settings-actions">
+        <button class="btn btn-outline" id="offline-cache-clear-btn" type="button">清除離線快取</button>
+      </div>
+      <p class="settings-hint" id="offline-cache-status" role="status" hidden></p>
+    </div>
   </div>
 </div>
 
@@ -383,32 +392,33 @@
 <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
 <!-- ===== 載入 JS ===== -->
-<script src="https://cdn.jsdelivr.net/npm/ts-fsrs@5.4.2/dist/index.umd.js" integrity="sha384-i45WWZuHT8d0SsGTvLVWyTzhdBv5HC8FV4XO+Lh5VBFpzLoqhoqwKFxc+Vqa/1SA" crossorigin="anonymous"></script>
-<script src="js/config.js?v=progress-v3"></script>
-<script src="js/data-loader.js?v=wave2-20261204"></script>
-<script src="js/question-timer.js?v=progress-v3"></script>
-<script src="js/attempt-outbox.js?v=progress-v3"></script>
-<script src="js/sync-client.js?v=wave2-20261204"></script>
-<script src="js/scheduler/fsrs-adapter.js?v=scheduler-1"></script>
-<script src="js/scheduler/due-window.js?v=scheduler-1"></script>
-<script src="js/scheduler/queue-mix.js?v=scheduler-1"></script>
-<script src="js/scheduler/wrong-criterion.js?v=scheduler-1"></script>
-<script src="js/scheduler/calibration.js?v=scheduler-1"></script>
-<script src="js/scheduler/test-builder.js?v=scheduler-1"></script>
-<script src="js/scheduler/exam-resume.js?v=scheduler-1"></script>
-<script src="js/scheduler/weakness.js?v=scheduler-1"></script>
-<script src="js/scheduler/drill.js?v=scheduler-1"></script>
-<script src="js/scheduler/exam-insights.js?v=wave2-20261204"></script>
-<script src="js/scheduler/exam-pacing.js?v=wave2-20261204"></script>
-<script src="js/review-view.js?v=wave2-20261204"></script>
-<script src="js/analytics-view.js?v=scheduler-1"></script>
-<script src="js/exam-session.js?v=scheduler-1"></script>
-<script src="js/concept-filter.js?v=concept-filter-1"></script>
-<script src="js/content-store.js?v=vault-native"></script>
-<script src="js/note-renderer.js?v=newtab-20261010"></script>
-<script src="js/concept-display.js?v=wave2-20261204"></script>
-<script src="js/report-dialog.js?v=wave2-20261204"></script>
-<script src="js/vault-question-view.js?v=wave2-20261204"></script>
-<script src="js/vault-app.js?v=wave2-20261204"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/ts-fsrs@5.4.2/dist/index.umd.js" integrity="sha384-i45WWZuHT8d0SsGTvLVWyTzhdBv5HC8FV4XO+Lh5VBFpzLoqhoqwKFxc+Vqa/1SA" crossorigin="anonymous"></script>
+<script defer src="js/config.js?v=progress-v3"></script>
+<script defer src="js/data-loader.js?v=wave2-20261204"></script>
+<script defer src="js/question-timer.js?v=progress-v3"></script>
+<script defer src="js/attempt-outbox.js?v=progress-v3"></script>
+<script defer src="js/sync-client.js?v=wave2-20261204"></script>
+<script defer src="js/scheduler/fsrs-adapter.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/due-window.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/queue-mix.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/wrong-criterion.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/calibration.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/test-builder.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/exam-resume.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/weakness.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/drill.js?v=scheduler-1"></script>
+<script defer src="js/scheduler/exam-insights.js?v=wave2-20261204"></script>
+<script defer src="js/scheduler/exam-pacing.js?v=wave2-20261204"></script>
+<script defer src="js/review-view.js?v=wave2-20261204"></script>
+<script defer src="js/analytics-view.js?v=scheduler-1"></script>
+<script defer src="js/exam-session.js?v=scheduler-1"></script>
+<script defer src="js/concept-filter.js?v=concept-filter-1"></script>
+<script defer src="js/content-store.js?v=perf-20261204"></script>
+<script defer src="js/note-renderer.js?v=perf-20261204"></script>
+<script defer src="js/concept-display.js?v=wave2-20261204"></script>
+<script defer src="js/report-dialog.js?v=wave2-20261204"></script>
+<script defer src="js/vault-question-view.js?v=wave2-20261204"></script>
+<script defer src="js/vault-app.js?v=wave2-20261204"></script>
+<script defer src="js/offline.js?v=perf-20261204"></script>
 </body>
 </html>

@@ -663,6 +663,8 @@ a { color: var(--primary); text-decoration: none; }
 .vault-note-content { line-height: 1.75; }
 .vault-note-content h1, .vault-note-content h2, .vault-note-content h3, .vault-note-content h4 { margin-top: 1.5em; }
 .vault-note-content img, .note-image { max-width: 100%; max-height: 480px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.note-ai-figure { display: block; margin: 8px 0; }
+.note-ai-caption { display: block; margin-top: 4px; font-size: .75rem; color: var(--text-muted, #64748b); }
 .note-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
 .note-table th, .note-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
 .note-table th { background: #f8fafc; }
