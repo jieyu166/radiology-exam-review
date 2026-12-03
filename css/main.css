@@ -223,17 +223,6 @@ a { color: var(--primary); text-decoration: none; }
   margin-bottom: 10px;
   color: var(--text);
 }
-.badge-pending {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  background: #fef3c7;
-  color: var(--warning);
-  border-radius: 999px;
-  font-size: .75rem;
-  font-weight: 600;
-}
 
 /* =====================================================
    Toggle switch
@@ -834,3 +823,135 @@ a { color: var(--primary); text-decoration: none; }
 .report-meta { color: var(--text-muted); font-size: .78rem; }
 .report-actions { display: flex; gap: 6px; justify-content: flex-end; }
 /* ===== /error-reports-and-concept-names ===== */
+
+/* ===== mobile-layout-and-navigation：手機版面（篩選抽屜、精簡 header、safe-area、觸控目標、防水平捲動、列表分頁） =====
+   手機規則集中於本區塊的 @media (max-width: 767px)；其上為各寬度共用的新元件樣式。 */
+:root { --safe-bottom: env(safe-area-inset-bottom, 0px); }
+
+.btn[hidden] { display: none; }
+.filter-summary-bar, .filter-sheet-header, .filter-backdrop { display: none; }
+.filter-active-count { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--primary); color: #fff; font-size: .75rem; font-weight: 700; }
+.filter-active-count[hidden] { display: none; }
+.settings-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.settings-header .settings-title { margin-bottom: 0; }
+.vault-view-header { flex-wrap: wrap; gap: 8px 12px; }
+.vault-view-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.vault-list-toolbar { flex-wrap: wrap; }
+.vault-list-toolbar .text-input { flex: 1 1 260px; min-width: 0; }
+.vault-list-status { margin: 0 0 10px; color: var(--text-muted); font-size: .85rem; }
+.vault-list-status[hidden] { display: none; }
+.vault-list-item { display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: left; }
+.vault-list-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+.vault-list-meta span, .vault-list-concepts { color: var(--text-muted); font-size: .85rem; }
+.vault-list-stem { color: var(--text); line-height: 1.55; overflow-wrap: anywhere; }
+.vault-list-stem mark, .vault-list-item mark { padding: 0 1px; border-radius: 2px; background: #fef08a; color: inherit; }
+.vault-list-more { margin-top: 12px; }
+.vault-list-sentinel { height: 1px; }
+
+/* 平板：頂部分頁收窄避免擠出畫面 */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .nav-tab { padding: 6px 8px; }
+  .nav-brand { font-size: .85rem; }
+}
+
+@media (max-width: 767px) {
+  /* 導覽：<768px 一律用底部導覽，並保留 iOS safe-area */
+  .nav-tabs { display: none; }
+  .bottom-nav { display: flex; height: calc(var(--bottom-nav-h) + var(--safe-bottom)); padding-bottom: var(--safe-bottom); }
+  body { padding-bottom: calc(var(--bottom-nav-h) + var(--safe-bottom)); }
+  .main-content { padding: 12px 12px 20px; }
+  .toast-container { left: 12px; right: 12px; bottom: calc(var(--bottom-nav-h) + var(--safe-bottom) + 12px); }
+  .toast { max-width: none; }
+  .bottom-tab { min-width: 0; min-height: 44px; padding: 6px 2px; font-size: .72rem; white-space: nowrap; }
+  .bottom-tab[aria-expanded="true"] { color: var(--primary); }
+
+  /* header：品牌列隨頁面捲走，只留精簡摘要列黏在頂端 */
+  .top-nav { position: relative; height: 48px; }
+  .nav-inner { justify-content: space-between; padding: 0 4px 0 12px; }
+  .btn-icon { width: 44px; height: 44px; }
+  .filter-bar { top: 0; }
+  .filter-bar.is-open { z-index: 300; }
+  .filter-summary-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; padding: 4px 12px; }
+  .filter-summary-text { flex: 1; min-width: 0; overflow: hidden; color: var(--text); font-size: .92rem; white-space: nowrap; text-overflow: ellipsis; }
+  .filter-open-btn { flex-shrink: 0; }
+
+  /* 篩選底部抽屜 */
+  .filter-inner { display: none; }
+  .filter-bar.is-open .filter-backdrop { display: block; position: fixed; inset: 0; z-index: 1; background: rgba(15, 23, 42, .45); }
+  .filter-bar.is-open .filter-inner {
+    display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 14px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 2;
+    max-height: 80vh; max-height: 80dvh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 0 16px calc(16px + var(--safe-bottom));
+    border-radius: 16px 16px 0 0; background: var(--card-bg); box-shadow: var(--shadow-lg);
+  }
+  .filter-sheet-header { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1; padding: 12px 0 10px; border-bottom: 1px solid var(--border); background: var(--card-bg); font-size: 1rem; }
+  .filter-bar .filter-group { flex-wrap: wrap; }
+  .filter-bar .pills-group { flex-direction: column; align-items: flex-start; }
+  .filter-bar .filter-label { font-size: .85rem; }
+  .filter-bar #year-select { flex: 1; }
+  body.sheet-open { overflow: hidden; }
+
+  /* 設定面板：全寬、內部捲動、底部留給底部導覽 */
+  .settings-panel { top: 0; left: 0; right: 0; bottom: calc(var(--bottom-nav-h) + var(--safe-bottom)); width: 100%; max-height: none; padding: 16px; border: 0; border-radius: 0; }
+  .settings-actions .btn { flex: 1 1 auto; }
+  .account-form .text-input { max-width: none; }
+  .setting-exam-date-row > label { flex: 1 1 180px; }
+  .admin-registrations-header, .admin-reports-tools, .registration-actions, .report-actions { flex-wrap: wrap; }
+
+  /* 觸控目標 ≥44px、可讀字級（16px 輸入框避免 iOS 自動放大） */
+  .btn, .btn-sm { min-height: 44px; }
+  .btn-sm { padding: 8px 14px; font-size: .9rem; }
+  .pill { min-height: 44px; padding: 6px 14px; font-size: .9rem; }
+  .pill-check { min-height: 44px; padding: 6px 12px; font-size: .9rem; }
+  .toggle-label, .toggle-inline { min-height: 44px; font-size: .95rem; }
+  .select-input, .text-input, .select-sm { min-height: 44px; font-size: 16px; }
+  .vault-question-front { font-size: 1.02rem; }
+  .vault-question-option { min-height: 48px; padding: 12px; font-size: 1rem; }
+  .vault-confidence-btn { min-height: 44px; padding: 8px 14px; font-size: .95rem; }
+  .vault-concept-chip { min-height: 44px; }
+  .concept-chip-remove { min-width: 44px; min-height: 44px; }
+  .concept-ac-option { min-height: 44px; align-items: center; }
+  .exam-missed-item > summary { min-height: 44px; flex-wrap: wrap; }
+  .vault-related a, .vault-hyper-list a, .vault-concept-header > a, .vault-exam-result a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+  .vault-list-item, .vault-concept-item { min-height: 44px; }
+
+  /* 防水平捲動：長字斷行、寬表格與程式碼在自身容器內捲動 */
+  .vault-view-section, .vault-question, .vault-question-front, .vault-question-back, .vault-note-content, .vault-related, .vault-exam-result, .vault-exam-setup { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .vault-question { padding: 16px 14px; }
+  .note-table, .exam-insight-table, .vault-calibration { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .note-degraded pre, .note-math-block, .vault-note-content pre, .vault-question-back pre { max-width: 100%; overflow-x: auto; }
+  .note-math { overflow-wrap: anywhere; }
+  .vault-card-toolbar { flex-wrap: nowrap; gap: 8px; }
+  .vault-card-toolbar > .btn { flex: 1 1 0; min-width: 0; }
+  .vault-card-toolbar > span { flex: none; text-align: center; font-variant-numeric: tabular-nums; }
+  .vault-drill-banner, .vault-exam-resume, .vault-weak-group { flex-wrap: wrap; }
+  .vault-list-toolbar .text-input { flex-basis: 100%; max-width: none; }
+  .vault-concept-grid { grid-template-columns: 1fr; gap: 8px; }
+  .vault-concept-item { padding: 12px 14px; }
+  .vault-concept-header .vault-concept-title { font-size: 1.35rem; overflow-wrap: anywhere; }
+  .vault-concept-slug { overflow-wrap: anywhere; }
+
+  /* 今日複習評分列 */
+  .vault-rating-bar { gap: 6px; }
+  .vault-rating-btn { min-height: 56px; padding: 8px 2px; font-size: .95rem; }
+  .vault-rating-btn small { font-size: .72rem; }
+  .vault-review-hint { display: none; }
+
+  /* 模擬考設定／作答／結果 */
+  .vault-exam-setup, .vault-exam-result { padding: 16px 12px; }
+  .vault-exam-setup fieldset { min-width: 0; }
+  .vault-exam-setup label { flex-wrap: wrap; }
+  .vault-exam-row > label { flex: 1 1 100%; }
+  .concept-ac-input { flex: 1 1 140px; min-width: 0; }
+  #vault-exam-start, #vault-exam-next { width: 100%; margin-top: 12px; }
+  .vault-card-toolbar > #vault-exam-end { flex: none; }
+  .exam-insight-table th, .exam-insight-table td { padding: 6px; }
+  .exam-insight-bar { width: 36px; }
+
+  /* 回報錯誤對話框改為底部抽屜 */
+  .report-dialog-backdrop { align-items: flex-end; padding: 0; }
+  .report-dialog { width: 100%; max-height: 90vh; max-height: 90dvh; padding-bottom: calc(20px + var(--safe-bottom)); border-radius: 16px 16px 0 0; }
+  .report-dialog-actions .btn { flex: 1; }
+}
+/* ===== /mobile-layout-and-navigation ===== */

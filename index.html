@@ -2,10 +2,10 @@
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://*.workers.dev http://127.0.0.1:8787 http://localhost:8787; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>放射科交換考題複習</title>
-  <link rel="stylesheet" href="css/main.css?v=wave2-20261204" />
+  <link rel="stylesheet" href="css/main.css?v=mobile-20261204" />
 </head>
 <body>
 
@@ -35,7 +35,7 @@
         概念
       </button>
     </nav>
-    <button class="btn-icon" id="settings-toggle" aria-label="設定">
+    <button class="btn-icon" id="settings-toggle" aria-label="設定" aria-expanded="false" aria-controls="settings-panel">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
     </button>
   </div>
@@ -43,7 +43,20 @@
 
 <!-- ===== 篩選列 ===== -->
 <div class="filter-bar" id="filter-bar">
-  <div class="filter-inner">
+  <!-- 手機版：篩選摘要列（<768px 顯示，點「篩選」開底部抽屜） -->
+  <div class="filter-summary-bar">
+    <span class="filter-summary-text" id="filter-summary-text">全部年份・全部次專科</span>
+    <button type="button" class="btn btn-outline filter-open-btn" id="filter-open-btn" aria-expanded="false" aria-controls="filter-sheet">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+      篩選<span class="filter-active-count" id="filter-active-count" hidden></span>
+    </button>
+  </div>
+  <div class="filter-backdrop" id="filter-backdrop" hidden></div>
+  <div class="filter-inner" id="filter-sheet" role="group" aria-label="篩選條件">
+    <div class="filter-sheet-header">
+      <strong>篩選</strong>
+      <button type="button" class="btn btn-primary" id="filter-done-btn">完成</button>
+    </div>
     <!-- 年份下拉 -->
     <div class="filter-group">
       <label class="filter-label" for="year-select">年份</label>
@@ -100,24 +113,9 @@
 <!-- ===== 設定面板 ===== -->
 <div class="settings-panel" id="settings-panel" hidden>
   <div class="settings-inner">
-    <h2 class="settings-title">設定</h2>
-    <div class="settings-row">
-      <label class="toggle-label" for="edit-mode-toggle">
-        <input type="checkbox" id="edit-mode-toggle" />
-        <span class="toggle-track"></span>
-        編輯模式
-      </label>
-      <span class="badge-pending" id="pending-badge" hidden>待存 <span id="pending-count">0</span></span>
-    </div>
-    <div class="settings-row settings-actions">
-      <button class="btn btn-primary" id="export-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        匯出題目編輯（詳解）
-      </button>
-      <button class="btn btn-danger" id="discard-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
-        放棄所有編輯
-      </button>
+    <div class="settings-header">
+      <h2 class="settings-title">設定</h2>
+      <button type="button" class="btn btn-outline btn-sm settings-close" id="settings-close" aria-label="關閉設定">關閉</button>
     </div>
     <div class="settings-section" id="account-section">
       <h3 class="settings-subtitle">帳號與同步</h3>
@@ -373,7 +371,11 @@
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
     <span>模擬考</span>
   </button>
-  <button class="bottom-tab" data-route="#/settings" role="tab">
+  <button class="bottom-tab" data-route="#/concepts" role="tab">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    <span>概念</span>
+  </button>
+  <button class="bottom-tab" data-route="#/settings" id="bottom-settings-tab" aria-expanded="false" aria-controls="settings-panel">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
     <span>設定</span>
   </button>
@@ -385,7 +387,7 @@
 <!-- ===== 載入 JS ===== -->
 <script src="https://cdn.jsdelivr.net/npm/ts-fsrs@5.4.2/dist/index.umd.js" integrity="sha384-i45WWZuHT8d0SsGTvLVWyTzhdBv5HC8FV4XO+Lh5VBFpzLoqhoqwKFxc+Vqa/1SA" crossorigin="anonymous"></script>
 <script src="js/config.js?v=progress-v3"></script>
-<script src="js/data-loader.js?v=wave2-20261204"></script>
+<script src="js/data-loader.js?v=mobile-20261204"></script>
 <script src="js/question-timer.js?v=progress-v3"></script>
 <script src="js/attempt-outbox.js?v=progress-v3"></script>
 <script src="js/sync-client.js?v=wave2-20261204"></script>
@@ -404,11 +406,13 @@
 <script src="js/analytics-view.js?v=scheduler-1"></script>
 <script src="js/exam-session.js?v=scheduler-1"></script>
 <script src="js/concept-filter.js?v=concept-filter-1"></script>
+<script src="js/filter-summary.js?v=mobile-20261204"></script>
+<script src="js/list-search.js?v=mobile-20261204"></script>
 <script src="js/content-store.js?v=vault-native"></script>
 <script src="js/note-renderer.js?v=newtab-20261010"></script>
 <script src="js/concept-display.js?v=wave2-20261204"></script>
 <script src="js/report-dialog.js?v=wave2-20261204"></script>
 <script src="js/vault-question-view.js?v=wave2-20261204"></script>
-<script src="js/vault-app.js?v=wave2-20261204"></script>
+<script src="js/vault-app.js?v=mobile-20261204"></script>
 </body>
 </html>

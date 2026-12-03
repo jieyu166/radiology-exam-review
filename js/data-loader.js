@@ -1,7 +1,7 @@
 /* =====================================================
-   data-loader.js — 學習進度（localStorage）與舊編輯匯出
+   data-loader.js — 學習進度（localStorage）
    內容本體由 content-store.js 從 vault 產出的靜態檔載入；
-   本模組只負責 rex_progress（schema v3）、rex_session 與 rex_edits_* 匯出。
+   本模組只負責 rex_progress（schema v3）與 rex_session；舊版 rex_edits_* 不讀不寫。
 
    schema v3：
      attempts[]  append-only 作答事件（clientId 冪等鍵），answers 由最新事件導出
@@ -594,18 +594,6 @@ const DataLoader = (function () {
     try { localStorage.removeItem(SESSION_KEY); } catch (e) { /* ignore */ }
   }
 
-  /* ── 匯出舊版編輯差異（localStorage 的 rex_edits_*；內容已唯讀，僅供搬遷） ── */
-  function exportAllEdits() {
-    const result = {};
-    const keys = Object.keys(localStorage).filter(k => k.startsWith('rex_edits_'));
-    for (const k of keys) {
-      try {
-        result[k] = JSON.parse(localStorage.getItem(k) || '{}');
-      } catch (e) { /* skip */ }
-    }
-    return result;
-  }
-
   return {
     PROGRESS_VERSION,
     getProgress,
@@ -634,7 +622,5 @@ const DataLoader = (function () {
     getSession,
     setSession,
     clearSession,
-    exportAllEdits,
-    exportLegacyEdits: exportAllEdits,
   };
 })();

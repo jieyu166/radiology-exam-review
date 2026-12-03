@@ -116,8 +116,9 @@ function assert(condition, message) {
   assert(progress.attempts[progress.attempts.length - 1].clientId === 'cap-5009', 'newest kept');
 
   // ── export / import ──
-  assert(api.exportLegacyEdits()['rex_edits_concepts']['brain-abscess'].name === 'legacy override', 'legacy edits must remain exportable');
-  assert(api.exportAllEdits === api.exportLegacyEdits, 'exportLegacyEdits should alias exportAllEdits');
+  // mobile-layout-and-navigation: the legacy rex_edits_* export was retired; entries are left untouched.
+  assert(typeof api.exportAllEdits === 'undefined' && typeof api.exportLegacyEdits === 'undefined', 'legacy rex_edits_* export must be removed');
+  assert(JSON.parse(localStorage.getItem('rex_edits_concepts'))['brain-abscess'].name === 'legacy override', 'legacy rex_edits_* entries must stay untouched');
   api.setSession({ token: 'secret-token', username: 'chen.wei', expiresAt: Date.now() + 1000000 });
   const exported = api.exportProgress();
   assert(exported.rex_progress.schemaVersion === 3 && Array.isArray(exported.rex_progress.attempts), 'exportProgress wraps v3 progress with attempts');

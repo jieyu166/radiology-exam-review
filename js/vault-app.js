@@ -85,7 +85,7 @@ const VaultApp = (function () {
   function _setActiveNav(path) {
     document.querySelectorAll('.nav-tab, .bottom-tab').forEach(button => {
       const route = (button.dataset.route || '').replace(/^#\//, '');
-      const active = path === route || (route === 'exam' && path.startsWith('exam')) || (route === 'concepts' && path.startsWith('concept'));
+      const active = path === route || (route === 'exam' && path.startsWith('exam')) || (route === 'concepts' && path.startsWith('concept')) || (route === 'review' && path === 'stats');
       button.classList.toggle('active', active);
       button.setAttribute('aria-selected', active ? 'true' : 'false');
     });
@@ -126,24 +126,94 @@ const VaultApp = (function () {
     });
   }
 
-  function _hideLegacyEditorControls() {
-    ['edit-mode-toggle', 'pending-badge', 'discard-btn'].forEach(id => {
-      const element = document.getElementById(id);
-      if (element) {
-        const row = element.closest('.settings-row') || element;
-        row.hidden = true;
-      }
-    });
-    const exportButton = document.getElementById('export-btn');
-    if (exportButton) {
-      exportButton.textContent = '匯出舊版內容 patch（不套用）';
-      exportButton.addEventListener('click', () => _download(DataLoader.exportLegacyEdits(), 'rex-edits-export.json'));
+  /* ── 手機版篩選摘要列與底部抽屜（mobile-layout-and-navigation） ── */
+  function _updateFilterSummary() {
+    if (typeof FilterSummary === 'undefined') return;
+    const summary = FilterSummary.describe(state);
+    const text = document.getElementById('filter-summary-text');
+    if (text) text.textContent = summary.text;
+    const count = document.getElementById('filter-active-count');
+    if (count) { count.hidden = !summary.activeCount; count.textContent = summary.activeCount ? String(summary.activeCount) : ''; }
+    const button = document.getElementById('filter-open-btn');
+    if (button) button.setAttribute('aria-label', summary.activeCount ? `篩選（已套用 ${summary.activeCount} 項）` : '篩選');
+  }
+
+  function _isFilterSheetOpen() {
+    const bar = document.getElementById('filter-bar');
+    return !!bar && bar.classList.contains('is-open');
+  }
+
+  function _setFilterSheetOpen(open) {
+    const bar = document.getElementById('filter-bar');
+    if (!bar) return;
+    const wasOpen = bar.classList.contains('is-open');
+    bar.classList.toggle('is-open', open);
+    document.body.classList.toggle('sheet-open', open);
+    const backdrop = document.getElementById('filter-backdrop');
+    if (backdrop) backdrop.hidden = !open;
+    const button = document.getElementById('filter-open-btn');
+    if (button) button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && !wasOpen) {
+      const done = document.getElementById('filter-done-btn');
+      if (done) done.focus({ preventScroll: true });
+    } else if (!open && wasOpen && button && button.offsetParent !== null) {
+      button.focus({ preventScroll: true });
     }
-    const settings = document.getElementById('settings-toggle');
+  }
+
+  function _bindFilterSheet() {
+    const button = document.getElementById('filter-open-btn');
+    if (!button || button.dataset.vaultBound) return;
+    button.dataset.vaultBound = '1';
+    button.addEventListener('click', () => _setFilterSheetOpen(!_isFilterSheetOpen()));
+    const done = document.getElementById('filter-done-btn');
+    if (done) done.addEventListener('click', () => _setFilterSheetOpen(false));
+    const backdrop = document.getElementById('filter-backdrop');
+    if (backdrop) backdrop.addEventListener('click', () => _setFilterSheetOpen(false));
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      if (_isFilterSheetOpen()) _setFilterSheetOpen(false);
+      else if (_isSettingsOpen() && _isNarrow()) _setSettingsOpen(false);
+    });
+    _updateFilterSummary();
+  }
+
+  function _isNarrow() {
+    return typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 767px)').matches;
+  }
+
+  /* ── 設定面板開關：齒輪、底部「設定」、面板內「關閉」共用 ── */
+  function _isSettingsOpen() {
     const panel = document.getElementById('settings-panel');
-    if (settings && panel && !settings.dataset.vaultBound) {
+    return !!panel && !panel.hidden;
+  }
+
+  function _setSettingsOpen(open) {
+    const panel = document.getElementById('settings-panel');
+    if (!panel) return;
+    panel.hidden = !open;
+    ['settings-toggle', 'bottom-settings-tab'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    if (open) _setFilterSheetOpen(false);
+  }
+
+  function _bindSettingsPanel() {
+    const settings = document.getElementById('settings-toggle');
+    if (settings && !settings.dataset.vaultBound) {
       settings.dataset.vaultBound = '1';
-      settings.addEventListener('click', () => { panel.hidden = !panel.hidden; });
+      settings.addEventListener('click', () => _setSettingsOpen(!_isSettingsOpen()));
+    }
+    const close = document.getElementById('settings-close');
+    if (close && !close.dataset.vaultBound) {
+      close.dataset.vaultBound = '1';
+      close.addEventListener('click', () => _setSettingsOpen(false));
+    }
+    const statsLink = document.getElementById('stats-link');
+    if (statsLink && !statsLink.dataset.vaultBound) {
+      statsLink.dataset.vaultBound = '1';
+      statsLink.addEventListener('click', () => { if (_isNarrow()) _setSettingsOpen(false); });
     }
     const progressExport = document.getElementById('progress-export-btn');
     if (progressExport && !progressExport.dataset.vaultBound) {
@@ -300,8 +370,7 @@ const VaultApp = (function () {
 
   /** Open the settings panel at the account section (used when an anonymous user presses 「回報錯誤」). */
   function _openAccountSection() {
-    const panel = document.getElementById('settings-panel');
-    if (panel) panel.hidden = false;
+    _setSettingsOpen(true);
     const loginForm = document.getElementById('login-form');
     const registerForm = document.getElementById('register-form');
     if (loginForm && registerForm && !SyncClient.status().loggedIn) { loginForm.hidden = false; registerForm.hidden = true; }
@@ -471,10 +540,12 @@ const VaultApp = (function () {
     setTimeout(() => URL.revokeObjectURL(link.href), 0);
   }
 
-  function _shell(title, body) {
+  /** @param actionsHtml optional trusted HTML rendered at the right of the view header */
+  function _shell(title, body, actionsHtml) {
     const main = _main();
     if (!main) return null;
-    main.innerHTML = `<section class="vault-view-section"><div class="vault-view-header"><h2>${_esc(title)}</h2></div>${body}</section>`;
+    const actions = actionsHtml ? `<div class="vault-view-actions">${actionsHtml}</div>` : '';
+    main.innerHTML = `<section class="vault-view-section"><div class="vault-view-header"><h2>${_esc(title)}</h2>${actions}</div>${body}</section>`;
     return main.querySelector('.vault-view-section');
   }
 
@@ -527,18 +598,127 @@ const VaultApp = (function () {
     } catch (error) { section.querySelector('#vault-card-slot').innerHTML = `<div class="vault-error">${_esc(error.message || error)}</div>`; }
   }
 
+  /* ── 列表分頁（mobile-layout-and-navigation）：每次 50 筆，捲到底或按「載入更多」再載入 ── */
+  const PAGER_FALLBACK_SIZE = 50;
+
+  function _pager(section, list, renderItem, emptyHtml) {
+    const more = section.querySelector('[data-pager-more]');
+    const sentinel = section.querySelector('[data-pager-sentinel]');
+    const LS = typeof ListSearch !== 'undefined' ? ListSearch : null;
+    const next = (total, shown) => (LS ? LS.nextShown(total, shown) : Math.min(total, shown + PAGER_FALLBACK_SIZE));
+    let items = [];
+    let shown = 0;
+    let observer = null;
+    const appendPage = () => {
+      const target = next(items.length, shown);
+      if (target > shown) {
+        list.insertAdjacentHTML('beforeend', items.slice(shown, target).map(renderItem).join(''));
+        shown = target;
+      }
+      if (more) more.hidden = shown >= items.length;
+      // Re-observe so a sentinel that is still in view after appending fires again.
+      if (observer && sentinel && shown < items.length) { observer.unobserve(sentinel); observer.observe(sentinel); }
+    };
+    if (sentinel && typeof window.IntersectionObserver === 'function') {
+      observer = new IntersectionObserver(records => {
+        if (!section.isConnected) { observer.disconnect(); return; }
+        if (records.some(record => record.isIntersecting)) appendPage();
+      }, { rootMargin: '600px 0px' });
+      observer.observe(sentinel);
+    }
+    if (more) more.addEventListener('click', appendPage);
+    return {
+      /** Replace the items; keep at least `keep` items rendered (used when re-drawing in place). */
+      reset(nextItems, keep) {
+        items = nextItems || [];
+        shown = 0;
+        list.innerHTML = items.length ? '' : emptyHtml;
+        do { appendPage(); } while (shown < Math.min(keep || 0, items.length));
+      },
+      get shown() { return shown; },
+    };
+  }
+
+  const PAGER_FOOTER = '<div class="vault-list-more"><button type="button" class="btn btn-outline btn-block" data-pager-more hidden>載入更多</button></div><div class="vault-list-sentinel" data-pager-sentinel aria-hidden="true"></div>';
+
+  /* ── 題目全文索引（indexes/question-text.json）：列表頁首次需要時才載入 ── */
+  const listUi = { query: '', textIndex: null, textPromise: null, textFailed: false, haystacks: new Map() };
+
+  async function _fetchPublicationJson(path) {
+    const base = typeof ContentStore !== 'undefined' && typeof ContentStore.getPublicationBase === 'function' ? ContentStore.getPublicationBase() : 'dist/';
+    let response = await fetch(base + path, { cache: 'no-cache' });
+    if (!response.ok && response.status === 404 && base === 'dist/') response = await fetch(path, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`無法載入 ${path}（${response.status}）`);
+    return response.json();
+  }
+
+  function _loadQuestionText() {
+    if (!listUi.textPromise) {
+      listUi.textFailed = false;
+      listUi.textPromise = _fetchPublicationJson('indexes/question-text.json').then(data => {
+        const map = new Map();
+        (Array.isArray(data && data.entries) ? data.entries : []).forEach(item => { if (item && item.id) map.set(item.id, item); });
+        listUi.textIndex = map;
+        listUi.haystacks = new Map();
+        return map;
+      }).catch(error => {
+        console.warn('[VaultApp] question text index unavailable', error);
+        listUi.textFailed = true;
+        listUi.textPromise = null;
+        return null;
+      });
+    }
+    return listUi.textPromise;
+  }
+
+  function _questionHaystack(entry) {
+    let hay = listUi.haystacks.get(entry.id);
+    if (hay === undefined) {
+      const text = listUi.textIndex ? listUi.textIndex.get(entry.id) : null;
+      hay = ListSearch.buildHaystack(entry, text, (entry.conceptIds || []).map(_conceptLabel));
+      listUi.haystacks.set(entry.id, hay);
+    }
+    return hay;
+  }
+
   function _renderList() {
     const entries = _questionEntries();
-    const section = _shell('題目列表', `<div class="vault-list-toolbar"><span>共 ${entries.length} 題</span><input id="vault-search" class="text-input" placeholder="搜尋題號、概念或次專科" /></div><div id="vault-question-list" class="vault-question-list"></div>`);
+    if (typeof ListSearch === 'undefined') { _shell('題目列表', '<div class="vault-error">list-search.js 未載入</div>'); return; }
+    const section = _shell('題目列表', `<div class="vault-list-toolbar"><span id="vault-list-count" class="vault-list-count"></span><input id="vault-search" class="text-input" type="search" placeholder="搜尋題幹、選項、題號或概念" title="可用空白分隔多個關鍵字" aria-label="搜尋題目" autocomplete="off" enterkeyhint="search" value="${_esc(listUi.query)}" /></div><p class="vault-list-status" id="vault-list-status" role="status" hidden></p><div id="vault-question-list" class="vault-question-list"></div>${PAGER_FOOTER}`);
     const list = section.querySelector('#vault-question-list');
-    const draw = query => {
-      const needle = String(query || '').toLowerCase();
-      const haystack = entry => `${JSON.stringify(entry)} ${(entry.conceptIds || []).map(_conceptLabel).join(' ')}`.toLowerCase();
-      const visible = entries.filter(entry => !needle || haystack(entry).includes(needle));
-      list.innerHTML = visible.map(entry => `<a class="vault-list-item" href="#/card?qid=${encodeURIComponent(entry.id)}"><strong>${_esc(entry.id)}</strong><span>${_esc(_subs(entry).join(', '))}</span><span>${_esc(_years(entry).join(' / '))}</span><span>${_esc([...new Set((entry.conceptIds || []).map(_conceptLabel))].join(', '))}</span></a>`).join('') || '<div class="vault-empty">沒有符合條件的題目</div>';
+    const countEl = section.querySelector('#vault-list-count');
+    const statusEl = section.querySelector('#vault-list-status');
+    let terms = [];
+    const itemHtml = entry => {
+      const text = listUi.textIndex ? listUi.textIndex.get(entry.id) : null;
+      const segments = text && terms.length ? ListSearch.snippet(text, terms) : null;
+      const stem = segments ? ListSearch.segmentsToHtml(segments, _esc) : (text ? _esc(ListSearch.stemPreview(text.stem)) : '');
+      const concepts = [...new Set((entry.conceptIds || []).map(_conceptLabel))].join(', ');
+      return `<a class="vault-list-item" href="#/card?qid=${encodeURIComponent(entry.id)}"><span class="vault-list-meta"><strong>${_esc(entry.id)}</strong><span>${_esc(_subs(entry).join(', '))}</span><span>${_esc(_years(entry).join(' / '))}</span></span>${stem ? `<span class="vault-list-stem${segments ? ' is-snippet' : ''}">${stem}</span>` : ''}${concepts ? `<span class="vault-list-concepts">${_esc(concepts)}</span>` : ''}</a>`;
     };
-    draw('');
-    section.querySelector('#vault-search').addEventListener('input', event => draw(event.target.value));
+    const pager = _pager(section, list, itemHtml, '<div class="vault-empty">沒有符合條件的題目</div>');
+    const updateStatus = () => {
+      const message = listUi.textIndex ? '' : (listUi.textFailed ? '全文索引載入失敗，目前只比對題號、次專科、年份與概念。' : '全文索引載入中…目前只比對題號、次專科、年份與概念。');
+      statusEl.hidden = !message || (!terms.length && !listUi.textFailed);
+      statusEl.textContent = message;
+    };
+    const draw = keep => {
+      terms = ListSearch.tokenize(listUi.query);
+      const visible = terms.length ? entries.filter(entry => ListSearch.matches(_questionHaystack(entry), terms)) : entries;
+      countEl.textContent = terms.length ? `符合 ${visible.length} 題（共 ${entries.length} 題）` : `共 ${entries.length} 題`;
+      pager.reset(visible, keep);
+      updateStatus();
+    };
+    draw(0);
+    if (!listUi.textIndex) {
+      _loadQuestionText().then(() => { if (section.isConnected) draw(pager.shown); else updateStatus(); });
+    }
+    let timer = null;
+    section.querySelector('#vault-search').addEventListener('input', event => {
+      listUi.query = event.target.value;
+      clearTimeout(timer);
+      timer = setTimeout(() => { if (section.isConnected) draw(0); }, 150);
+    });
   }
 
   function _renderConceptList() {
@@ -546,13 +726,14 @@ const VaultApp = (function () {
     const relations = new Map((_indexEntries('relations')).map(item => [item.conceptId, item.questionIds || []]));
     const CF = typeof ConceptFilter !== 'undefined' ? ConceptFilter : null;
     const pills = CF ? CF.buildPills(concepts) : [];
-    const section = _shell('概念列表', `<div class="vault-list-toolbar vault-concept-toolbar"><span id="vault-concept-count"></span><input id="vault-concept-search" class="text-input" placeholder="搜尋概念名稱、別名或 id" value="${_esc(state.conceptQuery || '')}" /></div>${pills.length ? `<div class="pill-row vault-concept-pills" id="vault-concept-pills">${pills.map(p => `<button type="button" class="pill${(state.conceptSub || '') === p.key ? ' active' : ''}" data-concept-sub="${_esc(p.key)}">${_esc(p.label)} <small>${p.count}</small></button>`).join('')}</div>` : ''}<div class="vault-concept-grid" id="vault-concept-grid"></div>`);
+    const section = _shell('概念列表', `<div class="vault-list-toolbar vault-concept-toolbar"><span id="vault-concept-count"></span><input id="vault-concept-search" class="text-input" type="search" placeholder="搜尋概念名稱、別名或 id" aria-label="搜尋概念" autocomplete="off" value="${_esc(state.conceptQuery || '')}" /></div>${pills.length ? `<div class="pill-row vault-concept-pills" id="vault-concept-pills">${pills.map(p => `<button type="button" class="pill${(state.conceptSub || '') === p.key ? ' active' : ''}" data-concept-sub="${_esc(p.key)}">${_esc(p.label)} <small>${p.count}</small></button>`).join('')}</div>` : ''}<div class="vault-concept-grid" id="vault-concept-grid"></div>${PAGER_FOOTER}`);
     const grid = section.querySelector('#vault-concept-grid');
     const countEl = section.querySelector('#vault-concept-count');
+    const pager = _pager(section, grid, entry => `<a class="vault-concept-item" href="#/concept/${encodeURIComponent(entry.id)}"><strong>${_esc(entry.name || entry.id)}</strong><span>${_esc(Array.isArray(entry.subspecialty) ? entry.subspecialty.join(', ') : entry.subspecialty || '')}</span><small>相關 ${relations.get(entry.id)?.length || 0} 題</small></a>`, '<div class="vault-empty">沒有符合條件的概念</div>');
     const draw = () => {
       const visible = CF ? CF.filterConcepts(concepts, { sub: state.conceptSub, query: state.conceptQuery }) : concepts;
       countEl.textContent = `共 ${visible.length} 個概念`;
-      grid.innerHTML = visible.map(entry => `<a class="vault-concept-item" href="#/concept/${encodeURIComponent(entry.id)}"><strong>${_esc(entry.name || entry.id)}</strong><span>${_esc(Array.isArray(entry.subspecialty) ? entry.subspecialty.join(', ') : entry.subspecialty || '')}</span><small>相關 ${relations.get(entry.id)?.length || 0} 題</small></a>`).join('') || '<div class="vault-empty">沒有符合條件的概念</div>';
+      pager.reset(visible, 0);
     };
     section.querySelectorAll('[data-concept-sub]').forEach(button => button.addEventListener('click', () => {
       state.conceptSub = button.dataset.conceptSub || '';
@@ -615,7 +796,7 @@ const VaultApp = (function () {
   }
 
   async function _renderReview() {
-    const section = _shell('今日複習', '<p id="vault-review-pacing" class="vault-pacing-banner" hidden></p><div id="vault-review-counts" class="vault-review-counts"></div><div id="vault-review-host"><div class="vault-loading">計算佇列…</div></div><p class="vault-review-hint">空白鍵揭曉，1–4 評分（重來／困難／良好／簡單），Enter 套用預設評分。</p>');
+    const section = _shell('今日複習', '<p id="vault-review-pacing" class="vault-pacing-banner" hidden></p><div id="vault-review-counts" class="vault-review-counts"></div><div id="vault-review-host"><div class="vault-loading">計算佇列…</div></div><p class="vault-review-hint">空白鍵揭曉，1–4 評分（重來／困難／良好／簡單），Enter 套用預設評分。</p>', '<a class="btn btn-outline btn-sm" href="#/stats" id="vault-review-stats-link">統計與弱點</a>');
     if (typeof ReviewView === 'undefined') { section.querySelector('#vault-review-host').innerHTML = '<div class="vault-error">review-view.js 未載入</div>'; return; }
     const pacing = _pacing();
     const pacingText = _pacingMessage(pacing);
@@ -1060,6 +1241,8 @@ const VaultApp = (function () {
     _refreshPacingUi();
     const filterBar = document.getElementById('filter-bar');
     if (filterBar) filterBar.hidden = !['card', 'list', 'review'].includes(current.path);
+    if (filterBar && filterBar.hidden) _setFilterSheetOpen(false);
+    _updateFilterSummary();
     if (current.path === 'card') return _renderCard(current.params);
     if (current.path === 'list') return _renderList();
     if (current.path === 'review') return _renderReview();
@@ -1072,14 +1255,16 @@ const VaultApp = (function () {
   }
 
   async function init() {
-    _hideLegacyEditorControls();
+    _bindSettingsPanel();
+    _bindFilterSheet();
     _bindAccountPanel();
     _bindReporting();
     _bindSchedulerSettings();
     document.querySelectorAll('.nav-tab, .bottom-tab').forEach(button => {
       if (button.dataset.vaultBound) return;
       button.dataset.vaultBound = '1';
-      if (button.dataset.route && button.dataset.route !== '#/settings') button.addEventListener('click', () => _navigate(button.dataset.route));
+      if (button.dataset.route === '#/settings') button.addEventListener('click', () => _setSettingsOpen(!_isSettingsOpen()));
+      else if (button.dataset.route) button.addEventListener('click', () => { _setSettingsOpen(false); _navigate(button.dataset.route); });
     });
     try {
       state.indexes = await ContentStore.loadIndexes();
