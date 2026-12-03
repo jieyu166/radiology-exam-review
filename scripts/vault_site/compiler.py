@@ -12,6 +12,7 @@ import re
 import shutil
 import tempfile
 from dataclasses import dataclass, field
+from functools import cached_property
 from pathlib import Path, PurePosixPath
 from typing import Any, Iterable
 
@@ -35,10 +36,118 @@ SUPPORTED_SYNTAX = {
 ANSWER_STATUSES = {"confirmed", "corrected", "unresolved", "no_valid_answer"}
 SCORABLE_STATUSES = {"confirmed", "corrected"}
 ANSWER_MODES = {"single", "any", "all", "none"}
+# Publication filter (change content-review-signals): AI-generated summary graphics awaiting
+# physician review and HTML comments (e.g. Obsidian SR scheduling) never reach the website.
+PENDING_SUMMARY_TITLE = "Summary 圖・待醫師覆核"
+CALLOUT_HEADER_RE = re.compile(r"^\s*>\s*\[!([^\]]+)\]([+-]?)\s*(.*)$")
+BLOCKQUOTE_LINE_RE = re.compile(r"^\s*>")
+FENCE_OPEN_RE = re.compile(r"^\s*(`{3,}|~{3,})")
+MARKDOWN_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)")
+HTML_COMMENT_OPEN = "<!--"
+HTML_COMMENT_CLOSE = "-->"
 
 
 class CompilerError(Exception):
     """A hard publication error that must block a strict build."""
+
+
+@dataclass
+class PublicationFilter:
+    """Line-preserving publication view of a source note."""
+
+    text: str
+    changed: bool
+    pending_summary_callouts: list[dict[str, Any]]
+    html_comments: int
+    unterminated_comment_line: int | None
+
+
+def _split_line_ending(line: str) -> tuple[str, str]:
+    parts = line.splitlines()
+    content = parts[0] if parts else ""
+    return content, line[len(content):]
+
+
+def _strip_html_comments(content: str, in_comment: bool) -> tuple[str, bool, int]:
+    """Remove HTML comment spans from one line; ``in_comment`` carries multi-line state."""
+    kept: list[str] = []
+    position = 0
+    opened = 0
+    while position <= len(content):
+        if in_comment:
+            end = content.find(HTML_COMMENT_CLOSE, position)
+            if end < 0:
+                break
+            position = end + len(HTML_COMMENT_CLOSE)
+            in_comment = False
+            continue
+        begin = content.find(HTML_COMMENT_OPEN, position)
+        if begin < 0:
+            kept.append(content[position:])
+            break
+        kept.append(content[position:begin])
+        opened += 1
+        in_comment = True
+        position = begin + len(HTML_COMMENT_OPEN)
+    return "".join(kept), in_comment, opened
+
+
+def filter_publication_text(text: str, body_start_line: int = 1) -> PublicationFilter:
+    """Blank pending summary callouts and HTML comments in the note body, keeping every line number.
+
+    Frontmatter lines (before ``body_start_line``) and fenced code blocks are never changed.
+    """
+    raw_lines = text.splitlines(keepends=True)
+    split = [_split_line_ending(line) for line in raw_lines]
+    contents = [item[0] for item in split]
+    endings = [item[1] for item in split]
+    output = list(contents)
+    callouts: list[dict[str, Any]] = []
+    comments = 0
+    unterminated: int | None = None
+    fence: str | None = None
+    in_comment = False
+    comment_start = 0
+    index = max(body_start_line - 1, 0)
+    while index < len(contents):
+        content = contents[index]
+        if not in_comment:
+            if fence is not None:
+                if re.match(r"^\s*" + re.escape(fence[0]) + "{" + str(len(fence)) + r",}\s*$", content):
+                    fence = None
+                index += 1
+                continue
+            opening = FENCE_OPEN_RE.match(content)
+            if opening:
+                fence = opening.group(1)
+                index += 1
+                continue
+            header = CALLOUT_HEADER_RE.match(content)
+            if header and header.group(3).strip().startswith(PENDING_SUMMARY_TITLE):
+                end = index + 1
+                while end < len(contents) and BLOCKQUOTE_LINE_RE.match(contents[end]):
+                    end += 1
+                block = "\n".join(contents[index:end])
+                embeds = [_split_target(match.group(1))[0] for match in EMBED_RE.finditer(block)]
+                embeds.extend(match.group(1).strip() for match in MARKDOWN_IMAGE_RE.finditer(block))
+                callouts.append({"startLine": index + 1, "endLine": end, "embeds": embeds})
+                for row in range(index, end):
+                    output[row] = ""
+                index = end
+                continue
+        stripped, in_comment, opened = _strip_html_comments(content, in_comment)
+        if opened:
+            comments += opened
+            if in_comment:
+                comment_start = index + 1
+        if stripped != content:
+            output[index] = "" if not stripped.strip() else stripped.rstrip()
+        index += 1
+    if in_comment:
+        unterminated = comment_start
+    changed = output != contents
+    published = "".join(line + ending for line, ending in zip(output, endings)) if changed else text
+    return PublicationFilter(published, changed, callouts, comments, unterminated)
 
 
 @dataclass
@@ -56,6 +165,24 @@ class SourceNote:
     def source_sha256(self) -> str:
         return hashlib.sha256(self.source_bytes).hexdigest()
 
+    @cached_property
+    def publication(self) -> PublicationFilter:
+        return filter_publication_text(self.text, self.body_start_line)
+
+    @property
+    def published_text(self) -> str:
+        """Source text after the publication filter; line numbers match the source."""
+        return self.publication.text
+
+    @property
+    def published_bytes(self) -> bytes:
+        """Bytes emitted as the raw note; identical to the source when the filter removed nothing."""
+        return self.publication.text.encode("utf-8") if self.publication.changed else self.source_bytes
+
+    @property
+    def published_sha256(self) -> str:
+        return hashlib.sha256(self.published_bytes).hexdigest()
+
     @property
     def note_id(self) -> str:
         value = self.frontmatter.get("id")
@@ -65,8 +192,8 @@ class SourceNote:
 
     @property
     def body_text(self) -> str:
-        """Source text after the frontmatter block; links, embeds and SR syntax are only scanned here."""
-        lines = self.text.splitlines()
+        """Published text after the frontmatter block; links, embeds and SR syntax are only scanned here."""
+        lines = self.published_text.splitlines()
         return "\n".join(lines[self.body_start_line - 1:])
 
     def body_line(self, needle: str) -> int:
@@ -206,7 +333,7 @@ def _line_ranges(lines: list[str], matcher: Any) -> list[dict[str, int]]:
 
 def _outline(note: SourceNote) -> list[dict[str, Any]]:
     result: list[dict[str, Any]] = []
-    lines = note.text.splitlines()
+    lines = note.published_text.splitlines()
     for index, line in enumerate(lines, start=1):
         match = HEADING_RE.match(line)
         if match:
@@ -243,7 +370,7 @@ def _links_and_embeds(text: str) -> tuple[list[dict[str, str]], list[dict[str, s
 def _syntax_inventory(note: SourceNote, links: list[dict[str, str]], embeds: list[dict[str, str]]) -> list[dict[str, Any]]:
     """Classify source constructs without transforming or dropping their bytes."""
     entries: list[dict[str, Any]] = []
-    lines = note.text.splitlines()
+    lines = note.published_text.splitlines()
     for line_number, line in enumerate(lines, start=1):
         stripped = line.strip()
         if not stripped:
@@ -336,7 +463,7 @@ def _resolve_asset(target: str, vault_root: Path, by_relative: dict[str, Path], 
 
 
 def _question_projection(note: SourceNote) -> tuple[dict[str, Any] | None, list[dict[str, Any]]]:
-    lines = note.text.splitlines()
+    lines = note.published_text.splitlines()
     errors: list[dict[str, Any]] = []
     separator_indexes = [index for index, line in enumerate(lines) if line.strip() == "??"]
     answer_status = str(note.frontmatter.get("answerStatus") or "confirmed").strip().lower()
@@ -465,6 +592,8 @@ def _syntax_diagnostics(note: SourceNote, syntax_inventory: list[dict[str, Any]]
     for item in embeds:
         if Path(_split_target(item["target"])[0]).suffix.lower() not in SUPPORTED_IMAGE_EXTENSIONS:
             diagnostics.append({"severity": "warning", "code": "unsupported_embed", "line": note.body_line(f"![[{item['target']}"), "message": f"unsupported embed preserved: {item['target']}"})
+    if note.publication.unterminated_comment_line is not None:
+        diagnostics.append({"severity": "warning", "code": "unterminated_html_comment", "line": note.publication.unterminated_comment_line, "message": "HTML comment is never closed; the rest of the note body is hidden from publication"})
     if note.kind == "question":
         _, reference_warning = _reference_value(note)
         if reference_warning:
@@ -489,6 +618,7 @@ def _record(note: SourceNote, raw_path: str, links: list[dict[str, str]], embeds
         "kind": note.kind,
         "sourcePath": note.relative_path,
         "sourceSha256": note.source_sha256,
+        "publishedSha256": note.published_sha256,
         "rawPath": raw_path,
         "frontmatter": note.frontmatter,
         "outline": _outline(note),
@@ -532,6 +662,8 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
     by_relative, by_name = _source_candidates(vault_root)
     asset_sources: dict[Path, str] = {}
     asset_map_by_note: dict[str, dict[str, str]] = {}
+    excluded_pending_summaries: list[dict[str, Any]] = []
+    stripped_html_comments = 0
 
     for note in notes:
         if note.excluded_reason:
@@ -544,6 +676,9 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
             seen_ids[note.note_id] = note
 
     for note in published:
+        publication = note.publication
+        stripped_html_comments += publication.html_comments
+        excluded_pending_summaries.extend(dict(item, sourcePath=note.relative_path) for item in publication.pending_summary_callouts)
         links, embeds = _links_and_embeds(note.body_text)
         note_syntax = _syntax_inventory(note, links, embeds)
         syntax_inventory.extend(note_syntax)
@@ -591,6 +726,7 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
             "kind": record["kind"],
             "sourcePath": record["sourcePath"],
             "sourceSha256": record["sourceSha256"],
+            "publishedSha256": record["publishedSha256"],
             "rawPath": record["rawPath"],
             "recordPath": _record_path(seen_ids[record["id"]]),
         })
@@ -641,7 +777,10 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
             "excluded": len(notes) - len(published),
             "errors": len(errors),
             "warnings": len(warnings),
+            "excludedPendingSummaryImages": len(excluded_pending_summaries),
+            "strippedHtmlComments": stripped_html_comments,
         },
+        "excludedPendingSummaryImages": sorted(excluded_pending_summaries, key=lambda item: (item["sourcePath"], item["startLine"])),
         "inventory": sorted(inventory, key=lambda item: item["sourcePath"]),
         "errors": errors,
         "warnings": warnings,
@@ -669,7 +808,7 @@ def build_package(vault_root: Path, output_root: Path, *, strict: bool = True, w
         for note in published:
             raw_target = output_root / f"notes/{note.relative_path}"
             raw_target.parent.mkdir(parents=True, exist_ok=True)
-            raw_target.write_bytes(note.source_bytes)
+            raw_target.write_bytes(note.published_bytes)
         for record in records:
             record_target = output_root / _record_path(seen_ids[record["id"]])
             _write_json(record_target, record)
@@ -726,7 +865,7 @@ def validate_package(vault_root: Path, output_root: Path) -> BuildResult:
             if actual is None:
                 errors.append({"code": "missing_manifest_entry", "sourcePath": source_path, "message": "eligible note has no manifest entry"})
                 continue
-            for field in ("id", "kind", "sourcePath", "sourceSha256", "rawPath", "recordPath"):
+            for field in ("id", "kind", "sourcePath", "sourceSha256", "publishedSha256", "rawPath", "recordPath"):
                 if actual.get(field) != expected.get(field):
                     errors.append({"code": "manifest_mismatch", "sourcePath": source_path, "message": f"manifest field {field} does not match compiler output"})
             for field in ("rawPath", "recordPath"):
@@ -738,8 +877,8 @@ def validate_package(vault_root: Path, output_root: Path) -> BuildResult:
             raw_path = output_root / str(actual.get("rawPath", ""))
             if note and raw_path.is_file():
                 actual_hash = hashlib.sha256(raw_path.read_bytes()).hexdigest()
-                if actual_hash != note.source_sha256:
-                    errors.append({"code": "raw_source_hash_mismatch", "sourcePath": source_path, "message": f"raw asset hash {actual_hash} does not equal source hash {note.source_sha256}"})
+                if actual_hash != note.published_sha256:
+                    errors.append({"code": "raw_source_hash_mismatch", "sourcePath": source_path, "message": f"raw asset hash {actual_hash} does not equal the publication-filtered source hash {note.published_sha256}"})
             record_path = output_root / str(actual.get("recordPath", ""))
             if note and record_path.is_file():
                 try:

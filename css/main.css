@@ -724,3 +724,26 @@ a { color: var(--primary); text-decoration: none; }
   color: #9a3412;
   font-size: 0.9rem;
 }
+
+/* ===== content-review-signals：題卡詳解覆核狀態 ===== */
+.vault-explanation-status {
+  display: inline-block;
+  margin: 0.35rem 0 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.vault-explanation-status.unreviewed {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid #fcd34d;
+  border-radius: 999px;
+  background: #fffbeb;
+  color: #92400e;
+  font-weight: 600;
+}
+.vault-explanation-status.reviewed {
+  color: var(--success, #16a34a);
+}
+.vault-explanation-status.reviewed::before {
+  content: '✓ ';
+}
+/* ===== /content-review-signals ===== */

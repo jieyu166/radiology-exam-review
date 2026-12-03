@@ -63,7 +63,20 @@ const VaultQuestionView = (function () {
     return { questionText, options };
   }
 
-  const CONFIDENCE_LEVELS = [{ value: 1, label: '猜' }, { value: 2, label: '普通' }, { value: 3, label: '有把握' }];
+  // checked: true (or the string "true") marks a physician-reviewed explanation; anything else
+  // (false, missing, unknown) is treated as an unreviewed AI explanation.
+  function _isExplanationReviewed(record) {
+    const value = record && record.frontmatter ? record.frontmatter.checked : undefined;
+    return value === true || (typeof value === 'string' && value.trim().toLowerCase() === 'true');
+  }
+
+  function _explanationStatusHtml(record) {
+    return _isExplanationReviewed(record)
+      ? '<div class="vault-explanation-status reviewed">醫師已覆核</div>'
+      : '<div class="vault-explanation-status unreviewed" title="此詳解由 AI 產製，尚未經醫師覆核">AI 詳解・未覆核</div>';
+  }
+
+  const CONFIDENCE_LEVELS =[{ value: 1, label: '猜' }, { value: 2, label: '普通' }, { value: 3, label: '有把握' }];
 
   function _timer() {
     return typeof QuestionTimer !== 'undefined' ? QuestionTimer : null;
@@ -119,7 +132,7 @@ const VaultQuestionView = (function () {
     const correctionHtml = revealed && sr.answerStatus === 'corrected' && officialAnswer
       ? `<div class="vault-question-correction">官方公布 ${_esc(officialAnswer)} 有誤，依覆核答案 ${_esc(correct || '?')} 計分</div>`
       : '';
-    const backHtml = revealed ? `<div class="vault-question-back"><div class="vault-answer-badge">${_esc(scorable ? `答案：${correct || '?'}` : (sr.answerStatus === 'no_valid_answer' ? '無可接受答案' : '答案待覆核'))}</div>${correctionHtml}${referenceHtml}${_noteRenderer(_sliceLines(note.raw, sr.back), note, options)}</div>` : '';
+    const backHtml = revealed ? `<div class="vault-question-back"><div class="vault-answer-badge">${_esc(scorable ? `答案：${correct || '?'}` : (sr.answerStatus === 'no_valid_answer' ? '無可接受答案' : '答案待覆核'))}</div>${correctionHtml}${_explanationStatusHtml(note.record)}${referenceHtml}${_noteRenderer(_sliceLines(note.raw, sr.back), note, options)}</div>` : '';
     const relationHtml = (sr.conceptIds || []).map(id => `<a class="concept-link vault-question-concept" href="#/concept/${encodeURIComponent(id)}" target="_blank" rel="noopener">${_esc(id)}</a>`).join('');
     const confidenceHtml = mode === 'card' && !revealed && scorable
       ? `<div class="vault-question-confidence"><span>答前信心（可略過）：</span>${CONFIDENCE_LEVELS.map(level => `<button type="button" class="vault-confidence-btn${current.confidence === level.value ? ' selected' : ''}" data-confidence="${level.value}">${_esc(level.label)}</button>`).join('')}</div>`
@@ -188,5 +201,5 @@ const VaultQuestionView = (function () {
     return { state, render };
   }
 
-  return { renderHtml, scoreAnswers, bind, buildResult, isCorrect: _isCorrect, isScorable: _isScorable, CONFIDENCE_LEVELS };
+  return { renderHtml, scoreAnswers, bind, buildResult, isCorrect: _isCorrect, isScorable: _isScorable, isExplanationReviewed: _isExplanationReviewed, CONFIDENCE_LEVELS };
 })();

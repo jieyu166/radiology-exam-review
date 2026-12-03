@@ -12,6 +12,7 @@ on:
       - 'scripts/audit_vault_native_cutover.py'
       - 'scripts/test_*.js'
       - 'scripts/test_vault_site.py'
+      - 'scripts/test_publication_filter.py'
       - 'js/**'
       - 'css/**'
       - 'index.html'
@@ -54,9 +55,11 @@ jobs:
       - name: Run browser-compatible smoke tests
         run: |
           python scripts/test_vault_site.py
+          python scripts/test_publication_filter.py
           node scripts/test_content_store.js
           node scripts/test_note_renderer.js
           node scripts/test_vault_question_view.js
+          node scripts/test_question_review_badge.js
           node scripts/test_study_progress.js
           node scripts/test_question_timer.js
           node scripts/test_attempt_outbox.js
