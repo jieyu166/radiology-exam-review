@@ -427,7 +427,7 @@ const VaultApp = (function () {
     if (!entries.length) { _shell('卡片模式', '<div class="vault-empty">沒有符合條件的題目</div>'); return; }
     state.cardIndex = Math.max(0, Math.min(state.cardIndex, entries.length - 1));
     const entry = entries[state.cardIndex];
-    const banner = drill ? `<div class="vault-drill-banner"><span>${_esc(drill.label)}（${entries.length} 題，跨年交錯）</span><button class="btn btn-outline btn-sm" id="vault-drill-exit">結束練習</button></div>` : '';
+    const banner = drill ? `<div class="vault-drill-banner"><span>${_esc(drill.label)}（${entries.length} 題${drill.interleaved === false ? "，依考卷順序" : "，跨年交錯"}）</span><button class="btn btn-outline btn-sm" id="vault-drill-exit">結束練習</button></div>` : '';
     const section = _shell(drill ? '練習' : '卡片模式', `${banner}<div class="vault-card-toolbar"><button class="btn btn-outline" id="vault-card-prev">上一題</button><span>${state.cardIndex + 1} / ${entries.length}</span><button class="btn btn-outline" id="vault-card-next">下一題</button></div><div id="vault-card-slot"><div class="vault-loading">載入題目…</div></div>`);
     if (drill) section.querySelector('#vault-drill-exit').onclick = () => { state.drillQueue = null; state.cardIndex = 0; _navigate('#/card'); };
     section.querySelector('#vault-card-prev').disabled = state.cardIndex === 0;
@@ -511,15 +511,68 @@ const VaultApp = (function () {
   }
 
   async function _renderReview() {
-    const section = _shell('今日複習', '<div id="vault-review-counts" class="vault-review-counts"></div><div id="vault-review-host"><div class="vault-loading">計算佇列…</div></div><p class="vault-review-hint">空白鍵揭曉，1–4 評分（重來／困難／良好／簡單），Enter 套用預設評分。</p>');
+    const section = _shell('今日複習', '<p id="vault-review-pacing" class="vault-pacing-banner" hidden></p><div id="vault-review-counts" class="vault-review-counts"></div><div id="vault-review-host"><div class="vault-loading">計算佇列…</div></div><p class="vault-review-hint">空白鍵揭曉，1–4 評分（重來／困難／良好／簡單），Enter 套用預設評分。</p>');
     if (typeof ReviewView === 'undefined') { section.querySelector('#vault-review-host').innerHTML = '<div class="vault-error">review-view.js 未載入</div>'; return; }
+    const pacing = _pacing();
+    const pacingText = _pacingMessage(pacing);
+    const pacingEl = section.querySelector('#vault-review-pacing');
+    if (pacingEl && pacingText) { pacingEl.hidden = false; pacingEl.textContent = pacingText; pacingEl.classList.toggle('is-expired', pacing.status === 'expired'); }
     await ReviewView.mount(section, {
       store: DataLoader,
       entries: _questionEntries({ scorableOnly: true }),
       getQuestion: id => ContentStore.getQuestion(id),
       questionView: VaultQuestionView,
       afterRate: _kickSync,
+      newPerDayOverride: pacing && pacing.status === 'active' ? pacing.perDay : undefined,
     });
+  }
+
+  /* ── 考試日期 → 每日新卡（exam-insights-and-pacing）：自動模式生效時覆蓋手動 newPerDay，手動值保留 ── */
+  function _pacing() {
+    const S = window.RexScheduler;
+    if (!state.indexes || !S || !S.examPacing || !S.dueWindow || !S.queueMix || typeof DataLoader === 'undefined') return null;
+    const progress = DataLoader.getProgress();
+    const now = Date.now();
+    const window_ = S.dueWindow.dayWindow(now, { dayStartHour: progress.settings.dayStartHour });
+    return S.examPacing.computePacing({
+      settings: progress.settings,
+      now,
+      unlearned: S.examPacing.countUnlearned(_entries('question'), progress.cards),
+      introducedToday: S.queueMix.introducedToday(progress.reviewLogs || [], window_),
+    });
+  }
+
+  function _pacingMessage(pacing) {
+    if (!pacing) return '';
+    if (pacing.status === 'no-date') return '已開啟自動調整，但尚未設定考試日期，暫用手動每日新卡上限';
+    return window.RexScheduler.examPacing.label(pacing);
+  }
+
+  function _refreshPacingUi() {
+    if (typeof DataLoader === 'undefined') return;
+    const settings = DataLoader.getSettings();
+    const pacing = _pacing();
+    const active = !!pacing && pacing.status === 'active';
+    const manual = document.getElementById('setting-new-per-day');
+    const dateInput = document.getElementById('setting-exam-date');
+    const autoInput = document.getElementById('setting-auto-new');
+    if (manual) {
+      if (document.activeElement !== manual) manual.value = settings.newPerDay;
+      manual.readOnly = active;
+      manual.classList.toggle('is-overridden', active);
+      manual.title = active ? '自動模式中，手動值暫不使用' : '';
+    }
+    if (dateInput && document.activeElement !== dateInput) dateInput.value = settings.examDate || '';
+    if (autoInput) autoInput.checked = settings.autoNewPerDay === true;
+    const note = document.getElementById('setting-new-per-day-note');
+    if (note) { note.hidden = !active; note.textContent = active ? `自動模式中：每日新卡以 ${pacing.perDay} 張為準，手動上限 ${settings.newPerDay} 張保留、關閉自動或考試日期已過時恢復使用。` : ''; }
+    const status = document.getElementById('setting-pacing-status');
+    if (status) {
+      const text = _pacingMessage(pacing);
+      status.hidden = !text;
+      status.textContent = text;
+      status.classList.toggle('is-expired', !!pacing && pacing.status === 'expired');
+    }
   }
 
   function _conceptNames() {
@@ -529,9 +582,9 @@ const VaultApp = (function () {
   }
 
   /** Start a temporary card-mode queue (weakness drill / concept drill). */
-  function _startDrill(ids, label) {
+  function _startDrill(ids, label, options) {
     if (!ids || !ids.length) return;
-    state.drillQueue = { ids: ids.slice(), label: label || '練習' };
+    state.drillQueue = { ids: ids.slice(), label: label || '練習', interleaved: !(options && options.interleaved === false) };
     state.cardIndex = 0;
     _navigate('#/card?drill=1');
   }
@@ -563,12 +616,36 @@ const VaultApp = (function () {
       input.dataset.vaultBound = '1';
       input.value = settings[key];
       input.addEventListener('change', () => {
+        if (input.readOnly) return;
         const next = DataLoader.setSettings({ [key]: Number(input.value) });
         input.value = next[key];
         _kickSync();
+        _refreshPacingUi();
         if (_route().path === 'review') _renderRoute();
       });
     });
+    const onPacingChange = partial => {
+      DataLoader.setSettings(partial);
+      _kickSync();
+      _refreshPacingUi();
+      if (_route().path === 'review') _renderRoute();
+    };
+    const dateInput = document.getElementById('setting-exam-date');
+    if (dateInput && !dateInput.dataset.vaultBound) {
+      dateInput.dataset.vaultBound = '1';
+      dateInput.addEventListener('change', () => onPacingChange({ examDate: dateInput.value || '' }));
+    }
+    const clearDate = document.getElementById('setting-exam-date-clear');
+    if (clearDate && !clearDate.dataset.vaultBound) {
+      clearDate.dataset.vaultBound = '1';
+      clearDate.addEventListener('click', () => { if (dateInput) dateInput.value = ''; onPacingChange({ examDate: '' }); });
+    }
+    const autoInput = document.getElementById('setting-auto-new');
+    if (autoInput && !autoInput.dataset.vaultBound) {
+      autoInput.dataset.vaultBound = '1';
+      autoInput.addEventListener('change', () => onPacingChange({ autoNewPerDay: autoInput.checked === true }));
+    }
+    _refreshPacingUi();
   }
 
   /* ── 模擬考：組卷條件 → session（持久化於 rex_progress.activeExam）→ 結果 ── */
@@ -581,11 +658,93 @@ const VaultApp = (function () {
       status: checked('[data-exam-status]'),
       years: checked('[data-exam-year]').map(Number),
       subspecialties: checked('[data-exam-sub]'),
-      concepts: String(section.querySelector('#vault-exam-concepts').value || '').split(/[,\s]+/).filter(Boolean),
+      concepts: (examUi.conceptSel || []).slice(),
       count: Number(section.querySelector('#vault-exam-count').value),
       tutor: section.querySelector('#vault-exam-tutor').checked === true,
       timed: section.querySelector('#vault-exam-timed').checked !== false,
     };
+  }
+
+  /** 概念自動完成（exam-insights-and-pacing）：chip 多選，選取結果存在 examUi.conceptSel。 */
+  function _bindConceptAutocomplete(section, onChange) {
+    const X = window.RexScheduler && window.RexScheduler.examInsights;
+    const input = section.querySelector('#vault-exam-concepts');
+    const list = section.querySelector('#vault-exam-concept-list');
+    const chips = section.querySelector('#vault-exam-concept-chips');
+    if (!X || !input || !list || !chips) return;
+    const concepts = _entries('concept');
+    const names = _conceptNames();
+    let suggestions = [];
+    let active = -1;
+    const label = id => names[id] || id;
+    const drawChips = () => {
+      chips.innerHTML = examUi.conceptSel.map(id => `<span class="concept-chip" data-id="${_esc(id)}">${_esc(label(id))}${label(id) !== id ? ` <small>${_esc(id)}</small>` : ''}<button type="button" class="concept-chip-remove" data-remove-concept="${_esc(id)}" aria-label="移除 ${_esc(label(id))}">×</button></span>`).join('');
+    };
+    const close = () => {
+      list.hidden = true; list.innerHTML = ''; suggestions = []; active = -1;
+      input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant');
+    };
+    const drawList = () => {
+      if (!suggestions.length) {
+        if (!input.value.trim()) { close(); return; }
+        list.hidden = false;
+        list.innerHTML = '<li class="concept-ac-empty" role="presentation">找不到符合的概念</li>';
+        input.setAttribute('aria-expanded', 'true');
+        return;
+      }
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      list.innerHTML = suggestions.map((item, i) => `<li role="option" id="concept-ac-opt-${i}" class="concept-ac-option${i === active ? ' active' : ''}" aria-selected="${i === active}" data-concept-id="${_esc(item.id)}"><strong>${_esc(item.name)}</strong><small>${_esc(item.id)}</small></li>`).join('');
+      if (active >= 0) input.setAttribute('aria-activedescendant', `concept-ac-opt-${active}`); else input.removeAttribute('aria-activedescendant');
+    };
+    const search = () => {
+      suggestions = X.suggestConcepts(concepts, input.value, { exclude: examUi.conceptSel, limit: 8 });
+      active = suggestions.length ? 0 : -1;
+      drawList();
+    };
+    const choose = id => {
+      if (!id || examUi.conceptSel.includes(id)) return;
+      examUi.conceptSel.push(id);
+      input.value = '';
+      close();
+      drawChips();
+      onChange();
+      input.focus();
+    };
+    const remove = id => {
+      examUi.conceptSel = examUi.conceptSel.filter(item => item !== id);
+      drawChips();
+      onChange();
+    };
+    input.addEventListener('input', search);
+    input.addEventListener('focus', () => { if (input.value.trim()) search(); });
+    input.addEventListener('blur', () => setTimeout(close, 150));
+    input.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        if (!suggestions.length) { search(); return; }
+        active = (active + (event.key === 'ArrowDown' ? 1 : -1) + suggestions.length) % suggestions.length;
+        drawList();
+      } else if (event.key === 'Enter') {
+        event.preventDefault(); // never submit the exam form from the concept box
+        if (active >= 0 && suggestions[active]) choose(suggestions[active].id);
+      } else if (event.key === 'Escape') {
+        close();
+      } else if (event.key === 'Backspace' && !input.value && examUi.conceptSel.length) {
+        remove(examUi.conceptSel[examUi.conceptSel.length - 1]);
+      }
+    });
+    list.addEventListener('mousedown', event => {
+      const option = event.target.closest('[data-concept-id]');
+      if (!option) return;
+      event.preventDefault();
+      choose(option.dataset.conceptId);
+    });
+    chips.addEventListener('click', event => {
+      const button = event.target.closest('[data-remove-concept]');
+      if (button) remove(button.dataset.removeConcept);
+    });
+    drawChips();
   }
 
   function _renderExamSetup() {
@@ -604,13 +763,17 @@ const VaultApp = (function () {
       <fieldset><legend>狀態（可複選，彼此為「或」；不選＝不限）</legend><div class="pill-row">${Object.keys(EXAM_STATUS_LABELS).map(s => pill('data-exam-status', s, EXAM_STATUS_LABELS[s], f.status.includes(s))).join('')}</div></fieldset>
       <fieldset><legend>年份（不選＝全部）</legend><div class="pill-row">${years.map(y => pill('data-exam-year', y, y, f.years.includes(Number(y)))).join('')}</div></fieldset>
       <fieldset><legend>次專科（不選＝全部）</legend><div class="pill-row">${subs.map(s => pill('data-exam-sub', s, s, f.subspecialties.includes(s))).join('')}</div></fieldset>
-      <label>概念 id（選填，逗號分隔）<input id="vault-exam-concepts" class="text-input" value="${_esc(f.concepts.join(', '))}" placeholder="例：brain-abscess, abpa" /></label>
+      <div class="vault-exam-concepts"><label for="vault-exam-concepts">概念（選填，輸入名稱、別名或 id 片段搜尋，可多選）</label>
+        <div class="concept-ac" id="vault-exam-concept-ac"><div class="concept-ac-chips" id="vault-exam-concept-chips"></div>
+        <input id="vault-exam-concepts" class="text-input concept-ac-input" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="vault-exam-concept-list" placeholder="例：abscess、ABPA" />
+        <ul class="concept-ac-list" id="vault-exam-concept-list" role="listbox" hidden></ul></div></div>
       <div class="vault-exam-row"><label>題數（1–100）<input id="vault-exam-count" class="text-input" type="number" min="1" max="100" value="${f.count}" /></label>
       <label class="toggle-inline"><input type="checkbox" id="vault-exam-tutor" ${f.tutor ? 'checked' : ''}/> tutor 模式（作答即揭曉）</label>
       <label class="toggle-inline"><input type="checkbox" id="vault-exam-timed" ${f.timed ? 'checked' : ''}/> 計時（每題 ${progress.settings.examSecondsPerQuestion || 0} 秒，可在設定調整）</label></div>
       <p class="vault-exam-pool" id="vault-exam-pool"></p>
       <button type="submit" id="vault-exam-start" class="btn btn-primary">開始模擬考</button>
     </form>`);
+    examUi.conceptSel = f.concepts.slice();
     const poolEl = section.querySelector('#vault-exam-pool');
     const refresh = () => {
       examUi.filters = _readExamForm(section);
@@ -620,6 +783,7 @@ const VaultApp = (function () {
     };
     section.querySelector('#vault-exam-form').addEventListener('change', refresh);
     section.querySelector('#vault-exam-form').addEventListener('input', refresh);
+    _bindConceptAutocomplete(section, refresh);
     refresh();
     section.querySelector('#vault-exam-form').addEventListener('submit', event => {
       event.preventDefault();
@@ -711,14 +875,85 @@ const VaultApp = (function () {
     const expired = ExamSession.expiredIds(session);
     const removed = state.examRemoved || [];
     state.examRemoved = [];
-    section.innerHTML = `<div class="vault-exam-result"><h3>${score.correct} / ${score.total}（${score.pct}%）</h3><p>答錯 ${score.wrong} 題，未作答 ${score.skipped} 題${expired.length ? `（其中 ${expired.length} 題逾時）` : ''}。</p>${wrongIds.length ? `<p>答錯：${wrongIds.map(id => `<a href="#/card?qid=${encodeURIComponent(id)}">${_esc(id)}</a>`).join('、')}</p>` : ''}${removed.length ? `<p class="muted">已跳過不存在的題目：${removed.map(_esc).join('、')}</p>` : ''}<p class="muted">seed ${session.seed}</p><button class="btn btn-primary" id="vault-exam-retry">再考一次</button></div>`;
+    const insights = _examInsights(session, notes, answers, expired);
+    if (!insights) {
+      section.innerHTML = `<div class="vault-exam-result"><h3>${score.correct} / ${score.total}（${score.pct}%）</h3><p>答錯 ${score.wrong} 題，未作答 ${score.skipped} 題${expired.length ? `（其中 ${expired.length} 題逾時）` : ''}。</p>${wrongIds.length ? `<p>答錯：${wrongIds.map(id => `<a href="#/card?qid=${encodeURIComponent(id)}">${_esc(id)}</a>`).join('、')}</p>` : ''}${removed.length ? `<p class="muted">已跳過不存在的題目：${removed.map(_esc).join('、')}</p>` : ''}<p class="muted">seed ${session.seed}</p><button class="btn btn-primary" id="vault-exam-retry">再考一次</button></div>`;
+      section.querySelector('#vault-exam-retry').onclick = () => _navigate('#/exam');
+      return;
+    }
+    section.innerHTML = _examResultHtml(insights, { expiredCount: expired.length, removed, seed: session.seed });
     section.querySelector('#vault-exam-retry').onclick = () => _navigate('#/exam');
+    const drillBtn = section.querySelector('#vault-exam-drill-missed');
+    if (drillBtn) drillBtn.onclick = () => _startDrill(insights.missed.map(item => item.id), '錯題練習：本次模擬考', { interleaved: false });
+    const noteById = new Map(notes.filter(Boolean).map(note => [note.record.id, note]));
+    section.querySelectorAll('details[data-missed-qid]').forEach(details => {
+      details.addEventListener('toggle', () => {
+        const body = details.querySelector('.exam-missed-body');
+        if (!details.open || !body || body.dataset.rendered) return;
+        body.dataset.rendered = '1';
+        const note = noteById.get(details.dataset.missedQid);
+        const missed = insights.missed.find(item => item.id === details.dataset.missedQid);
+        const link = `<a class="btn btn-outline btn-sm" href="#/card?qid=${encodeURIComponent(details.dataset.missedQid)}">在卡片模式開啟</a>`;
+        // Static revealed render (no bind): reviewing never records a new attempt.
+        body.innerHTML = note ? `${VaultQuestionView.renderHtml(note, { selected: (missed && missed.chosen) || '', revealed: true, confidence: null }, { mode: 'card' })}<div class="exam-missed-actions">${link}</div>` : `<div class="exam-missed-actions">${link}</div>`;
+      });
+    });
+  }
+
+  /** Build summarizeExam items from loaded notes + index entries (exam order). */
+  function _examInsights(session, notes, answers, expiredIds) {
+    const X = window.RexScheduler && window.RexScheduler.examInsights;
+    if (!X) return null;
+    const byId = new Map(_entries('question').map(entry => [entry.id, entry]));
+    const expiredSet = new Set(expiredIds || []);
+    const items = [];
+    session.entryIds.forEach((id, i) => {
+      const note = notes[i];
+      if (!note || !note.record) return;
+      const sr = note.record.sr;
+      const entry = byId.get(id) || {};
+      const scorable = !!sr && VaultQuestionView.isScorable(sr);
+      const chosen = answers[id] || null;
+      items.push({
+        id,
+        subspecialties: _subs(entry),
+        conceptIds: Array.isArray(entry.conceptIds) ? entry.conceptIds : ((sr && sr.conceptIds) || []),
+        scorable,
+        chosen,
+        correct: scorable && !!chosen && VaultQuestionView.isCorrect(sr, chosen),
+        expired: expiredSet.has(id),
+      });
+    });
+    return X.summarizeExam({ items, conceptNames: _conceptNames() });
+  }
+
+  function _examResultHtml(insights, meta) {
+    const s = insights.score;
+    const table = (head, rows) => `<table class="exam-insight-table"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
+    const bar = pct => `<span class="exam-insight-bar" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, pct))}%"></span></span>`;
+    const subRows = insights.bySubspecialty.map(row => `<tr><td>${_esc(row.label)}</td><td class="num">${row.total}</td><td class="num">${row.correct}</td><td class="num">${row.pct}%${bar(row.pct)}</td></tr>`);
+    const conceptRows = insights.byConcept.map(row => `<tr><td><a href="#/concept/${encodeURIComponent(row.id)}">${_esc(row.name)}</a></td><td class="num">${row.total}</td><td class="num">${row.correct}</td><td class="num">${row.pct}%${bar(row.pct)}</td></tr>`);
+    const missedItems = insights.missed.map(item => {
+      const chosen = Array.isArray(item.chosen) ? item.chosen.join(',') : (item.chosen || '');
+      const status = item.kind === 'wrong' ? `作答 ${_esc(chosen)}` : (item.expired ? '逾時未答' : '未作答');
+      return `<details class="exam-missed-item" data-missed-qid="${_esc(item.id)}"><summary><strong>${_esc(item.id)}</strong><span class="exam-missed-status ${item.kind}">${status}</span></summary><div class="exam-missed-body"></div></details>`;
+    });
+    const summaryLine = `答錯 ${s.wrong} 題，未作答 ${s.skipped} 題${meta.expiredCount ? `（其中 ${meta.expiredCount} 題逾時）` : ''}${s.unscored ? `；另有 ${s.unscored} 題答案待覆核，不計分` : ''}。`;
+    return `<div class="vault-exam-result">
+      <div class="exam-result-score"><h3>${s.correct} / ${s.total}（${s.pct}%）</h3><p>${summaryLine}</p>
+      ${insights.missed.length ? `<button class="btn btn-primary" id="vault-exam-drill-missed">錯題一鍵練習（${insights.missed.length} 題）</button>` : (s.total ? '<p class="exam-result-perfect">全部答對！</p>' : '')}</div>
+      ${subRows.length ? `<section class="exam-insight-block"><h4>次專科正確率</h4><p class="muted">多次專科的題目在每個次專科各計一次；不計分題不列入。</p>${table(['次專科', '題數', '答對', '正確率'], subRows)}</section>` : ''}
+      ${conceptRows.length ? `<section class="exam-insight-block"><h4>最需加強的概念</h4><p class="muted">僅列本次出現 ≥2 題的概念，依正確率由低到高，最多 10 個。</p>${table(['概念', '題數', '答對', '正確率'], conceptRows)}</section>` : ''}
+      ${missedItems.length ? `<section class="exam-insight-block"><h4>錯題回顧（${missedItems.length}）</h4><p class="muted">點開查看你的作答、正解與詳解。</p><div class="exam-missed-list">${missedItems.join('')}</div></section>` : ''}
+      ${meta.removed.length ? `<p class="muted">已跳過不存在的題目：${meta.removed.map(_esc).join('、')}</p>` : ''}
+      <p class="muted">seed ${meta.seed}</p><button class="btn btn-outline" id="vault-exam-retry">再考一次</button></div>`;
   }
 
   async function _renderRoute() {
     if (!state.indexes) return;
     const current = _route();
     _setActiveNav(current.path);
+    _refreshPacingUi();
     const filterBar = document.getElementById('filter-bar');
     if (filterBar) filterBar.hidden = !['card', 'list', 'review'].includes(current.path);
     if (current.path === 'card') return _renderCard(current.params);

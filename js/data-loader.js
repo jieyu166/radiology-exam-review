@@ -21,7 +21,7 @@ const DataLoader = (function () {
   const MAX_OUTBOX_ATTEMPTS = 300;
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const SOURCES = ['card', 'exam', 'review', 'legacy'];
-  const DEFAULT_SETTINGS = { newPerDay: 20, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: 0 };
+  const DEFAULT_SETTINGS = { newPerDay: 20, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '', autoNewPerDay: false, updatedAt: 0 };
   const CARD_FIELDS = ['dueAt', 'stability', 'difficulty', 'elapsedDays', 'scheduledDays', 'learningSteps', 'reps', 'lapses', 'state', 'lastReviewAt', 'updatedAt'];
 
   function _uuid() {
@@ -127,8 +127,20 @@ const DataLoader = (function () {
     if (Number.isFinite(raw.newPerDay)) s.newPerDay = Math.min(200, Math.max(0, Math.trunc(raw.newPerDay)));
     if (Number.isFinite(raw.dayStartHour)) s.dayStartHour = Math.min(23, Math.max(0, Math.trunc(raw.dayStartHour)));
     if (Number.isFinite(raw.examSecondsPerQuestion)) s.examSecondsPerQuestion = Math.min(600, Math.max(0, Math.trunc(raw.examSecondsPerQuestion)));
+    s.examDate = _normalizeExamDate(raw.examDate);
+    s.autoNewPerDay = raw.autoNewPerDay === true;
     s.updatedAt = _int(raw.updatedAt, 0);
     return s;
+  }
+
+  /** Valid YYYY-MM-DD calendar date → same string; anything else → ''. */
+  function _normalizeExamDate(value) {
+    if (typeof value !== 'string') return '';
+    const text = value.trim();
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text);
+    if (!m) return '';
+    const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+    return d.getUTCFullYear() === Number(m[1]) && d.getUTCMonth() === Number(m[2]) - 1 && d.getUTCDate() === Number(m[3]) ? text : '';
   }
 
   function _normalizeActiveExam(raw) {
@@ -494,7 +506,11 @@ const DataLoader = (function () {
       if (enqueue) _pushOutbox(progress, 'reviewLogs', log, 'clientId');
     }
     if (_isObject(incoming.settings)) {
-      const settings = _normalizeSettings(incoming.settings);
+      // An older backend (before migration 0005) omits examDate / autoNewPerDay: keep the local values.
+      const raw = Object.assign({}, incoming.settings);
+      if (!Object.prototype.hasOwnProperty.call(raw, 'examDate')) raw.examDate = progress.settings.examDate;
+      if (!Object.prototype.hasOwnProperty.call(raw, 'autoNewPerDay')) raw.autoNewPerDay = progress.settings.autoNewPerDay;
+      const settings = _normalizeSettings(raw);
       if (settings.updatedAt > progress.settings.updatedAt) {
         progress.settings = settings;
         if (enqueue) progress.outbox.settings = [settings];

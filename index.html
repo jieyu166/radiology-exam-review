@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://*.workers.dev http://127.0.0.1:8787 http://localhost:8787; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>放射科交換考題複習</title>
-  <link rel="stylesheet" href="css/main.css?v=review-signals-20261204" />
+  <link rel="stylesheet" href="css/main.css?v=exam-insights-20261204" />
 </head>
 <body>
 
@@ -163,6 +163,11 @@
       <h3 class="settings-subtitle">複習排程</h3>
       <div class="account-form">
         <label>每日新卡上限（0–200） <input class="text-input" id="setting-new-per-day" type="number" min="0" max="200" step="1" /></label>
+        <p class="settings-hint" id="setting-new-per-day-note" hidden></p>
+        <div class="setting-exam-date-row"><label>考試日期 <input class="text-input" id="setting-exam-date" type="date" /></label><button type="button" class="btn btn-outline btn-sm" id="setting-exam-date-clear">清除日期</button></div>
+        <label class="toggle-inline"><input type="checkbox" id="setting-auto-new" /> 依考試日期自動調整每日新卡</label>
+        <p class="settings-hint muted">自動模式：每日新卡 = 無條件進位（今日開始時尚未學過的題數 ÷ 距考試剩餘天數），最少 5、最多 200 張；剩餘天數以台北時間日界計算、不含考試當天，考試當天起自動停用並改回手動上限。</p>
+        <p class="settings-hint pacing-status" id="setting-pacing-status" role="status" hidden></p>
         <label>日界時刻（0–23 點） <input class="text-input" id="setting-day-start" type="number" min="0" max="23" step="1" /></label>
         <label>模擬考每題秒數（0 = 不計時） <input class="text-input" id="setting-exam-seconds" type="number" min="0" max="600" step="5" /></label>
       </div>
@@ -364,7 +369,7 @@
 <!-- ===== 載入 JS ===== -->
 <script src="https://cdn.jsdelivr.net/npm/ts-fsrs@5.4.2/dist/index.umd.js" integrity="sha384-i45WWZuHT8d0SsGTvLVWyTzhdBv5HC8FV4XO+Lh5VBFpzLoqhoqwKFxc+Vqa/1SA" crossorigin="anonymous"></script>
 <script src="js/config.js?v=progress-v3"></script>
-<script src="js/data-loader.js?v=progress-v3"></script>
+<script src="js/data-loader.js?v=exam-insights-20261204"></script>
 <script src="js/question-timer.js?v=progress-v3"></script>
 <script src="js/attempt-outbox.js?v=progress-v3"></script>
 <script src="js/sync-client.js?v=self-registration-20261204"></script>
@@ -377,13 +382,15 @@
 <script src="js/scheduler/exam-resume.js?v=scheduler-1"></script>
 <script src="js/scheduler/weakness.js?v=scheduler-1"></script>
 <script src="js/scheduler/drill.js?v=scheduler-1"></script>
-<script src="js/review-view.js?v=scheduler-1"></script>
+<script src="js/scheduler/exam-insights.js?v=exam-insights-20261204"></script>
+<script src="js/scheduler/exam-pacing.js?v=exam-insights-20261204"></script>
+<script src="js/review-view.js?v=exam-insights-20261204"></script>
 <script src="js/analytics-view.js?v=scheduler-1"></script>
 <script src="js/exam-session.js?v=scheduler-1"></script>
 <script src="js/concept-filter.js?v=concept-filter-1"></script>
 <script src="js/content-store.js?v=vault-native"></script>
 <script src="js/note-renderer.js?v=newtab-20261010"></script>
 <script src="js/vault-question-view.js?v=review-signals-20261204"></script>
-<script src="js/vault-app.js?v=self-registration-20261204"></script>
+<script src="js/vault-app.js?v=exam-insights-20261204"></script>
 </body>
 </html>

@@ -118,6 +118,14 @@ assert(stored.answers.length === 1 && stored.answers[0][1].source === 'review' &
 const bar = RV.ratingBar(stored.cards['2020-100'], nowT, 'again');
 assert((bar.match(/data-rating=/g) || []).length === 4 && bar.includes('rating-again is-default'), 'rating bar renders four buttons with default focus');
 assert(RV.countsHtml(RV.buildQueue({ entries, progress, now: nowT, settings: progress.settings }), 61).includes('學習中 <strong>3</strong>'), 'counts html');
+// ── exam-date pacing override (exam-insights-and-pacing) ──
+const overridden = RV.effectiveSettings(progress.settings, 30);
+assert(overridden.newPerDay === 30 && overridden.dayStartHour === 4 && progress.settings.newPerDay === 5, 'override replaces newPerDay without mutating stored settings');
+assert(RV.effectiveSettings(progress.settings, null) === progress.settings && RV.effectiveSettings(progress.settings, undefined).newPerDay === 5, 'no override keeps manual settings');
+assert(RV.effectiveSettings(progress.settings, 0).newPerDay === 0, 'override 0 (nothing left to learn) is honoured');
+const pacedQueue = RV.buildQueue({ entries, progress, now: nowT, settings: overridden });
+assert(pacedQueue.newPerDay === 30 && pacedQueue.newRemaining === 29, 'queue uses the automatic limit: ' + pacedQueue.newRemaining);
+assert(RV.countsHtml(pacedQueue, 61).includes('今日新卡剩餘 29／30'), 'counts line shows the automatic limit');
 // ── AnalyticsView model ──
 for (const file of ['wrong-criterion', 'calibration', 'weakness', 'drill']) vm.runInContext(fs.readFileSync(`js/scheduler/${file}.js`, 'utf8'), context);
 vm.runInContext(fs.readFileSync('js/analytics-view.js', 'utf8') + '\nglobalThis.AnalyticsView = AnalyticsView;', context);
