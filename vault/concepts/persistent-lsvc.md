@@ -73,7 +73,7 @@ dateRev: 2026-06-29
 [^6]: Bonardi M, et al. *Unroofed coronary sinus and persistent left superior vena cava: A case report*. **J Ultrasound** 2012（PMC 開放全文）。PLSVC 直接入左心房經 unroofed coronary sinus（CS 頂壁完全缺損、RA–LA 寬通道）造成去氧血入左心房之右→左分流；風險為腦膿瘍／腦栓塞等反常栓塞，故診斷對預後重要。https://pmc.ncbi.nlm.nih.gov/articles/PMC3558062/ （accessed 2026-06-29）。
 
 ## 題目
-> [!question]- 關於PLSVC,何者錯誤? (2016-270)
+> [!question]- 關於PLSVC,何者錯誤? (2016-066)
 > **「通常匯入left atrium」錯誤（B）**——通常經coronary sinus匯入右心房（約92%）。最常見先天胸腔靜脈異常、dilated coronary sinus線索、由left anterior/common cardinal vein未退化組成皆正確。[^1]
 
 ## 考題
