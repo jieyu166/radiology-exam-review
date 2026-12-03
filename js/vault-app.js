@@ -266,10 +266,12 @@ const VaultApp = (function () {
     if (name) name.textContent = status.username || '';
     const role = document.getElementById('account-role');
     if (role) role.textContent = status.role === 'admin' ? '（管理者）' : '';
-    const adminBox = document.getElementById('admin-registrations');
-    if (adminBox) adminBox.hidden = !(status.loggedIn && status.role === 'admin');
-    const reportsBox = document.getElementById('admin-reports');
-    if (reportsBox) reportsBox.hidden = !(status.loggedIn && status.role === 'admin');
+    const adminReady = _isAdminReady(status);
+    for (const id of ['admin-registrations', 'admin-reports', 'admin-users', 'admin-audit']) {
+      const box = document.getElementById(id);
+      if (box) box.hidden = !adminReady;
+    }
+    _applyPasswordChangeMode(status);
     const sync = document.getElementById('sync-status');
     if (sync) sync.textContent = status.loggedIn
       ? `同步狀態：待同步 ${status.pending} 筆，上次同步 ${_formatSyncTime(status.lastSyncAt)}`
@@ -298,8 +300,7 @@ const VaultApp = (function () {
     const list = document.getElementById('registration-list');
     const empty = document.getElementById('registrations-empty');
     if (!box || !list || typeof SyncClient === 'undefined') return;
-    const status = SyncClient.status();
-    if (!status.loggedIn || status.role !== 'admin') { box.hidden = true; list.textContent = ''; return; }
+    if (!_isAdminReady()) { box.hidden = true; list.textContent = ''; return; }
     box.hidden = false;
     let registrations;
     try {
@@ -349,8 +350,7 @@ const VaultApp = (function () {
     const list = document.getElementById('report-list');
     const empty = document.getElementById('reports-empty');
     if (!box || !list || typeof SyncClient === 'undefined' || typeof ReportDialog === 'undefined') return;
-    const status = SyncClient.status();
-    if (!status.loggedIn || status.role !== 'admin') { box.hidden = true; list.textContent = ''; return; }
+    if (!_isAdminReady()) { box.hidden = true; list.textContent = ''; return; }
     box.hidden = false;
     const filter = document.getElementById('report-status-filter');
     const wanted = filter ? filter.value : 'open';
@@ -407,21 +407,278 @@ const VaultApp = (function () {
         const button = event.target.closest('button[data-report-action]');
         if (!button || !list.contains(button)) return;
         const action = button.dataset.reportAction;
+        const item = button.closest('[data-report-id]');
+        const noteInput = item ? item.querySelector('.report-note-input') : null;
+        const checked = typeof AccountAdmin !== 'undefined' ? AccountAdmin.normalizeNote(noteInput ? noteInput.value : '') : { note: '', error: null };
+        if (checked.error) { _adminNotice(checked.error, true); return; }
         list.querySelectorAll('button').forEach(b => { b.disabled = true; });
         try {
-          if (action === 'resolve') await SyncClient.resolveReport(button.dataset.id);
-          else await SyncClient.dismissReport(button.dataset.id);
-          _accountMessage(action === 'resolve' ? '已標記為已處理。' : '已標記為不處理。');
+          if (action === 'resolve') await SyncClient.resolveReport(button.dataset.id, checked.note);
+          else await SyncClient.dismissReport(button.dataset.id, checked.note);
+          _adminNotice(action === 'resolve' ? '已標記為已處理。' : '已標記為不處理。');
         } catch (error) {
-          _accountMessage(`處理回報失敗：${error.status === 404 ? '此回報已被處理或不存在' : error.message}`, true);
+          _adminNotice(`處理回報失敗：${error.status === 404 ? '此回報已被處理或不存在' : error.message}`, true);
         }
         await _loadReports();
+        _loadAudit();
       });
     }
     _loadReports();
   }
 
+  /* ── 帳號管理與自助工具（change account-admin-tools） ── */
+  function _isAdminReady(statusArg) {
+    if (typeof SyncClient === 'undefined') return false;
+    const status = statusArg || SyncClient.status();
+    return !!(status.loggedIn && status.role === 'admin' && !status.mustChangePassword);
+  }
+
+  /** Account-panel message plus a toast, so feedback is visible while the admin is scrolled down a long table. */
+  function _adminNotice(text, isError) {
+    _accountMessage(text, isError);
+    if (text && typeof ReportDialog !== 'undefined' && ReportDialog.notify) ReportDialog.notify(document, text, isError);
+  }
+
+  /** Forced mode (must change password): show the form without 取消, hide everything that would get 403. */
+  function _applyPasswordChangeMode(status) {
+    const forced = !!(status.loggedIn && status.mustChangePassword);
+    const form = document.getElementById('change-password-form');
+    const hint = document.getElementById('change-password-hint');
+    const cancel = document.getElementById('cancel-change-password-btn');
+    if (form && forced) form.hidden = false;
+    if (form && !status.loggedIn) { form.hidden = true; form.reset(); }
+    if (hint) hint.textContent = forced && typeof AccountAdmin !== 'undefined' ? AccountAdmin.FORCED_CHANGE_TEXT : '變更密碼後，其他裝置會被登出；這台維持登入。';
+    if (cancel) cancel.hidden = forced;
+    for (const id of ['sync-now-btn', 'show-change-password-btn']) {
+      const el = document.getElementById(id);
+      if (el) el.disabled = forced;
+    }
+    const mine = document.getElementById('my-reports');
+    if (mine) mine.hidden = forced || !status.loggedIn;
+  }
+
+  function _clearTempPassword() {
+    const box = document.getElementById('temp-password-box');
+    const value = document.getElementById('temp-password-value');
+    const user = document.getElementById('temp-password-user');
+    if (value) value.textContent = '';
+    if (user) user.textContent = '';
+    if (box) box.hidden = true;
+  }
+
+  function _showTempPassword(username, temporaryPassword) {
+    const box = document.getElementById('temp-password-box');
+    const value = document.getElementById('temp-password-value');
+    const user = document.getElementById('temp-password-user');
+    if (!box || !value) return;
+    if (user) user.textContent = username;
+    value.textContent = temporaryPassword;
+    box.hidden = false;
+    if (typeof box.scrollIntoView === 'function') box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function _afterLogoutCleanup() {
+    _clearTempPassword();
+    for (const id of ['user-table-body', 'audit-list', 'my-report-list']) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = '';
+    }
+    _refreshAccountPanel();
+    _loadRegistrations();
+    _loadReports();
+    const loginForm = document.getElementById('login-form');
+    const registerForm = document.getElementById('register-form');
+    if (loginForm && registerForm) { loginForm.hidden = false; registerForm.hidden = true; }
+  }
+
+  async function _loadUsers() {
+    const body = document.getElementById('user-table-body');
+    const empty = document.getElementById('users-empty');
+    if (!body || typeof AccountAdmin === 'undefined') return;
+    if (!_isAdminReady()) { body.textContent = ''; return; }
+    let users;
+    try {
+      users = await SyncClient.listUsers();
+    } catch (error) {
+      body.textContent = '';
+      if (empty) { empty.hidden = false; empty.textContent = `無法載入帳號清單：${AccountAdmin.errorMessage(error)}`; }
+      if (error.status === 401 || error.status === 403) _refreshAccountPanel();
+      return;
+    }
+    body.textContent = '';
+    if (empty) { empty.hidden = users.length > 0; empty.textContent = '目前沒有帳號。'; }
+    const self = SyncClient.status().username;
+    for (const user of users) body.appendChild(AccountAdmin.renderUserRow(document, user, self));
+  }
+
+  async function _loadAudit() {
+    const box = document.getElementById('admin-audit');
+    const list = document.getElementById('audit-list');
+    const empty = document.getElementById('audit-empty');
+    if (!box || !list || typeof AccountAdmin === 'undefined') return;
+    if (!_isAdminReady()) { list.textContent = ''; return; }
+    if (!box.open) return; // loaded lazily when the <details> is opened
+    let entries;
+    try {
+      entries = await SyncClient.listAudit(100);
+    } catch (error) {
+      list.textContent = '';
+      if (empty) { empty.hidden = false; empty.textContent = `無法載入審核紀錄：${AccountAdmin.errorMessage(error)}`; }
+      return;
+    }
+    list.textContent = '';
+    if (empty) { empty.hidden = entries.length > 0; empty.textContent = '目前沒有紀錄。'; }
+    for (const entry of entries) list.appendChild(AccountAdmin.renderAuditItem(document, entry));
+  }
+
+  async function _loadMyReports() {
+    const box = document.getElementById('my-reports');
+    const list = document.getElementById('my-report-list');
+    const empty = document.getElementById('my-reports-empty');
+    if (!box || !list || typeof AccountAdmin === 'undefined') return;
+    const status = SyncClient.status();
+    if (!status.loggedIn || status.mustChangePassword) { list.textContent = ''; return; }
+    if (!box.open) return; // loaded lazily when the <details> is opened
+    let reports;
+    try {
+      reports = await SyncClient.listMyReports();
+    } catch (error) {
+      list.textContent = '';
+      if (empty) { empty.hidden = false; empty.textContent = `無法載入我的回報：${AccountAdmin.errorMessage(error)}`; }
+      if (error.status === 401) _refreshAccountPanel();
+      return;
+    }
+    list.textContent = '';
+    if (empty) { empty.hidden = reports.length > 0; empty.textContent = '你還沒有送出任何回報。'; }
+    for (const report of reports) list.appendChild(AccountAdmin.renderMyReportItem(document, report));
+  }
+
+  function _loadAdminTools() {
+    _loadUsers();
+    _loadAudit();
+    _loadMyReports();
+  }
+
+  async function _runUserAction(action, id, username) {
+    if (action === 'reset-password') {
+      const issued = await SyncClient.resetUserPassword(id);
+      _showTempPassword(issued.username || username, issued.temporaryPassword);
+      return;
+    }
+    if (action === 'disable') await SyncClient.disableUser(id);
+    else if (action === 'enable') await SyncClient.enableUser(id);
+    else if (action === 'unreject') await SyncClient.unrejectUser(id);
+    else if (action === 'delete') await SyncClient.deleteRegistration(id);
+    else throw new Error('unknown action ' + action);
+  }
+
+  function _bindAccountAdminTools() {
+    if (typeof AccountAdmin === 'undefined') return;
+    const bindOnce = (id, type, handler) => {
+      const el = document.getElementById(id);
+      if (!el || el.dataset.adminToolsBound) return;
+      el.dataset.adminToolsBound = '1';
+      el.addEventListener(type, handler);
+    };
+    bindOnce('show-change-password-btn', 'click', () => {
+      const form = document.getElementById('change-password-form');
+      if (!form) return;
+      form.hidden = !form.hidden;
+      if (!form.hidden) document.getElementById('current-password').focus({ preventScroll: true });
+    });
+    bindOnce('cancel-change-password-btn', 'click', () => {
+      const form = document.getElementById('change-password-form');
+      if (form && !SyncClient.status().mustChangePassword) { form.reset(); form.hidden = true; }
+    });
+    bindOnce('change-password-form', 'submit', async event => {
+      event.preventDefault();
+      const form = document.getElementById('change-password-form');
+      const current = document.getElementById('current-password').value;
+      const next = document.getElementById('new-password').value;
+      const confirm = document.getElementById('new-password-confirm').value;
+      const invalid = AccountAdmin.validatePasswordChange({ current, next, confirm });
+      if (invalid) { _accountMessage(invalid, true); return; }
+      const wasForced = SyncClient.status().mustChangePassword;
+      const button = document.getElementById('change-password-btn');
+      button.disabled = true;
+      try {
+        await SyncClient.changePassword(current, next);
+        form.reset();
+        form.hidden = true;
+        if (wasForced) {
+          await _afterLoginFlow();
+        } else {
+          _refreshAccountPanel();
+          _accountMessage('密碼已更新；其他裝置已登出，這台維持登入。');
+        }
+      } catch (error) {
+        _accountMessage(`變更密碼失敗：${AccountAdmin.errorMessage(error)}`, true);
+        if (error.status === 401) _afterLogoutCleanup();
+      } finally { button.disabled = false; }
+    });
+    bindOnce('logout-all-btn', 'click', async () => {
+      if (!window.confirm('確定登出所有裝置？包含這台在內，所有已登入的裝置都需要重新登入。本機學習紀錄會保留。')) return;
+      try {
+        const result = await SyncClient.logoutAll();
+        _accountMessage(`已登出所有裝置（共 ${result && result.revoked != null ? result.revoked : 0} 個登入階段）；本機學習紀錄保留。`);
+      } catch (error) {
+        _accountMessage(`已清除本機登入；伺服器端登出可能未完成：${AccountAdmin.errorMessage(error)}`, true);
+      }
+      _afterLogoutCleanup();
+    });
+    bindOnce('refresh-users-btn', 'click', () => { _loadUsers(); });
+    bindOnce('refresh-audit-btn', 'click', () => { _loadAudit(); });
+    bindOnce('refresh-my-reports-btn', 'click', () => { _loadMyReports(); });
+    bindOnce('admin-audit', 'toggle', () => { _loadAudit(); });
+    bindOnce('my-reports', 'toggle', () => { _loadMyReports(); });
+    bindOnce('dismiss-temp-password-btn', 'click', _clearTempPassword);
+    bindOnce('copy-temp-password-btn', 'click', async () => {
+      const value = document.getElementById('temp-password-value');
+      const text = value ? value.textContent : '';
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        _adminNotice('已複製臨時密碼。');
+      } catch (error) {
+        // Clipboard API unavailable (permissions / insecure origin): select the text so the admin can copy manually.
+        const range = document.createRange();
+        range.selectNodeContents(value);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        _adminNotice('無法自動複製，已選取臨時密碼，請按 Ctrl+C。', true);
+      }
+    });
+    bindOnce('user-table-body', 'click', async event => {
+      const button = event.target.closest('button[data-user-action]');
+      const body = document.getElementById('user-table-body');
+      if (!button || !body.contains(button)) return;
+      const action = button.dataset.userAction;
+      const username = button.dataset.username || '';
+      const question = AccountAdmin.confirmText(action, username);
+      if (question && !window.confirm(question)) return;
+      body.querySelectorAll('button').forEach(b => { b.disabled = true; });
+      try {
+        await _runUserAction(action, button.dataset.id, username);
+        _adminNotice(AccountAdmin.actionDoneText(action, username));
+      } catch (error) {
+        _adminNotice(`操作失敗：${AccountAdmin.errorMessage(error)}`, true);
+      }
+      await _loadUsers();
+      _loadRegistrations();
+      _loadAudit();
+    });
+  }
+
   async function _afterLoginFlow() {
+    if (SyncClient.status().mustChangePassword) {
+      // Temporary password from an admin reset: nothing else works until the password is changed.
+      _refreshAccountPanel();
+      _accountMessage(typeof AccountAdmin !== 'undefined' ? AccountAdmin.FORCED_CHANGE_TEXT : '請先設定新密碼', true);
+      const current = document.getElementById('current-password');
+      if (current) current.focus({ preventScroll: true });
+      return;
+    }
     try {
       _accountMessage('登入成功，正在同步學習紀錄…');
       const result = await SyncClient.afterLogin();
@@ -432,6 +689,7 @@ const VaultApp = (function () {
     _refreshAccountPanel();
     _loadRegistrations();
     _loadReports();
+    _loadAdminTools();
     _renderRoute();
   }
 
@@ -501,7 +759,7 @@ const VaultApp = (function () {
     const logout = document.getElementById('logout-btn');
     if (logout && !logout.dataset.vaultBound) {
       logout.dataset.vaultBound = '1';
-      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _refreshAccountPanel(); _loadRegistrations(); _loadReports(); });
+      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _afterLogoutCleanup(); });
     }
     const refreshRegs = document.getElementById('refresh-registrations-btn');
     if (refreshRegs && !refreshRegs.dataset.vaultBound) {
@@ -526,10 +784,14 @@ const VaultApp = (function () {
           _accountMessage(`${action === 'approve' ? '核准' : '拒絕'}失敗：${error.status === 404 ? '此申請已被處理或不存在' : error.message}`, true);
         }
         await _loadRegistrations();
+        _loadUsers();
+        _loadAudit();
       });
     }
+    _bindAccountAdminTools();
     _refreshAccountPanel();
     _loadRegistrations();
+    _loadAdminTools();
     AttemptOutbox.install(window);
   }
 

@@ -89,6 +89,10 @@ GitHub repository 的 **Settings → Pages → Source** 應使用 **GitHub Actio
 - 登入用帳號密碼，session 為 Bearer token（30 天），不使用 cookie。
 - 題卡可標記官方答案有誤：frontmatter `answerStatus: corrected` 加 `officialAnswer`，以 `correctAnswer` 為覆核答案計分。
 - 錯誤回報：題卡揭曉後的詳解區與概念頁有「回報錯誤」按鈕（需登入；未登入會提示並開啟帳號區）。可選答案錯誤／詳解錯誤／圖片錯誤／題目排版／其他並填寫說明（上限 1000 字），系統自動附上題號或概念 id、頁面網址與內容版本（sourceSha256）。每人每分鐘最多 5 次、未處理回報上限 100 筆。管理員在設定面板「錯誤回報」清單標記已處理或不處理。
+- 帳號自助：設定面板可「變更密碼」（需目前密碼，成功後其他裝置登出）、「登出所有裝置」（含這台），以及展開「我的回報」查看自己送出的回報、處理狀態與管理員備註。
+- 管理員工具：「帳號管理」表格（帳號、狀態、建立時間、最後登入）可停用／啟用、重設密碼、解除拒絕、刪除申請（只限從未啟用且沒有學習資料的申請，刪除後帳號名稱釋出）；重設密碼會產生只顯示一次的臨時密碼，該帳號所有裝置登出，對方以臨時密碼登入後必須先改密碼才能使用其他功能。「審核紀錄」列出最近 100 筆管理員操作；處理錯誤回報時可填備註（回報者看得到）。
+- 備份：`python scripts/backup_d1.py` 以本機 wrangler 匯出遠端 D1 到 `%USERPROFILE%\rex-backups`（repo 外，保留最近 8 份），排程方式見 docs。
+- **部署方式**：Worker 目前由維護者在本機以 wrangler 部署（`npx wrangler d1 migrations apply rex-progress --remote` → `npx wrangler deploy`）；`.github/workflows/deploy-worker.yml` 在 repo 未設定 `CLOUDFLARE_API_TOKEN`／`CLOUDFLARE_ACCOUNT_ID` 兩個 secrets 時只跑測試、不部署。要啟用 CI 部署所需設定見 docs。
 - 後端架構、API 契約、本機開發與正式部署步驟見 [`docs/account-sync.md`](docs/account-sync.md)。
 
 ## 學習排程與統計

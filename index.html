@@ -147,7 +147,29 @@
         <div class="settings-actions">
           <button class="btn btn-outline" id="sync-now-btn">立即同步</button>
           <button class="btn btn-outline" id="logout-btn">登出</button>
+          <!-- account-admin-tools: self-service -->
+          <button class="btn btn-outline" type="button" id="show-change-password-btn">變更密碼</button>
+          <button class="btn btn-outline" type="button" id="logout-all-btn">登出所有裝置</button>
         </div>
+        <form id="change-password-form" class="account-form change-password-form" hidden autocomplete="on">
+          <p class="account-hint" id="change-password-hint">變更密碼後，其他裝置會被登出；這台維持登入。</p>
+          <label>目前密碼（或管理員給的臨時密碼） <input class="text-input" id="current-password" name="current-password" type="password" autocomplete="current-password" required maxlength="128" /></label>
+          <label>新密碼（8 字以上） <input class="text-input" id="new-password" name="new-password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" /></label>
+          <label>再輸入一次新密碼 <input class="text-input" id="new-password-confirm" name="new-password-confirm" type="password" autocomplete="new-password" required minlength="8" maxlength="128" /></label>
+          <div class="settings-actions">
+            <button class="btn btn-primary" type="submit" id="change-password-btn">更新密碼</button>
+            <button class="btn btn-outline" type="button" id="cancel-change-password-btn">取消</button>
+          </div>
+        </form>
+        <details class="account-details" id="my-reports">
+          <summary>我的回報</summary>
+          <div class="admin-registrations-header">
+            <span class="account-hint">你送出的錯誤回報與管理員處理結果（最近 200 筆）</span>
+            <button class="btn btn-outline btn-sm" type="button" id="refresh-my-reports-btn">重新整理</button>
+          </div>
+          <p class="account-line" id="my-reports-empty" hidden>你還沒有送出任何回報。</p>
+          <ul class="report-list" id="my-report-list"></ul>
+        </details>
         <div class="admin-registrations" id="admin-registrations" hidden>
           <div class="admin-registrations-header">
             <h4 class="settings-subtitle">待審核帳號</h4>
@@ -155,6 +177,28 @@
           </div>
           <p class="account-line" id="registrations-empty" hidden>目前沒有待審核的申請。</p>
           <ul class="registration-list" id="registration-list"></ul>
+        </div>
+        <!-- account-admin-tools: account table, one-time temporary password -->
+        <div class="admin-registrations admin-users" id="admin-users" hidden>
+          <div class="admin-registrations-header">
+            <h4 class="settings-subtitle">帳號管理</h4>
+            <button class="btn btn-outline btn-sm" type="button" id="refresh-users-btn">重新整理</button>
+          </div>
+          <div class="temp-password-box" id="temp-password-box" role="alert" hidden>
+            <p class="account-line">已為 <strong id="temp-password-user"></strong> 產生臨時密碼（只顯示這一次，請私下交給本人；對方登入後須立即改密碼）：</p>
+            <code class="temp-password-value" id="temp-password-value"></code>
+            <div class="settings-actions">
+              <button class="btn btn-primary btn-sm" type="button" id="copy-temp-password-btn">複製</button>
+              <button class="btn btn-outline btn-sm" type="button" id="dismiss-temp-password-btn">我已記下，關閉</button>
+            </div>
+          </div>
+          <p class="account-line" id="users-empty" hidden></p>
+          <div class="user-table-wrap">
+            <table class="user-table">
+              <thead><tr><th scope="col">帳號</th><th scope="col">狀態</th><th scope="col">建立時間</th><th scope="col">最後登入</th><th scope="col">操作</th></tr></thead>
+              <tbody id="user-table-body"></tbody>
+            </table>
+          </div>
         </div>
         <div class="admin-registrations admin-reports" id="admin-reports" hidden>
           <div class="admin-registrations-header">
@@ -172,6 +216,16 @@
           <p class="account-line" id="reports-empty" hidden>目前沒有未處理的回報。</p>
           <ul class="report-list" id="report-list"></ul>
         </div>
+        <!-- account-admin-tools: audit log -->
+        <details class="account-details admin-audit" id="admin-audit" hidden>
+          <summary>審核紀錄（最近 100 筆）</summary>
+          <div class="admin-registrations-header">
+            <span class="account-hint">核准、拒絕、解除拒絕、刪除申請、停用、啟用、重設密碼與回報處理</span>
+            <button class="btn btn-outline btn-sm" type="button" id="refresh-audit-btn">重新整理</button>
+          </div>
+          <p class="account-line" id="audit-empty" hidden>目前沒有紀錄。</p>
+          <ul class="audit-list" id="audit-list"></ul>
+        </details>
       </div>
       <p class="account-message" id="account-message" role="status" hidden></p>
     </div>
@@ -399,7 +453,7 @@
 <script defer src="js/data-loader.js?v=wave3-20261204"></script>
 <script defer src="js/question-timer.js?v=progress-v3"></script>
 <script defer src="js/attempt-outbox.js?v=progress-v3"></script>
-<script defer src="js/sync-client.js?v=wave2-20261204"></script>
+<script defer src="js/sync-client.js?v=wave3-20261204"></script>
 <script defer src="js/scheduler/fsrs-adapter.js?v=scheduler-1"></script>
 <script defer src="js/scheduler/due-window.js?v=scheduler-1"></script>
 <script defer src="js/scheduler/queue-mix.js?v=scheduler-1"></script>
@@ -420,8 +474,9 @@
 <script defer src="js/content-store.js?v=wave3-20261204"></script>
 <script defer src="js/note-renderer.js?v=wave3-20261204"></script>
 <script defer src="js/concept-display.js?v=wave2-20261204"></script>
-<script defer src="js/report-dialog.js?v=wave2-20261204"></script>
+<script defer src="js/report-dialog.js?v=wave3-20261204"></script>
 <script defer src="js/vault-question-view.js?v=wave2-20261204"></script>
+<script defer src="js/account-admin.js?v=wave3-20261204"></script>
 <script defer src="js/vault-app.js?v=wave3-20261204"></script>
 <script defer src="js/offline.js?v=wave3-20261204"></script>
 </body>

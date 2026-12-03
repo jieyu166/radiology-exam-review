@@ -108,7 +108,16 @@ const ReportDialog = (function () {
     item.appendChild(_el(doc, 'p', 'report-message', report.message));
     const reporter = report.reporter ? (report.reporter.username || `#${report.reporter.id}`) : '（帳號已移除）';
     item.appendChild(_el(doc, 'div', 'report-meta', `回報者 ${reporter}・${formatTime(report.createdAt)}`));
+    if (report.adminNote) item.appendChild(_el(doc, 'p', 'report-admin-note', `管理員備註：${report.adminNote}`));
     if (report.status === 'open') {
+      // change account-admin-tools: optional triage note, sent with resolve / dismiss and shown to the reporter.
+      const note = _el(doc, 'input', 'text-input report-note-input');
+      note.type = 'text';
+      note.maxLength = 500;
+      note.setAttribute('placeholder', '處理備註（選填，回報者看得到）');
+      note.setAttribute('aria-label', '處理備註');
+      note.dataset.noteFor = String(report.id);
+      item.appendChild(note);
       const actions = _el(doc, 'div', 'report-actions');
       for (const [action, label, cls] of [['resolve', '標記已處理', 'btn btn-primary btn-sm'], ['dismiss', '不處理', 'btn btn-outline btn-sm']]) {
         const button = _el(doc, 'button', cls, label);

@@ -33,3 +33,7 @@ worker/.dev.vars
 worker/.wrangler/
 .wrangler/
 worker/.bootstrap-code.txt
+
+# D1 backups (scripts/backup_d1.py writes them outside the repo; this is a second safety net)
+rex-backups/
+rex-progress-*.sql

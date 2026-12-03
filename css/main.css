@@ -957,3 +957,35 @@ a { color: var(--primary); text-decoration: none; }
   .report-dialog-actions .btn { flex: 1; }
 }
 /* ===== /mobile-layout-and-navigation ===== */
+/* ===== account-admin-tools：帳號自助與管理員工具（設定面板帳號區） ===== */
+.change-password-form .btn[hidden] { display: none; }
+.change-password-form { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--card-bg); }
+.account-details { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); }
+.account-details[hidden] { display: none; }
+.account-details > summary { cursor: pointer; font-weight: 600; font-size: .95rem; padding: 2px 0; }
+.account-details > .admin-registrations-header { margin-top: 6px; }
+.report-admin-note { margin: 0; padding: 4px 8px; border-left: 3px solid var(--primary); background: #eff6ff; white-space: pre-wrap; word-break: break-word; font-size: .85rem; }
+.report-note-input { width: 100%; font-size: .85rem; }
+.my-report-status-open { background: #fef3c7; color: #92400e; }
+.my-report-status-resolved { background: #dcfce7; color: #166534; }
+.user-table-wrap { margin-top: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.user-table { width: 100%; border-collapse: collapse; font-size: .86rem; min-width: 560px; }
+.user-table th, .user-table td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+.user-table th { background: #f8fafc; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+.user-table tbody tr:last-child td { border-bottom: none; }
+.user-table .user-time { white-space: nowrap; color: var(--text-muted); }
+.user-table .user-actions { white-space: nowrap; }
+.user-table .user-actions .btn + .btn { margin-left: 4px; }
+.user-display { color: var(--text-muted); }
+.user-badge { margin-left: 4px; padding: 0 6px; border-radius: 999px; background: #f1f5f9; color: var(--text-muted); font-size: .72rem; }
+.user-status-disabled .user-status, .user-status-rejected .user-status { color: var(--danger); }
+.user-status-pending .user-status { color: var(--warning); }
+.temp-password-box { margin-top: 8px; padding: 10px 12px; border: 1px solid #f59e0b; border-radius: var(--radius-sm); background: #fffbeb; }
+.temp-password-box[hidden] { display: none; }
+.temp-password-value { display: inline-block; margin: 4px 0 8px; padding: 6px 10px; border-radius: var(--radius-sm); background: #fff; border: 1px dashed #f59e0b; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 1.05rem; letter-spacing: .06em; user-select: all; }
+.audit-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; max-height: 360px; overflow: auto; }
+.audit-item { padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: .84rem; }
+.audit-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.audit-time, .audit-actor { color: var(--text-muted); font-size: .78rem; }
+.audit-note { margin: 2px 0 0; color: var(--text-muted); white-space: pre-wrap; word-break: break-word; }
+/* ===== /account-admin-tools ===== */

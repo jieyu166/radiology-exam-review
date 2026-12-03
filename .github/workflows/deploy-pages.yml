@@ -79,6 +79,7 @@ jobs:
           node scripts/test_list_search.js
           node scripts/test_publication_path.js
           node scripts/test_sw_strategy.js
+          node scripts/test_account_admin.js
 
       - name: Upload failed build reports
         if: always()

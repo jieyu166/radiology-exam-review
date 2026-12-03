@@ -24,7 +24,7 @@ export default {
       if (path.startsWith('/auth/')) return await routeAuth(request, env, ctx, { path, url, cors });
       if (path.startsWith('/admin/')) return await routeAdmin(request, env, ctx, { path, url, cors });
       if (path.startsWith('/sync/')) return await routeSync(request, env, ctx, { path, url, cors });
-      if (path === '/reports') return await routeReports(request, env, ctx, { path, url, cors });
+      if (path === '/reports' || path.startsWith('/reports/')) return await routeReports(request, env, ctx, { path, url, cors });
       throw new HttpError(404, 'not_found', `no route for ${request.method} ${path}`);
     } catch (error) {
       return errorResponse(error, cors);

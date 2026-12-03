@@ -21,10 +21,12 @@
   // Login throttling: 5 attempts per 60 s per normalized username (first layer; D1 lockout is the second).
   // Registration throttling: 3 applications per 60 s per client IP (first layer; the pending cap is the second).
   // Error-report throttling: 5 reports per 60 s per user id (first layer; MAX_OPEN_REPORTS_PER_USER is the second).
+  // Password-change throttling: 5 attempts per 60 s per user id (guards the current-password check behind a stolen token).
   "ratelimits": [
     { "name": "LOGIN_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } },
     { "name": "REGISTER_LIMITER", "namespace_id": "1002", "simple": { "limit": 3, "period": 60 } },
-    { "name": "REPORT_LIMITER", "namespace_id": "1003", "simple": { "limit": 5, "period": 60 } }
+    { "name": "REPORT_LIMITER", "namespace_id": "1003", "simple": { "limit": 5, "period": 60 } },
+    { "name": "PASSWORD_LIMITER", "namespace_id": "1004", "simple": { "limit": 5, "period": 60 } }
   ],
 
   "vars": {
