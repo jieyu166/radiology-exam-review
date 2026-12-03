@@ -89,8 +89,32 @@ test('settings sync last-write-wins and appear in the snapshot', async () => {
   const older = await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 10, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: 50 }] } });
   assert.equal(older.body.accepted, 0);
   const snap = (await call(worker, env, 'GET', '/sync/snapshot', { token })).body;
-  assert.deepEqual(snap.settings, { newPerDay: 35, dayStartHour: 5, examSecondsPerQuestion: 60, updatedAt: 100 });
+  assert.deepEqual(snap.settings, { newPerDay: 35, dayStartHour: 5, examSecondsPerQuestion: 60, examDate: '', autoNewPerDay: false, updatedAt: 100 });
   const clamped = await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 999, dayStartHour: 30, updatedAt: 200 }] } });
   assert.equal(clamped.body.accepted, 1);
-  assert.deepEqual((await call(worker, env, 'GET', '/sync/snapshot', { token })).body.settings, { newPerDay: 200, dayStartHour: 23, examSecondsPerQuestion: 90, updatedAt: 200 });
+  assert.deepEqual((await call(worker, env, 'GET', '/sync/snapshot', { token })).body.settings, { newPerDay: 200, dayStartHour: 23, examSecondsPerQuestion: 90, examDate: '', autoNewPerDay: false, updatedAt: 200 });
+});
+
+test('exam-date settings round trip, validate dates, and survive uploads from older clients', async () => {
+  const env = makeEnv();
+  const token = await login(env);
+  const snapshot = async () => (await call(worker, env, 'GET', '/sync/snapshot', { token })).body.settings;
+  const first = await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 20, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '2027-06-01', autoNewPerDay: true, updatedAt: 300 }] } });
+  assert.equal(first.body.accepted, 1);
+  assert.deepEqual(await snapshot(), { newPerDay: 20, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '2027-06-01', autoNewPerDay: true, updatedAt: 300 });
+  // An older (cached) client omits the new fields: the stored exam date and auto flag are kept.
+  await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 30, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: 400 }] } });
+  assert.deepEqual(await snapshot(), { newPerDay: 30, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '2027-06-01', autoNewPerDay: true, updatedAt: 400 });
+  // Explicit clear wins (LWW), invalid dates normalise to '' and non-boolean auto to false.
+  await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 30, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '2026-02-30', autoNewPerDay: 'yes', updatedAt: 500 }] } });
+  assert.deepEqual(await snapshot(), { newPerDay: 30, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '', autoNewPerDay: false, updatedAt: 500 });
+  // Older timestamps never overwrite.
+  const stale = await call(worker, env, 'POST', '/sync/settings', { token, body: { items: [{ newPerDay: 1, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '2030-01-01', autoNewPerDay: true, updatedAt: 450 }] } });
+  assert.equal(stale.body.accepted, 0);
+  assert.equal((await snapshot()).examDate, '');
+  // First upload from an older client (no row yet) stores defaults.
+  const env2 = makeEnv();
+  const token2 = await login(env2);
+  await call(worker, env2, 'POST', '/sync/settings', { token: token2, body: { items: [{ newPerDay: 25, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: 10 }] } });
+  assert.deepEqual((await call(worker, env2, 'GET', '/sync/snapshot', { token: token2 })).body.settings, { newPerDay: 25, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '', autoNewPerDay: false, updatedAt: 10 });
 });

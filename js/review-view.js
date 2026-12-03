@@ -54,6 +54,12 @@ const ReviewView = (function () {
     };
   }
 
+  /** Exam-date pacing (exam-insights-and-pacing): an automatic daily new-card limit overrides the manual one. */
+  function effectiveSettings(settings, newPerDayOverride) {
+    const base = settings || {};
+    return Number.isFinite(newPerDayOverride) ? Object.assign({}, base, { newPerDay: newPerDayOverride }) : base;
+  }
+
   function counts(queue) {
     return { learning: queue.learning.length, due: queue.due.length, newAvailable: queue.fresh.length, newRemaining: queue.newRemaining, introducedToday: queue.introducedToday };
   }
@@ -123,7 +129,8 @@ const ReviewView = (function () {
       return;
     }
     const progress = store.getProgress();
-    const queue = buildQueue({ entries: deps.entries, progress, now: Date.now(), settings: progress.settings });
+    const settings = effectiveSettings(progress.settings, deps.newPerDayOverride);
+    const queue = buildQueue({ entries: deps.entries, progress, now: Date.now(), settings });
     const availableInFilter = deps.entries.filter(e => e.scorable !== false).length;
     const countsEl = section.querySelector('#vault-review-counts');
     const keyHandler = { current: null };
@@ -185,5 +192,5 @@ const ReviewView = (function () {
     await showNext();
   }
 
-  return { RATINGS, LABELS, buildQueue, counts, takeNext, refreshLearning, rate, defaultRating, ratingBar, countsHtml, mount };
+  return { RATINGS, LABELS, buildQueue, effectiveSettings, counts, takeNext, refreshLearning, rate, defaultRating, ratingBar, countsHtml, mount };
 })();

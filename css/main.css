@@ -747,3 +747,50 @@ a { color: var(--primary); text-decoration: none; }
   content: '✓ ';
 }
 /* ===== /content-review-signals ===== */
+
+/* ===== exam-insights-and-pacing：模擬考結果彙整、概念自動完成、考試日期 pacing ===== */
+.exam-result-score h3 { margin: 0 0 4px; font-size: 1.6rem; }
+.exam-result-score p { margin: 0 0 10px; }
+.exam-result-perfect { color: var(--success); font-weight: 600; }
+.exam-insight-block { margin: 20px 0; }
+.exam-insight-block h4 { margin: 0 0 4px; font-size: 1.05rem; }
+.exam-insight-block > .muted { margin: 0 0 8px; color: var(--text-muted); font-size: .85rem; }
+.exam-insight-table { width: 100%; max-width: 640px; border-collapse: collapse; font-size: .9rem; }
+.exam-insight-table th, .exam-insight-table td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+.exam-insight-table th { color: var(--text-muted); font-weight: 600; font-size: .8rem; white-space: nowrap; }
+.exam-insight-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.exam-insight-bar { display: inline-block; width: 56px; height: 6px; margin-left: 8px; vertical-align: middle; border-radius: 999px; background: var(--border); overflow: hidden; }
+.exam-insight-bar > span { display: block; height: 100%; background: var(--primary); }
+.exam-missed-list { display: grid; gap: 6px; }
+.exam-missed-item { border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--card-bg); }
+.exam-missed-item > summary { display: flex; align-items: center; gap: 10px; padding: 8px 12px; cursor: pointer; }
+.exam-missed-item[open] > summary { border-bottom: 1px solid var(--border); }
+.exam-missed-status { font-size: .8rem; padding: 1px 8px; border-radius: 999px; }
+.exam-missed-status.wrong { background: #fef2f2; color: var(--danger); }
+.exam-missed-status.skipped { background: #fffbeb; color: #92400e; }
+.exam-missed-body { padding: 10px 12px; }
+.exam-missed-body .vault-question-option { pointer-events: none; }
+.exam-missed-actions { margin-top: 8px; }
+.vault-exam-concepts { display: grid; gap: 4px; }
+.vault-exam-concepts > label { font-size: .9rem; }
+.concept-ac { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 640px; }
+.concept-ac-chips { display: contents; }
+.concept-ac-input { flex: 1 1 200px; min-width: 160px; }
+.concept-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 4px 2px 10px; border: 1px solid var(--primary); border-radius: 999px; background: #eff6ff; color: var(--primary); font-size: .85rem; }
+.concept-chip small { color: var(--text-muted); }
+.concept-chip-remove { border: 0; background: transparent; color: inherit; font-size: 1rem; line-height: 1; cursor: pointer; padding: 0 4px; }
+.concept-ac-list { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; margin: 4px 0 0; padding: 4px 0; list-style: none; max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--card-bg); box-shadow: 0 6px 18px rgba(15, 23, 42, .12); }
+.concept-ac-option { display: flex; justify-content: space-between; gap: 12px; padding: 6px 12px; cursor: pointer; }
+.concept-ac-option small { color: var(--text-muted); }
+.concept-ac-option.active, .concept-ac-option:hover { background: #eff6ff; }
+.concept-ac-empty { padding: 6px 12px; color: var(--text-muted); font-size: .85rem; }
+.account-form label.toggle-inline { display: inline-flex; color: var(--text); }
+.setting-exam-date-row { display: flex; align-items: flex-end; gap: 8px; flex-wrap: wrap; }
+.settings-hint { margin: 0; font-size: .85rem; }
+.settings-hint.muted { color: var(--text-muted); }
+#setting-new-per-day.is-overridden { background: #f1f5f9; color: var(--text-muted); }
+.pacing-status, .vault-pacing-banner { padding: 6px 10px; border-radius: var(--radius-sm); background: #eff6ff; color: var(--primary); font-weight: 600; }
+.pacing-status.is-expired, .vault-pacing-banner.is-expired { background: #fef2f2; color: var(--danger); }
+.pacing-status[hidden], .vault-pacing-banner[hidden], .settings-hint[hidden] { display: none; }
+.vault-pacing-banner { margin: 0 0 12px; font-size: .95rem; }
+/* ===== /exam-insights-and-pacing ===== */

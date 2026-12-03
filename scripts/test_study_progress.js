@@ -174,6 +174,27 @@ function assert(condition, message) {
   assert(progress.settings.newPerDay === 15 && progress.sync.latestReviewLogId === 10, 'snapshot settings and cursor applied');
   api.mergeSnapshot({ cards: [Object.assign({}, cardRow, { reps: 1, updatedAt: 10 })] });
   assert(api.getProgress().cards['2020-100'].reps === 7, 'older snapshot card does not overwrite');
+
+  // ── exam-date pacing settings (exam-insights-and-pacing) ──
+  assert(progress.settings.examDate === '' && progress.settings.autoNewPerDay === false, 'legacy settings default examDate "" and autoNewPerDay false');
+  api.setSettings({ examDate: '2027-06-01', autoNewPerDay: true });
+  progress = api.getProgress();
+  assert(progress.settings.examDate === '2027-06-01' && progress.settings.autoNewPerDay === true && progress.settings.newPerDay === 15, 'setSettings stores exam date + auto flag and keeps manual newPerDay');
+  assert(progress.outbox.settings[0].examDate === '2027-06-01' && progress.outbox.settings[0].autoNewPerDay === true, 'outbox settings carry new fields');
+  api.setSettings({ examDate: '2026-02-30', autoNewPerDay: 'yes' });
+  progress = api.getProgress();
+  assert(progress.settings.examDate === '' && progress.settings.autoNewPerDay === false, 'invalid date → "" and non-boolean auto → false');
+  api.setSettings({ examDate: '2027-06-01', autoNewPerDay: true });
+  const localTs = api.getProgress().settings.updatedAt;
+  api.mergeSnapshot({ settings: { newPerDay: 40, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: localTs + 5000 } });
+  progress = api.getProgress();
+  assert(progress.settings.newPerDay === 40 && progress.settings.examDate === '2027-06-01' && progress.settings.autoNewPerDay === true, 'snapshot without new fields keeps local exam date / auto flag');
+  api.mergeSnapshot({ settings: { newPerDay: 41, dayStartHour: 4, examSecondsPerQuestion: 90, examDate: '', autoNewPerDay: false, updatedAt: localTs + 9000 } });
+  progress = api.getProgress();
+  assert(progress.settings.newPerDay === 41 && progress.settings.examDate === '' && progress.settings.autoNewPerDay === false, 'snapshot with explicit empty fields clears them (LWW)');
+  localStorage.setItem('rex_progress', JSON.stringify(Object.assign({}, progress, { settings: { newPerDay: 30, dayStartHour: 4, examSecondsPerQuestion: 90, updatedAt: 5 } })));
+  progress = api.getProgress();
+  assert(progress.settings.newPerDay === 30 && progress.settings.examDate === '' && progress.settings.autoNewPerDay === false, 'stored legacy settings normalise with defaults');
   const bigLogs = api.getProgress();
   for (let i = 0; i < 5010; i++) bigLogs.reviewLogs.push({ clientId: 'cap-log-' + i, questionId: 'q', rating: 'good', state: 2, dueAt: 1, reviewedAt: 1900000000000 + i });
   localStorage.setItem('rex_progress', JSON.stringify(bigLogs));
