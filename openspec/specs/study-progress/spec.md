@@ -255,56 +255,28 @@ tests:
 ---
 ### Requirement: Study progress does not override published content
 
-The system SHALL use `rex_progress` only for study state. The system SHALL not use `rex_edits_*` to override titles, question text, options, answers, explanations, concept fields, or any published raw Markdown. The system SHALL provide an explicit export of detected `rex_edits_*` entries before removing legacy content-edit controls.
+The system SHALL use `rex_progress` only for study state. The system SHALL not use `rex_edits_*` to override titles, question text, options, answers, explanations, concept fields, or any published raw Markdown. The system SHALL NOT read, export, modify or delete `rex_edits_*` entries; `DataLoader` SHALL NOT expose `exportAllEdits` or `exportLegacyEdits`.
 
-#### Scenario: Export legacy patches without applying them
+#### Scenario: Legacy patches are ignored and left untouched
 
-- **WHEN** browser storage contains one or more `rex_edits_*` entries during migration
-- **THEN** the user can export the entries and the displayed published content remains unchanged by those entries
+- **WHEN** browser storage contains one or more `rex_edits_*` entries
+- **THEN** the displayed published content remains unchanged by those entries, the entries stay in storage unchanged, and `DataLoader.exportAllEdits` and `DataLoader.exportLegacyEdits` are undefined
 
 <!-- @trace
-source: vault-native-review-site
-updated: 2026-10-10
+source: mobile-layout-and-navigation
+updated: 2026-12-04
 code:
-  - scripts/vault_site/compiler.py
-  - scripts/build_static_site.py
-  - start-image-manager.cmd
-  - js/content-store.js
-  - scripts/image_asset_manager.js
-  - scripts/rewrite_phase2b_summary.py
-  - scripts/audit_vault_native_cutover.py
-  - docs/image-asset-manager.md
-  - js/vault-app.js
-  - js/exam-mode.js
-  - scripts/build_phase2b_evidence.py
-  - scripts/start_image_asset_manager.ps1
-  - scripts/nr_summary_audit.py
-  - js/data-loader.js
   - .github/workflows/deploy-pages.yml
-  - scripts/validate_vault_site.py
-  - index.html
-  - scripts/vault_site/__init__.py
-  - README.md
-  - scripts/image_asset_manager.html
   - css/main.css
-  - scripts/build_vault_site.py
-  - docs/concept-summary-review-publication.md
-  - js/vault-question-view.js
-  - scripts/accept_vault_native_migration.py
-  - scripts/image_asset_manager.py
-  - output/imagegen/adrenoleukodystrophy-background-draft.png
-  - js/note-renderer.js
-  - scripts/build_concepts.py
+  - index.html
+  - js/data-loader.js
+  - js/filter-summary.js
+  - js/list-search.js
+  - js/vault-app.js
+  - scripts/vault_site/compiler.py
 tests:
-  - scripts/test_build_concepts.py
-  - scripts/test_image_asset_manager.js
+  - scripts/test_filter_summary.js
+  - scripts/test_list_search.js
   - scripts/test_study_progress.js
-  - scripts/test_deploy_workflow.py
-  - scripts/test_vault_question_view.js
-  - scripts/test_image_asset_manager.py
-  - scripts/test_legacy_isolation.py
   - scripts/test_vault_site.py
-  - scripts/test_content_store.js
-  - scripts/test_nr_summary_audit.py
-  - scripts/test_note_renderer.js
 -->

@@ -124,59 +124,36 @@ tests:
 ---
 ### Requirement: Preserve unknown source content explicitly
 
-Validation SHALL compare every published raw asset hash to its source hash and SHALL confirm that every source heading appears in the emitted outline. Unsupported safe Markdown constructs SHALL produce warnings with source path and line number. The renderer contract fixture suite SHALL include every syntax class observed by the syntax inventory.
+Validation SHALL compare every published raw asset hash to the `publishedSha256` produced by recompiling the current source with the publication filter, SHALL confirm that the manifest `sourceSha256` and `publishedSha256` match the recompiled values, and SHALL confirm that every heading of the filtered source appears in the emitted outline. Unsupported safe Markdown constructs SHALL produce warnings with source path and line number. The renderer contract fixture suite SHALL include every syntax class observed by the syntax inventory.
 
 #### Scenario: Report an unknown safe construct
 
 - **WHEN** a published note contains a syntax inventory entry that is not in the renderer support list and is not required for question interaction
 - **THEN** validation records a warning with source path and line number while retaining the raw source asset
 
+#### Scenario: Detect a tampered filtered raw note
+
+- **WHEN** a package raw note for a source containing an HTML comment is replaced with the unfiltered source bytes
+- **THEN** validation fails with `raw_source_hash_mismatch` for that source path
+
+#### Scenario: Accept a filtered raw note
+
+- **WHEN** a package is built from a vault whose notes contain SR comments and pending summary callouts and is validated against the same vault
+- **THEN** validation reports no `raw_source_hash_mismatch` and no `manifest_mismatch`
+
 
 <!-- @trace
-source: vault-native-review-site
-updated: 2026-10-10
+source: content-review-signals
+updated: 2026-12-04
 code:
-  - scripts/vault_site/compiler.py
-  - scripts/build_static_site.py
-  - start-image-manager.cmd
-  - js/content-store.js
-  - scripts/image_asset_manager.js
-  - scripts/rewrite_phase2b_summary.py
-  - scripts/audit_vault_native_cutover.py
-  - docs/image-asset-manager.md
-  - js/vault-app.js
-  - js/exam-mode.js
-  - scripts/build_phase2b_evidence.py
-  - scripts/start_image_asset_manager.ps1
-  - scripts/nr_summary_audit.py
-  - js/data-loader.js
   - .github/workflows/deploy-pages.yml
-  - scripts/validate_vault_site.py
-  - index.html
-  - scripts/vault_site/__init__.py
-  - README.md
-  - scripts/image_asset_manager.html
   - css/main.css
-  - scripts/build_vault_site.py
-  - docs/concept-summary-review-publication.md
+  - index.html
   - js/vault-question-view.js
-  - scripts/accept_vault_native_migration.py
-  - scripts/image_asset_manager.py
-  - output/imagegen/adrenoleukodystrophy-background-draft.png
-  - js/note-renderer.js
-  - scripts/build_concepts.py
+  - scripts/vault_site/compiler.py
 tests:
-  - scripts/test_build_concepts.py
-  - scripts/test_image_asset_manager.js
-  - scripts/test_study_progress.js
-  - scripts/test_deploy_workflow.py
-  - scripts/test_vault_question_view.js
-  - scripts/test_image_asset_manager.py
-  - scripts/test_legacy_isolation.py
-  - scripts/test_vault_site.py
-  - scripts/test_content_store.js
-  - scripts/test_nr_summary_audit.py
-  - scripts/test_note_renderer.js
+  - scripts/test_publication_filter.py
+  - scripts/test_question_review_badge.js
 -->
 
 ---

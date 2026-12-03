@@ -17,5 +17,5 @@
 ## 4. CI 與整體驗證
 
 - [x] 4.1 `.github/workflows/deploy-pages.yml` smoke tests 加入 `python scripts/test_publication_filter.py` 與 `node scripts/test_question_review_badge.js`，push paths 涵蓋新 Python 測試；驗證：`python scripts/test_deploy_workflow.py` 通過且 workflow 文字含兩個新指令。
-- [ ] 4.2 全量驗證：`python scripts/vault_site/compiler.py --vault vault --output tmp/crs-check`、`python scripts/validate_vault_site.py --vault vault --output tmp/crs-check --report tmp/crs-val.json`、`python scripts/audit_vault_native_cutover.py --vault vault --report tmp/crs-audit.json` 皆回傳 0，且 `tmp/crs-check/notes/questions/2016/2016-001.md` 不含 `<!--`、build report 記錄被排除的待覆核圖數量；所有既有 Python／node 測試通過。
+- [x] 4.2 全量驗證：`python scripts/vault_site/compiler.py --vault vault --output tmp/crs-check`、`python scripts/validate_vault_site.py --vault vault --output tmp/crs-check --report tmp/crs-val.json`、`python scripts/audit_vault_native_cutover.py --vault vault --report tmp/crs-audit.json` 皆回傳 0，且 `tmp/crs-check/notes/questions/2016/2016-001.md` 不含 `<!--`、build report 記錄被排除的待覆核圖數量；所有既有 Python／node 測試通過。
 - [x] 4.3 瀏覽器端到端：以 `qbank-static` 靜態伺服器載入建置輸出，確認 2016-001 揭曉後詳解無 SR 註解且顯示「AI 詳解・未覆核」，breast-bpe 概念頁不顯示「Summary 圖・待醫師覆核」callout 與其圖片。
