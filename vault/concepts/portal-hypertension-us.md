@@ -1,7 +1,10 @@
 ---
-concepts: [portal-hypertension-us]
+concepts:
+  - portal-hypertension-us
 name: Portal Hypertension — Ultrasound
-subspecialty: [ABD, US]
+subspecialty:
+  - ABD
+  - US
 aliases:
   - portal hypertension ultrasound
   - hepatofugal flow
@@ -12,8 +15,8 @@ dateRev: 2026-06-29
 # portal-hypertension-us
 
 > [!info] Summary 圖・待醫師覆核
-> ![Summary 圖：Portal hypertension：US 線索](https://img-hosting.jieyu166.workers.dev/i/vm3vs9h.png)
-> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/vm3vs9h.png)
+> ![Summary 圖：Portal hypertension：US 線索](https://img-hosting.jieyu166.workers.dev/i/GsrmazE.png)
+> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/GsrmazE.png)
 >
 > 教學摘要圖，內容仍待醫師覆核。
 
