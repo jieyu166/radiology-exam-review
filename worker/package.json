@@ -2,7 +2,7 @@
   "name": "rex-api",
   "version": "0.1.0",
   "private": true,
-  "description": "Cloudflare Worker + D1 backend for radiology-exam-review: invite-only accounts and append-only study progress sync",
+  "description": "Cloudflare Worker + D1 backend for radiology-exam-review: self-registered accounts with admin approval and append-only study progress sync",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",

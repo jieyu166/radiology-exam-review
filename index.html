@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://*.workers.dev http://127.0.0.1:8787 http://localhost:8787; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <title>放射科交換考題複習</title>
-  <link rel="stylesheet" href="css/main.css?v=account-sync-20261010" />
+  <link rel="stylesheet" href="css/main.css?v=self-registration-20261204" />
 </head>
 <body>
 
@@ -127,16 +127,16 @@
           <label>密碼 <input class="text-input" id="login-password" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" /></label>
           <div class="settings-actions">
             <button class="btn btn-primary" type="submit" id="login-btn">登入</button>
-            <button class="btn btn-outline" type="button" id="show-register-btn">用邀請碼註冊</button>
+            <button class="btn btn-outline" type="button" id="show-register-btn">申請帳號</button>
           </div>
         </form>
         <form id="register-form" class="account-form" hidden autocomplete="on">
-          <label>邀請碼 <input class="text-input" id="register-invite" name="inviteCode" required minlength="24" maxlength="24" spellcheck="false" /></label>
+          <p class="account-hint">填寫帳號與密碼送出申請，管理員審核通過後即可登入。</p>
           <label>帳號 <input class="text-input" id="register-username" name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[A-Za-z0-9][A-Za-z0-9_\.\-]{2,31}" /></label>
           <label>顯示名稱（選填） <input class="text-input" id="register-display" name="displayName" maxlength="64" /></label>
           <label>密碼（8 字以上） <input class="text-input" id="register-password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" /></label>
           <div class="settings-actions">
-            <button class="btn btn-primary" type="submit" id="register-btn">註冊並登入</button>
+            <button class="btn btn-primary" type="submit" id="register-btn">送出申請</button>
             <button class="btn btn-outline" type="button" id="show-login-btn">返回登入</button>
           </div>
         </form>
@@ -147,9 +147,15 @@
         <div class="settings-actions">
           <button class="btn btn-outline" id="sync-now-btn">立即同步</button>
           <button class="btn btn-outline" id="logout-btn">登出</button>
-          <button class="btn btn-outline" id="invite-btn" hidden>簽發邀請碼</button>
         </div>
-        <p class="account-line" id="invite-output" hidden></p>
+        <div class="admin-registrations" id="admin-registrations" hidden>
+          <div class="admin-registrations-header">
+            <h4 class="settings-subtitle">待審核帳號</h4>
+            <button class="btn btn-outline btn-sm" type="button" id="refresh-registrations-btn">重新整理</button>
+          </div>
+          <p class="account-line" id="registrations-empty" hidden>目前沒有待審核的申請。</p>
+          <ul class="registration-list" id="registration-list"></ul>
+        </div>
       </div>
       <p class="account-message" id="account-message" role="status" hidden></p>
     </div>
@@ -361,7 +367,7 @@
 <script src="js/data-loader.js?v=progress-v3"></script>
 <script src="js/question-timer.js?v=progress-v3"></script>
 <script src="js/attempt-outbox.js?v=progress-v3"></script>
-<script src="js/sync-client.js?v=progress-v3"></script>
+<script src="js/sync-client.js?v=self-registration-20261204"></script>
 <script src="js/scheduler/fsrs-adapter.js?v=scheduler-1"></script>
 <script src="js/scheduler/due-window.js?v=scheduler-1"></script>
 <script src="js/scheduler/queue-mix.js?v=scheduler-1"></script>
@@ -378,6 +384,6 @@
 <script src="js/content-store.js?v=vault-native"></script>
 <script src="js/note-renderer.js?v=newtab-20261010"></script>
 <script src="js/vault-question-view.js?v=newtab-20261010"></script>
-<script src="js/vault-app.js?v=vault-native-wikilink-20261009"></script>
+<script src="js/vault-app.js?v=self-registration-20261204"></script>
 </body>
 </html>

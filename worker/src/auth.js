@@ -1,13 +1,13 @@
-// /auth/* routes: invite-only registration, login with throttling + lockout, logout, me.
+// /auth/* routes: self-service registration (pending admin approval), login with throttling + lockout, logout, me.
 
 import { json, readJson, HttpError, bearerToken } from './http.js';
 import { hashPassword, verifyPassword, isValidPassword, PBKDF2_ITERATIONS, PASSWORD_MIN, PASSWORD_MAX } from './password.js';
 import { createSession, lookupSession, deleteSessionByToken, requireUser } from './session.js';
-import { findValidInvite, normalizeInviteCode } from './invites.js';
 import { normalizeUsername, isValidUsername, parseList } from './util.js';
 
 export const MAX_FAILURES = 5;
 export const LOCK_MS = 15 * 60 * 1000;
+export const DEFAULT_MAX_PENDING = 50;
 const AUTH_FAILED = 'account or password incorrect';
 
 export function roleFor(username, env) {
@@ -20,50 +20,77 @@ export function iterationsFor(env) {
   return Number.isFinite(raw) && raw >= 1000 ? Math.trunc(raw) : PBKDF2_ITERATIONS;
 }
 
+/** Pending-queue cap: env MAX_PENDING_ACCOUNTS (>= 0) or the default 50. */
+export function maxPendingFor(env) {
+  const raw = Number(env && env.MAX_PENDING_ACCOUNTS);
+  return env && env.MAX_PENDING_ACCOUNTS != null && env.MAX_PENDING_ACCOUNTS !== '' && Number.isFinite(raw) && raw >= 0 ? Math.trunc(raw) : DEFAULT_MAX_PENDING;
+}
+
 function publicUser(row) {
   return { id: row.id, username: row.username, displayName: row.display_name, role: row.role };
 }
 
-async function userCount(db) {
-  const row = await db.prepare('SELECT COUNT(*) AS n FROM users').first();
+async function activeUserCount(db) {
+  const row = await db.prepare("SELECT COUNT(*) AS n FROM users WHERE status = 'active'").first();
   return row ? Number(row.n) : 0;
 }
 
-/** Registration: invite required; BOOTSTRAP_INVITE_CODE accepted only while the users table is empty. */
+function normalizeCode(raw) {
+  return String(raw == null ? '' : raw).trim().toUpperCase().replace(/[^A-Z2-7]/g, '');
+}
+
+function isUniqueViolation(error) {
+  return /UNIQUE constraint failed/i.test(String(error && error.message || error));
+}
+
+/**
+ * Registration: anyone may apply; the account starts status='pending' and gets no session until an admin approves it.
+ * Exception: while no active account exists, bootstrapCode === BOOTSTRAP_INVITE_CODE creates an active account (first admin).
+ */
 export async function register(env, body, meta) {
   const now = meta.now;
+  if (env.REGISTER_LIMITER && typeof env.REGISTER_LIMITER.limit === 'function') {
+    const { success } = await env.REGISTER_LIMITER.limit({ key: `register:${meta.clientIp || 'unknown'}` });
+    if (!success) throw new HttpError(429, 'rate_limited', 'too many registration attempts, slow down');
+  }
   const username = normalizeUsername(body.username);
   if (!isValidUsername(username)) throw new HttpError(400, 'invalid_username', 'username must match ^[a-z0-9][a-z0-9_.-]{2,31}$');
   if (!isValidPassword(body.password)) throw new HttpError(400, 'invalid_password', `password must be ${PASSWORD_MIN}-${PASSWORD_MAX} characters`);
-  const displayName = String(body.displayName || '').trim().slice(0, 64);
+  const displayName = String(body.displayName || '').trim().slice(0, 64) || username;
 
-  const inviteCode = normalizeInviteCode(body.inviteCode);
-  let invite = await findValidInvite(env.DB, inviteCode, now);
-  let bootstrap = false;
-  if (!invite) {
-    const bootstrapCode = normalizeInviteCode(env.BOOTSTRAP_INVITE_CODE);
-    if (bootstrapCode && inviteCode && inviteCode === bootstrapCode && (await userCount(env.DB)) === 0) bootstrap = true;
-    else throw new HttpError(400, 'invite_invalid', 'invite code is invalid, used, revoked or expired');
-  }
+  const bootstrapSecret = normalizeCode(env.BOOTSTRAP_INVITE_CODE);
+  const suppliedCode = normalizeCode(body.bootstrapCode);
+  const bootstrap = !!bootstrapSecret && suppliedCode === bootstrapSecret && (await activeUserCount(env.DB)) === 0;
+
   const existing = await env.DB.prepare('SELECT id FROM users WHERE username = ?').bind(username).first();
   if (existing) throw new HttpError(409, 'username_taken', 'username already exists');
 
   const passwordHash = await hashPassword(body.password, iterationsFor(env));
   const role = roleFor(username, env);
-  const statements = [
-    env.DB.prepare('INSERT INTO users (username, display_name, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?)').bind(username, displayName || username, passwordHash, role, now),
-  ];
-  if (invite) {
-    statements.push(env.DB.prepare('UPDATE invites SET used_by = (SELECT id FROM users WHERE username = ?), used_at = ? WHERE id = ? AND used_by IS NULL').bind(username, now, invite.id));
+  let result;
+  try {
+    if (bootstrap) {
+      result = await env.DB.prepare("INSERT INTO users (username, display_name, password_hash, role, created_at, status) VALUES (?, ?, ?, ?, ?, 'active')")
+        .bind(username, displayName, passwordHash, role, now).run();
+    } else {
+      // Single conditional statement: the pending cap cannot be exceeded by concurrent requests.
+      result = await env.DB.prepare("INSERT INTO users (username, display_name, password_hash, role, created_at, status) "
+        + "SELECT ?, ?, ?, ?, ?, 'pending' WHERE (SELECT COUNT(*) FROM users WHERE status = 'pending') < ?")
+        .bind(username, displayName, passwordHash, role, now, maxPendingFor(env)).run();
+    }
+  } catch (error) {
+    if (isUniqueViolation(error)) throw new HttpError(409, 'username_taken', 'username already exists');
+    throw error;
   }
-  await env.DB.batch(statements);
+  if (!(result && result.meta && result.meta.changes)) {
+    throw new HttpError(503, 'registration_queue_full', 'too many pending registrations, try again later');
+  }
   const created = await env.DB.prepare('SELECT id, username, display_name, role FROM users WHERE username = ?').bind(username).first();
-  if (invite) {
-    const check = await env.DB.prepare('SELECT used_by FROM invites WHERE id = ?').bind(invite.id).first();
-    if (!check || check.used_by !== created.id) throw new HttpError(409, 'invite_race', 'invite was used concurrently');
+  if (!bootstrap) {
+    return { status: 201, body: { status: 'pending', user: { username: created.username, displayName: created.display_name } } };
   }
   const session = await createSession(env.DB, created.id, meta.userAgent, now);
-  return { status: 201, body: { token: session.token, expiresAt: session.expiresAt, user: publicUser(created), bootstrap } };
+  return { status: 201, body: { status: 'active', token: session.token, expiresAt: session.expiresAt, user: publicUser(created), bootstrap: true } };
 }
 
 async function lockState(db, username, now) {
@@ -100,10 +127,23 @@ export async function login(env, body, meta) {
   const state = await lockState(env.DB, username, now);
   if (state.locked) throw new HttpError(423, 'locked', 'account temporarily locked', { retryAfterSeconds: Math.ceil((state.lockedUntil - now) / 1000) });
 
-  const user = await env.DB.prepare('SELECT id, username, display_name, password_hash, role, disabled_at FROM users WHERE username = ?').bind(username).first();
+  const user = await env.DB.prepare('SELECT id, username, display_name, password_hash, role, disabled_at, status FROM users WHERE username = ?').bind(username).first();
   const iterations = iterationsFor(env);
   const verified = user ? await verifyPassword(password, user.password_hash, iterations) : { ok: false, needsRehash: false };
-  if (!user || !verified.ok || user.disabled_at) {
+  if (!user || !verified.ok) {
+    await recordFailure(env.DB, username, now);
+    throw new HttpError(401, 'auth_failed', AUTH_FAILED);
+  }
+  // Status is revealed only to someone who knows the password; neither case counts as a failed attempt.
+  if (user.status === 'pending') {
+    await clearFailures(env.DB, username, now);
+    throw new HttpError(403, 'pending_approval', 'account is awaiting administrator approval');
+  }
+  if (user.status === 'rejected') {
+    await clearFailures(env.DB, username, now);
+    throw new HttpError(403, 'rejected', 'account application was not approved');
+  }
+  if (user.disabled_at || user.status !== 'active') {
     await recordFailure(env.DB, username, now);
     throw new HttpError(401, 'auth_failed', AUTH_FAILED);
   }
@@ -119,7 +159,7 @@ export async function login(env, body, meta) {
 
 export async function routeAuth(request, env, ctx, { path, cors }) {
   const now = Date.now();
-  const meta = { now, userAgent: request.headers.get('User-Agent') || '' };
+  const meta = { now, userAgent: request.headers.get('User-Agent') || '', clientIp: request.headers.get('CF-Connecting-IP') || '' };
   if (path === '/auth/register' && request.method === 'POST') {
     const result = await register(env, await readJson(request), meta);
     return json(result.status, result.body, cors);

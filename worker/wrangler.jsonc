@@ -19,16 +19,20 @@
   ],
 
   // Login throttling: 5 attempts per 60 s per normalized username (first layer; D1 lockout is the second).
+  // Registration throttling: 3 applications per 60 s per client IP (first layer; the pending cap is the second).
   "ratelimits": [
-    { "name": "LOGIN_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+    { "name": "LOGIN_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } },
+    { "name": "REGISTER_LIMITER", "namespace_id": "1002", "simple": { "limit": 3, "period": 60 } }
   ],
 
   "vars": {
     // Comma-separated browser origins allowed to call this API (no trailing slash).
     "ALLOWED_ORIGINS": "https://jieyu166.github.io,http://localhost:8777,http://127.0.0.1:8777",
-    // Comma-separated usernames that get role=admin on login.
-    "ADMIN_USERNAMES": "jieyu166"
+    // Comma-separated usernames that get role=admin on login (they approve/reject pending registrations).
+    "ADMIN_USERNAMES": "jieyu166",
+    // Maximum number of accounts waiting for approval; further registrations get 503 registration_queue_full.
+    "MAX_PENDING_ACCOUNTS": "50"
   }
   // Secrets (set with `npx wrangler secret put <NAME>`):
-  //   BOOTSTRAP_INVITE_CODE — accepted as an invite only while the users table is empty.
+  //   BOOTSTRAP_INVITE_CODE — sent as `bootstrapCode` on /auth/register; creates an active account only while no active account exists.
 }

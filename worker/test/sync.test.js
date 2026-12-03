@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/index.js';
-import { makeEnv, call } from './d1-stub.js';
+import { makeEnv, call, registerApproved } from './d1-stub.js';
 import { clampElapsedMs, validateAttempt, MAX_BATCH } from '../src/attempts.js';
 
 const BOOT = 'BOOTSTRAPBOOTSTRAPBOOT22';
 const PASS = 'correct horse battery';
 
 async function login(env, username = 'boss') {
-  const res = await call(worker, env, 'POST', '/auth/register', { body: { username, password: PASS, inviteCode: BOOT } });
+  const res = await call(worker, env, 'POST', '/auth/register', { body: { username, password: PASS, bootstrapCode: BOOT } });
   return res.body.token;
 }
 
@@ -84,9 +84,7 @@ test('users only see their own data; sync requires a session', async () => {
   const env = makeEnv();
   const a = await login(env, 'boss');
   await call(worker, env, 'POST', '/sync/attempts', { token: a, body: { items: [attempt(1)] } });
-  const { createInvite } = await import('../src/invites.js');
-  const { code } = await createInvite(env.DB, { createdBy: 1, note: '', now: Date.now() });
-  const b = (await call(worker, env, 'POST', '/auth/register', { body: { username: 'other', password: PASS, inviteCode: code } })).body.token;
+  const b = (await registerApproved(worker, env, a, 'other')).token;
   const snapB = (await call(worker, env, 'GET', '/sync/snapshot', { token: b })).body;
   assert.equal(snapB.attempts.length, 0);
   assert.equal((await call(worker, env, 'GET', '/sync/snapshot')).status, 401);

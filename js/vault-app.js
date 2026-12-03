@@ -196,12 +196,79 @@ const VaultApp = (function () {
     if (name) name.textContent = status.username || '';
     const role = document.getElementById('account-role');
     if (role) role.textContent = status.role === 'admin' ? '（管理者）' : '';
-    const invite = document.getElementById('invite-btn');
-    if (invite) invite.hidden = status.role !== 'admin';
+    const adminBox = document.getElementById('admin-registrations');
+    if (adminBox) adminBox.hidden = !(status.loggedIn && status.role === 'admin');
     const sync = document.getElementById('sync-status');
     if (sync) sync.textContent = status.loggedIn
       ? `同步狀態：待同步 ${status.pending} 筆，上次同步 ${_formatSyncTime(status.lastSyncAt)}`
       : `同步狀態：未登入（本機已記錄，登入後上傳）`;
+  }
+
+  function _loginErrorMessage(error) {
+    if (error.code === 'pending_approval') return '帳號審核中，請等待管理員開通';
+    if (error.code === 'rejected') return '帳號申請未通過，如有疑問請聯絡管理員';
+    if (error.status === 423) return `帳號暫時鎖定，請 ${Math.ceil((error.extra && error.extra.retryAfterSeconds || 900) / 60)} 分鐘後再試`;
+    if (error.status === 429) return '登入嘗試過於頻繁，請稍後再試';
+    if (error.status === 401) return '帳號或密碼錯誤';
+    return error.message;
+  }
+
+  function _formatApplyTime(ts) {
+    const d = new Date(Number(ts));
+    if (!Number.isFinite(d.getTime())) return '—';
+    const pad = n => String(n).padStart(2, '0');
+    return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  }
+
+  /** Admin only: fetch pending registrations and render them with approve/reject buttons (DOM nodes, no innerHTML). */
+  async function _loadRegistrations() {
+    const box = document.getElementById('admin-registrations');
+    const list = document.getElementById('registration-list');
+    const empty = document.getElementById('registrations-empty');
+    if (!box || !list || typeof SyncClient === 'undefined') return;
+    const status = SyncClient.status();
+    if (!status.loggedIn || status.role !== 'admin') { box.hidden = true; list.textContent = ''; return; }
+    box.hidden = false;
+    let registrations;
+    try {
+      registrations = await SyncClient.listRegistrations();
+    } catch (error) {
+      list.textContent = '';
+      if (empty) { empty.hidden = false; empty.textContent = `無法載入待審核清單：${error.message}`; }
+      if (error.status === 401 || error.status === 403) _refreshAccountPanel();
+      return;
+    }
+    list.textContent = '';
+    if (empty) { empty.hidden = registrations.length > 0; empty.textContent = '目前沒有待審核的申請。'; }
+    for (const reg of registrations) {
+      const item = document.createElement('li');
+      item.className = 'registration-item';
+      const info = document.createElement('span');
+      info.className = 'registration-info';
+      const name = document.createElement('strong');
+      name.textContent = reg.username;
+      info.appendChild(name);
+      if (reg.displayName && reg.displayName !== reg.username) info.appendChild(document.createTextNode(`（${reg.displayName}）`));
+      const time = document.createElement('span');
+      time.className = 'registration-time';
+      time.textContent = `申請時間 ${_formatApplyTime(reg.createdAt)}`;
+      info.appendChild(time);
+      const actions = document.createElement('span');
+      actions.className = 'registration-actions';
+      for (const [action, label, cls] of [['approve', '核准', 'btn btn-primary btn-sm'], ['reject', '拒絕', 'btn btn-danger btn-sm']]) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = cls;
+        button.textContent = label;
+        button.dataset.regAction = action;
+        button.dataset.id = String(reg.id);
+        button.dataset.username = reg.username;
+        actions.appendChild(button);
+      }
+      item.appendChild(info);
+      item.appendChild(actions);
+      list.appendChild(item);
+    }
   }
 
   async function _afterLoginFlow() {
@@ -213,6 +280,7 @@ const VaultApp = (function () {
       _accountMessage(`已登入，但同步失敗：${error.message}`, true);
     }
     _refreshAccountPanel();
+    _loadRegistrations();
     _renderRoute();
   }
 
@@ -232,7 +300,7 @@ const VaultApp = (function () {
           loginForm.reset();
           await _afterLoginFlow();
         } catch (error) {
-          _accountMessage(error.status === 423 ? `帳號暫時鎖定，請 ${Math.ceil((error.extra && error.extra.retryAfterSeconds || 900) / 60)} 分鐘後再試` : (error.status === 401 ? '帳號或密碼錯誤' : error.message), true);
+          _accountMessage(_loginErrorMessage(error), true);
         } finally { button.disabled = false; }
       });
       document.getElementById('show-register-btn').addEventListener('click', () => { loginForm.hidden = true; registerForm.hidden = false; _accountMessage(''); });
@@ -243,11 +311,23 @@ const VaultApp = (function () {
         event.preventDefault();
         const button = document.getElementById('register-btn'); button.disabled = true;
         try {
-          await SyncClient.register(document.getElementById('register-username').value, document.getElementById('register-password').value, document.getElementById('register-invite').value, document.getElementById('register-display').value);
+          const result = await SyncClient.register(document.getElementById('register-username').value, document.getElementById('register-password').value, document.getElementById('register-display').value);
           registerForm.reset();
-          await _afterLoginFlow();
+          if (result && result.token) {
+            await _afterLoginFlow();
+          } else {
+            registerForm.hidden = true;
+            loginForm.hidden = false;
+            _accountMessage('已送出申請，待管理員審核；開通後即可用此帳號密碼登入。');
+          }
         } catch (error) {
-          const messages = { invite_invalid: '邀請碼無效、已使用、已撤銷或已過期', username_taken: '帳號已存在', invalid_username: '帳號格式：3–32 字，英數開頭，可含 _ . -', invalid_password: '密碼需 8–128 字' };
+          const messages = {
+            username_taken: '帳號已存在，請換一個帳號名稱',
+            invalid_username: '帳號格式：3–32 字，英數開頭，可含 _ . -',
+            invalid_password: '密碼需 8–128 字',
+            rate_limited: '申請過於頻繁，請稍後再試',
+            registration_queue_full: '目前待審核申請已滿，請稍後再試或聯絡管理員',
+          };
           _accountMessage(messages[error.code] || error.message, true);
         } finally { button.disabled = false; }
       });
@@ -270,22 +350,35 @@ const VaultApp = (function () {
     const logout = document.getElementById('logout-btn');
     if (logout && !logout.dataset.vaultBound) {
       logout.dataset.vaultBound = '1';
-      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _refreshAccountPanel(); });
+      logout.addEventListener('click', async () => { await SyncClient.logout(); _accountMessage('已登出；本機學習紀錄保留。'); _refreshAccountPanel(); _loadRegistrations(); });
     }
-    const invite = document.getElementById('invite-btn');
-    if (invite && !invite.dataset.vaultBound) {
-      invite.dataset.vaultBound = '1';
-      invite.addEventListener('click', async () => {
-        const note = window.prompt('邀請碼備註（例如：R2 王醫師）') || '';
+    const refreshRegs = document.getElementById('refresh-registrations-btn');
+    if (refreshRegs && !refreshRegs.dataset.vaultBound) {
+      refreshRegs.dataset.vaultBound = '1';
+      refreshRegs.addEventListener('click', () => { _loadRegistrations(); });
+    }
+    const regList = document.getElementById('registration-list');
+    if (regList && !regList.dataset.vaultBound) {
+      regList.dataset.vaultBound = '1';
+      regList.addEventListener('click', async event => {
+        const button = event.target.closest('button[data-reg-action]');
+        if (!button || !regList.contains(button)) return;
+        const action = button.dataset.regAction;
+        const username = button.dataset.username || '';
+        if (action === 'reject' && !window.confirm(`確定拒絕 ${username} 的申請？拒絕後此帳號無法登入。`)) return;
+        regList.querySelectorAll('button').forEach(b => { b.disabled = true; });
         try {
-          const created = await SyncClient.createInvite(note);
-          const out = document.getElementById('invite-output');
-          out.hidden = false;
-          out.textContent = `邀請碼（只顯示這一次，14 天內有效）：${created.code}`;
-        } catch (error) { _accountMessage(`簽發失敗：${error.message}`, true); }
+          if (action === 'approve') await SyncClient.approveRegistration(button.dataset.id);
+          else await SyncClient.rejectRegistration(button.dataset.id);
+          _accountMessage(action === 'approve' ? `已核准 ${username}，對方現在可以登入。` : `已拒絕 ${username} 的申請。`);
+        } catch (error) {
+          _accountMessage(`${action === 'approve' ? '核准' : '拒絕'}失敗：${error.status === 404 ? '此申請已被處理或不存在' : error.message}`, true);
+        }
+        await _loadRegistrations();
       });
     }
     _refreshAccountPanel();
+    _loadRegistrations();
     AttemptOutbox.install(window);
   }
 

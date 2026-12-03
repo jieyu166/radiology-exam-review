@@ -7,7 +7,7 @@ const BOOT = 'BOOTSTRAPBOOTSTRAPBOOT22';
 const PASS = 'correct horse battery';
 
 async function login(env) {
-  return (await call(worker, env, 'POST', '/auth/register', { body: { username: 'boss', password: PASS, inviteCode: BOOT } })).body.token;
+  return (await call(worker, env, 'POST', '/auth/register', { body: { username: 'boss', password: PASS, bootstrapCode: BOOT } })).body.token;
 }
 
 function card(questionId, updatedAt, extra = {}) {

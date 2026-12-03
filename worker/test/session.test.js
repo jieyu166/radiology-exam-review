@@ -46,3 +46,17 @@ test('expired, unknown, deleted and disabled-user sessions resolve to null', asy
   await deleteSessionByToken(db, token);
   assert.equal(await lookupSession(db, token, now + 1), null, 'deleted');
 });
+
+test('sessions of pending or rejected users resolve to null (status must be active)', async () => {
+  const db = migratedDb();
+  const userId = await seedUser(db);
+  const now = 1_700_000_000_000;
+  const { token } = await createSession(db, userId, 'ua', now);
+  assert.ok(await lookupSession(db, token, now + 1), 'active by default');
+  for (const status of ['pending', 'rejected']) {
+    await db.prepare('UPDATE users SET status = ? WHERE id = ?').bind(status, userId).run();
+    assert.equal(await lookupSession(db, token, now + 1), null, status);
+  }
+  await db.prepare("UPDATE users SET status = 'active' WHERE id = ?").bind(userId).run();
+  assert.ok(await lookupSession(db, token, now + 1));
+});

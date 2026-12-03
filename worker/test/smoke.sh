@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # End-to-end smoke test against a running `wrangler dev` (local D1).
 # Usage: BASE=http://127.0.0.1:8787 BOOT=<BOOTSTRAP_INVITE_CODE from .dev.vars> bash test/smoke.sh
-# Flow: bootstrap register -> login -> upload 3 attempts -> resend (ignored=3) -> snapshot -> logout -> 401
+# Flow: pending self-registration (201, login 403) -> bootstrap register -> login -> upload 3 attempts -> resend (ignored=3) -> snapshot -> logout -> 401
 set -u
 BASE="${BASE:-http://127.0.0.1:8787}"
 BOOT="${BOOT:-$(grep '^BOOTSTRAP_INVITE_CODE' "$(dirname "$0")/../.dev.vars" 2>/dev/null | cut -d= -f2 | tr -d '" ')}"
@@ -26,11 +26,15 @@ jsonval() { python -c "import json,sys;d=json.load(open(sys.argv[2],encoding='ut
 code=$(req GET /health); check "health" 200 "$code"
 code=$(curl -s -o /dev/null -w '%{http_code}' -X OPTIONS -H "Origin: $ORIGIN" -H 'Access-Control-Request-Method: POST' "$BASE/auth/login"); check "preflight" 204 "$code"
 
+PENDING_USER="pending.$(date +%s)"
+code=$(req POST /auth/register "" "{\"username\":\"$PENDING_USER\",\"password\":\"$PASS\"}"); check "self-register pending" 201 "$code"; check "pending status" pending "$(jsonval "['status']")"
+code=$(req POST /auth/login "" "{\"username\":\"$PENDING_USER\",\"password\":\"$PASS\"}"); check "pending login refused" 403 "$code"; check "pending error code" pending_approval "$(jsonval "['error']")"
+
 if [ -z "$BOOT" ]; then echo "SKIP bootstrap: no BOOT code (set BOOT=... or .dev.vars)"; exit 1; fi
-code=$(req POST /auth/register "" "{\"username\":\"$USER_NAME\",\"password\":\"$PASS\",\"inviteCode\":\"$BOOT\"}")
-if [ "$code" = "201" ]; then echo "PASS bootstrap register (201)"; TOKEN=$(jsonval "['token']");
+code=$(req POST /auth/register "" "{\"username\":\"$USER_NAME\",\"password\":\"$PASS\",\"bootstrapCode\":\"$BOOT\"}")
+if [ "$code" = "201" ] && [ "$(jsonval "['status']")" = "active" ]; then echo "PASS bootstrap register (201 active)"; TOKEN=$(jsonval "['token']");
 else
-  echo "INFO users table not empty (register=$code); logging in with SMOKE_USER/SMOKE_PASS instead"
+  echo "INFO an active account already exists (register=$code, now pending); logging in with SMOKE_USER/SMOKE_PASS instead"
   USER_NAME="${SMOKE_USER:-$USER_NAME}"; PASS="${SMOKE_PASS:-$PASS}"
   code=$(req POST /auth/login "" "{\"username\":\"$USER_NAME\",\"password\":\"$PASS\"}"); check "login" 200 "$code"; TOKEN=$(jsonval "['token']")
 fi

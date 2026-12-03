@@ -23,16 +23,16 @@ export async function createSession(db, userId, userAgent, now) {
   return { token, expiresAt };
 }
 
-/** Resolve a bearer token to {session, user}; null when unknown, expired or the user is disabled. */
+/** Resolve a bearer token to {session, user}; null when unknown, expired, the user is disabled or not status='active'. */
 export async function lookupSession(db, token, now) {
   if (!token) return null;
   const tokenHash = await hashToken(token);
   const row = await db.prepare(
-    'SELECT s.id AS session_id, s.expires_at, s.last_used_at, u.id AS user_id, u.username, u.display_name, u.role, u.disabled_at '
+    'SELECT s.id AS session_id, s.expires_at, s.last_used_at, u.id AS user_id, u.username, u.display_name, u.role, u.disabled_at, u.status '
     + 'FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?',
   ).bind(tokenHash).first();
   if (!row) return null;
-  if (row.expires_at <= now || row.disabled_at) return null;
+  if (row.expires_at <= now || row.disabled_at || row.status !== 'active') return null;
   if (!row.last_used_at || now - row.last_used_at >= LAST_USED_THROTTLE_MS) {
     await db.prepare('UPDATE sessions SET last_used_at = ? WHERE id = ?').bind(now, row.session_id).run();
   }

@@ -35,6 +35,11 @@ async function mockFetch(url, init) {
   const auth = init.headers.Authorization || null;
   const body = init.body ? JSON.parse(init.body) : null;
   calls.push({ method: init.method, path, auth, body });
+  if (path === '/auth/register') {
+    if (body.username === 'taken') return response(409, { error: 'username_taken', message: 'username already exists' });
+    return response(201, { status: 'pending', user: { username: body.username.toLowerCase(), displayName: body.displayName || body.username } });
+  }
+  if (path === '/auth/login' && body.username === 'pending.user') return response(403, { error: 'pending_approval', message: 'account is awaiting administrator approval' });
   if (path === '/auth/login') {
     if (body.password !== 'correct horse battery') return response(401, { error: 'auth_failed', message: 'nope' });
     return response(200, { token: 'tok-1', expiresAt: Date.now() + 1e6, user: { username: body.username, displayName: 'Chen', role: 'member' } });
@@ -54,6 +59,8 @@ async function mockFetch(url, init) {
     const attempts = [...serverAttempts.values()].filter(a => a.id > since);
     return response(200, { attempts, bookmarks: [{ questionId: '2016-001', starred: true, updatedAt: 1 }], exams: [], cards: [{ questionId: '2016-001', dueAt: 5, stability: 1, difficulty: 5, elapsedDays: 0, scheduledDays: 1, learningSteps: 0, reps: 1, lapses: 0, state: 2, lastReviewAt: 1, updatedAt: 999 }], reviewLogs: [{ id: 1, clientId: 'srv-log-1', questionId: '2016-001', rating: 'good', state: 0, dueAt: 5, reviewedAt: 1 }], settings: null, latestAttemptId: nextId - 1, latestReviewLogId: 1 });
   }
+  if (path === '/admin/registrations') return response(200, { registrations: [{ id: 7, username: 'pending.user', displayName: 'P', createdAt: 1700000000000 }] });
+  if (/^\/admin\/users\/\d+\/(approve|reject)$/.test(path)) return response(200, { ok: true });
   if (path === '/auth/logout') return response(200, { ok: true });
   return response(404, { error: 'not_found' });
 }
@@ -64,6 +71,26 @@ outbox.configure({ transport: client.transport });
   // v2 progress on this device before first login
   localStorage.setItem('rex_progress', JSON.stringify({ schemaVersion: 2, answers: { '2017-008': { last: 'C', correct: false, ts: 1700000000000 } }, examHistory: [{ ts: 1700000001000, total: 1, correct: 0, wrong: 1, skipped: 0, pct: 0 }] }));
   api.recordAnswer('2024-001', { chosen: 'A', correct: false, clientTs: 1700000002000 });
+
+  // self-registration: pending response stores no session and never sends an invite code
+  const applied = await client.register('Pending.User', 'correct horse battery', 'P');
+  assert(applied.status === 'pending' && applied.username === 'pending.user', 'register returns pending: ' + JSON.stringify(applied));
+  assert(api.getSession() === null, 'pending registration stores no session');
+  const regCall = calls.find(c => c.path === '/auth/register');
+  assert(regCall && !('inviteCode' in regCall.body) && regCall.auth === null, 'register sends no invite code and no bearer header');
+  let taken = null;
+  try { await client.register('taken', 'correct horse battery', ''); } catch (e) { taken = e; }
+  assert(taken && taken.status === 409 && taken.code === 'username_taken', 'duplicate username surfaces username_taken');
+
+  // pending account: login 403 pending_approval, no session
+  let pendingErr = null;
+  try { await client.login('pending.user', 'correct horse battery'); } catch (e) { pendingErr = e; }
+  assert(pendingErr && pendingErr.status === 403 && pendingErr.code === 'pending_approval' && api.getSession() === null, 'pending login throws 403 pending_approval');
+
+  // admin review calls require a session
+  let noSession = null;
+  try { await client.listRegistrations(); } catch (e) { noSession = e; }
+  assert(noSession && noSession.status === 401, 'listRegistrations without session is refused locally');
 
   // login failure leaves no session
   let failed = null;
@@ -131,6 +158,19 @@ outbox.configure({ transport: client.transport });
   assert(lastSnapshotCall.path.includes('sinceReviewLogId='), 'snapshot request carries both cursors');
   await client.pullSnapshot();
   assert(api.getProgress().reviewLogs.filter(l => l.clientId === 'srv-log-1').length === 1, 'second pull does not duplicate review logs');
+
+  // admin review: list, approve, reject hit the right routes with the bearer token
+  calls.length = 0;
+  const regs = await client.listRegistrations();
+  assert(regs.length === 1 && regs[0].username === 'pending.user', 'listRegistrations returns pending entries');
+  await client.approveRegistration(7);
+  await client.rejectRegistration('8');
+  const reviewCalls = calls.map(c => `${c.method} ${c.path} ${c.auth}`);
+  assert(reviewCalls.join('|') === 'GET /admin/registrations Bearer tok-1|POST /admin/users/7/approve Bearer tok-1|POST /admin/users/8/reject Bearer tok-1', 'review calls: ' + reviewCalls.join('|'));
+  let badId = null;
+  try { await client.approveRegistration('1/../../x'); } catch (e) { badId = e; }
+  assert(badId && badId.code === 'invalid_id', 'non-numeric id is rejected before any request');
+  assert(typeof client.createInvite === 'undefined', 'invite API removed from the client');
 
   // logout clears session even if the server call fails
   api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });

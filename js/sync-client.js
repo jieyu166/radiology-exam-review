@@ -1,6 +1,6 @@
 /* =====================================================
    sync-client.js — rex-api 客戶端（Bearer token）
-   登入／註冊／登出／me、outbox 傳輸、snapshot 下載與首次登入的 legacy 上傳。
+   登入／申請帳號（待管理員審核）／登出／me、管理員審核、outbox 傳輸、snapshot 下載與首次登入的 legacy 上傳。
    401 一律清除本機 session、保留 outbox。
    ===================================================== */
 
@@ -76,9 +76,12 @@ const SyncClient = (function () {
     return _saveSession(data);
   }
 
-  async function register(username, password, inviteCode, displayName) {
-    const data = await request('POST', '/auth/register', { body: { username, password, inviteCode, displayName }, auth: false });
-    return _saveSession(data);
+  /** Self-registration: the server answers {status: 'pending'} without a token until an admin approves the account.
+   *  Only a bootstrap registration (first admin) returns a token, which is then stored as the session. */
+  async function register(username, password, displayName) {
+    const data = await request('POST', '/auth/register', { body: { username, password, displayName }, auth: false });
+    if (data && data.token) return Object.assign({ status: 'active' }, _saveSession(data));
+    return { status: (data && data.status) || 'pending', username: data && data.user && data.user.username };
   }
 
   async function logout() {
@@ -194,9 +197,25 @@ const SyncClient = (function () {
     };
   }
 
-  async function createInvite(note) {
-    return request('POST', '/admin/invites', { body: { note: note || '' }, auth: true });
+  /** Admin: pending registrations, oldest first ([{id, username, displayName, createdAt}]). */
+  async function listRegistrations() {
+    const data = await request('GET', '/admin/registrations', { auth: true });
+    return (data && data.registrations) || [];
   }
 
-  return { configure, request, login, register, logout, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status, createInvite, ApiError, BATCH };
+  function _reviewPath(id, action) {
+    const n = Number(id);
+    if (!Number.isInteger(n) || n <= 0) throw new ApiError(400, 'invalid_id', '帳號編號無效');
+    return `/admin/users/${n}/${action}`;
+  }
+
+  function approveRegistration(id) {
+    return request('POST', _reviewPath(id, 'approve'), { body: {}, auth: true });
+  }
+
+  function rejectRegistration(id) {
+    return request('POST', _reviewPath(id, 'reject'), { body: {}, auth: true });
+  }
+
+  return { configure, request, login, register, logout, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status, listRegistrations, approveRegistration, rejectRegistration, ApiError, BATCH };
 })();

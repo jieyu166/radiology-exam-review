@@ -79,7 +79,8 @@ GitHub repository 的 **Settings → Pages → Source** 應使用 **GitHub Actio
 
 網站可不登入使用（學習紀錄只在本機）。登入後，作答事件（題號、選項、對錯、耗時、信心、來源版本）會以離線優先的方式上傳到 Cloudflare Worker `rex-api`（`worker/`，D1 資料庫），換裝置登入即取回。
 
-- 帳號為邀請制：管理者在設定面板簽發一次性邀請碼；第一位管理者以 `BOOTSTRAP_INVITE_CODE` 註冊。
+- 申請帳號免邀請碼：在設定面板「帳號與同步」按「申請帳號」，填帳號與密碼送出；管理員（jieyu166）在設定面板「待審核帳號」核准後即可登入。審核前登入會顯示「帳號審核中，請等待管理員開通」。
+- 申請有防濫用限制（同一 IP 每分鐘 3 次、待審核上限 50 筆）；全新部署的第一位管理員以 `BOOTSTRAP_INVITE_CODE`（請求欄位 `bootstrapCode`）建立。
 - 登入用帳號密碼，session 為 Bearer token（30 天），不使用 cookie。
 - 題卡可標記官方答案有誤：frontmatter `answerStatus: corrected` 加 `officialAnswer`，以 `correctAnswer` 為覆核答案計分。
 - 後端架構、API 契約、本機開發與正式部署步驟見 [`docs/account-sync.md`](docs/account-sync.md)。

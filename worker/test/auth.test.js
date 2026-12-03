@@ -1,70 +1,52 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/index.js';
-import { makeEnv, call } from './d1-stub.js';
-import { createInvite } from '../src/invites.js';
+import { makeEnv, call, BOOT, PASS } from './d1-stub.js';
 import { MAX_FAILURES } from '../src/auth.js';
 
-const BOOT = 'BOOTSTRAPBOOTSTRAPBOOT22';
-const PASS = 'correct horse battery';
-
 async function bootstrap(env, username = 'boss') {
-  const res = await call(worker, env, 'POST', '/auth/register', { body: { username, password: PASS, inviteCode: BOOT } });
+  const res = await call(worker, env, 'POST', '/auth/register', { body: { username, password: PASS, bootstrapCode: BOOT } });
   assert.equal(res.status, 201, JSON.stringify(res.body));
   return res.body;
 }
 
-test('bootstrap code registers the first user only; admin role from ADMIN_USERNAMES', async () => {
+test('bootstrap code creates an active first admin only while no active account exists', async () => {
   const env = makeEnv();
   const first = await bootstrap(env, 'Boss');
   assert.equal(first.user.username, 'boss');
   assert.equal(first.user.role, 'admin');
   assert.equal(first.bootstrap, true);
+  assert.equal(first.status, 'active');
   assert.match(first.token, /^[A-Za-z0-9_-]{43}$/);
-  const second = await call(worker, env, 'POST', '/auth/register', { body: { username: 'other', password: PASS, inviteCode: BOOT } });
-  assert.equal(second.status, 400);
-  assert.equal(second.body.error, 'invite_invalid');
+  const second = await call(worker, env, 'POST', '/auth/register', { body: { username: 'other', password: PASS, bootstrapCode: BOOT } });
+  assert.equal(second.status, 201);
+  assert.equal(second.body.status, 'pending', 'bootstrap code is ignored once an active account exists');
+  assert.equal(second.body.token, undefined);
+});
+
+test('a pending application does not block bootstrap; wrong bootstrap code falls back to pending', async () => {
+  const env = makeEnv();
+  const early = await call(worker, env, 'POST', '/auth/register', { body: { username: 'early.bird', password: PASS } });
+  assert.equal(early.body.status, 'pending');
+  const wrong = await call(worker, env, 'POST', '/auth/register', { body: { username: 'guesser', password: PASS, bootstrapCode: 'AAAAAAAAAAAAAAAAAAAAAAAA' } });
+  assert.equal(wrong.status, 201); assert.equal(wrong.body.status, 'pending'); assert.equal(wrong.body.token, undefined);
+  const boss = await bootstrap(env);
+  assert.equal(boss.bootstrap, true);
 });
 
 test('username normalization and validation (spec example table)', async () => {
   const env = makeEnv();
-  await bootstrap(env);
-  const { code } = await createInvite(env.DB, { createdBy: 1, note: 'x', now: Date.now() });
-  const ok = await call(worker, env, 'POST', '/auth/register', { body: { username: 'Chen.Wei', password: PASS, inviteCode: code } });
+  const ok = await call(worker, env, 'POST', '/auth/register', { body: { username: 'Chen.Wei', password: PASS } });
   assert.equal(ok.status, 201);
   assert.equal(ok.body.user.username, 'chen.wei');
-  assert.equal(ok.body.user.role, 'member');
+  assert.equal(ok.body.status, 'pending');
   for (const bad of ['ab', '_lead']) {
-    const res = await call(worker, env, 'POST', '/auth/register', { body: { username: bad, password: PASS, inviteCode: code } });
+    const res = await call(worker, env, 'POST', '/auth/register', { body: { username: bad, password: PASS } });
     assert.equal(res.status, 400);
     assert.equal(res.body.error, 'invalid_username');
   }
-  const short = await call(worker, env, 'POST', '/auth/register', { body: { username: 'valid.name', password: 'short', inviteCode: code } });
+  const short = await call(worker, env, 'POST', '/auth/register', { body: { username: 'valid.name', password: 'short' } });
   assert.equal(short.body.error, 'invalid_password');
-});
-
-test('invite is single-use and marked used in the same batch; used/revoked/expired are rejected', async () => {
-  const env = makeEnv();
-  await bootstrap(env);
-  const now = Date.now();
-  const used = await createInvite(env.DB, { createdBy: 1, note: 'used', now });
-  const first = await call(worker, env, 'POST', '/auth/register', { body: { username: 'one', password: PASS, inviteCode: used.code } });
-  assert.equal(first.status, 201);
-  const row = await env.DB.prepare('SELECT used_by, used_at FROM invites WHERE id = ?').bind(used.id).first();
-  assert.equal(row.used_by, first.body.user.id);
-  assert.ok(row.used_at);
-  const again = await call(worker, env, 'POST', '/auth/register', { body: { username: 'two', password: PASS, inviteCode: used.code } });
-  assert.equal(again.status, 400); assert.equal(again.body.error, 'invite_invalid');
-
-  const revoked = await createInvite(env.DB, { createdBy: 1, note: 'revoked', now });
-  await env.DB.prepare('UPDATE invites SET revoked_at = ? WHERE id = ?').bind(now, revoked.id).run();
-  const r2 = await call(worker, env, 'POST', '/auth/register', { body: { username: 'three', password: PASS, inviteCode: revoked.code } });
-  assert.equal(r2.body.error, 'invite_invalid');
-
-  const expired = await createInvite(env.DB, { createdBy: 1, note: 'expired', now: now - 400 * 24 * 3600 * 1000 });
-  const r3 = await call(worker, env, 'POST', '/auth/register', { body: { username: 'four', password: PASS, inviteCode: expired.code } });
-  assert.equal(r3.body.error, 'invite_invalid');
-  assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM users').first()).n, 2, 'no user created for rejected invites');
 });
 
 test('login: success, wrong password, unknown user share one message; lockout after 5 failures; reset on success', async () => {
@@ -95,6 +77,7 @@ test('rate limiter rejection yields 429 before password verification', async () 
   const env = makeEnv({ LOGIN_LIMITER: { limit: async () => ({ success: false }) } });
   const res = await call(worker, env, 'POST', '/auth/login', { body: { username: 'boss', password: PASS } });
   assert.equal(res.status, 429);
+  assert.equal(res.body.error, 'rate_limited');
 });
 
 test('me/logout: token works, logout invalidates, disabled user gets 401', async () => {
