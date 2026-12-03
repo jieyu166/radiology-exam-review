@@ -59,6 +59,7 @@ export function makeEnv(overrides = {}) {
     LOGIN_LIMITER: { limit: async () => ({ success: true }) },
     REGISTER_LIMITER: { limit: async () => ({ success: true }) },
     REPORT_LIMITER: { limit: async () => ({ success: true }) },
+    PASSWORD_LIMITER: { limit: async () => ({ success: true }) },
   }, overrides);
 }
 

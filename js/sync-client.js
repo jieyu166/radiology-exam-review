@@ -1,7 +1,8 @@
 /* =====================================================
    sync-client.js — rex-api 客戶端（Bearer token）
    登入／申請帳號（待管理員審核）／登出／me、管理員審核、錯誤回報與管理員回報處理、outbox 傳輸、snapshot 下載與首次登入的 legacy 上傳。
-   401 一律清除本機 session、保留 outbox。
+   帳號管理（account-admin-tools）：登出所有裝置、變更密碼、我的回報、帳號表格／停用／啟用／解除拒絕／刪除申請／重設密碼、審核紀錄。
+   401 一律清除本機 session、保留 outbox；403 password_change_required 會把 session 標記為需改密碼。
    ===================================================== */
 
 const SyncClient = (function () {
@@ -61,14 +62,22 @@ const SyncClient = (function () {
       if (store()) store().clearSession();
       throw new ApiError(401, (data && data.error) || 'unauthorized', '登入已失效，請重新登入');
     }
+    if (response.status === 403 && data && data.error === 'password_change_required') _setMustChangePassword(true);
     if (!response.ok) throw new ApiError(response.status, data && data.error, data && data.message, data);
     return data;
   }
 
   function _saveSession(data) {
-    const session = { token: data.token, expiresAt: data.expiresAt, username: data.user && data.user.username, displayName: data.user && data.user.displayName, role: data.user && data.user.role };
+    const session = { token: data.token, expiresAt: data.expiresAt, username: data.user && data.user.username, displayName: data.user && data.user.displayName, role: data.user && data.user.role, mustChangePassword: !!(data.user && data.user.mustChangePassword) };
     store().setSession(session);
     return session;
+  }
+
+  function _setMustChangePassword(flag) {
+    const s = store();
+    const session = s && s.getSession();
+    if (!session || !!session.mustChangePassword === !!flag) return;
+    s.setSession(Object.assign({}, session, { mustChangePassword: !!flag }));
   }
 
   async function login(username, password) {
@@ -91,6 +100,28 @@ const SyncClient = (function () {
 
   function me() {
     return request('GET', '/auth/me', { auth: true });
+  }
+
+  /** Revoke every session of this account (all devices, this one included); the local session is cleared even on failure. */
+  async function logoutAll() {
+    try {
+      return await request('POST', '/auth/logout-all', { body: {}, auth: true });
+    } finally {
+      if (store()) store().clearSession();
+    }
+  }
+
+  /** Change own password (current one required); clears mustChangePassword on success. Passwords are never stored. */
+  async function changePassword(currentPassword, newPassword) {
+    const data = await request('POST', '/auth/change-password', { body: { currentPassword, newPassword }, auth: true });
+    _setMustChangePassword(false);
+    return data;
+  }
+
+  /** Own error reports with status and admin note, newest first. */
+  async function listMyReports() {
+    const data = await request('GET', '/reports/mine', { auth: true });
+    return (data && data.reports) || [];
   }
 
   /** AttemptOutbox transport: posts one batch, resolves {accepted, invalid}; invalid items are dropped after a retry without them. */
@@ -192,6 +223,7 @@ const SyncClient = (function () {
       loggedIn: !!session,
       username: session ? session.username : null,
       role: session ? session.role : null,
+      mustChangePassword: !!(session && session.mustChangePassword),
       pending: outbox.attempts.length + outbox.bookmarks.length + outbox.exams.length,
       lastSyncAt: progress ? progress.sync.lastSyncAt : null,
     };
@@ -206,15 +238,50 @@ const SyncClient = (function () {
   function _reviewPath(id, action) {
     const n = Number(id);
     if (!Number.isInteger(n) || n <= 0) throw new ApiError(400, 'invalid_id', '帳號編號無效');
-    return `/admin/users/${n}/${action}`;
+    return action ? `/admin/users/${n}/${action}` : `/admin/users/${n}`;
   }
 
-  function approveRegistration(id) {
-    return request('POST', _reviewPath(id, 'approve'), { body: {}, auth: true });
+  function _noteBody(note) {
+    const text = typeof note === 'string' ? note.trim() : '';
+    return text ? { note: text } : {};
   }
 
-  function rejectRegistration(id) {
-    return request('POST', _reviewPath(id, 'reject'), { body: {}, auth: true });
+  function approveRegistration(id, note) {
+    return request('POST', _reviewPath(id, 'approve'), { body: _noteBody(note), auth: true });
+  }
+
+  function rejectRegistration(id, note) {
+    return request('POST', _reviewPath(id, 'reject'), { body: _noteBody(note), auth: true });
+  }
+
+  /* ── 帳號管理（change account-admin-tools） ── */
+
+  /** Admin: every account [{id, username, displayName, role, status, createdAt, disabledAt, reviewedAt, lastLoginAt, mustChangePassword}]. */
+  async function listUsers() {
+    const data = await request('GET', '/admin/users', { auth: true });
+    return (data && data.users) || [];
+  }
+
+  function disableUser(id, note) { return request('POST', _reviewPath(id, 'disable'), { body: _noteBody(note), auth: true }); }
+  function enableUser(id, note) { return request('POST', _reviewPath(id, 'enable'), { body: _noteBody(note), auth: true }); }
+  function unrejectUser(id, note) { return request('POST', _reviewPath(id, 'unreject'), { body: _noteBody(note), auth: true }); }
+
+  /** Admin: issue a one-time temporary password; resolves {ok, username, temporaryPassword}. Do not log or persist the result. */
+  function resetUserPassword(id) {
+    return request('POST', _reviewPath(id, 'reset-password'), { body: {}, auth: true });
+  }
+
+  /** Admin: delete a pending/rejected registration without study data (frees the username). */
+  function deleteRegistration(id, note) {
+    return request('DELETE', _reviewPath(id), { body: _noteBody(note), auth: true });
+  }
+
+  /** Admin: newest audit entries (limit 1–100, default 100). */
+  async function listAudit(limit) {
+    const n = Number(limit);
+    const query = Number.isInteger(n) && n >= 1 && n <= 100 ? `?limit=${n}` : '';
+    const data = await request('GET', `/admin/audit${query}`, { auth: true });
+    return (data && data.entries) || [];
   }
 
   /* ── 錯誤回報（change error-reports-and-concept-names） ── */
@@ -238,13 +305,17 @@ const SyncClient = (function () {
     return `/admin/reports/${n}/${action}`;
   }
 
-  function resolveReport(id) {
-    return request('POST', _reportPath(id, 'resolve'), { body: {}, auth: true });
+  function resolveReport(id, note) {
+    return request('POST', _reportPath(id, 'resolve'), { body: _noteBody(note), auth: true });
   }
 
-  function dismissReport(id) {
-    return request('POST', _reportPath(id, 'dismiss'), { body: {}, auth: true });
+  function dismissReport(id, note) {
+    return request('POST', _reportPath(id, 'dismiss'), { body: _noteBody(note), auth: true });
   }
 
-  return { configure, request, login, register, logout, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status, listRegistrations, approveRegistration, rejectRegistration, submitReport, listReports, resolveReport, dismissReport, ApiError, BATCH };
+  return {
+    configure, request, login, register, logout, logoutAll, changePassword, me, transport, pushOutbox, pullSnapshot, uploadUnsynced, afterLogin, status,
+    listRegistrations, approveRegistration, rejectRegistration, listUsers, disableUser, enableUser, unrejectUser, resetUserPassword, deleteRegistration, listAudit,
+    submitReport, listMyReports, listReports, resolveReport, dismissReport, ApiError, BATCH,
+  };
 })();

@@ -25,6 +25,7 @@ function assert(condition, message) {
 }
 
 const calls = [];
+let forceChange = false;
 let serverAttempts = new Map();
 let nextId = 1;
 function response(status, body) {
@@ -59,6 +60,19 @@ async function mockFetch(url, init) {
     const attempts = [...serverAttempts.values()].filter(a => a.id > since);
     return response(200, { attempts, bookmarks: [{ questionId: '2016-001', starred: true, updatedAt: 1 }], exams: [], cards: [{ questionId: '2016-001', dueAt: 5, stability: 1, difficulty: 5, elapsedDays: 0, scheduledDays: 1, learningSteps: 0, reps: 1, lapses: 0, state: 2, lastReviewAt: 1, updatedAt: 999 }], reviewLogs: [{ id: 1, clientId: 'srv-log-1', questionId: '2016-001', rating: 'good', state: 0, dueAt: 5, reviewedAt: 1 }], settings: null, latestAttemptId: nextId - 1, latestReviewLogId: 1 });
   }
+  if (forceChange && path !== '/auth/change-password' && path !== '/auth/logout-all') return response(403, { error: 'password_change_required', message: 'change first' });
+  if (path === '/auth/logout-all') return response(200, { ok: true, revoked: 2 });
+  if (path === '/auth/change-password') {
+    if (body.currentPassword !== 'TEMP-TEMP-TEMP-TEMP') return response(400, { error: 'current_password_incorrect', message: 'nope' });
+    forceChange = false;
+    return response(200, { ok: true, user: { username: 'chen.wei', mustChangePassword: false } });
+  }
+  if (path === '/reports/mine') return response(200, { reports: [{ id: 3, kind: 'concept', targetId: 'abpa', category: 'other', status: 'dismissed', adminNote: '已修正', createdAt: 1 }] });
+  if (path === '/admin/users' && init.method === 'GET') return response(200, { users: [{ id: 1, username: 'boss', status: 'active', lastLoginAt: 5, mustChangePassword: false }] });
+  if (/^\/admin\/users\/\d+\/(enable|disable|unreject)$/.test(path)) return response(200, { ok: true });
+  if (/^\/admin\/users\/\d+\/reset-password$/.test(path)) return response(200, { ok: true, username: 'r2.wang', temporaryPassword: 'ABCD-EFGH-JKLM-NPQR' });
+  if (/^\/admin\/users\/\d+$/.test(path) && init.method === 'DELETE') return response(200, { ok: true });
+  if (path.startsWith('/admin/audit')) return response(200, { entries: [{ id: 1, action: 'approve', actor: { id: 1, username: 'boss' }, targetLabel: 'x', createdAt: 1 }] });
   if (path === '/admin/registrations') return response(200, { registrations: [{ id: 7, username: 'pending.user', displayName: 'P', createdAt: 1700000000000 }] });
   if (/^\/admin\/users\/\d+\/(approve|reject)$/.test(path)) return response(200, { ok: true });
   if (path === '/reports') {
@@ -205,6 +219,70 @@ outbox.configure({ transport: client.transport });
   try { await client.submitReport(payload); } catch (e) { anonymous = e; }
   assert(anonymous && anonymous.status === 401 && anonymous.code === 'no_session', 'submitReport without a session is refused locally');
   api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });
+
+  // account-admin-tools: admin user management, audit, notes
+  calls.length = 0;
+  const users = await client.listUsers();
+  assert(users.length === 1 && users[0].lastLoginAt === 5, 'listUsers returns users');
+  await client.disableUser(4, '  離職  ');
+  await client.enableUser('4');
+  await client.unrejectUser(9);
+  const issued = await client.resetUserPassword(4);
+  assert(issued.temporaryPassword === 'ABCD-EFGH-JKLM-NPQR', 'resetUserPassword resolves the temporary password');
+  await client.deleteRegistration(9, '垃圾申請');
+  const audit = await client.listAudit();
+  assert(audit.length === 1 && audit[0].action === 'approve', 'listAudit returns entries');
+  await client.listAudit(20);
+  await client.listAudit(500);
+  await client.resolveReport(11, '已修正');
+  const adminCalls = calls.map(c => `${c.method} ${c.path} ${JSON.stringify(c.body)}`);
+  const expectedAdmin = [
+    'GET /admin/users null',
+    'POST /admin/users/4/disable {"note":"離職"}',
+    'POST /admin/users/4/enable {}',
+    'POST /admin/users/9/unreject {}',
+    'POST /admin/users/4/reset-password {}',
+    'DELETE /admin/users/9 {"note":"垃圾申請"}',
+    'GET /admin/audit null',
+    'GET /admin/audit?limit=20 null',
+    'GET /admin/audit null',
+    'POST /admin/reports/11/resolve {"note":"已修正"}',
+  ];
+  assert(adminCalls.join('|') === expectedAdmin.join('|'), 'admin calls: ' + adminCalls.join('|'));
+  assert(calls.every(c => c.auth === 'Bearer tok-1'), 'admin calls carry the bearer token');
+  let badDelete = null;
+  try { await client.deleteRegistration('9/../../x'); } catch (e) { badDelete = e; }
+  assert(badDelete && badDelete.code === 'invalid_id', 'delete rejects non-numeric ids before any request');
+  assert(!JSON.stringify(api.getSession()).includes('ABCD-EFGH'), 'temporary password is never stored in the session');
+
+  // my reports
+  const mine = await client.listMyReports();
+  assert(mine.length === 1 && mine[0].adminNote === '已修正', 'listMyReports returns own reports with admin note');
+
+  // forced password change: login flag stored, 403 password_change_required marks the session, change clears it
+  api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });
+  assert(client.status().mustChangePassword === false, 'status default mustChangePassword false');
+  forceChange = true;
+  let blocked = null;
+  try { await client.listMyReports(); } catch (e) { blocked = e; }
+  assert(blocked && blocked.status === 403 && blocked.code === 'password_change_required', '403 surfaces password_change_required');
+  assert(api.getSession() !== null && client.status().mustChangePassword === true, '403 keeps the session and marks it');
+  let wrong = null;
+  try { await client.changePassword('wrong', 'new password 123'); } catch (e) { wrong = e; }
+  assert(wrong && wrong.status === 400 && wrong.code === 'current_password_incorrect' && api.getSession() !== null, 'wrong current password keeps the session');
+  assert(client.status().mustChangePassword === true, 'flag kept after failed change');
+  const changeCall = calls.filter(c => c.path === '/auth/change-password').pop();
+  assert(changeCall.body.currentPassword === 'wrong' && changeCall.body.newPassword === 'new password 123', 'change-password body');
+  await client.changePassword('TEMP-TEMP-TEMP-TEMP', 'new password 123');
+  assert(client.status().mustChangePassword === false, 'successful change clears the flag');
+  assert(!JSON.stringify(api.getSession()).includes('new password'), 'passwords never stored');
+
+  // logout-all clears the local session
+  const loggedOutAll = await client.logoutAll();
+  assert(loggedOutAll.revoked === 2 && api.getSession() === null, 'logoutAll revokes and clears the session');
+  let noSessionAll = null;
+  try { await client.logoutAll(); } catch (e) { noSessionAll = e; }
+  assert(noSessionAll && noSessionAll.code === 'no_session' && api.getSession() === null, 'logoutAll without a session is refused locally');
 
   // logout clears session even if the server call fails
   api.setSession({ token: 'tok-1', username: 'chen.wei', expiresAt: Date.now() + 1e6 });

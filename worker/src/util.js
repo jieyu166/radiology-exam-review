@@ -38,6 +38,18 @@ export function randomBase32(length) {
   return out;
 }
 
+// Temporary passwords: 32 unambiguous symbols (no I, O, 0, 1); 256 % 32 === 0 so `b % 32` is unbiased.
+export const TEMP_PASSWORD_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+export const TEMP_PASSWORD_LENGTH = 16; // 16 * 5 bits = 80 bits of entropy
+
+/** One-time password issued by an administrator reset, formatted XXXX-XXXX-XXXX-XXXX. Never log the result. */
+export function randomTemporaryPassword() {
+  const bytes = randomBytes(TEMP_PASSWORD_LENGTH);
+  let raw = '';
+  for (const b of bytes) raw += TEMP_PASSWORD_ALPHABET[b % 32];
+  return raw.match(/.{4}/g).join('-');
+}
+
 /** Constant-time comparison of two equal-length byte arrays. */
 export function timingSafeEqual(a, b) {
   if (crypto.subtle && typeof crypto.subtle.timingSafeEqual === 'function') {

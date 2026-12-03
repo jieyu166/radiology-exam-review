@@ -2,7 +2,7 @@
 
 import { json, readJson, HttpError, bearerToken } from './http.js';
 import { hashPassword, verifyPassword, isValidPassword, PBKDF2_ITERATIONS, PASSWORD_MIN, PASSWORD_MAX } from './password.js';
-import { createSession, lookupSession, deleteSessionByToken, requireUser } from './session.js';
+import { createSession, lookupSession, deleteSessionByToken, deleteUserSessions, requireUser } from './session.js';
 import { normalizeUsername, isValidUsername, parseList } from './util.js';
 
 export const MAX_FAILURES = 5;
@@ -27,7 +27,7 @@ export function maxPendingFor(env) {
 }
 
 function publicUser(row) {
-  return { id: row.id, username: row.username, displayName: row.display_name, role: row.role };
+  return { id: row.id, username: row.username, displayName: row.display_name, role: row.role, mustChangePassword: !!row.must_change_password };
 }
 
 async function activeUserCount(db) {
@@ -127,7 +127,7 @@ export async function login(env, body, meta) {
   const state = await lockState(env.DB, username, now);
   if (state.locked) throw new HttpError(423, 'locked', 'account temporarily locked', { retryAfterSeconds: Math.ceil((state.lockedUntil - now) / 1000) });
 
-  const user = await env.DB.prepare('SELECT id, username, display_name, password_hash, role, disabled_at, status FROM users WHERE username = ?').bind(username).first();
+  const user = await env.DB.prepare('SELECT id, username, display_name, password_hash, role, disabled_at, status, must_change_password FROM users WHERE username = ?').bind(username).first();
   const iterations = iterationsFor(env);
   const verified = user ? await verifyPassword(password, user.password_hash, iterations) : { ok: false, needsRehash: false };
   if (!user || !verified.ok) {
@@ -149,12 +149,38 @@ export async function login(env, body, meta) {
   }
   await clearFailures(env.DB, username, now);
   const role = roleFor(username, env);
-  const updates = [];
+  const updates = [env.DB.prepare('UPDATE users SET last_login_at = ? WHERE id = ?').bind(now, user.id)];
   if (verified.needsRehash) updates.push(env.DB.prepare('UPDATE users SET password_hash = ? WHERE id = ?').bind(await hashPassword(password, iterations), user.id));
   if (role !== user.role) updates.push(env.DB.prepare('UPDATE users SET role = ? WHERE id = ?').bind(role, user.id));
-  if (updates.length) await env.DB.batch(updates);
+  await env.DB.batch(updates);
   const session = await createSession(env.DB, user.id, meta.userAgent, now);
   return { status: 200, body: { token: session.token, expiresAt: session.expiresAt, user: publicUser(Object.assign({}, user, { role })) } };
+}
+
+/**
+ * Self-service password change. Allowed while must_change_password is set (that is how a temporary password is replaced).
+ * A wrong current password is 400 (not 401) so the client keeps its session; other sessions are revoked on success.
+ */
+export async function changePassword(env, resolved, body, now) {
+  const userId = resolved.user.id;
+  if (env.PASSWORD_LIMITER && typeof env.PASSWORD_LIMITER.limit === 'function') {
+    const { success } = await env.PASSWORD_LIMITER.limit({ key: `password:${userId}` });
+    if (!success) throw new HttpError(429, 'rate_limited', 'too many password change attempts, slow down');
+  }
+  const currentPassword = typeof body.currentPassword === 'string' ? body.currentPassword : '';
+  const newPassword = body.newPassword;
+  if (!isValidPassword(newPassword)) throw new HttpError(400, 'invalid_password', `password must be ${PASSWORD_MIN}-${PASSWORD_MAX} characters`);
+  const row = await env.DB.prepare('SELECT password_hash FROM users WHERE id = ?').bind(userId).first();
+  const iterations = iterationsFor(env);
+  const verified = row ? await verifyPassword(currentPassword, row.password_hash, iterations) : { ok: false };
+  if (!verified.ok) throw new HttpError(400, 'current_password_incorrect', 'current password is incorrect');
+  if (newPassword === currentPassword) throw new HttpError(400, 'password_unchanged', 'new password must differ from the current one');
+  const passwordHash = await hashPassword(newPassword, iterations);
+  await env.DB.batch([
+    env.DB.prepare('UPDATE users SET password_hash = ?, must_change_password = 0 WHERE id = ?').bind(passwordHash, userId),
+    env.DB.prepare('DELETE FROM sessions WHERE user_id = ? AND id <> ?').bind(userId, resolved.session.id),
+  ]);
+  return Object.assign({}, resolved.user, { mustChangePassword: false });
 }
 
 export async function routeAuth(request, env, ctx, { path, cors }) {
@@ -174,8 +200,18 @@ export async function routeAuth(request, env, ctx, { path, cors }) {
     return json(200, { ok: true }, cors);
   }
   if (path === '/auth/me' && request.method === 'GET') {
-    const resolved = await requireUser(request, env, now);
+    const resolved = await requireUser(request, env, now, { allowPasswordChange: true });
     return json(200, { user: resolved.user, session: resolved.session }, cors);
+  }
+  if (path === '/auth/logout-all' && request.method === 'POST') {
+    const resolved = await requireUser(request, env, now, { allowPasswordChange: true });
+    const revoked = await deleteUserSessions(env.DB, resolved.user.id);
+    return json(200, { ok: true, revoked }, cors);
+  }
+  if (path === '/auth/change-password' && request.method === 'POST') {
+    const resolved = await requireUser(request, env, now, { allowPasswordChange: true });
+    const user = await changePassword(env, resolved, await readJson(request), now);
+    return json(200, { ok: true, user }, cors);
   }
   throw new HttpError(404, 'not_found', `no route for ${request.method} ${path}`);
 }

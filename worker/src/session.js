@@ -28,7 +28,7 @@ export async function lookupSession(db, token, now) {
   if (!token) return null;
   const tokenHash = await hashToken(token);
   const row = await db.prepare(
-    'SELECT s.id AS session_id, s.expires_at, s.last_used_at, u.id AS user_id, u.username, u.display_name, u.role, u.disabled_at, u.status '
+    'SELECT s.id AS session_id, s.expires_at, s.last_used_at, u.id AS user_id, u.username, u.display_name, u.role, u.disabled_at, u.status, u.must_change_password '
     + 'FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?',
   ).bind(tokenHash).first();
   if (!row) return null;
@@ -38,8 +38,15 @@ export async function lookupSession(db, token, now) {
   }
   return {
     session: { id: row.session_id, expiresAt: row.expires_at },
-    user: { id: row.user_id, username: row.username, displayName: row.display_name, role: row.role },
+    user: { id: row.user_id, username: row.username, displayName: row.display_name, role: row.role, mustChangePassword: !!row.must_change_password },
   };
+}
+
+export async function deleteUserSessions(db, userId, exceptSessionId) {
+  const result = exceptSessionId == null
+    ? await db.prepare('DELETE FROM sessions WHERE user_id = ?').bind(userId).run()
+    : await db.prepare('DELETE FROM sessions WHERE user_id = ? AND id <> ?').bind(userId, exceptSessionId).run();
+  return Number(result && result.meta && result.meta.changes || 0);
 }
 
 export async function deleteSessionByToken(db, token) {
@@ -47,11 +54,18 @@ export async function deleteSessionByToken(db, token) {
   await db.prepare('DELETE FROM sessions WHERE token_hash = ?').bind(tokenHash).run();
 }
 
-/** Throws 401 unless the request carries a valid session. */
-export async function requireUser(request, env, now) {
+/**
+ * Throws 401 unless the request carries a valid session.
+ * A user flagged must_change_password (temporary password from an admin reset) gets 403 password_change_required
+ * everywhere except routes that pass {allowPasswordChange: true} (/auth/me, /auth/change-password, /auth/logout-all).
+ */
+export async function requireUser(request, env, now, options) {
   const token = bearerToken(request);
   const resolved = await lookupSession(env.DB, token, now);
   if (!resolved) throw new HttpError(401, 'unauthorized', 'login required');
+  if (resolved.user.mustChangePassword && !(options && options.allowPasswordChange)) {
+    throw new HttpError(403, 'password_change_required', 'password must be changed before using this account');
+  }
   return resolved;
 }
 

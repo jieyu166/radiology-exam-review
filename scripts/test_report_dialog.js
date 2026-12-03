@@ -124,6 +124,14 @@ const RD = context.ReportDialog;
   assert(closedNodes.find(node => node.tagName === 'A').getAttribute('href') === '#/concept/upj-obstruction', 'concept link');
   assert(closedNodes.some(node => node.className === 'report-status' && node.textContent === '已處理'), 'status label for handled report');
   assert(closedNodes.some(node => node.className === 'report-meta' && node.textContent.includes('帳號已移除')), 'null reporter handled');
+  // change account-admin-tools: open items carry a triage note input; handled items show the admin note as text
+  const noteInput = nodes.find(node => node.tagName === 'INPUT');
+  assert(noteInput && noteInput.dataset.noteFor === '5' && noteInput.maxLength === 500 && noteInput.className.includes('report-note-input'), 'open item has a note input bound to its id');
+  assert(!closedNodes.some(node => node.tagName === 'INPUT'), 'handled item has no note input');
+  const noted = RD.renderReportItem(doc, { id: 7, kind: 'question', targetId: '2016-002', category: 'answer', message: 'm', status: 'dismissed', adminNote: evil, createdAt: 1, reporter: null });
+  const notedNodes = noted.all();
+  assert(!notedNodes.some(node => node.tagName === 'IMG'), 'admin note never becomes HTML');
+  assert(notedNodes.some(node => node.className === 'report-admin-note' && node.textContent === `管理員備註：${evil}`), 'admin note shown as literal text');
 
   // install: logged-out click shows login hint and opens the account section, no request
   const submitted = [];
