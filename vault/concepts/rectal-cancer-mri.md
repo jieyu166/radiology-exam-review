@@ -75,11 +75,11 @@ dateRev: 2026-07-10
 [^7]: **Tier 1** Kaur H, Gabriel H, Awiwi MO, et al. *Anatomic Basis of Rectal Cancer Staging: Clarifying Controversies and Misconceptions.* **RadioGraphics** 2024;44(7):e230203. DOI:10.1148/rg.230203（FREE ACCESS，RSNA 正文實際查證 accessed 2026-07-11）：APR 於 **軸位 T2WI 呈 V／「seagull」形**（腹膜反折至前直腸處），**矢狀位 T2 顯示腹膜自膀胱底覆蓋精囊尖／子宮頸角反折至前直腸壁**；精囊與子宮頸角為可靠標誌，APR 於 81.6–88.5% 可辨識、與腫瘤關係 interreader agreement 佳；APR 以上上段直腸腫瘤趨向單獨手術；矢狀位切過 rolled edge 可造成腹膜侵犯假象，abut≠involve，須軸位確認。另 Horvat N et al. *MRI of Rectal Cancer.* RadioGraphics 2019;39(2):367–387，DOI:10.1148/rg.2019180114（Tier 1）亦以 T2WI 定義 APR、侵犯 APR＝T4a。
 
 > [!warning] 2018-366 官方答案C(FLAIR)與放射科標準實務不符
-> 本題選項為A T1W／B contrast-enhanced T1W／C FLAIR／D proton density，官方標示答案C(FLAIR)。惟直腸癌局部分期之標準最佳序列為**高解析度T2WI**（清楚顯示腸壁分層與muscularis propria），FLAIR並非body/直腸MRI常規分期序列；四選項中亦無T2W。此題疑為選項轉錄不全或瑕疵題，暫依官方記C並flag待醫師對照原始考卷確認。
+> 本題選項為A T1W／B contrast-enhanced T1W／C FLAIR／D proton density，官方標示答案C(FLAIR)。惟直腸癌局部分期之標準最佳序列為**高解析度T2WI**（清楚顯示腸壁分層與muscularis propria），FLAIR並非body/直腸MRI常規分期序列；四選項中亦無T2W。已對照官方 2018 詳解原卷，選項確實如此（非轉錄不全），屬瑕疵題；題庫依官方答案C計分，實務請記T2WI。
 
 ## 題目
 > [!question]- In the staging of rectal cancer by MRI, which sequence provides optimum visualization of the tumour? (2018-366)
-> **官方標示FLAIR（C）**——⚠️惟標準實務為高解析度T2WI，FLAIR非直腸MRI常規分期序列，疑瑕疵題，見上方warning。[^4]
+> **官方標示FLAIR（C）**——⚠️惟標準實務為高解析度T2WI，FLAIR非直腸MRI常規分期序列，瑕疵題（已對照原卷），題庫依官方C計分，見上方warning。[^4]
 
 > [!question]- The anterior peritoneal reflection is best visualized with what MRI sequence? (2021-237)
 > **Sagittal T2-weighted（B）**——矢狀位高解析 T2WI 最能顯示腹膜自膀胱底/子宮頸角反折至前直腸壁之交會點，用於判定腫瘤位於前腹膜反折上或下（決定手術路徑，侵犯 APR＝T4a）；軸位 T2 則見 V 形/海鷗（seagull）形。A 軸位 T1、C 軸位 DWI、D 矢狀增強脂抑 T1 皆非顯示 APR 之最佳序列。[^6][^7]
