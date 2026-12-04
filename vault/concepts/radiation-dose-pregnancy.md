@@ -46,9 +46,6 @@ aliases:
 [^2]: **Tier 1** American College of Obstetricians and Gynecologists' Committee on Obstetric Practice. *Committee Opinion No. 723: Guidelines for Diagnostic Imaging During Pregnancy and Lactation*. Obstet Gynecol 2017;130(4):e210-e216（據 PubMed，DOI [10.1097/AOG.0000000000002355](https://doi.org/10.1097/AOG.0000000000002355)；實際查證 accessed 2026-07-04）——ACOG 權威指引：超音波與 MRI 無已知致畸風險為孕婦首選；X 光/CT/核醫之輻射劑量多遠低於致胎兒傷害之劑量，若為診斷所需不應對孕婦保留；靜脈釓對比劑後不需中斷哺乳；影像決策以臨床是否需要為原則。原「Huda 物理學教科書」弱來源已由本次 ACOG 指引 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "radiation-dose-pregnancy")
+```

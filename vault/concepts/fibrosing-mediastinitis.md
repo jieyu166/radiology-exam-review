@@ -20,7 +20,7 @@ dateRev: 2026-07-10
 ## Summary
 - **本質**：縱膈軟組織**慢性發炎＋過度纖維化**，導致縱膈結構受壓/阻塞。[^1]
 - **臨床**：以**上腔靜脈、肺靜脈/動脈、中央氣道或食道之阻塞/壓迫**表現，可有 broncholithiasis；好發**年輕成人**。[^1]
-- **病理分型**：**局部型（focal）約 80%**、**瀰漫型（diffuse）約 20%**。[^1]
+- **病理分型**：**局部型（focal）約 80%**、**瀰漫型（diffuse）約 20%**。[^2][^1]
 - **病因（考點）**：**idiopathic（多數，屬 IgG4 相關疾病）；感染＝Histoplasma capsulatum（美國最常見、常局部型）、Mycobacterium tuberculosis；並存胸內惡性腫瘤；sarcoidosis；放射治療；藥物（methysergide）**。[^1]（選項 A sarcoidosis、B TB、C Histoplasma 皆為病因）
 - **非病因**：**Schistosoma mansoni（血吸蟲）不是纖維化縱膈炎的病因**。[^1]（選項 D＝正解）
 - **關聯**：Riedel 甲狀腺炎、後腹膜纖維化、Behçet（罕）、RA、SLE 等自體免疫。[^1]

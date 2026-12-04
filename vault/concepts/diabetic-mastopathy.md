@@ -22,7 +22,7 @@ dateRev: 2026-07-10
 - **臨床**：大、無痛、**硬**塊，臨床上與 breast cancer 難以區分；多中心（multicentric）或雙側（bilateral）侵犯相對常見，常見於疾病晚期。[^1]
 - **超音波（最具特徵）**：irregular hypoechoic mass 伴 **marked posterior acoustic shadowing**；可模擬惡性病灶——即本病為堅硬病灶，非「soft」。[^1]
 - **乳房攝影**：最常見為 ill-defined mass 或 asymmetric density；常被緻密腺體組織遮蔽，使判讀困難。[^1]
-- **MRI**：顯影表現多變，可從 decreased diffuse contrast enhancement 到 rapid, intense enhancement（與乳癌無法區分）。[^1]
+- **MRI**：顯影表現多變，可從 decreased diffuse contrast enhancement 到 rapid, intense enhancement（與乳癌無法區分）。[^2][^1]
 - **處置與預後**：core biopsy 即足以診斷；FNA 因病灶極堅硬、取材細胞不足而較不適用；為自限性疾病、不一定需治療，但復發常見，手術反而可能增加復發。[^1]
 
 ## 影像診斷

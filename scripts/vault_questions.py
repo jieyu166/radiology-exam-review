@@ -53,6 +53,7 @@ class QuestionCard:
     options: dict[str, str] = field(default_factory=dict)
     explanation: str = ""
     path: Path = field(default_factory=Path)
+    answer_status: str = "confirmed"
 
 
 def _as_str_list(value: Any) -> list[str]:
@@ -125,6 +126,7 @@ def _card_from_note(note: SourceNote, projection: dict[str, Any], concepts: list
         options=options,
         explanation=explanation,
         path=note.source_path,
+        answer_status=str(projection.get("answerStatus") or "confirmed"),
     )
 
 

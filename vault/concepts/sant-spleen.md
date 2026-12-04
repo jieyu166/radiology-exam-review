@@ -46,9 +46,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Chen NX, Wang ML, Wang HX, Zeng MS. *Sclerosing angiomatoid nodular transformation of the spleen: multimodality imaging features and literature review*. BMC Med Imaging 2023;23(1):50（據 PubMed，DOI [10.1186/s12880-023-01008-3](https://doi.org/10.1186/s12880-023-01008-3)；實際查證 accessed 2026-07-04）——14 例病理確診 SANT，CT 平掃低衰減、顯影呈輻輪狀強化並可見鈣化；T2 多低訊號（83.3%）、T1 多等訊號、DWI 多低訊號；所有病灶顯影後皆呈漸進性強化；3 例 PET-CT 皆有 FDG 攝取（SUVmax 3.8–5.1），DWI/ADC 有助診斷。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "sant-spleen")
+```

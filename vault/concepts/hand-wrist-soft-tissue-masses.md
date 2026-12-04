@@ -21,7 +21,7 @@ dateRev: 2026-07-10
 - **常見度排序**：**ganglion cyst 為手腕最常見的軟組織腫塊**[^1]；**localized tenosynovial giant cell tumor（＝giant cell tumor of tendon sheath）為第二常見**，好發手指，MRI 典型呈低 T1／低 T2 訊號、中度強化（含血鐵質）[^2]；**epidermal inclusion cyst（EIC）為第三常見**。[^3][^4]
 - **EIC 機轉與位置**：由上皮細胞植入真皮／皮下所致（「sebaceous cyst」為誤稱，非源自皮脂腺），常與**穿刺傷（penetrating trauma）**病史相關，好發手指觸感面（tactile surface）。[^3]
 - **EIC 訊號與鈣化**：MRI T1／T2 訊號依內含角質蛋白量而**多變**；**鈣化並不常見**——腫塊出現鈣化較提示 **pilomatricoma**（別名 calcifying epithelioma of Malherbe，鈣化為其特徵）。[^3][^5]
-- **超音波角色**：可區分**囊性 vs 實質腫塊**，並以 color/power Doppler 評估內部血流；為手腕淺表腫塊的第一線工具。[^4]
+- **超音波角色**：可區分**囊性 vs 實質腫塊**，並以 color/power Doppler 評估內部血流；為手腕淺表腫塊的第一線工具。[^6][^4]
 - **血管性病灶陷阱**：動脈瘤（aneurysm）／假性動脈瘤在 MRI 可被誤認為實質腫塊；需以 color Doppler、duplex、CT angiography 或傳統血管攝影輔助辨別（見 [[false-aneurysm]] 概念）。
 - **最佳定性工具**：**MRI 是特徵化手腕軟組織腫塊的最佳影像模態**（軟組織對比佳、可評估範圍與侵犯）。[^4]
 

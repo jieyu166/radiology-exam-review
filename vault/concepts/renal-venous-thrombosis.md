@@ -41,7 +41,6 @@ dateRev: 2026-07-12
 > **「腫瘤性侵犯在轉移性腎腫瘤比原發腎腫瘤更常見」為錯誤**——原發腎腫瘤（RCC）侵犯腎靜脈遠比轉移性腫瘤常見。[^2]
 
 ### 參考來源
-[^1]: ⚠️ **來源待覆核**：Shah JN, et al. *Wunderlich Syndrome: Comprehensive Review of Diagnosis and Management*. RadioGraphics 2023;43(6):e220172. [10.1148/rg.220172](https://doi.org/10.1148/rg.220172)——此文主題為自發性腎出血（Wunderlich syndrome），與 RVT 病因對應牽強；原掛於此的成人/兒童病因、機械性壓迫等事實已改掛更貼切之 [^3]（Radiopaedia RVT），本引用不再用於支撐 RVT 病因，保留待覆核或移除。
 [^2]: 據 PubMed，Smith RK, et al. Systematic review and meta-analysis of preoperative imaging prediction of renal cell carcinoma tumour thrombus inferior vena cava wall invasion. Clin Radiol. 2023;78(7):540-547. [10.1016/j.crad.2023.02.022](https://doi.org/10.1016/j.crad.2023.02.022)。
 [^3]: **Radiopaedia（snippet/403）** *Renal vein thrombosis*. Radiopaedia.org, rID 12366, DOI [10.53347/rID-12366](https://doi.org/10.53347/rID-12366)（搜尋摘要 accessed 2026-07-12）——bland（nephrotic/membranous 5–60%）vs tumour thrombus（血管擴張、內部強化）；MRI 患側腎腫大/CMD 消失/T2 高、靜脈期充盈缺損；Doppler reversed diastolic flow。
 [^4]: **Tier 1** *Imaging of Renal Transplant Complications throughout the Life of the Allograft*. RadioGraphics 2019（DOI [10.1148/rg.2019190096](https://doi.org/10.1148/rg.2019190096)；snippet accessed 2026-07-12）——移植腎「reversed diastolic flow with preserved systolic upstroke」高度提示 RVT。

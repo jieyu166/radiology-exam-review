@@ -38,9 +38,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Kim JH, Baek JH, Lim HK, et al.; Korean Society of Thyroid Radiology (KSThR). *2017 Thyroid Radiofrequency Ablation Guideline: Korean Society of Thyroid Radiology.* Korean J Radiol 2018;19(4):632-655（據 PubMed，DOI [10.3348/kjr.2018.19.4.632](https://doi.org/10.3348/kjr.2018.19.4.632)；PMC6005940；實際查證 accessed 2026-07-04）——KSThR 甲狀腺 RFA 學會指引：適應症（良性結節、復發癌）、trans-isthmic approach、moving-shot 技術、危險三角/喉返神經保護、hydrodissection 與併發症管理。原「2019 交換考詳解」弱來源已由本次 DOI Tier 1 學會指引查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "thyroid-rfa")
+```

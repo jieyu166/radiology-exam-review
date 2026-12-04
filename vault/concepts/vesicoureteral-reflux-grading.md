@@ -19,7 +19,7 @@ dateRev: 2026-07-10
 - **Grade II**：reflux 至**腎盂（renal pelvis）**，無擴張。[^1]
 - **Grade III**：reflux 至腎盂，**輕度擴張（mild dilatation）**。[^1]
 - **Grade IV**：**中度擴張（moderate dilatation）**，腎盞鈍化（blunting of fornices），乳頭壓痕（papillary impressions）尚存。[^1]
-- **Grade V**：**嚴重擴張 + 輸尿管迂曲（tortuous ureter）+ 乳頭壓痕消失**。[^1]
+- **Grade V**：**嚴重擴張 + 輸尿管迂曲（tortuous ureter）+ 乳頭壓痕消失**。[^5][^1]
 
 ## 放射科醫師影像判讀重點
 - **VCUG 是分級金標**：VUR 之國際 5 級分級以**排尿性膀胱尿道攝影（VCUG）**判定;影像判讀依序看**逆流是否達腎盂、腎盂腎盞是否擴張、腎盞穹窿（fornices）是否鈍化、乳頭壓痕是否消失、輸尿管是否迂曲**。[^2]

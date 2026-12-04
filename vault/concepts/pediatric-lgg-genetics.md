@@ -39,9 +39,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Bag AK, Chiang J, Patay Z. *Radiohistogenomics of pediatric low-grade neuroepithelial tumors.* Neuroradiology 2021;63(8):1185-1213（據 PubMed，DOI [10.1007/s00234-021-02691-1](https://doi.org/10.1007/s00234-021-02691-1)；PMC8295117；實際查證 accessed 2026-07-04）——PLGNT 之影像—組織—基因整合綜述，提出以形態／部位／組織學／基因分層之影像判讀架構，涵蓋 KIAA1549-BRAF fusion（pilocytic）、BRAF p.V600E、MAPK 路徑與風險分層。原「2019 交換考詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "pediatric-lgg-genetics")
+```

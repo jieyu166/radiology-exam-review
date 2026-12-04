@@ -45,9 +45,6 @@ MRI 特徵 [^1]：
 [^2]: 據 PubMed（Tier 1 綜論，摘要層級查證 2026-07-04）。Serrano DV, et al. *Spontaneous Osteonecrosis of the Knee: State of the Art.* J Clin Med 2022;11(23):6943. DOI: [10.3390/jcm11236943](https://doi.org/10.3390/jcm11236943)（PMC9737125）：膝關節骨壞死三型（secondary、post-arthroscopic、spontaneous/SPONK）；MRI 為診斷主軸；治療依塌陷程度分級——precollapse／軟骨完好可行關節保留手術（關節鏡、核心減壓、骨移植），明顯塌陷或退化性關節炎則行 UKA／TKA。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "avascular-necrosis-knee")
+```

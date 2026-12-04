@@ -42,9 +42,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Blasi M, De la Fuente J, Pérez-Bellmunt A, Zabalza O, Martínez S, Casasayas O, Miguel-Pérez M. *High-resolution ultrasound in the assessment of the distal biceps brachii tendinous complex*. Skeletal Radiol 2018;48(3):395-404（據 PubMed，DOI [10.1007/s00256-018-3043-0](https://doi.org/10.1007/s00256-018-3043-0)；實際查證 accessed 2026-07-04）——以 50 具大體肘與 44 名健康志願者建立高解析 US 系統性掃查法，量測 internal/external bicipital aponeurosis（lacertus fibrosus）與 distal biceps tendon 之正常寬厚參考值，external bicipital aponeurosis 為形態變異最大之構造。原「2019 交換考詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "elbow-us-anatomy")
+```

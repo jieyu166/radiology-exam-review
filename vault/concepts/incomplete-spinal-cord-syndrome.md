@@ -40,9 +40,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Thompson C, Gonsalves JF, Welsh D. *Hyperextension injury of the cervical spine with central cord syndrome*. Eur Spine J 2015;24(1):195-202（據 PubMed，DOI [10.1007/s00586-014-3432-6](https://doi.org/10.1007/s00586-014-3432-6)；實際查證 accessed 2026-07-04）——外傷性中央脊髓症候群（TCCS）為最常見的不完全脊髓損傷，典型見於50歲以上、椎管狹窄病人之頸椎過度後仰外傷；ASIA motor score 與頸椎椎管直徑為預後預測因子。原「2019 交換考詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "incomplete-spinal-cord-syndrome")
+```

@@ -36,9 +36,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Dominique G, Brisbane WG, Reiter RE. *The utility of prostate MRI within active surveillance: description of the evidence*. World J Urol 2021;40(1):71-77（據 PubMed，DOI [10.1007/s00345-021-03853-9](https://doi.org/10.1007/s00345-021-03853-9)；實際查證 accessed 2026-07-04）——系統回顧 mpMRI 於 AS 之證據，量化陰性 MRI（PI-RADS ≤2）3 年 NPV 達約 85%、陽性 MRI PPV 較低且不能取代切片，直接佐證低風險癌以 AS 為標準、mpMRI 主排除的考點。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "prostate-active-surveillance")
+```

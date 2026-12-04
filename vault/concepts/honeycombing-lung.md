@@ -39,9 +39,6 @@ aliases:
 [^2]: **Tier 1** Raghu G, Remy-Jardin M, Myers JL, et al. *Diagnosis of Idiopathic Pulmonary Fibrosis. An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline*. Am J Respir Crit Care Med 2018;198(5):e44-e68（據 PubMed，DOI [10.1164/rccm.201807-1255ST](https://doi.org/10.1164/rccm.201807-1255ST)；實際查證 accessed 2026-07-04）——四學會官方指引，將 HRCT 分為 UIP／probable UIP／indeterminate／alternative diagnosis 四型，明訂蜂窩肺為典型 UIP 的關鍵徵象與診斷分水嶺。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "honeycombing-lung")
+```

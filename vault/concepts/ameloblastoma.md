@@ -42,9 +42,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Bansal S, Desai RS, Shirsat P, et al. *The occurrence and pattern of ameloblastoma in children and adolescents: an Indian institutional study of 41 years and review of the literature*. Int J Oral Maxillofac Surg 2015;44(6):725-731（據 PubMed，DOI [10.1016/j.ijom.2015.01.002](https://doi.org/10.1016/j.ijom.2015.01.002)；實際查證 accessed 2026-07-04）——256 例 ameloblastoma 分析（含文獻回顧）：兒童/青少年約佔 15%，全部為骨內病灶且 97.4% 位於下顎（以 body-angle-ramus 最常見）；放射學上單囊與多囊透亮並存，且實質型可呈單囊、單囊型可呈多囊，外觀與組織型不完全對應。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "ameloblastoma")
+```

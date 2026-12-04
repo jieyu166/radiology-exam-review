@@ -44,9 +44,6 @@ Vulvar abscesses 在糖尿病患者可進展為致命性 necrotizing fasciitis�
 [^1]: Imaging of Acute Conditions of the Perineum. RadioGraphics 2018 38:4, 1111-1130.
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "perineal-infection")
+```

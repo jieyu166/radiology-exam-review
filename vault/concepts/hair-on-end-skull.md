@@ -48,9 +48,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Hajimoradi M, Haseli S, Abadi A, Chalian M. *Musculoskeletal imaging manifestations of beta-thalassemia*. Skeletal Radiol 2021;50(9):1749-1762（據 PubMed，DOI [10.1007/s00256-021-03732-9](https://doi.org/10.1007/s00256-021-03732-9)；實際查證 accessed 2026-07-04）——回顧文獻詳述慢性貧血代償性骨髓增生造成板障擴張、粗大骨小梁、骨質疏鬆與hair-on-end顱骨外觀，並說明鐵過載之MRI表現。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "hair-on-end-skull")
+```

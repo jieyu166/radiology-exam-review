@@ -40,9 +40,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Elsayes KM, Shaaban AM, Rothan SM, et al. *A Comprehensive Approach to Hepatic Vascular Disease.* RadioGraphics 2017;37(3):813-836（據 PubMed，DOI [10.1148/rg.2017160161](https://doi.org/10.1148/rg.2017160161)；實際查證 accessed 2026-07-04）——系統性回顧肝臟血管變異與病變，含 HHT 之肝內動靜脈/動脈-門靜脈分流：肝動脈擴張扭曲、動脈期門靜脈或肝靜脈提早顯影、瀰漫毛細血管擴張與一過性肝衰減差異(THAD)，並提醒分流性早期強化勿誤判為富血管腫瘤。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "hht-liver")
+```

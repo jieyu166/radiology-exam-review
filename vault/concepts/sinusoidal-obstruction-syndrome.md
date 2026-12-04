@@ -45,9 +45,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Zhang Y, Yan Y, Song B. *Noninvasive imaging diagnosis of sinusoidal obstruction syndrome: a pictorial review*. Insights Imaging 2019;10(1):110（據 PubMed，DOI [10.1186/s13244-019-0791-x](https://doi.org/10.1186/s13244-019-0791-x)；實際查證 accessed 2026-07-04）——SOS 由肝竇內皮受損致肝竇阻塞；US 見肝腫大、膽囊壁增厚、腹水、門靜脈流速下降/反向，CT 見 patchy/地圖狀不均強化與 periportal edema，MRI 肝膽期呈網狀低訊號、結節 DWI iso-signal/ADC 較高；Gd-EOB 肝膽期為 SOS 對比轉移之最佳鑑別時相；臨床診斷準則特異度不足須靠影像。原「2019 交換考詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "sinusoidal-obstruction-syndrome")
+```

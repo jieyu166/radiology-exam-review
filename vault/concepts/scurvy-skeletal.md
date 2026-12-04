@@ -49,9 +49,6 @@ dateRev: 2026-07-12
 > **C（Wimberger ring sign）**——Wimberger ring sign 是壞血病（scurvy）之表現，指骨骺骨化中心周圍的環狀鈣化；先天梅毒的是 Wimberger sign／corner sign＝近端脛骨內側幹骺端對稱性去礦化與骨破壞，兩者名稱相近易混。A celery stalk metaphysis、B metaphyseal lucent bands、D sawtooth metaphyseal serration 皆為先天梅毒（STORCH 感染）之幹骺端表現。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "scurvy-skeletal")
+```

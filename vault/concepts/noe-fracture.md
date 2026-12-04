@@ -39,9 +39,6 @@ Medial canthal tendon 附著於中央碎片，骨折移位時導致 telecanthus�
 [^1]: Multidetector CT of Midfacial Fractures. RadioGraphics 2018 38:1, 248-274.
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "noe-fracture")
+```

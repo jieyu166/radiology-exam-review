@@ -43,9 +43,6 @@ aliases:
 [^2]: **Tier 1** Moomjian LN, Clayton RD, Carucci LR. *A Spectrum of Entities That May Mimic Abdominopelvic Abscesses Requiring Image-guided Drainage.* RadioGraphics 2018;38(4):1264-1281（據 PubMed，DOI [10.1148/rg.2018170133](https://doi.org/10.1148/rg.2018170133)；實際查證 accessed 2026-07-04）——系統整理可偽裝成可引流膿瘍之病灶：腫瘤（淋巴瘤、GIST、卵巢/膽囊癌、纖維瘤病、破裂畸胎瘤、術床復發癌）、缺血/梗塞、憩室、先天變異、術後解剖與非化膿感染/發炎（TB/MAC、包蟲、XGP、gossypiboma），強調引流前正確辨識以免延誤治療。原僅列期刊名之弱標註已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "abdominopelvic-abscess-mimics")
+```

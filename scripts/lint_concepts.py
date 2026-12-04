@@ -5,6 +5,7 @@
 用法：python scripts/lint_concepts.py [--quiet]
   ERROR=真正的問題（未定義 footnote、殘留 ![[...]]、題卡指向不存在的概念）
   WARN =建議覆核（缺章節、孤兒 footnote、引用院內筆記、題卡無 correctAnswer）
+  INFO =已明確標 answerStatus: unresolved／no_valid_answer 的題卡（刻意擱置、待醫師裁決），不算 WARN 但列出
 退出碼：有 ERROR → 1，否則 0。
 
 題卡來源：scripts/vault_questions.py 的 iter_question_cards（重用 vault_site compiler 解析）。
@@ -22,6 +23,7 @@ from vault_site.compiler import parse_frontmatter  # noqa: E402  與網站共用
 
 errors: list[str] = []
 warns: list[str] = []
+pending: list[str] = []  # answerStatus 明確標待裁決的題卡
 def err(m): errors.append(m)
 def warn(m): warns.append(m)
 
@@ -84,7 +86,10 @@ for card in iter_question_cards(Path("vault")):
     letters = [x for x in card.correct_answer.split(",") if x]
     valid_answer = bool(letters) and all(x in VALID_ANSWERS for x in letters)
     if not valid_answer and "送分" not in card.explanation:
-        warn(f"[題目無 correctAnswer] {card.id}")
+        if card.answer_status in ("unresolved", "no_valid_answer"):
+            pending.append(f"{card.id}（{card.answer_status}）")
+        else:
+            warn(f"[題目無 correctAnswer] {card.id}")
     for c in card.concepts:
         if c not in concept_slugs:
             err(f"[題目指向不存在概念] {card.id} → concepts:[{c}]（無 {c}.md）")
@@ -100,5 +105,9 @@ if "--quiet" in sys.argv:
     for k, n in cat.most_common(): print(f"  ⚠ {k}: {n}")
 else:
     for m in warns: print("  ⚠", m)
-print(f"\n小結：{len(errors)} errors, {len(warns)} warnings")
+if pending:
+    print(f"\n=== INFO 待醫師裁決 ({len(pending)}) — answerStatus 已明確標記，不計入 warnings ===")
+    if "--quiet" not in sys.argv:
+        for m in pending: print("  ·", m)
+print(f"\n小結：{len(errors)} errors, {len(warns)} warnings, {len(pending)} 待裁決")
 sys.exit(1 if errors else 0)

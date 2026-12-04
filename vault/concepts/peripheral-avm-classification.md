@@ -39,9 +39,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Dunham GM, Ingraham CR, Maki JH, Vaidya SS. *Finding the Nidus: Detection and Workup of Non-Central Nervous System Arteriovenous Malformations*. RadioGraphics 2016;36(3):891-903（據 PubMed，DOI [10.1148/rg.2016150177](https://doi.org/10.1148/rg.2016150177)；實際查證 accessed 2026-07-04）——MRA 為周邊 AVM 之偏好影像與治療後追蹤模態；US 為初始工具但對深部/複雜病灶不足；CTA 保留給無法 MRA 或急性症狀者；傳統導管血管攝影用於規劃/執行血管內治療；栓塞為主要治療，AVM 具進展性與高復發率。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "peripheral-avm-classification")
+```

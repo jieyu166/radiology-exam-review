@@ -39,9 +39,6 @@ aliases:
 [^2]: 據 PubMed（Tier 1 綜論，摘要層級查證 2026-07-04）。Grewal J, Gillaspie EA. *Pneumomediastinum.* Thorac Surg Clin 2024;34(4):309-319. DOI: [10.1016/j.thorsurg.2024.06.001](https://doi.org/10.1016/j.thorsurg.2024.06.001)：縱膈積氣成因涵蓋良性至致命，Boerhaave 症候群（食道破裂）為需緊急處置者；死亡率隨診斷延誤上升；處置依病情包含手術修補、內視鏡治療與引流；需與 Macklin 現象等良性成因鑑別。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "boerhaave-syndrome")
+```

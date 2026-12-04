@@ -53,10 +53,5 @@ dateRev: 2026-07-02
 
 ## 考題
 ```dataview
-TABLE WITHOUT ID
-  file.link AS 題目,
-  answer AS 答案
-FROM "vault/cards"
-WHERE contains(concepts, [[pulmonary-embolism-diagnosis]])
-SORT file.name ASC
+list from #交換 where contains(concepts, "pulmonary-embolism-diagnosis")
 ```

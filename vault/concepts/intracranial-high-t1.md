@@ -39,9 +39,6 @@ aliases:
 [^1]: Intracranial Lesions with High Signal Intensity on T1-weighted MR Images. RadioGraphics 2012 32:2, 499-516.
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "intracranial-high-t1")
+```

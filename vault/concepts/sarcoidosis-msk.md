@@ -22,7 +22,7 @@ dateRev: 2026-07-06
 - 指骨：lacy trabecular pattern，無明顯骨膜反應 [^1]
 
 ## 放射科醫師影像判讀重點
-- **X 光（骨骼）**：慢性肌骨類肉瘤好發於手足短管狀骨，典型為 lacy／reticulated trabecular pattern、囊狀或穿鑿樣（punched-out）溶骨病灶，通常無明顯骨膜反應。[^2]
+- **X 光（骨骼）**：慢性肌骨類肉瘤好發於手足短管狀骨，典型為 lacy／reticulated trabecular pattern、囊狀或穿鑿樣（punched-out）溶骨病灶，通常無明顯骨膜反應。[^4][^2]
 - **急性關節炎（Löfgren）判讀**：踝／足周圍腫脹多為 periarticular soft tissue swelling 併 tenosynovitis，而非真正 synovitis／關節積液；X 光常僅見軟組織腫脹而無骨侵蝕。[^1][^2]
 - **MRI**：對肌肉、肌腱與骨髓病灶最敏感；可見 tenosynovitis／tendinitis／bursitis／synovitis 及骨髓浸潤，惟表現非特異，須結合臨床與其他系統受累判讀。[^2]
 - **肌肉結節型**：sarcoid muscle nodule 呈 fusiform、沿肌纖維縱走，T2WI 與 T1W 增強脂肪抑制影像可見中央低訊號（「dark star／three‑stripe」樣），為相對特徵之判讀線索。[^1][^2]

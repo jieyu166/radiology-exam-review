@@ -42,9 +42,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Borhani Haghighi A, Sarhadi S, Farahangiz S. *MRI findings of neuro-Behcet's disease*. Clin Rheumatol 2010;30(6):765-770（據 PubMed，DOI [10.1007/s10067-010-1650-9](https://doi.org/10.1007/s10067-010-1650-9)；實際查證 accessed 2026-07-04）——縱向研究 17 名 parenchymal Neuro-Behçet 患者，53% 呈 relapsing-remitting、47% 呈進行性病程；進行性型較常見腦幹萎縮（50%）與 black holes（75%），復發緩解型分別僅 0% 與 11%；系列 MRI 病灶數目與負荷隨病程顯著增加。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "relapsing-remitting-cns")
+```

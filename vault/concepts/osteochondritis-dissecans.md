@@ -42,9 +42,6 @@ aliases:
 [^1]: Osteochondral Lesions of the Knee. RadioGraphics 2018 38:5, 1478-1495.
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "osteochondritis-dissecans")
+```

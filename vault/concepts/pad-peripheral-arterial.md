@@ -48,9 +48,6 @@ PAD 危險因子包含糖尿病、高血壓、慢性腎功能不全、男性、�
 > **B（severe atherosclerotic stenosis or occlusion from suprarenal aorta to iliac arteries）**——Leriche syndrome（主動脈髂動脈阻塞病，AIOD）侵犯的是『腎動脈以下（infrarenal）』的主動脈及/或髂動脈，非 suprarenal，故此敘述為偽。A 又稱 Leriche syndrome、C 因側枝循環豐富許多病人可無症狀、D 屬 TASC II type D 病灶多建議手術，皆為正確描述。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "pad-peripheral-arterial")
+```

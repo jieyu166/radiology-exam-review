@@ -45,9 +45,6 @@ aliases:
 [^2]: 據 PubMed，Chiu SK, Lin JC, Wang NC, Peng MY, Chang FY. *Impact of underlying diseases on the clinical characteristics and outcome of primary pyomyositis.* J Microbiol Immunol Infect. 2008;41(4):286-93（PMID 18787734）：原發性 pyomyositis 於非熱帶地區日增、與免疫低下族群平行；S. aureus 最常見；有基礎疾病者 Gram-negative 感染（30.4% vs 0%）、菌血症（52.2% vs 8.3%）、死亡率（39.1% vs 0%）均較高；APACHE II score 為死亡獨立危險因子（cut-off 16）。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "infectious-myositis")
+```

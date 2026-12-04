@@ -23,7 +23,7 @@ dateRev: 2026-07-05
 - **重點**: 內分泌軸敏感度排序（考點）：下視丘-腦下垂體軸內，GH 軸對輻射最脆弱（most vulnerable / most radiosensitive），其後依序為 gonadotropin → ACTH（adrenocorticotropic hormone）→ TSH（thyroid-stimulating hormone）。因此臨床上 GH 缺乏最早、最常見。 [^1] [^2]
 - **重點**: 屬 late-onset、不可逆且漸進：放療後前葉激素缺乏為 irreversible & progressive；血中激素異常常在臨床症狀出現前很久即可偵測，異常最早可在完成治療後約 1 年出現，盛行率隨時間增加。 [^1] [^2]
 - **重點**: 盛行率：成人因原發性非腦下垂體腫瘤接受顱部照射後，任何程度 hypopituitarism 的盛行率約 66%（系統性回顧，18 篇研究）。 [^1]
-- **重點**: 劑量-效應關係：嚴重度、發生速度與頻率與『下視丘-腦下垂體軸接受的總劑量』相關，並受 fraction size、照射時年齡較小、腫瘤／手術先前已傷及腦下垂體等影響。 [^1] [^2] [^3]
+- **重點**: 劑量-效應關係：嚴重度、發生速度與頻率與『下視丘-腦下垂體軸接受的總劑量』相關，並受 fraction size、照射時年齡較小、腫瘤／手術先前已傷及腦下垂體等影響。[^5] [^1] [^2] [^3]
 - **重點**: <30–40 Gy：多為孤立性 GH 缺乏（isolated GH deficiency）。 [^1] [^2]
 - **重點**: 30–50 Gy：GH 缺乏頻率大增（可達 50–100%），TSH/ACTH 缺乏開始出現（長期累積約 3–6%）。 [^2] [^3]
 - **重點**: ≥60 Gy（鼻咽癌／顱底腫瘤等強化照射）：gonadotropin、ACTH、TSH 缺乏頻率顯著上升，可致 panhypopituitarism。 [^1] [^2]

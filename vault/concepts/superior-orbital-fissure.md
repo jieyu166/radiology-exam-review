@@ -30,9 +30,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Cunnane ME. *Orbital Anatomy*. Radiol Clin North Am 2026;64(4):641-648（據 PubMed，DOI [10.1016/j.rcl.2026.03.007](https://doi.org/10.1016/j.rcl.2026.03.007)；實際查證 accessed 2026-07-04）——骨性眶經 SOF、inferior orbital fissure 與 optic canal 與海綿竇及顱內交通；外眼肌起源於 Zinn 總腱環，SOF 由此環分為環內／環外區，決定通過之神經血管結構；optic canal 為獨立孔道含視神經與眼動脈。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "superior-orbital-fissure")
+```

@@ -44,9 +44,6 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** Wang CN, Chang SD, Chao AS, et al. *Meconium peritonitis in utero—the value of prenatal diagnosis in determining neonatal outcome*. Taiwan J Obstet Gynecol 2008;47(4):391-6（據 PubMed，DOI [10.1016/S1028-4559(09)60004-8](https://doi.org/10.1016/S1028-4559(09)60004-8)；實際查證 accessed 2026-07-04）——14 例產前診斷系列，記載腹水（100%）、腹腔鈣化（93%）、腸管擴張（57%）、假性囊腫（29%）、羊水過多（50%）之產前超音波徵象，整體存活率 92.9%，並指出早期偵測非預後差、腸管擴張/羊水過多消退者手術率低，佐證影像徵象、分型與需手術判斷之考點。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 考題
-> [!question]- 相關考題
-> ```dataview
-> TABLE WITHOUT ID file.link AS "概念卡", concepts AS "概念"
-> FROM "vault/cards"
-> WHERE contains(concepts, this.file.name)
-> ```
+```dataview
+list from #交換 where contains(concepts, "meconium-peritonitis")
+```

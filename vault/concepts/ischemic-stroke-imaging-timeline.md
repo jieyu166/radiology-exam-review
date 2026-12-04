@@ -57,10 +57,5 @@ dateRev: 2026-07-03
 
 ## 考題
 ```dataview
-TABLE WITHOUT ID
-  file.link AS 題目,
-  answer AS 答案
-FROM "vault/cards"
-WHERE contains(concepts, [[ischemic-stroke-imaging-timeline]])
-SORT file.name ASC
+list from #交換 where contains(concepts, "ischemic-stroke-imaging-timeline")
 ```
