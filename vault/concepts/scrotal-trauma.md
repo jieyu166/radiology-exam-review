@@ -10,17 +10,17 @@ aliases:
   - testicular fracture
   - tunica albuginea tear
   - 陰囊創傷
-dateRev: 2026-07-03
+dateRev: 2026-12-04
 ---
 
 # scrotal-trauma
 
-**陰囊創傷多為單一鈍傷，因睪丸被擠壓於恥骨聯合/恥骨枝或大腿間所致；睪丸可能破裂（rupture＝白膜 tunica albuginea 破裂±實質脫出）、骨折（fracture＝實質破裂）或扭轉（torsion，可自發或輕傷後發生）。** 判讀分水嶺：**超音波是首選（10–14 MHz、敏感度/特異度 >95%），須與健側並排比較；「白膜連續性中斷＋實質異質＋輪廓變形＋血流消失」中≥2 項＝睪丸破裂，屬泌尿科急症，因 salvage rate 72 小時後由 90% 掉到 45%。**
+**陰囊鈍傷的主要機轉是睪丸被擠壓於恥骨聯合或大腿間；睪丸可能破裂（rupture＝白膜 tunica albuginea 破裂±實質脫出）、骨折（fracture＝實質斷裂，白膜可完整）或扭轉（torsion，可自發或輕傷後發生）。** 判讀分水嶺：**超音波是首選（10–14 MHz、敏感度/特異度 >95%），須與健側並排比較；「白膜連續性中斷＋實質異質＋輪廓變形＋血流消失」中≥2 項＝睪丸破裂，屬泌尿科急症，因 salvage rate 72 小時後由 90% 掉到 45%。**
 
 ## Summary
-- **機轉**：多為**單一鈍傷/擠壓**（睪丸被壓於恥骨聯合或大腿間），常見於運動與車禍；穿刺傷少見。睪丸傷本身罕見（1% 創傷病人），因陰囊之活動性/鬆弛/彈性與白膜為體內最強筋膜之一。[^1]
+- **機轉**：主要為**鈍傷擠壓**（睪丸被壓於恥骨聯合或大腿間；右側位置較高、較常受傷）[^3][^4]，常見於運動與車禍；穿刺傷少見。睪丸傷本身罕見（1% 創傷病人），因陰囊之活動性/鬆弛/彈性與白膜為體內最強筋膜之一。[^1]
 - **可能結果**：睪丸可能**破裂（rupture）、骨折（fracture）、扭轉（torsion，可於輕傷後發生）**，另有睪丸脫位（ectopia）、devascularization、血腫、hematocele、traumatic epididymitis。[^1]
-- **破裂/骨折機轉**：破裂＝**白膜（tunica albuginea）撕裂**±實質脫出；骨折＝睪丸實質破裂（低回音線）。[^1]
+- **破裂/骨折機轉**：破裂＝**白膜（tunica albuginea）撕裂**±實質脫出；骨折＝睪丸實質斷裂（低回音線），**白膜可以完整**（輪廓平滑、白膜保留），也可能合併白膜破裂。[^1][^3][^4]
 
 ## 放射科醫師影像判讀重點
 - **超音波為首選**：灰階＋彩色都卜勒、最高頻線陣探頭、對低速血流敏感；**與無症狀側橫向並排比較 echotexture/大小/血流**；敏感度與特異度 >95%。[^1]
@@ -37,15 +37,22 @@ dateRev: 2026-07-03
 5. 鑑別須含**感染性副睪炎、睪丸扭轉、附睪扭轉（男童急性陰囊之首因）、腫瘤**——無病史時影像常難區分，須結合臨床。[^1]
 
 > [!note] 考點：陰囊創傷之常見成因與結果？
-> **A/B/C 皆為正確敘述**——單一鈍傷擠壓恥骨枝致傷、睪丸可能破裂/骨折/扭轉（扭轉可於輕傷後發生）、破裂/骨折發生於白膜撕裂時，均經一手來源證實，故正解應為「以上皆是（D）」。官方詳解標示 A 並自註「題目應為 false？」，顯示題幹之 TRUE 問法與 A 單選答案存疑；依證據採 **D 為正確**。[^1][^2]
+> **B 確定正確；A、C 各有可議之處，題庫以爭議題處理（A、D 皆給分）。**
+> - A：「睪丸被壓向恥骨聯合」的機轉有一手來源支持[^3][^4]；但「通常為單一損傷」找不到出處，且常合併睪丸外損傷（副睪骨折、陰囊壁血腫、hematocele）。[^5]
+> - B：破裂、骨折、扭轉皆為睪丸外傷型態；5%–8% 精索扭轉由外傷誘發。[^3][^5]
+> - C：破裂＝白膜撕裂正確；但骨折時白膜可完整，「fracture 發生於白膜撕裂」不精確。[^3][^4][^5]
+> - 官方 2019 原標 A、手寫更正為 D；2020 標 A 並自註「題目應該是 false?」。[^2]
 
 ### 參考來源
 [^1]: **Tier 1** Baskin H. *Testicular Trauma*（Pediatrics, Genitourinary, Dx）. STATdx，last updated 2021-10-25. Elsevier（實際查證 accessed 2026-07-03，18 references）：定義 rupture＝白膜破裂±實質脫出、fracture＝實質破裂、devascularization、hematocele、traumatic epididymitis/ectopia；破裂 US ≥2 項（白膜中斷/實質異質/輪廓異常/血流消失）；hematocele 與破裂高相關但陰性不排除；US 首選（10–14 MHz、敏/特>95%、比健側）；機轉多鈍傷擠壓恥骨聯合、睪丸傷罕見（1% 創傷、白膜為最強筋膜）；10–30 歲尖峰 15–20；急症、salvage 90%→72h 後 45%；創傷 US 10–15% 意外發現腫瘤、勿混淆血腫與腫瘤。
-[^2]: 官方 2020 詳解（題目所引）；原引 *Clinical Urography* 2nd ed. p.1839——單一直接暴力壓迫恥骨枝、睪丸可能破裂/骨折/扭轉、破裂骨折發生於白膜撕裂，並自註對本題 TRUE/FALSE 問法之存疑（補述可合併副睪骨折/副睪炎/陰囊壁血腫/hematocele）——已由 [^1] STATdx 一手來源查核，證實 A/B/C 皆真、正解為 D。
+[^2]: 官方 2020 詳解（題目所引）；原引 *Clinical Urography* 2nd ed. p.1839——單一直接暴力壓迫恥骨枝、睪丸可能破裂/骨折/扭轉、破裂骨折發生於白膜撕裂，並自註對本題 TRUE/FALSE 問法之存疑（補述可合併副睪骨折/副睪炎/陰囊壁血腫/hematocele）——A 之恥骨擠壓機轉經 [^3][^4] 證實；「通常單一損傷」與「fracture 需白膜撕裂」兩點無一手來源支持（見 [^3][^4][^5]）。
+[^3]: **Tier 1** Bhatt S, Dogra VS. Role of US in testicular and scrotal trauma. *RadioGraphics* 2008;28(6):1617-1629. doi:10.1148/rg.286085507（全文已讀 via 個人訂閱 pubs.rsna.org，accessed 2026-12-04）：鈍傷主要機轉為睪丸被壓於恥骨聯合或大腿間、右側較常受傷；fracture＝實質斷裂，可伴或不伴白膜破裂，fracture line 僅約 17% 可見；白膜中斷＋實質異質＋輪廓異常對 rupture 敏感且特異；5%–8% 精索扭轉由外傷誘發。
+[^4]: **Tier 1** Deurdulian C, Mittelstaedt CA, Chong WK, Fielding JR. US of acute scrotal trauma: optimal technique, imaging findings, and management. *RadioGraphics* 2007;27(2):357-369. doi:10.1148/rg.272065117（全文已讀 via 個人訂閱 pubs.rsna.org，accessed 2026-12-04）：右睪較易被卡在恥骨或大腿內側；fracture 為貫穿實質之低回音帶，輪廓平滑、白膜保留，有血流可保守治療；rupture 為白膜不連續、內容物溢出，須緊急手術。
+[^5]: Radiopaedia. *Testicular trauma*（last revised 12 Nov 2026, accessed 2026-12-04）：fracture、rupture、torsion 並列為睪丸外傷型態；testicular fracture 時白膜完整；常合併睪丸外損傷（副睪骨折、副睪炎、陰囊壁血腫、hematocele）。
 
 ## 題目
 > [!question]- Which is true about scrotal trauma? (2019-210)
-> **應為 D（以上皆是）**——A（單一鈍傷擠壓恥骨枝）、B（可能破裂/骨折/扭轉）、C（白膜撕裂致破裂/骨折）經一手來源證實皆正確。官方標示 A 且對題目 TRUE 問法自身存疑，依證據採 D；題庫以爭議題處理，A、D 皆給分。[^1][^2]
+> **爭議題，A、D 皆給分。** B 確定正確；A 的恥骨擠壓機轉有出處，但「通常單一損傷」無出處；C 對 rupture 正確、對 fracture 不精確（骨折時白膜可完整）。[^2][^3][^4][^5]
 
 ## 考題
 ```dataview
