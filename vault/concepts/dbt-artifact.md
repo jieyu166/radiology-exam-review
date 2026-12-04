@@ -41,7 +41,7 @@ dateRev: 2026-07-04
 [^1]: Tirada N, et al. Digital Breast Tomosynthesis: Physics, Artifacts, and Quality Control Considerations. RadioGraphics. 2019;39(2):413-426. 據 PubMed，[DOI](https://doi.org/10.1148/rg.2019180046)（原文：「Motion artifacts are difficult to recognize because of inherent out-of-plane blurring」）。
 [^2]: Sujlana PS, et al. Digital breast tomosynthesis: Image acquisition principles and artifacts. Clin Imaging. 2018;55:188-195. 據 PubMed，[DOI](https://doi.org/10.1016/j.clinimag.2018.07.013)（DBT 有限角度取樣造成之偽影物理與辨識）。
 
-> [!question]- Regarding DBT artifacts, which one is rarely appreciated because of the masking effect of out-of-plane blurring? (2019-388)
+> [!question]- Regarding DBT artifacts, which one is rarely appreciated because of the masking effect of out-of-plane blurring? (2019-005)
 > 正確答案 **D**：Motion Artifacts。[^1]
 
 ## 考題

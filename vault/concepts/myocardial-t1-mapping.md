@@ -68,7 +68,7 @@ dateRev: 2026-07-12
 [^6]: **非白名單（公式來源）** Kim PK, Hong YJ, Im DJ, et al. *Myocardial T1 and T2 Mapping: Techniques and Clinical Applications.* Korean J Radiol 2017;18(1):113-131（DOI [10.3348/kjr.2017.18.1.113](https://doi.org/10.3348/kjr.2017.18.1.113)）——ECV 計算式 ECV=(1−Hct)×(ΔR1_心肌/ΔR1_血池)。（非本次五來源白名單，僅供公式出處。）
 
 ## 題目
-> [!question]- Which of the following statements does NOT apply to myocardial T1? (2018-257)
+> [!question]- Which of the following statements does NOT apply to myocardial T1? (2018-058)
 > **Postcontrast T1 values are higher than native T1 values（B）**——實際上顯影劑造成T1縮短，postcontrast T1較低，此敘述錯誤。[^2]
 
 > [!question]- Which of the following statements does NOT apply? (myocardial edema) (2018-258)

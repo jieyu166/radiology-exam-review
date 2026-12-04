@@ -40,7 +40,7 @@ dateRev: 2026-07-04
 [^2]: 據 PubMed，Porter KK, et al. ACR Appropriateness Criteria® Acute Pancreatitis. J Am Coll Radiol 2019;16(11S):S316-S330. [DOI](https://doi.org/10.1016/j.jacr.2019.05.017)
 [^3]: 據 PubMed，Ortiz Morales CM, et al. Radiology of acute pancreatitis today: the Atlanta classification and the current role of imaging. Radiologia (Engl Ed) 2019;61(6):453-466. [DOI](https://doi.org/10.1016/j.rx.2019.04.001)
 
-> [!question]- About the incidence of US findings in patient with acute pancreatitis, which of the following order is correct (from highest to lowest)? (2019-295)
+> [!question]- About the incidence of US findings in patient with acute pancreatitis, which of the following order is correct (from highest to lowest)? (2019-020)
 > **A. Peripancreatic inflammation > Indistinct ventral margin > Focal mass > Venous thrombosis** [^1]
 
 ## 考題

@@ -105,7 +105,7 @@ dateRev: 2026-07-10
 > [!question]- 關於 IgG4-related sclerosing mastitis，下列敘述何者「錯誤」？ (2021-027)
 > **C（screening mammography 常見 coarse microcalcifications）為錯誤**——IgG4 硬化性乳腺炎於乳房攝影**典型為界限不清之局部不對稱、無鈣化**。A（顯微下結節狀病灶＝硬化間質被緻密淋巴漿細胞浸潤包繞)、B（檢體 IgG4 陽性漿細胞增多)、D（多以無痛腫塊、單/多發表現)皆正確。[^10]
 
-> [!question]- Which one of the following is NOT in the spectrum of IgG-4 related disease? (2021-249)
+> [!question]- Which one of the following is NOT in the spectrum of IgG-4 related disease? (2019-029)
 > **B（Erdheim-Chester disease）**——ECD 屬非 Langerhans 細胞組織球增生症，不在 IgG4-RD 譜系內。後腹腔纖維化、type 1 自體免疫胰臟炎、發炎性主動脈瘤（主動脈周圍炎）、硬化性膽管炎皆為 IgG4-RD 典型表現。
 
 ## 考題

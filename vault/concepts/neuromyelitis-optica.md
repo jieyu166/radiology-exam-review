@@ -65,7 +65,7 @@ dateRev: 2026-07-10
 > [!question]- Regarding acute transverse myelitis, which statements are wrong? (2021-280)
 > **D（LETM pattern on T2W MRI is pathognomonic of acute transverse myelitis——錯誤）**——長節段橫貫性脊髓炎(LETM ≥3椎節)並非特發性ATM的病理特徵性(pathognomonic)表現，反而高度提示NMOSD(抗AQP4 astrocytopathy)；特發性ATM本身屬排除性診斷。A（ATM為acute myelitis最常見成因）、B（排除性診斷）、C（CSF發炎、pleocytosis±IgG上升）大致正確。
 
-> [!question]- Which of the following descriptions of NMOSD is INCORRECT? (2021-367)
+> [!question]- Which of the following descriptions of NMOSD is INCORRECT? (2020-125)
 > **C（官方答案；MOG-IgG NMOSD 較年輕發病＋relapsing course＋favorable outcome——官方判為錯，理由改為 monophasic course）**——官方詳解認為 MOGAD 應「typically monophasic」而非 relapsing。A（NMO 為抗 AQP4 水通道之自體免疫脫髓鞘）、B（兒童發病 NMOSD 失能預後通常較成人佳）、D（MOG-IgG ON 常雙側且偏前段侵犯）皆正確；MOG 較 AQP4 年輕發病、整體預後良好亦屬實。
 > ⚠ **此鑑別點偏軟／文獻分歧**：MOGAD 相當比例會復發（兒童約 1/3、成人系列可達 40–50%），「typically monophasic」並非定論。判讀時對照原檔並存疑；官方將「relapsing」定為唯一錯點宜保留質疑。
 

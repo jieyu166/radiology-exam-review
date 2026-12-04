@@ -45,7 +45,7 @@ dateRev: 2026-07-02
 [^2]: **Tier 1** George PP, Irodi A, Nidugala Keshava S, Lamont AC. *'Felson Signs' revisited*. J Med Imaging Radiat Oncol 2013;58(1):64-74（據 PubMed，DOI [10.1111/1754-9485.12031](https://doi.org/10.1111/1754-9485.12031)；實際查證 accessed 2026-07-04）——以影像回顧 Felson《Chest Roentgenology》所載經典胸片徵象，逐一說明其成因、用途與鑑別診斷，並以 CT 對照佐證徵象之解剖基礎（涵蓋 Luftsichel、cervicothoracic sign、hilum convergence 等）。原「官方/教科書」弱來源已由本次 DOI Tier 1 查核升級。
 
 ## 題目
-> [!question]- Which of the following combination of "Radiological sign – Possible etiology" is incorrect? (2018-446)
+> [!question]- Which of the following combination of "Radiological sign – Possible etiology" is incorrect? (2018-033)
 > **Hilum convergence sign – Sarcoidosis（A）**——hilum convergence sign 用於區分擴大肺動脈與縱膈腫塊（對應**肺動脈擴大**），非 sarcoidosis。Luftsichel sign–LUL collapse（B）、cervicothoracic sign–intrathoracic goiter（C）、comet tail sign–round atelectasis（D）皆為正確配對。[^1]
 
 ## 考題

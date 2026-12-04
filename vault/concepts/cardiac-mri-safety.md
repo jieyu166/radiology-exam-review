@@ -22,7 +22,7 @@ dateRev: 2026-07-12
 - **胸骨鋼絲（sternal wires）**：安全。[^1][^2]
 - **ASD/PFO 封堵器（closure devices）**：安全。[^1][^2]
 - **骨科植入物／關節置換**：**非 MRI 禁忌**，可安全掃描（可能產生磁化率假影，但不需避免）。[^1][^2][^4]
-- **被動植入物（passive implants）整體原則**：機械／生物瓣膜、瓣環、冠脈／血管支架、胸骨鋼絲、ASD/PFO 封堵器、關節置換等**普遍為 MR-safe／conditional**，主要議題為金屬假影而非安全禁忌——**直接反駁「關節置換應避免 MRI」（2021-207）之錯述**。[^4]
+- **被動植入物（passive implants）整體原則**：機械／生物瓣膜、瓣環、冠脈／血管支架、胸骨鋼絲、ASD/PFO 封堵器、關節置換等**普遍為 MR-safe／conditional**，主要議題為金屬假影而非安全禁忌——**直接反駁「關節置換應避免 MRI」（2020-161）之錯述**。[^4]
 - **幽閉恐懼（claustrophobia）**：可考慮給予口服鎮定劑以完成檢查。[^1]
 - **CIED（pacemaker/ICD）**：**MR-conditional** 系統在遵循廠商說明、院內標準化流程、適當程式設定與監測下，於特定影像條件可安全掃描；non-conditional（傳統）裝置各家共識不一，屬相對禁忌，**abandoned leads 有加熱／心律不整風險**，須依院內流程評估。[^2][^3][^4]
 - **靜磁場邊界更新**：ACR 2024 更新將傳統「pacemaker line」由 **5 G 修訂為 9 G（0.9 mT）**（依 IEC 60601-2-33:2022），為管制區規劃之最新依據。[^4]
@@ -63,7 +63,7 @@ MR-conditional 系統：在符合廠商指示、院內標準化工作流程（�
 [^4]: **Tier 1（ACR 手冊；摘要＋公開 PDF 鏡像，全文需登入）** Pedrosa I, Altman DA, Dillman JR, et al. *American College of Radiology Manual on MR Safety: 2024 Update and Revisions.* Radiology 2025;315(1):e241405（DOI [10.1148/radiol.241405](https://doi.org/10.1148/radiol.241405)；摘要／公開 PDF 鏡像 accessed 2026-07-12）——被動植入物（機械／生物瓣、瓣環、冠脈／血管支架、胸骨鋼絲、ASD/PFO 封堵器、關節置換）普遍 MR-safe／conditional、主要議題為金屬假影；CIED 為關鍵、non-MR-conditional 屬相對禁忌、abandoned leads 有加熱／心律不整風險；靜磁場 5 G「pacemaker line」更新為 **9 G（0.9 mT）**（依 IEC 60601-2-33:2022）。
 
 ## 題目
-> [!question]- 關於心臟核磁共振造影 (CMR) 的安全性，下列何者錯誤？ (2021-207)
+> [!question]- 關於心臟核磁共振造影 (CMR) 的安全性，下列何者錯誤？ (2020-161)
 > **C（接受過關節置換手術的患者應避免核磁共振造影）為錯誤敘述**——關節置換等骨科植入物**並非 MRI 禁忌**，僅可能造成金屬假影，可安全掃描。其餘皆正確：A 多數人工（機械）瓣膜可安全 MRI；B 冠狀動脈金屬支架不受 MRI 顯著影響；D 幽閉恐懼可給口服鎮定劑；E MR-conditional 的 ICD/pacemaker 在特定影像設置與院內流程下可安全掃描。故答案為 C。[^1][^2][^3]
 
 ## 考題

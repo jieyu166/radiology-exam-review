@@ -63,10 +63,10 @@ dateRev: 2026-07-03
 > [!question]- About CT cystography for suspicion of traumatic UB injury, which one is wrong? (2020-316)
 > **以上皆非（D，A/B/C皆正確）**——了解適應症與最佳規範至關重要、應先排除尿道損傷再置 Foley、Type 3 為局部對比劑貫穿但未延伸腹膜腔內外空間，皆正確。[^1][^2]
 
-> [!question]- Which is true about radiological exam of bladder trauma, regarding the choice between static cystography and CT cystography? (2020-331)
+> [!question]- Which is true about radiological exam of bladder trauma, regarding the choice between static cystography and CT cystography? (2019-208)
 > **以上皆是（D）**——取決於臨床情境與醫師偏好；已做 CT 腹部者應一併做 CT 膀胱攝影；創傷單位可攜式設備情境下傳統靜態膀胱攝影仍可靠。[^3]
 
-> [!question]- Which is true about combined bladder and urethral injury? (2020-332)
+> [!question]- Which is true about combined bladder and urethral injury? (2019-209)
 > **以上皆是（D）**——10-20% 合併尿道損傷之男性合併膀胱損傷；兩者可各自單獨發生；膀胱損傷可為腹膜腔內、腹膜腔外或少見合併型。[^2][^3]
 
 ## 考題

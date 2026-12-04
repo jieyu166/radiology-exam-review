@@ -34,7 +34,7 @@ dateRev: 2026-07-12
 [^6]: **非題目白名單** ADC 切點之數值佐證：APJCP（Asian Pac J Cancer Prev）2021;22(4):1129（DOI [10.31557/APJCP.2021.22.4.1129](https://doi.org/10.31557/APJCP.2021.22.4.1129)；摘要 accessed 2026-07-12，非題目白名單）——各兒童後顱窩腫瘤 ADC 群體統計數值，個案有重疊。
 
 ## 題目
-> [!question]- Which one of the following is the MOST common intra-axial posterior fossa neoplasm in adults? (2021-309)
+> [!question]- Which one of the following is the MOST common intra-axial posterior fossa neoplasm in adults? (2018-170)
 > **D（Metastasis）**——成人最常見的顱內軸內（intra-axial）後顱窩腫瘤為轉移瘤（常見原發為肺癌、乳癌等）。Hemangioblastoma 雖為成人最常見的「原發」軸內腦腫瘤，但整體發生率仍低於轉移瘤；GBM 罕見於後顱窩，meningioma 屬軸外（extra-axial）病灶。
 
 ## 考題

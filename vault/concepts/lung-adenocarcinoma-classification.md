@@ -52,7 +52,7 @@ dateRev: 2026-07-03
 > [!question]- 依 2011 分類，「≤3 cm、lepidic 為主、侵犯 ≤5 mm」之描述為何? (2016-004)
 > **Minimally invasive adenocarcinoma（MIA，B）**。AIS 為純 lepidic 無侵犯、AAH ≤5 mm 增生、invasive mucinous 侵犯明確。[^1]
 
-> [!question]- 關於 2011 肺腺癌分類，何者「非」其成員? (2017-237)
+> [!question]- 關於 2011 肺腺癌分類，何者「非」其成員? (2016-199)
 > 「**Focal interstitial fibrosis（A）**」非此分類成員。Adenocarcinoma in situ (AIS)、Minimally invasive adenocarcinoma (MIA)、atypical adenomatous hyperplasia (AAH) 皆屬肺腺癌光譜。[^1]
 
 ## 考題

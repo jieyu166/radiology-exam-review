@@ -56,7 +56,7 @@ dateRev: 2026-06-29
 [^5]: Tier 2（教學綜述，交叉比對 UpToDate/Radiopaedia）AuntMinnie Scott Williams Thoracic Imaging — *PAPVR*（https://www.auntminnie.com/.../15560853 ）：右上肺靜脈入 SVC 為最常型,80–90% 兒童／約 47% 成人合併 sinus venosus ASD;scimitar syndrome 右肺靜脈入 IVC＋右肺發育不全＋心臟右移＋腹主動脈體循環供血;Qp/Qs>1.5 才血流上重要。
 
 ## 題目
-> [!question]- 有關 pulmonary venous anatomy 下列何者為非? (2022-257)
+> [!question]- 有關 pulmonary venous anatomy 下列何者為非? (2021-158)
 > 正常肺靜脈左2右2共四條入左房、RUL/RML 匯入 RSPV、RSPV 管徑最大皆正確；「RIPV 管徑最小」為錯（最小者一般為 LIPV）。[^1]
 
 ## 考題

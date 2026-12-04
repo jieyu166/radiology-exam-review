@@ -66,7 +66,7 @@ nonImagingReason: NSF 臨床/安全主題，診斷靠皮膚病理非影像
 > [!question]- 下列何者是低風險含釓對比劑？ (2022-265)
 > D Gadobutrol（Gadovist）為巨環型、低風險；Omniscan／Magnevist／OptiMARK 皆為線性、高風險製劑。[^2]
 
-> [!question]- 關於心臟核磁共振造影(CMR)所使用的顯影劑，下列何者錯誤？ (2021-206)
+> [!question]- 關於心臟核磁共振造影(CMR)所使用的顯影劑，下列何者錯誤？ (2020-297)
 > **B（含釓顯影劑發生 NSF 的機率約 1%）為錯**——NSF 實際發生率遠低於此：2003–2006 年約 36.5/10 萬次釓增強 MR，導入 NSF 風險篩檢後 2007–2008 降至約 4/10 萬。A（臨床 CMR 僅用含釓顯影劑）、C（NSF 為間質纖維化、皮膚硬結/四肢攣縮/多器官纖維化可致死）、D（風險因子含 eGFR<30、AKI、末期腎病透析）、E（尚無 eGFR≥30 發生 NSF 案例）皆正確。
 
 > [!question]- Which MR contrast agent carries the highest risk of nephrogenic systemic fibrosis? (2021-295)

@@ -43,7 +43,7 @@ dateRev: 2026-07-02
 [^1]: *RadioGraphics* 2014;34:873-894（2018 交換考題詳解 p.336 引用；Tier 1 期刊）。moyamoya disease為顱內ICA末端進行性阻塞+代償側枝；基底核/視丘moyamoya vessels呈signal void；ivy sign為pial collateral於FLAIR(高溝狀訊號)及T1增強後呈高訊號(非典型T2WI)；SWI微出血15-44%。
 
 ## 題目
-> [!question]- Which of the following is not correct about Moyamoya Disease? (2018-425)
+> [!question]- Which of the following is not correct about Moyamoya Disease? (2018-084)
 > **On T2WI, diffuse leptomeningeal collateral vessels may appear as sulcal hyperintensity ("ivy sign")（C）**——ivy sign見於FLAIR及T1增強後，非典型T2WI。[^1]
 
 ## 考題

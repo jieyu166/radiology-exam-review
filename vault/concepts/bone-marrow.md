@@ -82,7 +82,7 @@ dateRev: 2026-07-10
 > [!question]- What are the typical MRI characteristics of neoplastic marrow involvement? (2021-045)
 > **A（T1 與肌肉等訊號、out-of-phase 無訊號下降）**——腫瘤取代正常骨髓脂肪，故 T1 呈等/低於肌肉訊號、fluid-sensitive 序列高於肌肉，且因缺乏殘存脂肪，反相位（out-of-phase/opposed-phase）不掉訊號；反之正常紅髓 T1 高於肌肉且 opposed-phase 會掉訊號。B/D 稱 T1 高於肌肉皆與取代性病變矛盾；C/D 稱有 out-of-phase 訊號下降屬正常紅髓表現；E 之 T2 低於肌肉與腫瘤（fluid-sensitive 高訊號）相反。
 
-> [!question]- Regarding red bone marrow, which of the following is TRUE? (2021-335)
+> [!question]- Regarding red bone marrow, which of the following is TRUE? (2017-049)
 > **A（紅髓可局灶、腫塊樣）**——正常紅髓有多種正常型態，含平滑瀰漫、局灶腫塊樣及細點狀分布。B 誤：紅髓 reconversion 不循固定可預測型態；C 誤：成人手腳末端為成熟黃髓，紅髓通常不存留於此；D 誤：紅髓含造血細胞、水與脂肪細胞（非純造血）；E 誤：因位置不定且可呈腫塊樣，紅髓與腫瘤常不易區分。
 
 ## 考題

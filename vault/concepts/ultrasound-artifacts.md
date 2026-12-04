@@ -76,7 +76,7 @@ same:
 [^8]: **Tier 1（RadioGraphics 正文全文已讀，accessed 2026-07-10）** Feldman MK, Katyal S, Blackwood MS. *US Artifacts*. RadioGraphics. 2009;29(4):1179-1189. https://doi.org/10.1148/rg.294085199。increased through-transmission＝聲束穿過低衰減物體後深部回波幅度偏高、被誤顯為高回音的**亮帶（源自衰減特性差異）**，屬可用於判斷組織成分的診斷性線索——本質為衰減現象、與插入角度無關。官方詳解另引 Vet Radiol Ultrasound 2010;51(6):621-7（Tier 2，非白名單），指 SCI 對大器官後方增強改善有限。
 
 ## 題目
-> [!question]- Which of the following statements about sonography artifact is wrong. (2018-240)
+> [!question]- Which of the following statements about sonography artifact is wrong. (2018-103)
 > **Acoustic shadowing is the result of nonuniformity of the ultrasound beam at the periphery of the transducer（D）**——此描述其實是**side lobe artifact**的成因，非acoustic shadowing（聲影是高衰減/強反射結構後方訊號減弱），此敘述混淆兩者，錯誤。組織諧波成像有助於大體型/雜訊多組織(A)、殘響造成腺肌症comet-tail(B)、彩色都卜勒可加強腺肌症殘響效應(C)、鏡像偽影源自兩強反射面間反彈(E)皆為正確描述。[^5]
 
 > [!question]- About artifacts of ultrasound images, which following statement is not true? (2018-105)

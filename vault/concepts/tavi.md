@@ -67,7 +67,7 @@ dateRev: 2026-07-12
 > 「**必須用 β-blocker 控制心率以取得好影像**」為非——TAVI CT **不需**(且應避免)β-blocker。收縮期量 annulus、annulus-冠狀動脈口 <10 mm 有阻塞風險、annulus＝瓣葉最低插入點皆正確。[^1]
 
 ## 題目
-> [!question]- 依據 2017 年版 ESC/ACC guideline for percutaneous treatment of aortic stenosis 的 indication 是無法開刀且預期 procedure 後可存活大於多久? (2022-392)
+> [!question]- 依據 2017 年版 ESC/ACC guideline for percutaneous treatment of aortic stenosis 的 indication 是無法開刀且預期 procedure 後可存活大於多久? (2021-159)
 > **12 months（C，關鍵）**——ESC/EACTS 2017（與 ACC/AHA）對不適合外科之嚴重症狀性主動脈瓣狹窄病人，TAVI 適應症要求預期能改善生活品質且**預期存活 >1 年（>12 個月）**。⚠️ 原題四選項（3 months／6 months／12 months／24 months）經解析退化併入 A。[^8]
 
 ### 參考來源
@@ -81,8 +81,6 @@ dateRev: 2026-07-12
 [^8]: **TAVI 適應症（>1 年存活門檻）**：ESC/EACTS 2017 valvular heart disease guideline 與 ACC/AHA 對**不適合外科（inoperable）**之嚴重症狀性主動脈瓣狹窄病人，建議 TAVI 條件為預期能改善生活品質且**預期存活 >1 年（>12 months）**；此為原題（Eur Radiol 2020;30:2627–2650 ESCR 共識引用之指引背景，見 [^1]）所本。輔以 *Transcatheter aortic valve implantation (TAVI)*. Radiopaedia.org（TAVI case, rID 50347, DOI [10.53347/rID-50347](https://doi.org/10.53347/rID-50347)；實際查證 accessed 2026-07-05）：TAVI 為對外科高風險之症狀性主動脈瓣狹窄病人的較低侵襲替代術式，術前 CT 評估瓣環、冠脈口高度與入路。
 [^9]: **Tier 1（摘要）** Salgado RA, Leipsic JA, Shivalkar B, et al. *Preprocedural CT Evaluation of Transcatheter Aortic Valve Replacement: What the Radiologist Needs to Know.* RadioGraphics 2014;34(6):1491-1514（DOI [10.1148/rg.346125076](https://doi.org/10.1148/rg.346125076)，PMID 25310413；摘要 accessed 2026-07-12）——術前 CT 核心任務：病人篩選、瓣膜尺寸選型、入路途徑評估；放射科須熟主動脈根部解剖陷阱。具體數值門檻（冠脈口高度、SFAR、oversizing）維持既有 [^1][^3][^4] 來源，未改掛此文。
 
-> [!question]- 依據 2017 年版 ESC/ACC guideline for percutaneous treatment of aortic stenosis 的 indication 是無法開刀且預期 procedure 後可存活大於多久? (2021-159)
-> **C（12 months）**——ESC/EACTS 2017（與 ACC/AHA）對不適合外科之嚴重症狀性主動脈瓣狹窄病人，TAVI 適應症要求預期能改善生活品質且術後預期存活 >1 年（>12 個月）；3/6/24 months 皆非門檻。
 
 ## 考題
 ```dataview
