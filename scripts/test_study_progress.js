@@ -201,6 +201,67 @@ function assert(condition, message) {
   localStorage.setItem('rex_progress', JSON.stringify(bigLogs));
   assert(api.getProgress().reviewLogs.length === 5000 && api.getProgress().reviewLogs[4999].clientId === 'cap-log-5009', 'review logs capped at 5000 newest');
 
+  // ── merged-duplicate question aliases (old id → kept id) ──
+  localStorage.setItem('rex_progress', JSON.stringify({
+    schemaVersion: 3,
+    seen: { '2019-388': 50, '2019-005': 10 },
+    bookmarks: { '2019-388': { starred: true, updatedAt: 200 }, '2019-005': { starred: false, updatedAt: 100 } },
+    attempts: [
+      { clientId: 'al-1', questionId: '2019-388', chosen: 'D', isCorrect: true, source: 'card', clientTs: 1000 },
+      { clientId: 'al-2', questionId: '2019-005', chosen: 'C', isCorrect: false, source: 'card', clientTs: 900 },
+      { clientId: 'al-3', questionId: '2019-146', chosen: 'A', isCorrect: true, source: 'card', clientTs: 800 },
+    ],
+    cards: {
+      '2019-388': { questionId: '2019-388', dueAt: 5, reps: 3, updatedAt: 300 },
+      '2019-005': { questionId: '2019-005', dueAt: 9, reps: 1, updatedAt: 100 },
+    },
+    reviewLogs: [{ clientId: 'al-log', questionId: '2019-388', rating: 'good', state: 2, dueAt: 1, reviewedAt: 1000 }],
+    examHistory: [{ clientId: 'al-exam', ts: 1, total: 2, wrongIds: ['2019-388', '2019-005'], sourceSha256ByQuestion: { '2019-388': 'x' } }],
+    activeExam: { entryIds: ['2019-388', '2018-084'], answers: { '2019-388': 'D' }, elapsed: { '2019-388': 7 } },
+    outbox: { attempts: [{ clientId: 'al-1', questionId: '2019-388', chosen: 'D', isCorrect: true, source: 'card', clientTs: 1000 }],
+      bookmarks: [{ questionId: '2019-388', starred: true, updatedAt: 200 }], exams: [], cards: [{ questionId: '2019-388', dueAt: 5, updatedAt: 300 }], reviewLogs: [], settings: [] },
+  }));
+  let aliasResult = api.setQuestionAliases({ '2019-388': '2019-005', '2019-146': '2018-425', '2018-425': '2018-084', '2018-084': '2018-084', '': 'x' });
+  assert(aliasResult.aliases === 3 && aliasResult.rewritten === true, 'aliases cleaned (self/empty dropped) and stored progress rewritten');
+  assert(JSON.parse(localStorage.getItem('rex_question_aliases'))['2019-146'] === '2018-084', 'alias chains are flattened and persisted');
+  progress = JSON.parse(localStorage.getItem('rex_progress'));
+  assert(progress.attempts.every(a => a.questionId !== '2019-388' && a.questionId !== '2019-146'), 'stored attempts use kept ids');
+  assert(progress.attempts.find(a => a.clientId === 'al-3').questionId === '2018-084', 'chained alias resolves to final kept id');
+  assert(progress.answers['2019-005'].clientId === 'al-1' && !progress.answers['2019-388'], 'answers derive under kept id from the latest attempt');
+  assert(progress.bookmarks['2019-005'].starred === true && progress.bookmarks['2019-005'].updatedAt === 200 && !progress.bookmarks['2019-388'], 'bookmark collision keeps newer updatedAt');
+  assert(progress.starred['2019-005'] === true, 'starred derived for kept id');
+  assert(progress.seen['2019-005'] === 50 && !('2019-388' in progress.seen), 'seen keeps latest timestamp under kept id');
+  assert(progress.cards['2019-005'].reps === 3 && !progress.cards['2019-388'], 'FSRS card collision keeps newer updatedAt');
+  assert(progress.reviewLogs[0].questionId === '2019-005', 'review logs remapped');
+  assert(progress.examHistory[0].wrongIds.length === 1 && progress.examHistory[0].wrongIds[0] === '2019-005', 'exam wrongIds remapped and deduped');
+  assert(progress.examHistory[0].sourceSha256ByQuestion['2019-005'] === 'x', 'exam source hash keys remapped');
+  assert(progress.activeExam.entryIds.join() === '2019-005,2018-084' && progress.activeExam.answers['2019-005'] === 'D', 'active exam ids remapped');
+  assert(progress.outbox.attempts[0].questionId === '2019-005' && progress.outbox.bookmarks[0].questionId === '2019-005' && progress.outbox.cards[0].questionId === '2019-005', 'outbox uploads use kept ids');
+  assert(api.isStarred('2019-388') === true && api.getCard('2019-388').reps === 3, 'lookups by old id resolve to kept id');
+  api.mergeSnapshot({ attempts: [{ id: 77, clientId: 'srv-old', questionId: '2019-388', chosen: 'D', isCorrect: true, source: 'card', clientTs: 2000 }],
+    bookmarks: [{ questionId: '2019-388', starred: false, updatedAt: 900 }], cards: [{ questionId: '2019-388', dueAt: 1, reps: 9, updatedAt: 900 }] });
+  progress = api.getProgress();
+  assert(progress.attempts.find(a => a.clientId === 'srv-old').questionId === '2019-005', 'server snapshot with old ids lands under kept id');
+  assert(progress.bookmarks['2019-005'].starred === false && !progress.bookmarks['2019-388'] && progress.cards['2019-005'].reps === 9, 'snapshot bookmark/card with old id merges into kept id');
+  aliasResult = api.setQuestionAliases({ '2019-388': '2019-005', '2019-146': '2018-084', '2018-425': '2018-084' });
+  assert(aliasResult.rewritten === false, 'second run is a no-op');
+  assert(api.canonicalQuestionId('2018-425') === '2018-084' && api.canonicalQuestionId('2017-001') === '2017-001', 'canonicalQuestionId');
+  api.setQuestionAliases({});
+  assert(api.canonicalQuestionId('2019-388') === '2019-005', 'an empty map (stale index) does not wipe stored aliases');
+  localStorage.setItem('rex_progress', JSON.stringify({ schemaVersion: 3,
+    bookmarks: { '2019-005': { starred: true, updatedAt: 50 }, '2019-388': { starred: false, updatedAt: 50 } },
+    activeExam: { entryIds: ['2019-388', '2019-005', '2017-001', '2017-002'], index: 3, answers: {}, elapsed: {} },
+    outbox: { attempts: [], exams: [], reviewLogs: [], settings: [],
+      bookmarks: [{ questionId: '2019-388', starred: false, updatedAt: 60 }, { questionId: '2019-005', starred: true, updatedAt: 40 }],
+      cards: [{ questionId: '2019-005', dueAt: 1, updatedAt: 10 }, { questionId: '2019-388', dueAt: 2, updatedAt: 20 }] } }));
+  progress = api.getProgress();
+  assert(progress.bookmarks['2019-005'].starred === true, 'bookmark tie prefers the kept-id entry');
+  assert(progress.activeExam.entryIds.join() === '2019-005,2017-001,2017-002' && progress.activeExam.index === 2, 'active exam position shifts with deduped ids');
+  assert(progress.outbox.bookmarks.length === 1 && progress.outbox.bookmarks[0].starred === false, 'outbox bookmarks deduped to newest');
+  assert(progress.outbox.cards.length === 1 && progress.outbox.cards[0].dueAt === 2, 'outbox cards deduped to newest');
+  api.setQuestionAliases({}, { replace: true });
+  assert(localStorage.getItem('rex_question_aliases') === '{}', 'aliases can be cleared explicitly');
+
   // ── session ──
   assert(api.getSession().username === 'chen.wei', 'session readable');
   api.setSession({ token: 'expired', expiresAt: Date.now() - 1 });

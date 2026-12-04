@@ -1518,6 +1518,18 @@ const VaultApp = (function () {
     return _navigate('#/card');
   }
 
+  /** 合併重複題後，把舊題號（repeatedAs）的作答／收藏／排程進度轉到保留題號。 */
+  function _applyQuestionAliases() {
+    if (typeof DataLoader === 'undefined' || typeof DataLoader.setQuestionAliases !== 'function') return;
+    const aliases = {};
+    for (const entry of _entries('question')) {
+      const others = Array.isArray(entry.repeatedAs) ? entry.repeatedAs : [];
+      for (const old of others) if (old && old !== entry.id) aliases[String(old)] = entry.id;
+    }
+    const result = DataLoader.setQuestionAliases(aliases);
+    if (result && result.rewritten) _kickSync();
+  }
+
   async function init() {
     _bindSettingsPanel();
     _bindFilterSheet();
@@ -1532,6 +1544,7 @@ const VaultApp = (function () {
     });
     try {
       state.indexes = await ContentStore.loadIndexes();
+      _applyQuestionAliases();
       if (typeof NoteRenderer !== 'undefined' && typeof NoteRenderer.setLinkIndexes === 'function') NoteRenderer.setLinkIndexes(state.indexes);
       if (typeof VaultQuestionView.setConceptIndex === 'function') VaultQuestionView.setConceptIndex(state.indexes.concepts);
       _populateFilters();

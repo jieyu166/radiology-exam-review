@@ -8,6 +8,8 @@
      bookmarks{} 收藏（updatedAt 新者勝），starred 由 bookmarks 導出
      outbox{}    待同步佇列（attempts / bookmarks / exams）
      sync{}      同步游標與狀態
+   題號別名：合併重複題後，舊題號（repeatedAs）在正規化時一律換成保留題號；
+     別名表存 rex_question_aliases，啟動即生效（避免索引載入前上傳舊題號）。
    ===================================================== */
 
 const DataLoader = (function () {
@@ -15,6 +17,7 @@ const DataLoader = (function () {
 
   const PROGRESS_KEY = 'rex_progress';
   const SESSION_KEY = 'rex_session';
+  const ALIAS_KEY = 'rex_question_aliases';
   const PROGRESS_VERSION = 3;
   const MAX_ATTEMPTS = 5000;
   const MAX_REVIEW_LOGS = 5000;
@@ -36,6 +39,48 @@ const DataLoader = (function () {
     return !!value && typeof value === 'object' && !Array.isArray(value);
   }
 
+  /* ── 題號別名（舊題號 → 保留題號） ── */
+  function _cleanAliases(raw) {
+    const out = {};
+    if (!_isObject(raw)) return out;
+    for (const [from, to] of Object.entries(raw)) {
+      if (typeof from === 'string' && from && typeof to === 'string' && to && from !== to) out[from] = to;
+    }
+    // 攤平鏈結（a→b、b→c ⇒ a→c）；遇到循環就停在目前位置
+    for (const from of Object.keys(out)) {
+      let to = out[from];
+      const seen = new Set([from]);
+      while (Object.prototype.hasOwnProperty.call(out, to) && !seen.has(to)) { seen.add(to); to = out[to]; }
+      if (to === from) delete out[from]; else out[from] = to;
+    }
+    return out;
+  }
+
+  function _loadAliases() {
+    try {
+      const raw = localStorage.getItem(ALIAS_KEY);
+      return raw ? _cleanAliases(JSON.parse(raw)) : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  let _aliases = _loadAliases();
+
+  function _canon(id) {
+    return typeof id === 'string' && Object.prototype.hasOwnProperty.call(_aliases, id) ? _aliases[id] : id;
+  }
+
+  function _canonKeys(obj, pick) {
+    const out = {};
+    if (!_isObject(obj)) return out;
+    for (const [id, value] of Object.entries(obj)) {
+      const key = _canon(id);
+      out[key] = Object.prototype.hasOwnProperty.call(out, key) ? pick(out[key], value) : value;
+    }
+    return out;
+  }
+
   function _int(value, fallback) {
     return Number.isFinite(value) ? Math.trunc(value) : fallback;
   }
@@ -49,7 +94,7 @@ const DataLoader = (function () {
     const clientTs = _int(raw.clientTs, Date.now());
     return {
       clientId: typeof raw.clientId === 'string' && raw.clientId ? raw.clientId : _uuid(),
-      questionId: raw.questionId,
+      questionId: _canon(raw.questionId),
       chosen,
       isCorrect: raw.isCorrect === true ? true : (raw.isCorrect === false ? false : null),
       source: SOURCES.includes(raw.source) ? raw.source : 'card',
@@ -80,17 +125,20 @@ const DataLoader = (function () {
   function _normalizeExam(item) {
     if (!_isObject(item)) return null;
     const ts = _int(item.ts, _int(item.clientTs, Date.now()));
-    return Object.assign({}, item, {
+    const bySha = item.sourceSha256ByQuestion || item.questionSourceSha256 || null;
+    const out = Object.assign({}, item, {
       clientId: typeof item.clientId === 'string' && item.clientId ? item.clientId : `legacy-exam:${ts}`,
       ts,
-      sourceSha256ByQuestion: item.sourceSha256ByQuestion || item.questionSourceSha256 || null,
+      sourceSha256ByQuestion: _isObject(bySha) ? _canonKeys(bySha, (a, b) => a || b) : bySha,
     });
+    if (Array.isArray(item.wrongIds)) out.wrongIds = Array.from(new Set(item.wrongIds.map(_canon)));
+    return out;
   }
 
   /* ── FSRS card / review log / settings 正規化 ── */
   function _normalizeCard(raw, questionId) {
     if (!_isObject(raw)) return null;
-    const id = typeof raw.questionId === 'string' && raw.questionId ? raw.questionId : questionId;
+    const id = _canon(typeof raw.questionId === 'string' && raw.questionId ? raw.questionId : questionId);
     if (!id || !Number.isFinite(raw.dueAt)) return null;
     const card = { questionId: id };
     for (const key of CARD_FIELDS) {
@@ -106,7 +154,7 @@ const DataLoader = (function () {
     if (!rating) return null;
     return {
       clientId: typeof raw.clientId === 'string' && raw.clientId ? raw.clientId : _uuid(),
-      questionId: raw.questionId,
+      questionId: _canon(raw.questionId),
       rating,
       state: _int(raw.state, 0),
       dueAt: _int(raw.dueAt, 0),
@@ -145,17 +193,35 @@ const DataLoader = (function () {
 
   function _normalizeActiveExam(raw) {
     if (!_isObject(raw) || !Array.isArray(raw.entryIds) || !raw.entryIds.length) return null;
+    const entryIds = [];
+    let index = _int(raw.index, 0);
+    raw.entryIds.forEach((rawId, position) => {
+      if (typeof rawId !== 'string') { if (position < _int(raw.index, 0)) index--; return; }
+      const id = _canon(rawId);
+      if (entryIds.includes(id)) { if (position < _int(raw.index, 0)) index--; return; }
+      entryIds.push(id);
+    });
     return {
-      entryIds: raw.entryIds.filter(id => typeof id === 'string'),
-      answers: _isObject(raw.answers) ? raw.answers : {},
-      elapsed: _isObject(raw.elapsed) ? raw.elapsed : {},
-      index: _int(raw.index, 0),
+      entryIds,
+      answers: _canonKeys(raw.answers, (a, b) => a || b),
+      elapsed: _canonKeys(raw.elapsed, (a, b) => Math.max(Number(a) || 0, Number(b) || 0)),
+      index: Math.max(0, Math.min(index, entryIds.length - 1)),
       startedAt: _int(raw.startedAt, Date.now()),
       filters: _isObject(raw.filters) ? raw.filters : {},
       seed: _int(raw.seed, 1),
       secondsPerQuestion: Math.max(0, _int(raw.secondsPerQuestion, 0)),
       poolSize: _int(raw.poolSize, 0),
     };
+  }
+
+  /** 同題號只留 updatedAt 最新的一筆（同分取後出現者），保持原本相對順序。 */
+  function _latestByQuestion(items) {
+    const best = new Map();
+    items.forEach((item, position) => {
+      const current = best.get(item.questionId);
+      if (!current || _int(item.updatedAt, 0) >= _int(current.item.updatedAt, 0)) best.set(item.questionId, { item, position });
+    });
+    return Array.from(best.values()).sort((a, b) => a.position - b.position).map(entry => entry.item);
   }
 
   function _dedupeByClientId(items, normalize) {
@@ -219,15 +285,20 @@ const DataLoader = (function () {
 
     const bookmarks = {};
     if (_isObject(raw.bookmarks)) {
-      Object.keys(raw.bookmarks).forEach(id => {
-        const value = raw.bookmarks[id];
+      Object.keys(raw.bookmarks).forEach(rawId => {
+        const value = raw.bookmarks[rawId];
         if (!_isObject(value)) return;
-        bookmarks[id] = { starred: value.starred === true, updatedAt: _int(value.updatedAt, 0) };
+        const id = _canon(rawId);
+        const next = { starred: value.starred === true, updatedAt: _int(value.updatedAt, 0) };
+        const current = bookmarks[id];
+        if (current && (current.updatedAt > next.updatedAt || (current.updatedAt === next.updatedAt && rawId !== id))) return;
+        bookmarks[id] = next;
       });
     }
     if (_isObject(raw.starred)) {
-      Object.keys(raw.starred).forEach(id => {
-        if (raw.starred[id] !== true || bookmarks[id]) return;
+      Object.keys(raw.starred).forEach(rawId => {
+        const id = _canon(rawId);
+        if (raw.starred[rawId] !== true || bookmarks[id]) return;
         bookmarks[id] = { starred: true, updatedAt: 0 };
       });
     }
@@ -239,7 +310,12 @@ const DataLoader = (function () {
 
     const cards = {};
     if (_isObject(raw.cards)) {
-      Object.keys(raw.cards).forEach(id => { const card = _normalizeCard(raw.cards[id], id); if (card) cards[card.questionId] = card; });
+      Object.keys(raw.cards).forEach(id => {
+        const card = _normalizeCard(raw.cards[id], id);
+        if (!card) return;
+        const current = cards[card.questionId];
+        if (!current || card.updatedAt > current.updatedAt) cards[card.questionId] = card;
+      });
     }
     let reviewLogs = _dedupeByClientId(Array.isArray(raw.reviewLogs) ? raw.reviewLogs : [], _normalizeReviewLog).sort((a, b) => a.reviewedAt - b.reviewedAt);
     if (reviewLogs.length > MAX_REVIEW_LOGS) reviewLogs = reviewLogs.slice(reviewLogs.length - MAX_REVIEW_LOGS);
@@ -247,9 +323,10 @@ const DataLoader = (function () {
     const rawOutbox = _isObject(raw.outbox) ? raw.outbox : {};
     const outbox = {
       attempts: _dedupeByClientId(Array.isArray(rawOutbox.attempts) ? rawOutbox.attempts : [], _normalizeAttempt).slice(-MAX_OUTBOX_ATTEMPTS),
-      bookmarks: (Array.isArray(rawOutbox.bookmarks) ? rawOutbox.bookmarks : []).filter(item => _isObject(item) && typeof item.questionId === 'string'),
+      bookmarks: _latestByQuestion((Array.isArray(rawOutbox.bookmarks) ? rawOutbox.bookmarks : []).filter(item => _isObject(item) && typeof item.questionId === 'string')
+        .map(item => Object.assign({}, item, { questionId: _canon(item.questionId) }))),
       exams: _dedupeByClientId(Array.isArray(rawOutbox.exams) ? rawOutbox.exams : [], _normalizeExam),
-      cards: (Array.isArray(rawOutbox.cards) ? rawOutbox.cards : []).map(item => _normalizeCard(item)).filter(Boolean),
+      cards: _latestByQuestion((Array.isArray(rawOutbox.cards) ? rawOutbox.cards : []).map(item => _normalizeCard(item)).filter(Boolean)),
       reviewLogs: _dedupeByClientId(Array.isArray(rawOutbox.reviewLogs) ? rawOutbox.reviewLogs : [], _normalizeReviewLog).slice(-MAX_OUTBOX_ATTEMPTS),
       settings: Array.isArray(rawOutbox.settings) && rawOutbox.settings.length ? [_normalizeSettings(rawOutbox.settings[rawOutbox.settings.length - 1])] : [],
     };
@@ -257,7 +334,7 @@ const DataLoader = (function () {
 
     return {
       schemaVersion: PROGRESS_VERSION,
-      seen: _isObject(raw.seen) ? raw.seen : {},
+      seen: _canonKeys(raw.seen, (a, b) => Math.max(Number(a) || 0, Number(b) || 0)),
       starred,
       bookmarks,
       answers: _deriveAnswers(attempts),
@@ -304,14 +381,16 @@ const DataLoader = (function () {
     list.push(item);
   }
 
-  function markSeen(id) {
+  function markSeen(rawId) {
+    const id = _canon(rawId);
     if (!id) return;
     const progress = getProgress();
     progress.seen[id] = Date.now();
     _saveProgress(progress);
   }
 
-  function toggleStar(id) {
+  function toggleStar(rawId) {
+    const id = _canon(rawId);
     if (!id) return false;
     const progress = getProgress();
     const next = progress.starred[id] !== true;
@@ -323,7 +402,7 @@ const DataLoader = (function () {
   }
 
   function isStarred(id) {
-    return getProgress().starred[id] === true;
+    return getProgress().starred[_canon(id)] === true;
   }
 
   function recordAttempt(raw) {
@@ -369,7 +448,7 @@ const DataLoader = (function () {
 
   /* ── FSRS cards / review logs / settings / active exam ── */
   function getCard(questionId) {
-    return getProgress().cards[questionId] || null;
+    return getProgress().cards[_canon(questionId)] || null;
   }
 
   function setCard(row) {
@@ -463,11 +542,13 @@ const DataLoader = (function () {
       stats.answers++;
       if (enqueue) _pushOutbox(progress, 'attempts', item, 'clientId');
     }
-    for (const [id, ts] of Object.entries(incoming.seen || {})) {
+    for (const [rawId, ts] of Object.entries(incoming.seen || {})) {
+      const id = _canon(rawId);
       if (!Object.prototype.hasOwnProperty.call(progress.seen, id)) stats.seen++;
-      progress.seen[id] = ts;
+      progress.seen[id] = Math.max(Number(progress.seen[id]) || 0, Number(ts) || 0);
     }
-    for (const [id, value] of Object.entries(incoming.bookmarks || {})) {
+    for (const [rawId, value] of Object.entries(incoming.bookmarks || {})) {
+      const id = _canon(rawId);
       const current = progress.bookmarks[id];
       if (current && current.updatedAt >= (value.updatedAt || 0) && !(value.updatedAt === 0 && current.updatedAt === 0)) continue;
       if (!current || current.starred !== value.starred) stats.starred++;
@@ -531,10 +612,16 @@ const DataLoader = (function () {
       settings: snapshot.settings || null,
     };
     for (const item of snapshot.bookmarks || []) {
-      if (_isObject(item) && typeof item.questionId === 'string') incoming.bookmarks[item.questionId] = { starred: item.starred === true, updatedAt: _int(item.updatedAt, 0) };
+      if (!_isObject(item) || typeof item.questionId !== 'string') continue;
+      const id = _canon(item.questionId);
+      const next = { starred: item.starred === true, updatedAt: _int(item.updatedAt, 0) };
+      if (!incoming.bookmarks[id] || incoming.bookmarks[id].updatedAt < next.updatedAt) incoming.bookmarks[id] = next;
     }
     for (const item of snapshot.cards || []) {
-      if (_isObject(item) && typeof item.questionId === 'string') incoming.cards[item.questionId] = item;
+      if (!_isObject(item) || typeof item.questionId !== 'string') continue;
+      const id = _canon(item.questionId);
+      const current = incoming.cards[id];
+      if (!current || _int(item.updatedAt, 0) > _int(current.updatedAt, 0)) incoming.cards[id] = item;
     }
     const stats = _mergeInto(progress, incoming, false);
     if (Number.isFinite(snapshot.latestAttemptId)) progress.sync.latestAttemptId = Math.max(progress.sync.latestAttemptId, snapshot.latestAttemptId);
@@ -560,6 +647,36 @@ const DataLoader = (function () {
     const stats = _mergeInto(progress, incoming, !!getSession());
     _saveProgress(progress);
     return stats;
+  }
+
+  /**
+   * 設定題號別名（舊題號 → 保留題號），持久化後把已存的進度換成保留題號。
+   * 預設與既有別名合併（舊快取索引缺 repeatedAs 時不會把別名清空）；options.replace 才整個取代。
+   * @param {Object<string,string>} map
+   * @param {{replace?: boolean}} [options]
+   * @returns {{aliases:number, rewritten:boolean}}
+   */
+  function setQuestionAliases(map, options) {
+    const replace = !!(options && options.replace);
+    const next = _cleanAliases(replace ? map : Object.assign({}, _aliases, _isObject(map) ? map : {}));
+    const changed = JSON.stringify(next) !== JSON.stringify(_aliases);
+    _aliases = next;
+    if (changed) {
+      try { localStorage.setItem(ALIAS_KEY, JSON.stringify(next)); } catch (e) { /* ignore */ }
+    }
+    let rewritten = false;
+    try {
+      const raw = localStorage.getItem(PROGRESS_KEY);
+      if (raw) {
+        const normalized = JSON.stringify(_normalizeProgress(JSON.parse(raw)));
+        if (normalized !== raw) { localStorage.setItem(PROGRESS_KEY, normalized); rewritten = true; }
+      }
+    } catch (e) { /* malformed progress: leave as is */ }
+    return { aliases: Object.keys(next).length, rewritten };
+  }
+
+  function canonicalQuestionId(id) {
+    return _canon(id);
   }
 
   function clearProgress() {
@@ -616,6 +733,8 @@ const DataLoader = (function () {
     markSynced,
     mergeSnapshot,
     setMigratedLegacy,
+    setQuestionAliases,
+    canonicalQuestionId,
     exportProgress,
     importProgress,
     clearProgress,
