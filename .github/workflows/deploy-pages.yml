@@ -59,6 +59,7 @@ jobs:
           python scripts/test_vault_site.py
           python scripts/test_publication_filter.py
           python scripts/test_static_site_build.py
+          python scripts/test_remap_merged_question_ids_d1.py
           node scripts/test_content_store.js
           node scripts/test_note_renderer.js
           node scripts/test_vault_question_view.js

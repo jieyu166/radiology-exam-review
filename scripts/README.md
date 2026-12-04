@@ -35,6 +35,7 @@ pip install -r scripts/requirements.txt   # 目前無必要第三方套件
 | `extract_subscription_refs.py` | 彙整題卡 `reference` 與概念 footnote 中需訂閱／館藏的來源。 |
 | `verify_reference.py --selftest` | 放射來源白名單閘（`passes_gate()`），供詳解流水線使用。 |
 | `extract_pdf_questions.py {year}` | 從官方詳解 PDF 文字擷取結構化題目（回填新年份時用）。 |
+| `remap_merged_question_ids_d1.py [--apply]` | 合併重複題後，把遠端 D1 的作答／收藏／排程／考試錯題／回報從舊題號（題卡 `repeatedAs`）轉到保留題號。預設只試跑並印統計；`--apply` 前須先跑 `backup_d1.py`（今天沒有備份就拒絕寫入）。可重複執行。前端 `DataLoader` 另會在讀取進度時自動換算。 |
 
 詳解流水線（`/exam-explanation-pipeline` skill）直接編輯題卡的詳解段與 frontmatter `reference`，不再產生 patch。
 
@@ -58,6 +59,7 @@ python scripts/test_vault_site.py          # compiler fixture
 python scripts/test_vault_questions.py     # 題卡解析模組
 python scripts/test_deploy_workflow.py     # workflow 契約
 python scripts/test_legacy_isolation.py    # legacy 隔離與 cutover audit
+python scripts/test_remap_merged_question_ids_d1.py  # D1 題號轉換的純邏輯
 node scripts/test_content_store.js
 node scripts/test_note_renderer.js
 node scripts/test_vault_question_view.js
