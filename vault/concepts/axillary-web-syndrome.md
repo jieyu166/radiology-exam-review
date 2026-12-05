@@ -26,7 +26,7 @@ dateRev: 2026-07-12
 - **超音波表現**：肩外展時真皮變形、**無回音（anechoic）索狀構造伴高回音邊（可能為血管腔與管壁）**、高回音結構（推測為纖維化）；**Doppler 無血流**。[^2]（選項 C 之依據——但措辭見 ⚠️）
 - **MRI 表現**：索狀構造呈**低訊號之皮下線狀帶或點狀（low signal subcutaneous linear bands or dots）**。[^2]（選項 D 正確）
 - **與 Mondor disease 關係**：腋部之 Mondor disease（淺靜脈血栓性靜脈炎）即被稱為 axillary web syndrome——歷史上二者概念重疊，反映 AWS 兼具淋巴與靜脈成分。[^3]
-- **關鍵反證（AWS ≠ 血栓化淺靜脈）**：有以 **18 MHz 高頻超音波無法辨識出特定索狀結構**之研究，顯示 AWS **並非血栓化淺靜脈、亦不等同 Mondor disease**；此點強化 2021-336 選項 C「US usually demonstrates a non-compressible thrombosed superficial vein」為可疑錯述。[^5] 誠實註記：AWS 為冷門主題，白名單五來源（StatDx/Radiopaedia/ClinicalKey/RadioGraphics/AJR）無此專文，退用同儕審查放射期刊佐證。[^4][^5]
+- **關鍵反證（AWS ≠ 血栓化淺靜脈）**：有以 **18 MHz 高頻超音波無法辨識出特定索狀結構**之研究，顯示 AWS **並非血栓化淺靜脈、亦不等同 Mondor disease**；故 2021-336 選項 C「US usually demonstrates a non-compressible thrombosed superficial vein」為錯誤敘述（實為 Mondor disease 之超音波表現；醫師覆核 2026-12-06 改選 C）。[^5] 誠實註記：AWS 為冷門主題，白名單五來源（StatDx/Radiopaedia/ClinicalKey/RadioGraphics/AJR）無此專文，退用同儕審查放射期刊佐證。[^4][^5]
 
 ## 影像診斷
 ### 超音波（首選影像；診斷仍以臨床為主）
@@ -60,7 +60,7 @@ dateRev: 2026-07-12
 
 ## 題目
 > [!question]- Which of the following statement about axillary web syndrome of the breast is incorrect? (2021-336)
-> **⚠️ 官方答案（B）與其詳解自相矛盾、且與所引文獻不符。** 官方標答案 B「patients usually present with one or more palpable or visible firm linear bands」為「錯誤」，但官方詳解卻寫「(以上皆對)」並逐項確認四敘述皆正確。經查證：**B 實為正確**——官方所引之 Mullen & Harvey（Eur J Radiol 2019, DOI 10.1016/j.ejrad.2019.02.001）摘要逐字寫「patients develop one or more linear bands of firm tissue ("cords")」，即 B 之敘述；Radiopaedia 亦述「一或多條可觸索狀構造」。A（術後常見、好發乳癌）、D（MRI 低訊號皮下線狀帶/點狀）亦正確。若四選項須挑一最可議者，應為 **C**「US usually demonstrates a non-compressible thrombosed superficial vein」——AWS 以淋巴索化為主、非單純血栓化淺靜脈，措辭過度簡化；惟官方詳解將 C 視為正確，故此題判定存疑，**建議醫師對照原卷確認答案，本卡不改官方 json**。[^1][^2][^3]
+> **答案 C（醫師覆核 2026-12-06；官方原標 B 疑似有誤）。** C「US usually demonstrates a non-compressible thrombosed superficial vein」為錯誤敘述：Koehler 2014 高頻超音波研究明載 AWS「does not represent a thrombosed superficial vein, and it is not equivalent to Mondor's disease」——「非可壓縮之血栓化淺靜脈」其實是 Mondor disease 的超音波表現。官方標 B 為錯，但 B 與官方所引 Mullen & Harvey（Eur J Radiol 2019）摘要「patients develop one or more linear bands of firm tissue ("cords")」相符，官方詳解自身亦寫「以上皆對」，故判定官方答案疑誤。A（術後常見、好發乳癌）與 Mullen & Harvey 摘要逐字相同；D（MRI 低訊號皮下線狀帶／點狀）未見反證。[^1][^2][^5]
 
 ## 考題
 ```dataview
