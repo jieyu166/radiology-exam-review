@@ -22,13 +22,13 @@ nonImagingReason: 透視輻射安全/劑量主題（frame rate、distance/time/s
 ## Summary
 - **降 frame rate（脈衝透視）**：**直接減少病人與工作人員劑量**;脈衝式透視的減劑量來自「降低每秒幀數」而非脈衝本身（單純脈衝反而拉高 tube current 以維持 SNR）。[^1][^4]
 - **站位**：散射主要來自病人**入射（X 光管）側** → 工作人員應**站在影像接收器側**,勿站 X 光管側。[^1]
-- **幾何**：影像接收器(II)**貼近病人**、避免拉長 air gap;拉長 source-skin distance（如 51→65 cm 降至 62%）與縮短 air gap（10→1 cm 降至 78%）皆降病人劑量;放大模式/大視野增加劑量;過度準直反增劑量。[^1][^4]
+- **幾何**：影像接收器(II)[^7]**貼近病人**、避免拉長 air gap;拉長 source-skin distance（如 51→65 cm 降至 62%）與縮短 air gap（10→1 cm 降至 78%）皆降病人劑量;放大模式/大視野增加劑量;過度準直反增劑量。[^1][^4]
 - **小兒移除 anti-scatter grid**：小兒透視移除濾柵可使病人劑量降半以上（連續→7.5 fps 併移 grid,1 歲兒可降 87%）。[^4]
 - **皮膚劑量閾值（確定性效應）**：peak skin dose **2–5 Gy 暫時性紅斑＋脫毛、5–10 Gy 持續紅斑/永久部分脫毛、10–15 Gy 乾/濕性脫屑＋微血管擴張、>15 Gy 真皮壞死需手術**;明顯變化約於照後 1 個月顯現。[^5]
 - 其他：縮短透視時間、last-image-hold、適當準直;**遠離散射源（操作者劑量依距離平方反比遞減）**、穿鉛衣/甲狀腺護蓋、懸吊鉛屏。[^1]
 
 ## 技術要點
-- **降 frame rate（脈衝透視）**：以低畫面更新率脈衝式透視取代連續透視，**直接減少每單位時間曝光**，是同時降低病人與工作人員劑量最有效的單一設定。[^7][^1][^2]
+- **降 frame rate（脈衝透視）**：以低畫面更新率脈衝式透視取代連續透視，**直接減少每單位時間曝光**，是同時降低病人與工作人員劑量最有效的單一設定。[^1][^2]
 - **散射幾何與站位**：散射線主要來自病人**入射（X 光管）側**；C 臂倒置（X 光管在上）時工作人員頭頸暴露大增，應使**X 光管在檢查床下方、影像接收器在上**，並站於接收器側。[^1][^2]
 - **air gap 與放大**：影像接收器（II）應**貼近病人**縮短 air gap；拉長 source-skin distance 反而**增加皮膚劑量**；放大模式/大視野增加劑量，故放大時應縮短接收器與病人距離。[^2]
 - **距離平方反比**：工作人員劑量隨與散射源（病人）距離增加而依**平方反比**遞減，退後一步即顯著降低受曝。[^1]
@@ -46,7 +46,7 @@ nonImagingReason: 透視輻射安全/劑量主題（frame rate、distance/time/s
 [^4]: **Tier 1（全文）** Hernanz-Schulman M, Goske MJ, Bercha IH, Strauss KJ. *Pause and Pulse: Ten Steps That Help Manage Radiation Dose During Pediatric Fluoroscopy.* AJR Am J Roentgenol 2011;197(2):475-481（DOI [10.2214/AJR.10.6122](https://doi.org/10.2214/AJR.10.6122)；全文實讀 accessed 2026-07-12）——DAP/air kerma–area product 隨與射源距離不變；pulsed fluoroscopy 之減劑量來自「降低每秒幀數」而非脈衝本身（單純脈衝會拉高 tube current 維持 SNR）；小兒移除 anti-scatter grid 使病人劑量降半以上（連續→7.5 fps 併移 grid，1 歲兒降 87%）；拉長 source-skin distance（51→65 cm 降至 62%）、縮短 air gap（10→1 cm 降至 78%）皆降病人劑量；過度準直反增劑量。
 [^5]: **Tier 1（全文 Table 1）** Balter S, Hopewell JW, Miller DL, Wagner LK, Zelefsky MJ. *Fluoroscopically Guided Interventional Procedures: A Review of Radiation Effects on Patients' Skin and Hair.* Radiology 2010;254(2):326-341（DOI [10.1148/radiol.2542082312](https://doi.org/10.1148/radiol.2542082312)，PMID 20093507；Table 1 全文實讀 accessed 2026-07-12）——皮膚確定性效應閾值（peak skin dose）：2–5 Gy 暫時性紅斑＋脫毛、5–10 Gy 持續紅斑/永久部分脫毛、10–15 Gy 乾/濕性脫屑＋微血管擴張、>15 Gy 真皮壞死需手術；明顯變化約於照後 1 個月顯現。
 [^6]: **Tier 1（摘要）** Mahesh M. *Fluoroscopy: Patient Radiation Exposure Issues.* RadioGraphics 2001;21(4):1033-1045（DOI [10.1148/radiographics.21.4.g01jl271033](https://doi.org/10.1148/radiographics.21.4.g01jl271033)，PMID 11452079；摘要 accessed 2026-07-12）——降皮膚劑量技術含 intermittent exposure、grid removal、last image hold、dose spreading、beam filtration、pulsed fluoroscopy。
-[^7]: **Radiopaedia（snippet/403，未實讀全文）** *Fluoroscopy*. Radiopaedia.org（rID 未取得，WebFetch 403；accessed 2026-07-12）——pulsed fluoroscopy 作減劑量、flat panel detector 漸取代 image intensifier。
+[^7]: MacManus D, et al. *Fluoroscopy*. Radiopaedia.org（rID 74253；DOI [10.53347/rID-74253](https://doi.org/10.53347/rID-74253)；last revised 2 Jul 2024；全文實讀 accessed 2026-12-05）——透視以 X 光影像增強管（image intensifier，將穿出病人的 X 光轉為光學影像）接攝影機做即時成像，近年平板偵檢器（flat panel detector）逐漸取代影像增強管；透視採低管電流（0.5–5 mA）連續或近連續曝光，SNR 較低但足供擺位與診療操作；常見架構為天花板懸吊影像增強管＋床下 X 光管、C 臂（DSA／介入）與移動式 C 臂。（註：本條目未談脈衝透視或減劑量，劑量相關內容以 [^1][^2][^4] 為據。）
 
 ## 題目
 > [!question]- 執行血管攝影診療時，下列何種機器設定可降低病人所接受到之劑量? (2018-344)
