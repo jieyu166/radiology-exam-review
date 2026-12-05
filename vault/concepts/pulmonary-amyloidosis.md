@@ -58,14 +58,15 @@ dateRev: 2026-06-14
 - **Fig 8**：pulmonary amyloidosis 各型態。
 
 ## 心臟＋氣管影像特徵（2018-185）
-- **心臟類澱粉沉積：延遲顯影型態以瀰漫性、心內膜下或跨壁延遲增強最典型**——非侷限性/節段性型態，此為心臟 MRI 判讀 amyloidosis 的核心特徵。[^7]
-- **肺實質**：結節型類澱粉沉積可表現為單一或多發肺結節（見上）。
-- **胸部分布**：以基底與周邊肺野為主。
-- **氣管：通常「不」出現長節段氣管狹窄/增厚**——與氣管支氣管型類澱粉沉積典型呈環狀壁增厚不同，本題來源強調長節段氣管「狹窄」並非典型必見表現，此為本題錯誤選項所在。
+- **心臟**：類澱粉沉積的延遲顯影（LGE）以瀰漫性、心內膜下或跨壁延遲增強為主；缺血性心臟病的疤痕則侷限於冠狀動脈供血區，可藉此區分。[^7][^8]
+- **肺實質（結節型）**：可呈單一或多發肺結節，易被誤認為肉芽腫或惡性腫瘤；結節多位於下葉、周邊與胸膜下。[^7][^8]
+- **肺實質（肺泡隔型）**：2–4 mm 微結節伴網狀陰影、小葉間隔增厚與融合性實質化，**以肺基底與周邊為主**。[^7]
+- **氣管支氣管型**：管壁增厚（可因鈣化／骨化而呈高密度）合併**長節段管腔狹窄**（不是增寬），冠狀／矢狀重組較易看出；可侵犯氣管後膜，有別於 tracheobronchopathia osteochondroplastica 與 relapsing polychondritis。[^7][^8]
 
 ### 參考來源
 [^1]: Sugi MD, Kawashima A, Salomao MA, Bhalla S, Venkatesh SK, Pickhardt PJ. *Amyloidosis: Multisystem Spectrum of Disease with Pathologic Correlation*. RadioGraphics. 2021;41(5). https://doi.org/10.1148/rg.2021210006 （本機 PDF 實際查證 accessed 2026-06-14）。
-[^7]: *Amyloidosis: Modern Cross-sectional Imaging.* RadioGraphics 2015;35:page 1382（2018 交換考題詳解 p.77 引用；Tier 1）。結節型肺類澱粉可呈單/多發肺結節；心臟延遲增強以瀰漫性/心內膜下或跨壁型態為主；基底與周邊肺野分布；長節段氣管狹窄非典型必見表現。
+[^7]: **Tier 1（全文）** Czeyda-Pommersheim F, Hwang M, Chen SS, Strollo D, Fuhrman C, Bhalla S. *Amyloidosis: Modern Cross-sectional Imaging.* RadioGraphics 2015;35(5):1381-1392（DOI [10.1148/rg.2015140179](https://doi.org/10.1148/rg.2015140179)，PMID 26230754；2018 交換考題詳解 p.77 引用；全文實讀 accessed 2026-12-05）——Teaching Points：結節型可呈單一或多發肺結節；肺泡隔型為 2–4 mm 微結節＋網狀陰影、小葉間隔增厚、融合實質化，基底與周邊為主；氣管支氣管型「通常見長節段氣管狹窄」，高密度管壁增厚＋長節段狹窄應高度懷疑，可侵犯後膜；心臟 LGE 以瀰漫性、心內膜下或跨壁為主。
+[^8]: Radiopaedia.org（accessed 2026-12-05）：Weerakkody Y, et al. *Tracheobronchial amyloidosis*（rID 20390，DOI 10.53347/rID-20390）——受侵犯氣道可變窄、典型侵犯後膜；Weerakkody Y, Yap J, Worsley C, et al. *Nodular pulmonary amyloidosis*（rID 20637）——結節通常多發、多位於下葉周邊與胸膜下；Radswiki T, Feger J, DeSai C, et al. *Cardiac amyloidosis*（rID 12599）——瀰漫、不均勻心內膜下至跨壁 LGE 為特徵。
 
 > [!question]- 關於 pulmonary amyloidosis,何者「不」正確? (2017-152)
 > **以上皆正確（D）**——amyloid 偏光顯微鏡有 birefringence、可侵犯氣管支氣管樹與肺實質、結節型約 30-50% 鈣化,三者皆正確。[^1]

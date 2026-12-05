@@ -5,7 +5,7 @@
 用法：python scripts/lint_concepts.py [--quiet]
   ERROR=真正的問題（未定義 footnote、殘留 ![[...]]、題卡指向不存在的概念）
   WARN =建議覆核（缺章節、孤兒 footnote、引用院內筆記、題卡無 correctAnswer）
-  INFO =已明確標 answerStatus: unresolved／no_valid_answer 的題卡（刻意擱置、待醫師裁決），不算 WARN 但列出
+  INFO =answerStatus: unresolved 的題卡（刻意擱置、待醫師裁決），不算 WARN 但列出；no_valid_answer（已裁決無正解）不列
 退出碼：有 ERROR → 1，否則 0。
 
 題卡來源：scripts/vault_questions.py 的 iter_question_cards（重用 vault_site compiler 解析）。
@@ -86,8 +86,10 @@ for card in iter_question_cards(Path("vault")):
     letters = [x for x in card.correct_answer.split(",") if x]
     valid_answer = bool(letters) and all(x in VALID_ANSWERS for x in letters)
     if not valid_answer and "送分" not in card.explanation:
-        if card.answer_status in ("unresolved", "no_valid_answer"):
-            pending.append(f"{card.id}（{card.answer_status}）")
+        if card.answer_status == "no_valid_answer":
+            pass  # 已裁決為無正解，不計
+        elif card.answer_status == "unresolved":
+            pending.append(card.id)
         else:
             warn(f"[題目無 correctAnswer] {card.id}")
     for c in card.concepts:
