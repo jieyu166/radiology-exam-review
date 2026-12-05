@@ -23,6 +23,9 @@ dateRev: 2026-07-03
 - **下頜骨**：約 **1/3** 瀰漫性 MM 侵犯下頜骨；骨轉移**極少**侵下頜骨與遠端中軸骨。[^2]
 - **骨掃描**：MM **常假陰性/photopenic**（骨掃描僅偵測約 10% 病灶，因溶骨為主、少骨母細胞反應）；骨轉移常陽性 → MM 評估用**全身 MRI/低劑量全身 CT/FDG PET（DWI 敏感度 77% > FDG PET 47%）**。[^1][^2]
 - **硬化**：MM 通常僅在**治療後或病理性骨折**時出現硬化（POEMS 變異除外）。[^2]
+- **POEMS 症候群（縮寫須逐字背）**：P＝polyneuropathy、O＝organomegaly、E＝endocrinopathy、M＝monoclonal gammopathy（單株漿細胞疾病）、**S＝skin changes（皮膚變化）**；屬罕見多系統副腫瘤症候群。周邊淋巴結腫大、眼壓升高、發炎指標上升皆**不是**縮寫字母（organomegaly 才包含肝脾腫大或淋巴結病變）。[^3][^4]
+- **POEMS 與 Castleman disease**：IMWG 診斷須兩項必要條件（polyneuropathy＋單株漿細胞增生，輕鏈幾乎都是 lambda），再加一項主要條件——**硬化性骨病灶、Castleman disease、血清 VEGF 上升**之一——與一項次要條件；Pitot 2023 將 POEMS 列為多中心型 Castleman disease（MCD）的亞型，可見溶骨或硬化性骨病灶加上典型 MCD 表現（多組淋巴結強化、全身水腫、肝脾腫大）。[^3][^4]
+- **POEMS 骨病灶影像**：CT 以**多發、小型（多 <1 cm）硬化病灶**為主，較大者可呈中央透亮＋硬化邊緣；小硬化灶 FDG 攝取可不明顯——這正是 Summary 所說「MM 硬化少見，但 POEMS 變異除外」的由來。[^3]
 
 ## 放射科醫師影像判讀重點
 - **pedicle 徵象**：正面 X 光看椎弓根環——單側消失偏轉移；MM 多見椎體溶骨而椎弓根相對保留。[^2]
@@ -54,10 +57,15 @@ dateRev: 2026-07-03
 ### 參考來源
 [^1]: *Multiple Myeloma* (Dx). STATdx, updated 02/10/25. Elsevier——瀰漫骨質疏鬆（85%）+ 多發 punched-out 溶骨、椎體破壞/骨折（T6-L4 87%）；顱骨/下頜骨/肋骨/骨盆；MR 型態（focal/diffuse/variegated salt-and-pepper、T1 marrow 低訊號、瀰漫強化）；**骨掃描僅偵測約 10% 病灶、photopenic**、DWI(77%)>FDG PET(47%)、全身 MR 最佳。
 [^2]: 官方 2017 詳解（附鑑別表）——MM 男性好發；約 1/3 侵下頜骨（轉移罕見）；**MM 侵椎體保留椎弓根、骨轉移常侵椎弓根**；MM 侵椎間盤 + 椎旁軟組織腫塊 + 骨掃描常假陰性 vs 轉移相反；MM 硬化僅見治療後/骨折（結論之骨掃描/溶骨特性已由上述 STATdx 一手來源查核佐證）。
+[^3]: Radiopaedia: *POEMS syndrome*, last revised 31 Aug 2026（實際查證 accessed 2026-12-05）：縮寫 P/O/E/M/S（S＝skin changes）；IMWG 診斷準則（必要：polyneuropathy＋單株漿細胞增生；主要：硬化性骨病灶、Castleman disease、VEGF 上升；次要含 organomegaly、血管外體液過多、endocrinopathy 等）；CT 多發小（<1 cm）硬化骨病灶、大者中央透亮＋硬化緣。
+[^4]: Pitot MA, Tahboub Amawi AD, Alexander LF, et al. Imaging of Castleman Disease. RadioGraphics 2023;43(8):e220210. DOI [10.1148/rg.220210](https://doi.org/10.1148/rg.220210)（PubMed 摘要，PMID 37471247，accessed 2026-12-05）：CD 分單中心（UCD）與多中心（MCD）；POEMS（polyneuropathy, organomegaly, endocrinopathy, monoclonal plasma cell disorder, skin changes）為 MCD 亞型，除 MCD 典型表現外可見溶骨或硬化性骨病灶；確診需病理。
 
 ## 題目
 > [!question]- Which of the following about Multiple Myeloma is FALSE? (2017-294)
 > **D 為偽**——脊椎 MM 典型**侵犯椎體但相對保留椎弓根**（骨轉移常侵椎弓根，為重要鑑別點）。男性好發、約 1/3 侵下頜骨、硬化僅見治療後或骨折皆為真。[^1][^2]
+
+> [!question]- POEMS 縮寫包含下列哪一項？(2024-204)
+> **A（Skin changes）**——POEMS＝Polyneuropathy、Organomegaly、Endocrinopathy、Monoclonal gammopathy、Skin changes。周邊淋巴結腫大（B）、眼壓升高（C）、發炎指標上升（D）都不是縮寫字母；POEMS 屬多中心型 Castleman disease 光譜、骨病灶以小型多發硬化為主。[^3][^4]
 
 ## 考題
 ```dataview

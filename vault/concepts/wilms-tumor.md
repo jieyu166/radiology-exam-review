@@ -64,6 +64,7 @@ dateRev: 2026-07-13
 - **Clear cell sarcoma of kidney（CCSK）**：常**體積較大**(統計上比 MRTK、RCC 大)、出血壞死、強化偏輕;特徵是**骨轉移(尤其脊椎椎體)**——兒童腎腫瘤出現椎體轉移先想 CCSK。[^9]
 - **Rhabdoid tumor（MRTK）**：**發病年齡最小(中位約 1 歲多)**、侵襲性最強,常侵犯腎門/集尿系統;**被膜下積液（subcapsular fluid/effusion,約 1/3）**相對具特異性,出血壞死比例高,可合併中樞神經腫瘤,肺轉移常見。[^9]
 - **Multilocular cystic nephroma（多房囊性腎瘤）**：大型、多房囊性、實質成分少、間隔強化;可疝入腎盂。以囊為主、實質少時提示之。[^8]
+- **Cystic nephroma／CPDN 的年齡與命名**：傳統認為 cystic nephroma 呈**雙峰年齡分布（幼童＋中年成人）**，因此曾以 multilocular cystic renal tumor 統稱；現行 WHO（2016 起）把成人 cystic nephroma 歸入 **mixed epithelial and stromal tumor（MEST）光譜**，兒童型另分為 **pediatric cystic nephroma（DICER1 突變相關）** 與 **cystic partially differentiated nephroblastoma（CPDN）**。成人型好發女性 50–60 歲、兒童型以男性為主（M:F 約 3:1、平均約 16 個月）；CPDN 影像與兒童 cystic nephroma 相似，差在隔膜含未成熟成分、無 DICER1 突變；腫塊可疝入腎門／腎盂。[^11][^12]
 - (年長兒/青少年)**RCC**：好發 >10 歲、密度較高、**鈣化較常見**、強化較明顯,von Hippel-Lindau 相關;**Xp11.2 translocation RCC** 為兒童最常見亞型,非顯影 CT 呈高衰減、有包膜、常伴後腹腔淋巴病變。[^9][^10]
 
 ### 判讀陷阱
@@ -84,6 +85,12 @@ dateRev: 2026-07-13
 [^8]: Lowe LH, Isuani BH, Heller RM, et al. RadioGraphics 2000;20(6):1585-1603. DOI: https://doi.org/10.1148/radiographics.20.6.g00nv051585 — nephroblastomatosis（多發雙側被膜下）、mesoblastic nephroma（新生兒首選）、multilocular cystic nephroma、CCSK、rhabdoid tumor 各自鑑別點;WAGR／Beckwith-Wiedemann 等症候群關聯。文獻層級：教學綜述。
 [^9]: Zhu Y, Fu W, Huang Y, Sun N, Peng Y. *Imaging features and differences among the three primary malignant non-Wilms tumors in children.* BMC Med Imaging 2021;21(1):181（原著回溯 CT 研究，n=65；PMC8638146 開放全文）. DOI: https://doi.org/10.1186/s12880-021-00715-z — CCSK 體積大且可椎體骨轉移;MRTK 發病最小、出血壞死多、約 1/3 有被膜下積液、肺轉移常見;RCC 年齡較大、密度高、鈣化較常見(約 44%)、強化較明顯。
 [^10]: Chung EM, Lattin GE, Fagen KE, et al. *Renal Tumors of Childhood: Radiologic-Pathologic Correlation Part 2. The 2nd Decade.* RadioGraphics 2017;37(5):1538-1558（review，AIRP 系列）. DOI: https://doi.org/10.1148/rg.2017160189 — 年長兒以 RCC 為主,Xp11.2 translocation RCC 為最常見亞型,非顯影 CT 高衰減、有包膜、伴後腹腔淋巴病變;papillary RCC 傾向鈣化。
+[^11]: Radiopaedia: *Cystic nephroma*, last revised 20 Oct 2026（實際查證 accessed 2026-12-05）：舊稱 multilocular cystic nephroma；傳統認為雙峰年齡分布（幼童與中年成人）；2016 WHO 起成人型歸 MEST 家族，兒童型（pediatric cystic nephroma，DICER1）與 CPDN 分列；好發成年女性（50–60 歲）與男童。
+[^12]: **Tier 1** Smith EA, Towbin AJ. *Multilocular Cystic Nephroma*（Pediatrics, Dx）. STATdx, updated 08/06/26. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-05）：幼童大型多房囊性腎腫塊、薄隔膜、可疝入腎門／腎盂；兒童型與 DICER1 突變相關；M:F 約 3:1、平均 16 個月；鑑別 CPDN（無 DICER1、隔膜含未成熟成分）與 cystic Wilms。
+
+## 題目
+> [!question]- 哪一種腎臟腫瘤呈雙峰年齡分布（4 歲以下幼童＋成人）？(2024-244)
+> **B（cystic nephroma 與 CPDN）**——傳統上 cystic nephroma 被描述為幼童與中年成人雙峰；現已知兒童型（含 CPDN）與成人型（MEST 光譜）是不同疾病。AML 無此雙峰；ossifying renal tumor of infancy 與 mesoblastic nephroma 都是嬰兒腫瘤、無成人高峰。「<4 歲」切點依出題來源。[^11][^12]
 
 ## 考題
 ```dataview
