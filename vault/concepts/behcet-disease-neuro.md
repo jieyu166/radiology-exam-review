@@ -13,11 +13,11 @@ dateRev: 2026-07-01
 
 # behcet-disease-neuro
 
-**神經貝西氏症最常侵犯腦幹（brainstem），其次基底核（約1/3雙側）、視丘——本題官方答案(中腦)與頁緣手寫更正(橋腦)在腦幹細分上存在爭議，因原始文獻僅列出廣義「腦幹」為最常見，並未進一步細分中腦/橋腦的相對頻率。**
+**神經貝西氏症實質病灶最常侵犯腦幹；STATdx 進一步細分為中腦 > 橋腦 > 基底核 > 視丘 > 白質，故 2018-291「最常侵犯部位」答案為中腦（A），與官方原答案一致。**
 
 ## Summary
-- **影像分布**：**腦幹最常見** ＞ 基底核（約 1/3 為雙側）＞ 視丘 ＞ 皮質下白質（較少見；深部白質相對常見）＞ 脊髓（較少見）。[^1]
-- **考題陷阱**：原始文獻僅列廣義 **brainstem** 為最常見侵犯部位，**未細分中腦與橋腦的相對頻率**；將兩者拆為選項時，細分依據不明確。[^1]
+- **影像分布**：**中腦 > 橋腦**（皆屬腦幹，典型為腹側中腦／大腦腳）＞ 基底核（約 1/3 為雙側）＞ 視丘 ＞ 白質；脊髓較少見。[^3][^1]
+- **考題陷阱**：中腦與橋腦都是腦幹。題目把腦幹拆成中腦、橋腦兩個選項時，不可因「選項沒寫腦幹」而改選基底核；STATdx 明列中腦最常見。Radiopaedia 則以中腦-間腦交界（視丘、中腦、內囊）最常見、橋腦第二、基底核其次。[^3][^4]
 
 ## 放射科醫師影像判讀重點
 - **實質型病灶好發部位**：腦實質受侵以腦幹最常見，典型於中腦-間腦交界(mesodiencephalic junction)，並可沿視丘向中腦延伸形成「cascade sign(瀑布徵)」；此與本題「腦幹為最常見」考點一致。[^2]
@@ -34,12 +34,14 @@ dateRev: 2026-07-01
 - 治療上實質型以皮質類固醇合併免疫抑制劑(azathioprine 等，難治者升級 mycophenolate/cyclophosphamide 或標靶治療)，CVST 則以免疫抑制併抗凝為主。[^2]
 
 ### 參考來源
-[^1]: *Diagnostic Imaging, Brain*, 3rd edition, p.324（2018 交換考題詳解 p.197 引用；Tier 2 教科書）。Neuro-Behçet disease病灶好發部位依序：腦幹(最常見)、基底核(約1/3雙側)、視丘、皮質下白質(較少見，深部白質相對較多)、脊髓(較少見)；官方答案標示中腦(A)，頁緣加註質疑應為橋腦(B)，原始文獻未細分腦幹內部位之相對頻率。
-[^2]: **Tier 1** Borhani-Haghighi A, Kardeh B, Banerjee S, et al. *Neuro-Behcet's disease: An update on diagnosis, differential diagnoses, and treatment.* Mult Scler Relat Disord 2019;39:101906（據 PubMed，DOI [10.1016/j.msard.2019.101906](https://doi.org/10.1016/j.msard.2019.101906)；實際查證 accessed 2026-07-04）——實質型 NBD 典型急性病灶位於中腦-間腦交界，視丘至中腦延伸呈 cascade sign；急性 T2 高訊號、慢性見腦幹萎縮與黑洞；分實質型與非實質型(CVST/動脈)，後者以 MRV/CTV 評估；治療依型別採類固醇＋免疫抑制或加抗凝。本文獻支持腦幹為最常見受侵部位、惟未細分中腦/橋腦相對頻率，與本題爭議一致。原「教科書」弱來源已由本次 DOI Tier 1 查核升級。
+[^1]: *Diagnostic Imaging, Brain*, 3rd edition, p.324（2018 交換考題詳解 p.197 引用；Tier 2 教科書）。Neuro-Behçet disease 病灶好發部位：腦幹最常見，其次基底核（約 1/3 雙側）、視丘、皮質下白質（較少見，深部白質相對較多）、脊髓（較少見）；官方答案標示中腦(A)。
+[^2]: **Tier 1** Borhani-Haghighi A, Kardeh B, Banerjee S, et al. *Neuro-Behcet's disease: An update on diagnosis, differential diagnoses, and treatment.* Mult Scler Relat Disord 2019;39:101906（據 PubMed，DOI [10.1016/j.msard.2019.101906](https://doi.org/10.1016/j.msard.2019.101906)；實際查證 accessed 2026-07-04）——實質型 NBD 典型急性病灶位於中腦-間腦交界，視丘至中腦延伸呈 cascade sign；急性 T2 高訊號、慢性見腦幹萎縮與黑洞；分實質型與非實質型(CVST/動脈)，後者以 MRV/CTV 評估；治療依型別採類固醇＋免疫抑制或加抗凝。本文獻支持腦幹為最常見受侵部位（未細分中腦/橋腦相對頻率）。原「教科書」弱來源已由本次 DOI Tier 1 查核升級。
+[^3]: **Tier 1** Salzman KL. *Behçet Disease*. STATdx, Brain（Dx）, last updated 2025-08-19, Elsevier（accessed 2026-12-05）——Location：腦幹為最常見部位，典型侵犯腹側中腦（大腦腳）與橋腦，基底核常受侵，可侵犯視丘與白質，罕見侵犯脊髓；好發順序 Midbrain > pons > basal ganglia > thalami > white matter。
+[^4]: Gaillard F, Sharma R, Agazzi G, et al. *Behçet disease (CNS manifestations)*. Radiopaedia.org（rID 13110；DOI 10.53347/rID-13110；accessed 2026-12-05）——MRI 實質病灶好發：中腦-間腦交界（視丘、中腦、內囊）最常見（冠狀面呈 cascade sign）、橋腦第二、基底核（約 1/3 雙側）、皮質下白質與脊髓較少見。
 
 ## 題目
 > [!question]- Which site is most involved in Behçet's disease? (2018-291)
-> ⚠️ 官方答案標示**Midbrain（A）**，惟頁緣加註存疑更正為**Pons（B）**。原始文獻僅列廣義「腦幹」為最常見，未細分中腦/橋腦相對頻率，建議醫師對照原文獻確認。基底核(C)、視丘(D)皆非最常見部位。[^1]
+> **Midbrain（A）**——STATdx 好發順序為 Midbrain > pons > basal ganglia > thalami > white matter；Radiopaedia 亦以中腦-間腦交界最常見、橋腦第二、基底核其次。中腦與橋腦皆屬腦幹，不可因選項未寫「腦幹」而改選基底核。[^3][^4]
 
 ## 考題
 ```dataview
