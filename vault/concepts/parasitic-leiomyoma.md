@@ -56,6 +56,7 @@ dateRev: 2026-06-28
 - **Intramural（肌壁內,FIGO 3–4）**：最常見位置。
 - **Subserosal（漿膜下,FIGO 5–7）**：6/7 可向外突或**有蒂**（pedunculated,可扭轉）。
 - **Cervical／其他（FIGO 8）**：含子宮頸肌瘤、parasitic 等特殊位置。
+- **FIGO 細節補充**：**3＝100% 壁內但接觸內膜**、4＝完全壁內（不碰內膜也不碰漿膜）；**5＝漿膜下、壁內 ≥50%**、6＝漿膜下、壁內 <50%、7＝有蒂漿膜下；同時影響內膜與漿膜者為 **hybrid**，以連字號寫兩個數字（前＝與內膜關係、後＝與漿膜關係，如 2-5）；臨床使用時觀察者間一致性差異大。[^5]
 
 ### 子宮外/特殊變異[^2][^4]
 > **共通診斷關鍵**：子宮外平滑肌瘤多保留**似平滑肌的低 T2 訊號**、T1 與肌肉等訊號、均勻強化——但確診常需病理。[^2]
@@ -78,12 +79,23 @@ dateRev: 2026-06-28
 ### vs Leiomyosarcoma（鑑別）[^2][^3]
 - **警訊**：快速增大、**邊界不清**、**凝固性壞死/出血**、瀰漫不均強化、彌散受限（低 ADC）;子宮肉瘤 FDG-PET SUV 常 >2.5。
 - ⚠ **異質性肌瘤中局部 T2 低訊號不能排除惡性**（少數 LMS 仍可見低 T2 區）;紅色退化是「壞死/出血」線索的例外（為良性）。
+- **Hindman 2023 共識（Radiology）**：多篇研究反覆指出的 LMS MRI 特徵為 **T2WI 中等至高訊號**、**與鄰近肌層交界不規則**、**高 b 值（b=1000）DWI 高訊號且 ADC 圖低訊號**；**腹膜植入與淋巴結腫大**也是預測特徵，但只見於約 1/20 的 LMS 病人、容易漏看。[^6]
+- **ADC 量測技巧**：切點 **ADC ≤0.905 ×10⁻³ mm²/s** 支持 LMS（不是「超過」）；ROI 要放在**存活、會強化的組織**（非存活區的出血也會低 ADC）、取腫塊內**訊號最低處**、用**小 ROI**而非整顆病灶平均。T2WI＋DWI＋ADC 偵測 LMS 準確度 88–95%；子宮腫塊中 LMS 盛行率約 1/770（0.13%）。[^6]
 
 ### 參考來源
 [^1]: 官方 2017 詳解；Diagnostic Imaging: Gynecology, p.2-80 to 81：parasitic leiomyoma 為子宮外、與子宮分離的腹膜骨盆平滑肌腫塊,自腹膜/網膜血管獲血供,影像似子宮肌瘤。
 [^2]: **Fasih N, Prasad Shanbhogue AK, Macdonald DB, et al. *Leiomyomas beyond the Uterus: Unusual Locations, Rare Manifestations*. RadioGraphics 2008;28(7):1931-1948. DOI 10.1148/rg.287085095**（**全文 PDF 已讀**,醫師提供 [[2008 RG Leiomyomas beyond Uterus.pdf]]，accessed 2026-06-28）：子宮外肌瘤多呈似平滑肌**低 T2**、均勻強化、確診常需病理;涵蓋 DPL（DDx 腹膜癌）、BML（肺最常見/可空洞、SUV<2.5）、IVL（會強化、心臟 10–40%）、parasitic（broad ligament、pseudo-Meigs/CA-125）、retroperitoneal、vulva/ovary 等。＋ **FIGO 子宮肌瘤位置分型**（PALM-COEIN:submucosal 0–2／intramural 3–4／subserosal 5–7／其他·cervical 8,標準分類）。
 [^3]: **Ueda H, Togashi K, Konishi I, et al. *Unusual Appearances of Uterine Leiomyomas: MR Imaging Findings and Their Histopathologic Backgrounds*. RadioGraphics 1999;19 Spec No:S131-S145. DOI 10.1148/radiographics.19.suppl_1.g99oc04s131**（**全文 PDF 已讀**,醫師提供 [[1999 RG Unusual appearances of uterine leiomyomas.pdf]]，accessed 2026-06-28）：典型低 T2 源於 hyalinization(**>60%,最常見退化**);cystic ~4%（T1低/T2液高/不強化）、myxoid（T2高、漸進強化）、red（**周邊低 T2 環＋高 T1、整體不強化**、常見於懷孕）、calcific ~4%（ringlike＝陳舊 red degen 之血栓化靜脈）、edema ~50%（非退化、T2 高＋明顯強化）;hemorrhage/necrosis 為 sarcoma 線索（red degen 例外）。
 [^4]: IVL/BML 補充：*Aberrant uterine leiomyomas with extrauterine manifestation: intravenous leiomyomatosis and benign metastasizing leiomyomas*（PMC6046354,**開放全文已讀** accessed 2026-06-28）：IVL 蠕蟲狀沿靜脈延伸、好發經產婦/D&C 史、分期 I–IV;BML 遠端良性平滑肌（肺最常見）、SMA/ER/PR 陽性。
+[^5]: Radiopaedia: *FIGO classification system for uterine leiomyoma*, last revised 17 Sep 2026（實際查證 accessed 2026-12-06）：submucosal 0（有蒂腔內）/1（壁內 <50%）/2（壁內 ≥50%）；3（100% 壁內、接觸內膜）/4（壁內）；5（漿膜下、壁內 ≥50%）/6（<50%）/7（有蒂漿膜下）；8 其他（子宮頸、寄生性）；hybrid 以連字號記內膜－漿膜關係；臨床一致性差異大。
+[^6]: Hindman N, Kang S, Fournier L, et al. MRI Evaluation of Uterine Masses for Risk of Leiomyosarcoma: A Consensus Statement. Radiology 2023;306(2):e211658. DOI 10.1148/radiol.211658（PMC9885356 全文已讀，表格為圖檔未讀，accessed 2026-12-06）：LMS 特徵＝T2 中等至高訊號、邊界不規則、高 b 值 DWI 高訊號＋ADC 低訊號、腹膜植入／淋巴結腫大（約 1/20）；ADC ≤0.905 ×10⁻³ mm²/s（小 ROI、存活強化組織、最低訊號處）；準確度 88–95%；盛行率 1/770。
+
+## 題目
+> [!question]- 關於子宮肌瘤 FIGO 位置分型，何者正確？(2024-273)
+> **D（以上皆是）**——FIGO 0–2 為 submucosal、3–4 為 intramural、5–7 為 subserosal（8 為子宮頸、寄生性等其他位置）。[^2][^5]
+
+> [!question]- 下列哪一個 MRI 特徵與 leiomyosarcoma 沒有強相關？(2024-275)
+> **B（DWI 高訊號且 ADC 超過 0.905 ×10⁻³ mm²/s）**——LMS 是高 b 值 DWI 高訊號配 ADC **低**訊號，共識切點為 ADC **≤**0.905 ×10⁻³ mm²/s，題述方向相反。T2 中等至高訊號、腹膜植入與遠端轉移、邊界不規則皆為 LMS 相關特徵（「pushing border」一詞未見於共識內文）。[^6]
 
 ## 考題
 ```dataview

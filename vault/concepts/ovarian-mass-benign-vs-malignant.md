@@ -33,6 +33,7 @@ dateRev: 2026-07-10
 - **「良性但有內部回音」之例外（重要）**：**hemorrhagic cyst（網狀纖維/退縮血塊、無內部血流）、endometrioma（均質低回音 ground-glass、T1 高訊號）、dermoid（脂肪/鈣化/Rokitansky 結節）**——內部有回音但為良性，勿一律當惡性。[^1]
 - **模態**：**US 為第一線**；**MR 對進一步特徵化優於 CT**（軟組織解析佳，判實質/脂肪/出血/血流）。[^2]
 - **併發症**：任何卵巢腫塊皆增加**卵巢扭轉**風險，判讀時留意。[^2]
+- **O-RADS MRI 分數（0–5）**：**0＝incomplete evaluation**；**1＝normal ovaries**（無卵巢病灶，含停經前 ≤3 cm 的濾泡、出血性囊腫、黃體）；**2＝almost certainly benign（<0.5%）**，如無壁強化的單房囊腫、含脂質而無強化實質組織、「T2 暗／DWI 暗」實質組織、單純輸卵管擴張、卵巢旁囊腫；**3＝low risk（約 5%）**，如蛋白／出血／黏液液體的單房囊腫、無實質組織的多房囊腫、實質組織呈 low-risk 時間－強度曲線；**4＝intermediate risk（約 50%）**，實質組織呈 intermediate-risk 曲線（無 DCE 時強化 ≤ 30–40 秒的子宮肌層）或含脂病灶帶大量強化實質組織；**5＝high risk（約 90%）**，實質組織呈 high-risk 曲線（或強化 > 30–40 秒的子宮肌層）、腹膜／腸繫膜／網膜結節或不規則增厚。多發病灶各自評分，以最高分決定處置。[^5]
 
 ## 臨床重點（5 句）
 1. 卵巢腫塊之良惡性判定影響手術與轉介，**惡性特徵越多、風險越高**（O-RADS 分級化）。[^1]
@@ -56,6 +57,7 @@ dateRev: 2026-07-10
 [^2]: **Tier 1** *Ovarian Mass*（Gynecology, DDx）. STATdx（實際查證 accessed 2026-07-03）：**惡性徵象＝實質為主、大（≥10 cm）或成長、強化/血流增加、荷爾蒙活性、腫瘤標記陽性（AFP/β-hCG/LDH/CA-125）、侵犯/轉移、腹膜植入**；任何卵巢腫塊增加卵巢扭轉風險；**US 第一線、MR 特徵化優於 CT**——與 [^1] 良惡性特徵一致並補強腫瘤標記、模態與良性內部回音例外。
 [^3]: **Radiopaedia** — *Hemorrhagic ovarian cyst*（rID 13081，DOI 10.53347/rID-13081，accessed 2026-07-10）。出血多源自 corpus luteum 等 functional cyst；US 網狀回音/退縮血塊、fluid-fluid level、囊內無內部血流（血塊貼壁無都卜勒訊號）；MR 隨出血期而變（T1 常低含高訊號成分、T2 高、無強化）。
 [^4]: **Tier 1（RadioGraphics）** — Lubner M, Menias C, Rucker C, et al. *Blood in the Belly: CT Findings of Hemoperitoneum.* RadioGraphics 2007;27(1):109–125（DOI 10.1148/rg.271065042，正文查證 accessed 2026-07-10）。**未凝血 30–45 HU、凝血塊 45–70 HU、水樣液體 0–15 HU**（低血比容/>48h 出血可 <30 HU）；hemorrhagic ovarian cyst 通常為 corpus luteal 或 follicular cyst，破裂可致 hemoperitoneum，呈高衰減腹水、hematocrit level、混合衰減附件腫塊含 fluid-fluid level——支持 CT HU 可用於偵測與鑑別（2021-354 選項 C 為錯誤）。
+[^5]: Radiopaedia: *Ovarian-Adnexal Reporting and Data System Magnetic Resonance Imaging (O-RADS MRI)*, last revised 17 Sep 2026（實際查證 accessed 2026-12-06）：O-RADS MRI 0＝incomplete evaluation、1＝normal ovaries、2＝almost certainly benign（<0.5%）、3＝low risk（~5%）、4＝intermediate risk（~50%）、5＝high risk（~90%）；各分數的病灶條件（實質組織定義、DCE 時間－強度曲線、無 DCE 時與 30–40 秒子宮肌層強化比較、腹膜結節屬 5）；多發病灶以最高分處置。
 
 ## 題目
 > [!question]- Which of the following feature is least likely seen in benign ovarian mass? (2020-304)
@@ -63,6 +65,9 @@ dateRev: 2026-07-10
 
 > [!question]- Which of the following about hemorrhagic ovarian cysts is WRONG? (2021-354)
 > **C（CT HU 不適用於鑑別 hemorrhagic cyst 破裂與 hemoperitoneum）為錯誤敘述**——CT HU 確實可用：囊內出血呈高衰減，破裂後 hemoperitoneum 為高衰減腹水（未凝血約 30–45 HU、凝血塊 45–70 HU、水樣 0–15 HU），可見 hematocrit level／sentinel clot。其餘正確：A 出血性囊腫多源自 corpus luteum（黃體）而非 follicular cyst；B 破裂可與性交、外傷、懷孕相關；D MR 隨出血期而異（可 T1／T2 皆高，或 T1 高、T2 低）。[^3][^4]
+
+> [!question]- 關於 O-RADS MRI 報告附件病灶，下列何者正確？(2024-274)
+> **官方答案 D（O-RADS 4: incomplete evaluation）**，但依 O-RADS MRI，incomplete evaluation 是 **O-RADS 0**，4 為 intermediate risk（約 50%）；反而 **A（O-RADS 1＝normal ovaries）才符合定義**——⚠️ 答案疑義，待人工裁決。B 錯：2 為 almost certainly benign（非 intramural myomas）；C 錯：3 為 low risk，high risk 是 5。[^5]
 
 ## 考題
 ```dataview
