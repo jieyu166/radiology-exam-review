@@ -44,6 +44,7 @@ same:
 - **EMA（2017）**：因腦沉積,**暫停/限制多數 linear 製劑**（gadodiamide、gadopentetate IV、gadoversetamide）;保留肝膽特異 linear（gadoxetate、gadobenate）與關節腔內 gadopentetate。[^2]
 - **NSF實際發生率遠低於1%**：含釓對比劑臨床安全性極高，於**eGFR<30 mL/min族群發生NSF之風險<1/10,000**——並非約1%這麼高，此為常考陷阱（誤把極低風險誇大為1%）。[^4]
 - **CMR顯影並非僅限含釓對比劑**：心臟核磁共振造影(CMR)臨床上並非「只有」使用含釓顯影劑，仍有其他造影技術（如non-contrast/native T1 mapping等）可用於評估心肌組織特性，惟含釓對比劑仍是評估延遲強化(LGE)之主要工具。[^4]
+- **T2 效應與 DSC 灌流（2024-434）**：釓除縮短 T1，也**縮短 T2**，在 T2 加權呈低訊號，濃度很高時甚至近似訊號缺失（signal void）[^5]；腦部 **DSC 灌流**正是利用釓團注通過微血管床時造成的**磁化率（susceptibility）效應，使 T2*WI 訊號下降**，常算 rCBV、rCBF、MTT、Tmax；有別於靠 **T1 縮短**的 DCE 灌流（見 [[dce-mri-perfusion]]）[^6]。所以「利用釓延長 T2 做腦灌流」是錯的。
 
 ## 技術要點
 - **作用機轉**：釓為順磁性金屬，**縮短鄰近質子 T1（亦縮短 T2）** → 組織於 **T1WI 訊號增強**；釓本身不被直接看見，而是改變周圍質子弛緩。[^1]
@@ -68,6 +69,8 @@ same:
 [^2]: ACR Manual on Contrast Media（GBCA NSF 分組 Group I/II/III）＋ EMA 2017 PRAC 建議（限制 linear 製劑）；中華民國放射線醫學會對比劑手冊 2017/2023 B 章。高風險 linear＝gadodiamide/gadopentetate/gadoversetamide;macrocyclic 為低風險;肝膽特異 linear（gadoxetate/gadobenate）保留。
 [^3]: 釓劑沉積與 GDD：Kanda et al. *Radiology* 2014（齒狀核/蒼白球 T1 高訊號）；釓沉積序 dentate ＞ globus pallidus ＞ thalamus ＞ pons（*Radiology* 2015;275:772-82）；*Gadolinium in Humans: A Family of Disorders*（Semelka RC 等）. AJR 2016;207(2):229-33, DOI 10.2214/AJR.15.15842（**全文實查 2026-07-13**）：本 2016 原著提出 GDD 概念，以「注射後**數小時至 2 個月**出現持續症狀＋症狀特徵（周邊神經痛、關節/肌肉症狀、頭痛、brain fog、皮下軟組織增厚等）＋無他因可解釋」定義。⚠️ **「≥3 症狀」之計分門檻查證後不在本 2016 原著內**（疑出自 Semelka 後續診斷準則），正確出處待補正。重複注射間隔、滲透壓、血液透析移除：中華民國放射線醫學會對比劑手冊 2020/2023（本機 gitignore）。
 [^4]: 官方2020詳解；Heart Disease: Eugene Braunwald (2019年11版) Ch. 17, P302——含釓對比劑臨床安全性高，eGFR<30族群NSF風險<1/10,000（遠低於1%）；風險因子含腎絲球過濾率<30、急性腎衰竭、末期腎臟病需透析；目前尚無eGFR≥30之慢性腎衰竭患者發生NSF案例報告。並 *The presence of the gadolinium-based contrast agent depositions in the brain and symptoms of gadolinium neurotoxicity - A systematic review*. 2017;e0171704（2018 交換考題詳解 p.129 引用；Tier 2 系統性回顧）：配位基與釓離子結合強度以macrocyclic ionic結構結合最強最穩定。
+[^5]: Radiopaedia: *Gadolinium contrast agents*, rID 18340, last revised 26 Feb 2026（實際查證 accessed 2026-12-06）：屬順磁性對比劑，釓離子有 7 個未成對電子；釓會縮短 T2 弛豫時間而呈低訊號，濃度非常高時可呈訊號缺失；多數經腎排泄、腎衰竭時半衰期延長。
+[^6]: Radiopaedia: *Dynamic susceptibility contrast (DSC) MR perfusion*, rID 43780, last revised 1 Sep 2025（實際查證 accessed 2026-12-06）：DSC 依賴釓團注通過微血管床時在 T2*WI 上的磁化率訊號下降，常算 rCBV、rCBF、MTT、Tmax；勿與依賴釓 T1 縮短的 DCE 灌流混淆；可用 T2（spin echo）或 T2*（GRE-EPI）序列。
 
 ## 題目
 > [!question]- Which of the following structures for a gadolinium-based contrast agents (GBCAs) will have the strongest binding between the ligand and gadolinium ion? (2018-107)
@@ -111,6 +114,9 @@ same:
 
 > [!question]- Normal serum osmolality is approximately 290 mOsm/kg. What is the approximate osmolality of gadopentetate? (2021-296)
 > **C（1960 mOsm/kg）**——gadopentetate（Magnevist）原液為高滲透壓，約 1960 mOsm/kg，遠高於血漿 290 mOsm/kg（惟標準劑量 0.1 mmol/kg 體積極小，臨床上滲透壓非主要顧慮）。10 mOsm/kg(A)、290(B)、5900(D)、9900(E)皆不符。
+
+> [!question]- 關於含釓對比劑，何者敘述錯誤？(2024-434)
+> **C（利用延長 T2 的特性做腦部灌流）**錯誤——釓是**縮短** T2，高濃度時呈低訊號甚至訊號缺失；DSC 腦灌流利用的是釓團注造成的 T2* 磁化率訊號下降。A（順磁性）、B（縮短 T1 增加 T1WI 訊號）、D（NSF 為最重要的慢性不良反應）皆正確。[^5][^6]
 
 ## 考題
 ```dataview

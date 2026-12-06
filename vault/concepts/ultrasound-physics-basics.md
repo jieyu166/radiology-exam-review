@@ -28,6 +28,9 @@ dateRev: 2026-07-10
 - **提升影像解析度最有效方法**：**提高探頭頻率(increasing the frequency)**可縮短波長、提升軸向與側向解析度，是提升解析度最直接有效的方法；惟需犧牲穿透深度（trade-off）。增加深度、降低頻率、將目標移至螢幕下方皆**不會**改善解析度。[^4]
 - **灰階影像最佳化：output power vs gain（2021-103 核心）**：**發射功率(output/acoustic power)決定發射脈波的強度——脈波越強→回音越強→影像越亮**（故「發射脈波越強影像越暗」為錯）；此與**接收端 gain**（放大回音、不改變病人接收的聲能）不同。**overall gain 與 power output 類似，通常以最大值百分比或分貝(dB)顯示**。[^5][^6]
 - **多重聚焦與 frame rate 取捨**：**multiple-level focusing（多層聚焦）改善側向解析度，但代價是 frame rate 下降**（每條掃描線需多次發射以聚焦不同深度）；表淺構造仍以高頻探頭掃描。[^5]
+- **生物效應兩大機轉：thermal vs mechanical**：組織衰減的聲能大多轉成熱，可使組織升溫最多約 1.5°C（胎兒等敏感組織長時間暴露需留意）；機械效應最常見為 **cavitation（空穴作用）**——聲場中的小氣泡振盪，可能長大或崩解，對鄰近組織釋放極高能量。[^7]
+- **TI 與 MI**：**TI**＝換能器輸出功率／使組織升溫 1°C 所需功率，聚焦不變時與輸出功率成正比[^7][^9]；**MI** 估計 cavitation 相關生物效應，**MI ∝ 峰值負壓（Pr）/√f**，降低輸出或把焦點移遠可降低 MI；FDA 規定 MI <1.9；BMUS 指引：**MI >0.7 且使用含氣微球對比劑時即有 cavitation 風險**，且隨 MI 升高而增加。[^8]
+- **微泡對比劑與腎絲球微血管出血**：超音波對比劑的含氣微泡（gas bodies）在診斷範圍的峰值負壓下會失穩破壞，成為 acoustic cavitation 的核心[^11]；大鼠實驗中診斷超音波＋對比劑造成 **glomerular capillary hemorrhage**（閾值約 1.5 MPa）並出現血尿[^10]，之後纖維蛋白凝塊阻塞腎小管、發炎浸潤，4 週可見間質纖維化。[^11]
 
 ## 放射科醫師影像判讀重點
 - **頻率-穿透-解析度取捨（操作判讀核心）**：高頻＝軸向解析度佳但穿透淺（適表淺構造）；低頻＝穿透深但解析度差；「高頻探頭觀測深部組織」為錯誤操作。[^1]
@@ -60,6 +63,11 @@ dateRev: 2026-07-10
 [^4]: 官方2020詳解（題目未附明確引用文獻，依標準超音波物理教學）——提高探頭頻率為提升影像解析度最有效方法，惟犧牲穿透深度。
 [^5]: **Tier 1（正文全文已讀，accessed 2026-07-04；2026-07-10 再核 output power/focusing 段）** Hangiandreou NJ. *AAPM/RSNA physics tutorial for residents. Topics in US: B-mode US: basic concepts and new technology*. RadioGraphics 2003;23(4):1019-33（DOI [10.1148/rg.234035034](https://doi.org/10.1148/rg.234035034)；Review）——現代 US 基於 **pulse-echo + B-mode 顯示**；涵蓋 B-mode 成像基本面（超音波物理、組織交互作用、脈衝形成、波束掃描、回音偵測與訊號處理）、電子聚焦與新技術（tissue harmonic、spatial compound imaging、extended FOV、coded pulse excitation、3D/4D）。發射功率(output power)決定發射脈波強度→回音強度→亮度；多層聚焦提升側向解析但降低 frame rate 之取捨屬 B-mode 波束掃描標準原理。（「發射脈波越強影像越亮」細節另依標準 US 物理與本題官方詳解）
 [^6]: **Radiopaedia（公開，accessed 2026-07-10）** Murphy A et al. *Time gain compensation*. rID 30427. https://doi.org/10.53347/rID-30427。TGC＝隨往返時間(深度)增加接收 gain 以補償衰減，使等回音組織於不同深度呈相同亮度；區分「接收端 gain（放大回音）」與「發射端 output power（決定入射聲能）」之概念。
+[^7]: Radiopaedia: *Biological effects of ultrasound*, rID 55850, last revised 31 Mar 2020（實際查證 accessed 2026-12-06）：生物效應主要分 thermal 與 mechanical 兩類；衰減聲能多轉為熱，組織最多升溫約 1.5°C；TI＝換能器功率與使組織升溫 1°C 所需功率之比；機械效應最常見為 cavitation，由聲場中小氣泡振盪造成，氣泡可長大或崩解產生極高能量；MI 估計 cavitation 可能性，建議 <1.9。
+[^8]: Radiopaedia: *Mechanical index*, rID 32610, last revised 25 Feb 2025（實際查證 accessed 2026-12-06）：MI 為 cavitation 指標（可廣義視為組織機械應力），MI＝常數×Pr/√f；降低 MI 可降輸出或焦點移遠；在 CEUS 中氣泡 cavitation 為所欲；FDA 規定 MI <1.9；BMUS 2009：產科／新生兒 MI 0.3–0.7 可能輕微傷害新生兒肺或腸，MI >0.7 且使用含氣微球對比劑時有 cavitation 風險。
+[^9]: Radiopaedia: *Thermal index*, rID 32611, last revised 5 Jul 2024（實際查證 accessed 2026-12-06）：TI 衡量聲波吸收造成的組織加熱；取決於時間平均聲功率與組織、波束路徑假設；聚焦不變時 TI 與系統輸出功率直接相關，TI＝Wp/Wdeg（Wdeg＝使組織升溫 1°C 所需功率）。
+[^10]: Miller DL, Dou C, Wiggins RC. Doppler mode pulse sequences mitigate glomerular capillary hemorrhage in contrast-aided diagnostic ultrasound of rat kidney. IEEE Trans Ultrason Ferroelectr Freq Control 2007;54(9):1802-1810. DOI 10.1109/tuffc.2007.464（PubMed 摘要，accessed 2026-12-06）：大鼠腎在對比劑破壞的診斷超音波下產生 glomerular capillary hemorrhage（GCH），閾值約 1.5 MPa，伴血尿；Doppler 模式脈衝序列較少 GCH。
+[^11]: Miller DL, Dou C, Wiggins RC. Glomerular capillary hemorrhage induced in rats by diagnostic ultrasound with gas-body contrast agent produces intratubular obstruction. Ultrasound Med Biol 2009;35(5):869-877. DOI 10.1016/j.ultrasmedbio.2008.10.015（PMC2695589 全文前言＋摘要，accessed 2026-12-06）：GCH 由診斷超音波的 cavitation 引起，是對比劑相關的獨特腎元傷害；含氣微泡在診斷範圍峰值負壓下失穩，成為 acoustic cavitation 核心；後續纖維蛋白凝塊致腎小管阻塞、發炎浸潤，4 週出現間質纖維化。
 
 ## 題目
 > [!question]- 關於超音波的原理,以下何者「錯誤」? (2017-214)
@@ -89,6 +97,9 @@ dateRev: 2026-07-10
 > [!question]- Which one of the following descriptions about grey-scale image optimization of ultrasonography is not true? (2021-103)
 > **B（When the transmitted pulse is stronger, the resulting image is darker）錯**——發射功率(output power)決定發射脈波強度，**脈波越強→回音越強→影像越亮**（非更暗）。A 表淺構造用高頻探頭、C overall gain 如同 power output 以最大值%或分貝(dB)顯示、D 多層聚焦的代價是 frame rate 下降，皆為**正確**描述。[^5][^6]
 > 註：官方標記本題疑與 2021-068 高度相似，但 2021-068 為「超音波偽影何者為非」（見 [[ultrasound-artifacts]]），本題為「灰階影像最佳化」，考點不同、**非重複題**。
+
+> [!question]- 心臟超音波使用氣泡懸浮液顯影劑時，可能誘發腎絲球微血管出血、局部細胞壞死，最主要原因為何？(2024-409)
+> **C（空穴作用，cavitation）**——含氣微泡在聲場中振盪、長大或崩解，屬機械性生物效應，大鼠實驗中造成 glomerular capillary hemorrhage（閾值約 1.5 MPa）；MI >0.7 且使用含氣微球對比劑即有 cavitation 風險。A 過敏為免疫反應、B 強回音只是微泡散射特性、D 熱效應最多升溫約 1.5°C，皆非主因。[^7][^8][^10][^11]
 
 ## 考題
 ```dataview
