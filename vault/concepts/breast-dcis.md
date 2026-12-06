@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # breast-dcis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-dcis-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-dcis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-dcis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **DCIS 影像判讀分水嶺：MRI 上最常見的表現是 non-mass enhancement（NME），典型為 segmental/linear 分佈併 clumped 或 heterogeneous 內部強化；其中 clustered ring 內部型態對惡性（多為 DCIS）最具特異性。動力學（kinetics）「多變且不可靠」——最常見的是 fast uptake + plateau 曲線，而非 washout；因此判讀 DCIS 要看形態（morphology）優先於動力學。**
 
 ## Summary

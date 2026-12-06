@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # ultrasound-harmonics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-harmonics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **組織諧波影像（THI）利用聲波在組織中『非線性傳播』產生的諧波——第二諧波頻率為基頻的兩倍，因頻率與波長成反比，故波長變為基頻的『一半』。** 判讀分水嶺：**諧波＝基頻的倍數；frequency=2a→wavelength=x/2、frequency=3a→x/3……頻率 n 倍對應波長 1/n。第二諧波（振幅最大之可用諧波）成像因較窄波束、較少旁瓣/混響偽影、較佳對比解析度而廣泛臨床使用（尤其肥胖/難掃描病人）。**
 
 ## Summary

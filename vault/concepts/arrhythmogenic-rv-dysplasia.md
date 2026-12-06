@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # arrhythmogenic-rv-dysplasia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-arrhythmogenic-rv-dysplasia-v1.png]]
+> [[summary-graphics/images/remaining-transfer-arrhythmogenic-rv-dysplasia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-arrhythmogenic-rv-dysplasia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **ARVD 的核心是右心室心肌被脂肪與纖維慢慢取代，使 RV 變成容易致命性心律不整的「爛橡皮袋」。** MRI 三聯徵：① RV 心肌 T1 高訊號（脂肪浸潤）、② RV/RVOT 局部 akinetic/dyskinetic 膨出（局部動脈瘤）、③ RV/RVOT 整體擴張與功能下降。記憶鉤：病變好發於 "triangle of dysplasia"——RVOT、RV 心尖、RV 下壁，三角形的三個角，MRI 重點看這三區。
 
 ## Summary

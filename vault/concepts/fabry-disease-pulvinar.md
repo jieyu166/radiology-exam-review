@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # fabry-disease-pulvinar
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-fabry-disease-pulvinar-v1.png]]
+> [[summary-graphics/images/remaining-nma-fabry-disease-pulvinar-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-fabry-disease-pulvinar|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **法布瑞氏症（Fabry disease）＝X 性聯之醣鞘脂代謝障礙（α-半乳糖苷酶 A 缺乏），醣脂堆積於血管內皮與多器官。神經影像招牌是「pulvinar sign」——T1WI 上「外側視丘枕核（lateral pulvinar）呈高訊號」，源自該處鈣化沉積，被視為法布瑞氏症之 pathognomonic 徵象。** 判讀分水嶺：**深部灰質鈣化/T1 高訊號的鑑別＝Fahr（基底節/視丘濃密鈣化＋皮質萎縮）、內分泌（副甲/甲狀腺異常之鈣化但「無梗塞」）、HIV 礦化性微血管病；法布瑞氏以「年輕男性＋白質病變＋基底節/枕核鈣化＋多發梗塞＋全身表現」勝出，pulvinar T1 高訊號最具特異性。記憶鉤：X 性聯、α-gal A、枕核 T1 亮、年輕男性中風。**
 
 ## Summary

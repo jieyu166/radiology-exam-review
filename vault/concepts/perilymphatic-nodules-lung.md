@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # perilymphatic-nodules-lung
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png]]
+> [[summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺結節依分布分三型：淋巴周圍(perilymphatic)、隨機(random)、小葉中心(centrilobular)——粟粒性肺結核是「隨機分布」的代表，不屬於淋巴周圍分布，這是與矽肺症/類肉瘤病/淋巴管性癌病的關鍵區別。**
 
 ## Summary

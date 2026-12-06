@@ -15,6 +15,11 @@ dateRev: 2026-07-04
 
 # cbct-vs-mdct
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-cbct-vs-mdct-v1.png]]
+> [[summary-graphics/images/remaining-other-cbct-vs-mdct-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-cbct-vs-mdct|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CBCT 相較 MDCT：具較高空間解析度、可用較低劑量顯示高對比結構（骨/牙/顳骨/副鼻竇），但因單次緩慢旋轉取像而「時間解析度較低」、重建時間較長、散射偽影較多——「higher temporal resolution」為錯誤敘述。**
 
 ## Summary

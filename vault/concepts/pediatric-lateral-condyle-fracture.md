@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # pediatric-lateral-condyle-fracture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png]]
+> [[summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **外髁骨折（lateral condyle fracture）是兒童第二常見的肘部骨折（約占 5–20%，尖峰約 6 歲），為關節內骨折。骨折線由肱骨外髁穿過遠端肱骨骨骺軟骨進入關節面，在兒童典型屬 Salter-Harris IV 型損傷。X 光上常僅見肱骨小頭旁一小骨片，實際傷勢常被大幅低估，內斜位（internal oblique）最能顯示。**
 
 ## Summary

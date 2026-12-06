@@ -14,6 +14,11 @@ dateRev: 2026-07-12
 
 # tumor-ablation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-tumor-ablation-v1.png]]
+> [[summary-graphics/images/remaining-other-tumor-ablation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-tumor-ablation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **經皮腫瘤消融四大原則：模式因器官/腫瘤/共病而異；cryoablation 對脆弱鄰近結構最精準；heat sink（血流冷卻）使鄰近大血管的腫瘤消融不完全；肺消融「要留」≥2 cm 充氣肺路徑以防氣漏與支氣管肋膜瘻。** 記憶鉤：「肺裡要留氣墊」——與直覺相反，肺消融不是走最短直線、而是刻意保留一段充氣肺作為緩衝，防止持續氣漏/BPF。判讀分水嶺一：**heat sink＝大血管旁持續帶走熱量 → 消融帶近血管端殘留腫瘤（非完全消融）**；判讀分水嶺二：**肺消融：保留 ≥2 cm 未消融充氣肺路徑（非盡量縮短）→ 「盡量不留」敘述為錯**。
 
 ## Summary

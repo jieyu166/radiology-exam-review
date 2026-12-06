@@ -12,6 +12,11 @@ dateRev: 2026-07-04
 
 # renal-lymphoma-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/abd-renal-lymphoma-v1.png]]
+> [[summary-graphics/images/abd-renal-lymphoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-renal-lymphoma-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **腎臟淋巴瘤的判讀分水嶺是「乏血管（hypovascular）」——增強幅度低於腎皮質，可與多為富血管的 RCC 區分；血管侵犯不是淋巴瘤的典型表現。**
 
 ## Summary

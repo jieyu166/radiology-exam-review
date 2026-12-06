@@ -14,6 +14,11 @@ dateRev: 2026-06-28
 
 # may-thurner
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-may-thurner-v1.png]]
+> [[summary-graphics/images/remaining-chcv-may-thurner-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-may-thurner|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **May-Thurner 的解剖學邏輯：右髂總動脈從前方跨越壓住左髂總靜脈，後方是 L5 椎體，靜脈被夾成三明治，慢性脈動性壓迫造成內膜 spur 和左下肢 DVT。** 判讀分水嶺：**壓迫者是右髂總「動脈」、被壓的是左髂總「靜脈」**——左右與動靜脈弄反是最常見錯誤；臨床表現為左下肢腫脹/DVT，好發年輕女性。影像上認得三件事就夠：**壓迫點（右髂總動脈跨壓處變扁／bird's beak）、跨骨盆側枝（transpelvic collaterals）、腔內 spur/web**。
 
 ## Summary

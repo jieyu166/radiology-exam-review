@@ -12,6 +12,11 @@ dateRev: 2026-06-29
 
 # testicular-lymphoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-testicular-lymphoma-v1.png]]
+> [[summary-graphics/images/remaining-other-testicular-lymphoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-testicular-lymphoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **60 歲以上男性睪丸腫塊，首先想淋巴瘤——它是此年齡層最常見的睪丸腫瘤，也是最常見的雙側睪丸內腫瘤，US 表現為瀰漫均質低回聲幾乎取代整個實質。** 記憶鉤：「老人全腫、穿出腺外」——年輕人的睪丸腫瘤多是生殖細胞瘤、侷限在睪丸內；老人的淋巴瘤則瀰漫低回聲取代睪丸、同時侵犯附睪/精索，且約 40% 雙側。判讀分水嶺一：**>60 歲 + 無痛腫大 + 瀰漫低回聲取代實質**；判讀分水嶺二：**附睪腫大低回聲 + 精索受累 + 可雙側（~40%）→ 鑑別於侷限睪丸內的生殖細胞瘤**。
 
 ## Summary

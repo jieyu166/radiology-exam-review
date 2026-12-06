@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # congenital-syphilis-skeletal
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png]]
+> [[summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-congenital-syphilis-skeletal|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **先天性梅毒骨骼病變以骨幹端為主：lucent bands、Wimberger sign（近端脛骨內側骨幹端破壞）、鋸齒狀骨幹端（sawtooth metaphyses）。可導致病理性骨折，模擬受虐兒表現。**
 
 ## Summary

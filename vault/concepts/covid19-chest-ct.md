@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # covid19-chest-ct
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png]]
+> [[summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-covid19-chest-ct|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **胸部 CT 並非 COVID-19 的第一線篩檢工具——診斷靠 RT-PCR，CT「非診斷所必需，應保留用於評估併發症與鑑別診斷」。典型 CT 為雙側、周邊/胸膜下為主之磨玻璃影，常呈機化性肺炎（OP）型態。** 判讀分水嶺：**雙側周邊 subpleural GGO + crazy paving + OP/reverse halo ＝典型 COVID；若見縱膈淋巴結腫大、肋膜積液、多發微小結節、空洞化這些「非典型」徵象，反而要往其他病因想。**
 
 ## Summary

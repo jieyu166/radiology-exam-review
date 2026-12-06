@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # secondary-pulmonary-lobule
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png]]
+> [[summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Secondary pulmonary lobule（次級肺小葉）為薄切面（thin-section）CT下正常健康肺臟可辨識之最小離散單位（smallest discrete portion），由結締組織間隔包繞，內含數個肺腺泡（pulmonary acinus）。**
 
 ## Summary

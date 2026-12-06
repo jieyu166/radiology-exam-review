@@ -16,6 +16,11 @@ dateRev: 2026-07-12
 
 # pulmonary-artery-enlargement
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pulmonary-artery-enlargement-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pulmonary-artery-enlargement-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pulmonary-artery-enlargement|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **主肺動脈擴大病因清單很長，涵蓋血流動力學（肺高壓 PAH、左右分流增流）、瓣膜異常（肺動脈瓣狹窄之狹窄後擴張、逆流、先天性肺動脈瓣缺失）、結構異常（左側心包缺如、肺動脈瘤）與特發性擴張——考題選項幾乎都是正確病因，故答案多為「以上皆是」，宜用排除法。** 判讀分水嶺：**先用「量測＋hilum convergence sign」確認是「肺動脈真的變大」而非肺門腫塊——CT 主肺動脈幹 >3 cm 或 主肺動脈:升主動脈 ≥1 提示擴大；X 光上若血管分支「導向」肺門陰影（負 hilum convergence sign）＝肺動脈擴大，若分支「穿過」陰影可見（正號）＝肺門腫塊/淋巴結。**
 
 ## Summary

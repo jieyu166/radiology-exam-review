@@ -15,6 +15,11 @@ dateRev: 2026-07-06
 
 # spinal-meningocele
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-spinal-meningocele-v1.png]]
+> [[summary-graphics/images/remaining-bph-spinal-meningocele-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-spinal-meningocele|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Meningocele＝只有腦脊髓膜（dura＋arachnoid）與 CSF 經骨性缺損疝出形成的囊，「不含神經組織/neural placode」；一旦囊內含脊髓或 placode 就改稱 myelomeningocele/myelocele——有無神經組織是關鍵分水嶺。**
 
 ## Summary

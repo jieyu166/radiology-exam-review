@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # croup-steeple-sign
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-croup-steeple-sign-v1.png]]
+> [[summary-graphics/images/remaining-bph-croup-steeple-sign-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-croup-steeple-sign|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Steeple sign（教堂尖塔徵；亦稱 wine bottle sign / inverted V sign）是 croup（急性喉氣管支氣管炎，laryngotracheobronchitis）的招牌——正面 X 光呈對稱性『聲門下（subglottic）』狹窄、失去正常聲門下肩部輪廓，形似尖塔。** 判讀分水嶺：**croup＝聲門下病變（非 supraglottic，後者為 epiglottitis）；病毒性（parainfluenza 最常見、亦 RSV）；好發 6 個月-3 歲（峰值 18 個月）；barking cough + 吸氣性喘鳴；影像非診斷所必需，steeple/inverted V sign 支持。**
 
 ## Summary

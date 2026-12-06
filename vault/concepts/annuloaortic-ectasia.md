@@ -13,6 +13,11 @@ dateRev: 2026-07-05
 
 # annuloaortic-ectasia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-annuloaortic-ectasia-v1.png]]
+> [[summary-graphics/images/remaining-transfer-annuloaortic-ectasia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-annuloaortic-ectasia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Annuloaortic ectasia＝主動脈根部（aortic root）在 aortic annulus／sinuses of Valsalva 層面對稱擴張，並使 sinotubular junction 消失（effacement），形成典型的『tulip bulb（鬱金香球莖）』外形。判讀分水嶺：主動脈根部擴張『合併 sinotubular junction 消失』才是 annuloaortic ectasia——sinotubular junction 是被抹平、而非擴張的部位；若 STJ 仍清楚可辨（如 bicuspid aortic valve 相關擴張），型態就不同。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # breast-implant-rupture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-implant-rupture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **矽膠植入物破裂分為囊內（intracapsular）與囊外（extracapsular）；MRI 上 intracapsular rupture 見linguine sign（塌陷的植入物外殼漂浮於矽膠內，多條曲線）與keyhole/noose sign（少量矽膠聚集於外殼皺褶處）；extracapsular rupture 則是游離矽膠逸出纖維囊外，於腋下淋巴結呈「snowstorm」超音波徵象——此為判斷extracapsular rupture最可靠的徵象，且與tattoo pigment造成的粗鈣化外觀不同。**
 
 ## Summary

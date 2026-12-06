@@ -15,6 +15,11 @@ dateRev: 2026-06-17
 
 # cardiac-mri-lge
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-mri-lge|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心肌疤痕（纖維化）的評估靠 LGE（Late Gadolinium Enhancement）：注射釓對比劑約 10 分鐘後，正常心肌把對比劑洗掉，疤痕組織細胞間隙大、對比劑滯留，呈高訊號。** 考場常見陷阱：cine 看功能、perfusion 看灌流、phase contrast 看流速——只有 LGE 看疤痕/viability。記憶鉤：「疤痕藏藥藏最久→晚取像才顯影」，延遲即對應 Late。
 
 ## Summary

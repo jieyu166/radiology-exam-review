@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # solitary-fibrous-tumor-pleura
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-solitary-fibrous-tumor-pleura-v1.png]]
+> [[summary-graphics/images/remaining-rootch-solitary-fibrous-tumor-pleura-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-solitary-fibrous-tumor-pleura|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **胸膜孤立性纖維瘤（SFT）在 CT/MR 上依大小呈不同強化型態，小腫瘤（<6 cm）與胸膜呈鈍角、均質強化；MRI 上因富含膠原纖維基質，於 T1WI 與 T2WI 皆常呈低訊號。約 5% 病例會併發 Doege-Potter 症候群（副腫瘤性低血糖）。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-06-29
 
 # vsd-types
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-vsd-types-v1.png]]
+> [[summary-graphics/images/remaining-root3-vsd-types-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-vsd-types|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **VSD 四型以右心室視角命名，記憶訣：由前向後依次是 subarterial（肺動脈瓣下）→ perimembranous（最常見）→ inlet（達房室瓣）→ muscular（肌部/Swiss cheese）；subarterial 名字含「artery」卻位於肺動脈瓣下，考題最愛在此設陷阱。** 判讀分水嶺一：**subarterial＝subpulmonary**，非主動脈瓣下；判讀分水嶺二：**perimembranous＝最常見，muscular 多發呈 Swiss cheese，inlet 延伸至房室瓣插入處**。
 
 ## Summary

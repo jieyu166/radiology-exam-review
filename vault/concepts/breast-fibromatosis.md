@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # breast-fibromatosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-fibromatosis-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-fibromatosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-fibromatosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房纖維瘤病(fibromatosis，即乳房的 desmoid tumor)是一種罕見的良性乳房腫瘤，組織學上僅由『分化良好的纖維母細胞(well-differentiated fibroblasts)』構成，但生物學行為卻是『局部侵犯、具侵襲性、增生活躍』——雖無轉移能力（良性），卻可局部侵犯胸壁肌肉筋膜且術後易局部復發。** 判讀分水嶺：**Fibromatosis 為此類「不尋常良性乳房腫瘤」中，唯一以局部侵犯性生長為特徵者;areolar leiomyoma(乳暈平滑肌瘤)、granular cell tumor(顆粒細胞瘤)、neurofibroma(神經纖維瘤)雖也是不尋常良性腫瘤，但皆非以局部侵犯性增生為典型特徵。**
 
 ## Summary

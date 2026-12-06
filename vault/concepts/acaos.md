@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # acaos
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-acaos-v1.png]]
+> [[summary-graphics/images/remaining-transfer-acaos-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-acaos|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **ACAOS的猝死風險核心是「走行路徑」而非哪一側起源——interarterial course（尤其合併intramural segment）是與猝死最一致相關的異常，且反直覺地：右側ACAOS雖然發生率是左側的3倍，但左側ACAOS與猝死的關聯性反而更強。**
 
 ## Summary

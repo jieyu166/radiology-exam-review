@@ -18,6 +18,11 @@ nonImagingReason: 超音波顯示模式基本原理定義題，無特定病例�
 
 # ultrasound-display-modes
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-display-modes-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-display-modes-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-display-modes|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波脈衝回音顯示模式：A-mode 一維振幅圖（振幅在縱軸、深度/時間在橫軸）、B-mode 以亮度對應回音振幅（現代二維灰階基礎）、M-mode 單一掃描線隨時間展開（橫軸時間、縱軸深度，呈現運動，常用於心臟）、real-time 每秒多幀動態呈現——A-mode 的軸向配置（振幅縱軸 vs 時間橫軸）常被對調作為考題陷阱。**
 
 ## Summary

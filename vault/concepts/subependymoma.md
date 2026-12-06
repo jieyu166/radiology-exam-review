@@ -12,6 +12,11 @@ dateRev: 2026-07-01
 
 # subependymoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-subependymoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-subependymoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-subependymoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Subependymoma是WHO grade I的良性腦室內腫瘤，起源不確定（推測來自腦室周圍室管膜下神經膠質層）——與ependymoma不同，subependymoma「不」侵犯腦實質、腦室旁白質也「很少」出現T2高訊號，且強化通常輕微或無強化。** 判讀分水嶺：**Subependymoma強化型態多變但多為無或輕微強化（非中重度強化為典型）;不侵犯腦實質、周邊白質少見T2高訊號（此點與ependymoma相反，ependymoma常侵犯腦實質並伴隨周邊水腫）;不會有CSF散播；偶可見多發病灶。**
 
 ## Summary

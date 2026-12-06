@@ -15,6 +15,11 @@ same:
 
 # tace-extrahepatic-collateral
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-tace-extrahepatic-collateral-v1.png]]
+> [[summary-graphics/images/remaining-other-tace-extrahepatic-collateral-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-tace-extrahepatic-collateral|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **EHC動脈題的關鍵方位詞是「ventral（腹側）」不是「dorsal（背側）」——鄰近橫膈背側的巨大HCC，該做選擇性血管攝影確認的其實是供應橫膈腹側的動脈（如right inferior phrenic artery），而非誤植的dorsal，這是本題官方標記的唯一錯誤選項。**
 
 ## Summary

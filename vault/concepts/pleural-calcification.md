@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # pleural-calcification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-pleural-calcification-v2.png]]
+> [[summary-graphics/images/remaining-root2-pleural-calcification-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-pleural-calcification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肋膜鈣化常見病因包含癒合後的血胸（healed hemothorax）、結核病（tuberculosis）與滑石沉著症（talcosis，吸入純滑石粉或靜脈注射藥物顆粒相關）；矽肺症（silicosis）主要造成肺實質與淋巴結鈣化，並非肋膜鈣化的常見病因。**
 
 ## Summary

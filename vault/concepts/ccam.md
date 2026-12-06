@@ -16,6 +16,11 @@ dateRev: 2026-06-29
 
 # ccam
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-ccam-v1.png]]
+> [[summary-graphics/images/remaining-bph-ccam-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-ccam|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CCAM/CPAM 是肺的錯構瘤樣畸形，終末呼吸單位腺瘤樣過度增生，多單側、僅侵犯單一肺葉。** Stocker 分型以囊的大小決定：Type I（最常見，70%）是大囊（2–10 cm），預後最好；Type II 囊 <2 cm、常伴其他畸形；Type III 是微囊（<5 mm），超音波看起來像實質腫塊。記憶鉤：「I 號大、II 號小、III 號小到看不到囊」——囊的尺寸由大到微，對應 I→III。
 
 ## Summary

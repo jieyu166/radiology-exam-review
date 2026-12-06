@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # testicular-epidermoid-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-testicular-epidermoid-cyst-v1.png]]
+> [[summary-graphics/images/remaining-other-testicular-epidermoid-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-testicular-epidermoid-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **睪丸表皮樣囊腫是唯一「良性可保留睪丸」的睪丸內實質腫塊，US 特徵是無血管的洋蔥皮（onion-skin）層狀同心圓結構，而非純囊性。** 記憶鉤：把它想成「切開洋蔥的橫切面」——一圈圈層狀角質板，無血流信號，邊界清楚；~86% 有壁鈣化。判讀分水嶺：**onion-skin / whorled 層狀 + 無血管 + 邊界清楚 + 壁鈣化（~86%）＝表皮樣囊腫；出現血流則非此診斷；「純囊性」更非其表現**。
 
 ## Summary

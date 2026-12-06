@@ -14,6 +14,11 @@ dateRev: 2026-07-04
 
 # accessory-breast-tissue
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-accessory-breast-tissue-v1.png]]
+> [[summary-graphics/images/remaining-bph-accessory-breast-tissue-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-accessory-breast-tissue|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **副乳（accessory breast tissue）盛行率「up to 6%」（非 36%）；為胚胎乳腺退化不全的正常變異，沿 milk line 分佈，最常見於腋窩，且與正常乳腺一樣可發生良/惡性病灶。**
 
 ## Summary

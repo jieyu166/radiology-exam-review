@@ -15,6 +15,11 @@ dateRev: 2026-07-06
 
 # cor-triatriatum
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-cor-triatriatum-v1.png]]
+> [[summary-graphics/images/remaining-transfer-cor-triatriatum-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-cor-triatriatum|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Cor triatriatum＝纖維肌性膜（fibromuscular membrane）把心房分成兩腔的罕見先天畸形；sinister（左型，較常見）分左心房、dexter（右型）分右心房。判讀分水嶺：「後（近端/proximal）腔接受肺靜脈回流」，「前（遠端/distal）腔含左心耳與二尖瓣、通往心室」——若敘述把肺靜脈接到『前/遠端腔』即為錯誤。**
 
 ## Summary

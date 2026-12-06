@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # mycotic-aneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-mycotic-aneurysm-v1.png]]
+> [[summary-graphics/images/remaining-transfer-mycotic-aneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-mycotic-aneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **感染性（mycotic）動脈瘤是病原體感染破壞管壁形成的偽動脈瘤（pseudoaneurysm），影像關鍵不在「形狀」而在「演變」：囊狀/分葉、偏心、好發非典型部位、且短期內快速增大或新生。** 主動脈段判讀分水嶺：**囊狀/偏心瘤＋鈣化環中斷＋主動脈旁發炎/軟組織/積氣＋快速增大**；顱內段判讀分水嶺：**遠端分支（distal MCA/PCA）的不規則/梭狀瘤、常多發、可在數天到數週內新生或快速擴大**。記憶鉤：退化性真性動脈瘤＝鈣化環完整、緩慢、好發腎下主動脈近端大血管；mycotic＝管壁「被吃掉」、快速、好發非典型遠端位置。
 
 ## Summary

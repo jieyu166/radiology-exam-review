@@ -13,6 +13,11 @@ dateRev: 2026-07-12
 
 # spontaneous-intracranial-hypotension
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png]]
+> [[summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **自發性顱內低壓（SIH）於MRI常見瀰漫性硬腦膜（pachymeningeal）強化，且中腦-橋腦夾角（midbrain-pons angle）會因腦幹下沉而縮小（narrowing），而非增大；此夾角縮小可預測對硬腦膜外血液貼片治療（blood patch）反應不佳。ICHD-3診斷標準需有低腦脊髓液壓力測量值及/或影像上CSF滲漏證據。**
 
 ## Summary

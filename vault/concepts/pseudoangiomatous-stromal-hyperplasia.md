@@ -12,6 +12,11 @@ dateRev: 2026-07-03
 
 # pseudoangiomatous-stromal-hyperplasia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-pseudoangiomatous-stromal-hyperplasia-v1.png]]
+> [[summary-graphics/images/remaining-bph-pseudoangiomatous-stromal-hyperplasia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-pseudoangiomatous-stromal-hyperplasia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PASH＝乳房間質「肌纖維母細胞（myofibroblast）」之良性增生，形成互相吻合、空的「假血管瘤樣」裂隙（由纖維母細胞襯裡、模擬血管腔但「不含紅血球」）——這是與 low-grade angiosarcoma（裂隙內含血）鑑別的關鍵；PASH「無惡性潛能（no malignant potential）」。** 判讀分水嶺：**影像非特異（圓/卵形邊界清楚腫塊或發育性不對稱、乳攝可 occult 達 22%），確診須靠 core needle biopsy 與免疫組化——CD34/actin/SMA 陽性、荷爾蒙受體陽性，而 CD31、factor VIII 等血管內皮標記陰性，藉此與血管肉瘤區分。**
 
 ## Summary

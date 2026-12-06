@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # ionizing-radiation-type-classification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ionizing-radiation-type-classification-v1.png]]
+> [[summary-graphics/images/remaining-other-ionizing-radiation-type-classification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ionizing-radiation-type-classification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **游離輻射有兩套分類：①「粒子型 vs 電磁波型」——X 光與 γ 射線本質皆為『電磁波』（僅來源不同：X 光來自軌域電子躍遷/制動輻射，γ 射線來自原子核衰變），屬電磁波型，非粒子型；②「直接 vs 間接」——帶電粒子（α、β）為直接游離；不帶電之光子（X 光/γ）與中子為間接游離，須先與物質作用產生荷電粒子才致游離。** 判讀分水嶺：**X 光與 γ「本質相同、只差來源」＝電磁波（非粒子）；不帶電（光子/中子）＝間接游離、帶電（α/β）＝直接游離。**
 
 ## Summary

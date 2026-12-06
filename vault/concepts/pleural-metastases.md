@@ -13,6 +13,11 @@ dateRev: 2026-07-10
 
 # pleural-metastases
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-pleural-metastases-v1.png]]
+> [[summary-graphics/images/remaining-rootch-pleural-metastases-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-pleural-metastases|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肋膜惡性病灶以轉移為大宗（遠多於 mesothelioma）；原發排序「肺第一、乳第二」是最常考的數字記憶。** 肺癌約 36–40%、乳癌約 20–25%，其後淋巴瘤、卵巢、胃；adenocarcinoma 組織學上最易累及肋膜。判讀分水嶺：**見惡性肋膜積液先想肺癌（第1）、再問乳癌（第2）**，mesothelioma 是鑑別而非首選。
 
 ## Summary

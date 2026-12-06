@@ -17,6 +17,11 @@ dateRev: 2026-07-03
 
 # pulmonary-avm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pulmonary-avm-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pulmonary-avm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pulmonary-avm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺動靜脈畸形（PAVM）＝肺動脈與肺靜脈間「無微血管」之異常直接吻合，生理上呈右到左分流；約 90% 與遺傳性出血性微血管擴張症（HHT／Osler-Weber-Rendu）相關。首選治療是「栓塞（embolotherapy：coil/balloon/Amplatzer plug）」而非手術切除——手術僅用於栓塞失敗或不適合栓塞者。** 判讀分水嶺：**CTA 見「平滑、強化明顯之結節＋供血肺動脈＋引流肺靜脈」即診斷（98% 敏），下肺葉為主；供血動脈 ≥3 mm 是傳統栓塞門檻；未治療之 R→L 分流會招致矛盾性栓塞（腦中風、腦膿瘍）——這是「即使無症狀也要治療」的理由。**
 
 ## Summary

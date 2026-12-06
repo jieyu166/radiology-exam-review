@@ -13,6 +13,11 @@ dateRev: 2026-06-30
 
 # myocarditis-mri
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-myocarditis-mri-v1.png]]
+> [[summary-graphics/images/remaining-chcv-myocarditis-mri-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-myocarditis-mri|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心肌炎 MRI 三大徵象（Lake Louise）：T2 水腫、早期釓增強（充血）、晚期釓增強（壞死/纖維化）;LGE 典型為『壁內（mid-wall）／心外膜下（subepicardial）』分布,非心內膜下（後者偏缺血）。** 判讀分水嶺：**壁內增高 T2＋局部區域強化＝心肌炎;右心室壁變薄＋脂肪浸潤＝ARVC（非心肌炎）;多發壁內結節、全心房室壁瀰漫增厚為其他病因。**
 
 ## Summary

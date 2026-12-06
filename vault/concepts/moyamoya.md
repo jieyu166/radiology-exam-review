@@ -13,6 +13,11 @@ dateRev: 2026-07-10
 
 # moyamoya
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/moyamoya-disease-v2.png]]
+> [[summary-graphics/images/moyamoya-disease-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-moyamoya|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **Moyamoya 的「煙霧」是進行性 ICA 狹窄逼出來的代償側支血管，Suzuki 六期描述的是這朵煙霧先起後滅的全過程——高峰在 Stage III，之後反而消退、由 ECA 側支接手。** 判讀分水嶺一：**Stage III＝煙霧側支最盛（maximal basal collaterals）＋ ACA/MCA 顯影缺損**，這是最常考的分期；判讀分水嶺二：**Stage IV–VI 煙霧反而減少**，切勿以為病越嚴重煙霧越多。
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # persistent-lsvc
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-persistent-lsvc-v1.png]]
+> [[summary-graphics/images/remaining-chcv-persistent-lsvc-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-persistent-lsvc|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PLSVC 是最常見的胸腔先天靜脈異常，核心記憶：「左側縱膈血管影 → 追到 dilated coronary sinus → 問它流去哪」。** 約 90% 經 coronary sinus 引流入右心房（無症狀偶然發現）；少數直接入左心房（多伴 unroofed coronary sinus）才產生右→左分流。判讀分水嶺一：**引流路徑決定臨床意義**——coronary sinus → 右心房（最常見、無分流）vs 直接入左心房（少數、可致反常栓塞）；判讀分水嶺二：**dilated coronary sinus 是影像線索，見之需排除 PLSVC**。
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # ild-distribution-patterns
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-ild-distribution-patterns-v1.png]]
+> [[summary-graphics/images/remaining-chcv-ild-distribution-patterns-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-ild-distribution-patterns|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **多數纖維化型間質性肺病（UIP、NSIP、DIP）典型呈「下肺葉 + 周邊（basilar peripheral）」優勢分布；慢性/纖維化型過敏性肺炎（chronic/fibrotic HP）是重要例外，呈「上-中肺（upper-mid）」優勢、甚至可 spare lower lobes——此為區辨慢性 HP 與其他纖維化 ILD 的關鍵線索。** 判讀分水嶺：**下肺基底+周邊＝UIP/NSIP/DIP；上-中肺 + mosaic/air-trapping/headcheese＝慢性 HP。再用「subpleural」細分：UIP 侵犯緊鄰胸膜下、NSIP 則 spare immediate subpleural。**
 
 ## Summary

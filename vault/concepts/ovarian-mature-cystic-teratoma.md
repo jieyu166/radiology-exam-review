@@ -15,6 +15,11 @@ dateRev: 2026-07-02
 see: "[[ovarian-lesion-t2-signal]]"
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ovarian-mature-cystic-teratoma-v1.png]]
+> [[summary-graphics/images/remaining-other-ovarian-mature-cystic-teratoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ovarian-mature-cystic-teratoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **卵巢成熟囊性畸胎瘤（Ovarian mature cystic teratoma / dermoid cyst）**——含脂肪腫塊，T1WI 高訊號（脂肪）、CT 可見壁鈣化與脂肪-液面（fat-fluid level）；T2WI "shading" 為**子宮內膜異位瘤（endometrioma）**特徵而非畸胎瘤。[^1]
 
 ## Summary

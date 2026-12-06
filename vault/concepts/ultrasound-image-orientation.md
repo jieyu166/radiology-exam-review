@@ -17,6 +17,11 @@ nonImagingReason: 超音波影像方位屬掃描操作與影像呈現慣例（�
 
 # ultrasound-image-orientation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-image-orientation-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-image-orientation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-image-orientation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波影像方向：探頭 marker 永遠對應螢幕左側；縱切時 marker 朝頭 → 螢幕左＝cranial；螢幕頂＝靠探頭（淺）、底＝深。** 記憶鉤：「marker 在哪，螢幕左邊就跟著去」；縱切 marker 朝頭，所以螢幕左邊是頭那側（cranial）。判讀分水嶺：**縱切 marker 朝頭 → 螢幕左＝cranial、右＝caudal；橫切 marker 朝病人右側 → 螢幕左＝病人右側（同 CT/X 光慣例）；深度軸：頂淺底深**。
 
 ## Summary

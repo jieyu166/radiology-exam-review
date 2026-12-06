@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # urolithiasis-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-urolithiasis-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-urolithiasis-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-urolithiasis-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **泌尿道結石的超音波三大直接徵象是「echogenic focus（高迴聲病灶）＋ posterior acoustic shadowing（後方聲影）＋ color Doppler twinkling artifact（閃爍偽像，又稱 color comet-tail）」；輸尿管噴流（ureteral jet）是正常生理現象，其「消失」才是阻塞的間接徵象，並非結石本身的直接影像表現。** 判讀分水嶺：**結石高迴聲不隨化學成分改變（即使 X 光不顯影的尿酸結石在 US 上仍為高迴聲）；twinkling artifact 對辨識小或弱聲影的結石特別有用，是灰階聲影之外的第二把鑰匙。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-06-29
 
 # pneumopericardium-signs
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pneumopericardium-signs-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pneumopericardium-signs-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pneumopericardium-signs|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **胸片空氣徵象考驗「空氣在哪個腔」的空間定位：橫膈上方透亮連成一線 → 心包或縱膈有氣；橫膈下方透亮 → 氣腹。** 記憶鉤：continuous diaphragm sign 因心包氣把心臟與橫膈分開，中央段橫膈才「連得起來」。判讀分水嶺一：**continuous diaphragm sign → pneumomediastinum 或 pneumopericardium**；判讀分水嶺二：**deep sulcus＝仰臥氣胸、bulging fissure＝Klebsiella 肺炎、Luftsichel＝LUL 塌陷**。
 
 ## Summary

@@ -15,6 +15,11 @@ same:
 
 # thymoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png]]
+> [[summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-thymic-hyperplasia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **胸腺瘤好發於「50-60歲成人（5th-6th decades）」不是青少年——這是本題陷阱。其餘：與myasthenia gravis（重症肌無力）密切相關、無性別偏好、可能無臨床症狀（偶發於前縱膈）。**
 
 ## Summary

@@ -16,6 +16,11 @@ nonImagingReason: 純 MRI 物理（SNR 公式/參數權衡），無可判讀影�
 
 # mri-snr
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-snr-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-snr-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-snr|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Bandwidth 與 SNR 的關係是「反平方根」——頻寬窄，雜訊取樣少，SNR 上升，但代價是最短 TE 延長與化學位移偽影加重。** 判讀分水嶺一：**SNR ∝ 1/√BW——頻寬減半，SNR 升為 √2 倍（≈1.41×），非 2 倍**；判讀分水嶺二：**SNR 同時受 voxel volume、√(NEX)、√(相位步數) 影響**，頻寬只是其中一個旋鈕。
 
 ## Summary

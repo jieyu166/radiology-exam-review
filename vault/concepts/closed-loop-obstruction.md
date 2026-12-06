@@ -8,6 +8,11 @@ aliases:
   - 閉合迴路阻塞
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-closed-loop-obstruction-v1.png]]
+> [[summary-graphics/images/remaining-nma-closed-loop-obstruction-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-closed-loop-obstruction|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Closed-loop obstruction** 是小腸在兩個點被阻塞，形成封閉迴路，靜脈回流受阻可導致缺血壞死。
 
 ## Summary

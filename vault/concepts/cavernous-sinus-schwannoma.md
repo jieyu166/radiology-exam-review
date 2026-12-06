@@ -13,6 +13,11 @@ same:
 
 # cavernous-sinus-schwannoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-cavernous-sinus-schwannoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-cavernous-sinus-schwannoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-cavernous-sinus-schwannoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **海綿竇神經鞘瘤最常起源於三叉神經（trigeminal nerve），而非動眼、外旋或滑車神經。**
 
 ## Summary

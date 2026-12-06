@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # corona-mortis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-corona-mortis-v1.png]]
+> [[summary-graphics/images/remaining-other-corona-mortis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-corona-mortis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Corona mortis（「死亡冠」）是 obturator 與 external iliac/deep inferior epigastric 之間、跨越恥骨上枝後方的變異吻合——骨盆骨折時割破它可引發難以控制的大出血，名字由此而來。** 位置記憶鉤：吻合血管像「皇冠」弧形跨過恥骨上枝後方（Retzius 腔），距恥骨聯合約 35–72 mm。盛行率並非極高（動脈 ~17%、靜脈 ~42%），因此「高盛行率→必須常規檢查 external iliac」的說法措辭過度，為考題陷阱答案。
 
 ## Summary

@@ -16,6 +16,11 @@ down:
 
 # cardiac-tumors
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-cardiac-tumors-v1.png]]
+> [[summary-graphics/images/remaining-transfer-cardiac-tumors-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-cardiac-tumors|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心臟腫塊最常見的是「轉移」；在原發腫瘤中，成人第一名是 myxoma（約 50%），兒童是 rhabdomyoma，瓣膜上的是 papillary fibroelastoma，原發惡性第一名是 angiosarcoma。** 記憶鉤：「整體轉移最多，原發成人黏液瘤，兒童橫紋肌，瓣膜乳頭彈力纖維，惡性肉瘤」——對應每個情境一個答案，不要混。
 
 ## Summary

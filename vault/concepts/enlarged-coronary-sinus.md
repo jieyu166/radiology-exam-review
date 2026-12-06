@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # enlarged-coronary-sinus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-enlarged-coronary-sinus-v1.png]]
+> [[summary-graphics/images/remaining-transfer-enlarged-coronary-sinus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-enlarged-coronary-sinus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **看到擴大的冠狀竇，先分「壓力性 vs 分流性」：整體最常見成因是右心房壓力升高（右心衰竭/肺高壓）；但先天/解剖成因中最常見的是永存左上腔靜脈（PLSVC）——左臂打對比劑冠狀竇會比右心房先亮，就是 PLSVC。** 判讀分水嶺：冠狀竇擴大＋主動脈弓外側垂直血管＝PLSVC；冠狀竇擴大但右心房不亮、且合併左向右分流＝unroofed coronary sinus（冠狀竇型 ASD）。**考試題若選項只給先天成因，答 PLSVC。**
 
 ## Summary

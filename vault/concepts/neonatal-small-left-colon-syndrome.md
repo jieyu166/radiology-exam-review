@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # neonatal-small-left-colon-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-neonatal-small-left-colon-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-bph-neonatal-small-left-colon-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-neonatal-small-left-colon-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **判讀分水嶺：新生兒小左結腸症（＝meconium plug syndrome／functional immaturity of colon）是新生兒「暫時性、功能性」的結腸阻塞——最強關聯是『母親糖尿病』（占 MPS 約 40–50%）與產前使用硫酸鎂；水溶性對比劑灌腸見小口徑左結腸延伸至脾曲、但『rectosigmoid ratio 正常（>1）、直腸口徑正常』，這點正是與 Hirschsprung 病（直腸較 sigmoid 細）鑑別的關鍵。**
 
 ## Summary

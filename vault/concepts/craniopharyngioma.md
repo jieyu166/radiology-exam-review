@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # craniopharyngioma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-craniopharyngioma-v1.png]]
+> [[summary-graphics/images/remaining-nma-craniopharyngioma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-craniopharyngioma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **成人鞍上實質性腫塊、伴小囊性成分、實質部分明顯強化——這是顱咽管瘤（papillary型，成人較常見）的典型影像特徵，與兒童常見的adamantinomatous型（多囊、鈣化）不同。**
 
 ## Summary

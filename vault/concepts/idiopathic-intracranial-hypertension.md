@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # idiopathic-intracranial-hypertension
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png]]
+> [[summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **IIH的靜脈竇變化方向要記清楚：顱內壓「升高」造成橫竇「狹窄/血栓/web」（不是擴大），顱內壓「降低」時反而是靜脈竇「擴張」——兩者方向相反，是本題最容易搞混的陷阱。**
 
 ## Summary

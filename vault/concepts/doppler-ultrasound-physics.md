@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # doppler-ultrasound-physics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-doppler-ultrasound-physics-v1.png]]
+> [[summary-graphics/images/remaining-other-doppler-ultrasound-physics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-doppler-ultrasound-physics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **都卜勒頻移（Doppler shift）與操作頻率（operating/transmitted frequency f₀）成正比——依都卜勒方程式 Δf = 2f₀(v/c)cosθ，提高 f₀ 直接增加偵測到的頻移量，是增加系統對頻移敏感度最直接有效的方法。** 判讀分水嶺：**Δf ∝ f₀（操作頻率）→ 提高 f₀ 增 Δf；都卜勒角 θ 越接近 90°、cosθ→0 頻移越小（理想 θ<60°）；重新定位 sample volume、改變 sample gate 大小屬影像/訊號優化，非直接增加頻移物理量。**
 
 ## Summary

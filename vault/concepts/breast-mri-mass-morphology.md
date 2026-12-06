@@ -15,6 +15,11 @@ same:
 
 # breast-mri-mass-morphology
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-mri-mass-morphology-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-mri-mass-morphology-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-mri-mass-morphology|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房MRI腫塊的「環狀強化（rim enhancement）」是惡性的重要形態徵象——最典型見於侵犯性乳癌（invasive carcinoma），因腫瘤中心壞死/纖維化、周邊血管新生強化。相對地papilloma、DCIS、出血則不以rim enhancement為典型表現。**
 
 ## Summary

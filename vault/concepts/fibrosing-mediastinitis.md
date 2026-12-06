@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # fibrosing-mediastinitis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-fibrosing-mediastinitis-v1.png]]
+> [[summary-graphics/images/remaining-rootch-fibrosing-mediastinitis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-fibrosing-mediastinitis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **纖維化縱膈炎＝縱膈軟組織的慢性發炎與過度纖維化，壓迫甚至阻塞縱膈結構（上腔靜脈、肺靜脈/動脈、中央氣道、食道），臨床以 SVC 症候群、呼吸道阻塞、咳血/broncholithiasis 表現；好發年輕成人。** 判讀分水嶺一：**病因＝美國最常為組織漿菌病（Histoplasma，多呈局部鈣化型）、結核、結節病、放療、藥物（methysergide），其餘多為 idiopathic（屬 IgG4 相關疾病）；血吸蟲（Schistosoma）不是病因。** 判讀分水嶺二：**局部型（~80%，常鈣化、腫塊狀）vs 瀰漫型（~20%，浸潤性軟組織、常 IgG4 相關）——看『有無鈣化＋是局部腫塊或浸潤縱膈脂肪』分型。**
 
 ## Summary

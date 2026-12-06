@@ -19,6 +19,11 @@ dateRev: 2026-07-10
 
 # neuromyelitis-optica
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-neuromyelitis-optica-v1.png]]
+> [[summary-graphics/images/remaining-nma-neuromyelitis-optica-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-neuromyelitis-optica|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **NMOSD（抗 AQP4 水通道抗體之 astrocytopathy）主打視神經炎＋長節段脊髓炎（LETM ≥3 椎節）,但腦病灶絕非罕見（亞洲 60–80%）,分布跟著 AQP-4 高表現區走（室周、periaqueductal grey、下視丘/視丘、dorsal pons/medulla、胼胝體）;診斷靠 2015 IPND 準則、依 AQP4 抗體分層。** 判讀分水嶺一：**脊髓 LETM ≥3 椎節（vs MS 多 <1–2 節、偏一側）;視神經炎偏後段、可跨 chiasm**;判讀分水嶺二：**「NMO 無腦白質病灶」為錯誤敘述（亞洲 60–80% 有）;MS 偏 supratentorial 白質斑、Dawson finger、open-ring 強化,NMO 病灶鏡像 AQP-4**。記憶鉤：NMO 跟著「水通道」走。
 
 ## Summary

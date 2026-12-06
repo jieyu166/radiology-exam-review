@@ -19,6 +19,11 @@ same:
 
 # nonspecific-interstitial-pneumonia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-ipf-v1.png]]
+> [[summary-graphics/images/remaining-chcv-ipf-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-ipf|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **NSIP 的靈魂特徵是「subpleural sparing（保留周邊薄帶）＋下肺 GGO 為主＋均質」，正好與 UIP 的「subpleural predominant＋honeycombing＋heterogeneous」互為鏡像。** 判讀分水嶺一：**subpleural sparing＋下肺/基底＋GGO＋牽引性支氣管擴張** → 與 UIP/IPF 區分；判讀分水嶺二：**cellular NSIP（GGO 為主、可逆）vs fibrotic NSIP（網狀＋牽引性支氣管擴張、介於 cellular NSIP 與 UIP 之間、honeycombing 少）**——常見於 CTD-ILD（見 [[ctd-ild]]）。記憶鉤：NSIP「讓開周邊」（subpleural sparing），UIP「偏愛周邊」（subpleural predominant）。
 
 ## Summary

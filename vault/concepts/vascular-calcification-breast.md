@@ -11,6 +11,11 @@ dateRev: 2026-07-02
 
 # vascular-calcification-breast
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-vascular-calcification-breast-v1.png]]
+> [[summary-graphics/images/remaining-bph-vascular-calcification-breast-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-vascular-calcification-breast|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房血管鈣化呈 dense, linear, parallel（tram track）型態；部分動脈壁鈣化或累及小血管時「可能」模擬 DCIS 鈣化，為判讀分水嶺。**
 
 ## Summary

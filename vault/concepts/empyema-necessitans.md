@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # empyema-necessitans
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-empyema-necessitans-v1.png]]
+> [[summary-graphics/images/remaining-chcv-empyema-necessitans-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-empyema-necessitans|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Empyema necessitans＝膿胸『穿出胸膜腔、穿過胸壁』進入鄰近軟組織，最常見致病菌為結核菌。** 判讀分水嶺：**胸膜感染延伸出胸膜腔、經胸壁進入周圍軟組織（非侵犯支氣管）；最常見致病菌 Mycobacterium tuberculosis（~70%），次為 Actinomyces；臨床見胸壁皮膚紅腫熱痛腫塊，皮下膿瘍終可破皮而出。**
 
 ## Summary

@@ -16,6 +16,11 @@ same:
 
 # neonatal-chylothorax
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-neonatal-chylothorax-v1.png]]
+> [[summary-graphics/images/remaining-bph-neonatal-chylothorax-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-neonatal-chylothorax|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **新生兒大量胸水，第一個想 chylothorax——它是新生兒期最常見的大量胸腔積液原因，源自胸管中斷致乳糜外漏，新生兒以特發性/隱源性最多見。** 判讀分水嶺一：**新生兒大量胸水 → 先想 chylothorax**；判讀分水嶺二：**診斷靠胸水分析——餵奶後三酸甘油酯升高＋乳糜微粒＋淋巴球為主（未開始餵奶時生化可不典型）**。記憶鉤：胸管從頸流向胸、中斷即漏白色乳糜（左胸管、右淋巴管），新生兒最「任性」不明原因最常見。
 
 ## Summary

@@ -16,6 +16,11 @@ same:
 
 # septic-pulmonary-emboli
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-septic-pulmonary-emboli-v1.png]]
+> [[summary-graphics/images/remaining-chcv-septic-pulmonary-emboli-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-septic-pulmonary-emboli|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **敗血性肺栓塞的因果記憶：菌血症→細菌隨血流到下肺周邊→多發結節→壞死空洞；「血管直通結節」就是 feeding vessel sign，是此症的特徵，不罕見；不同批次栓子造成大小不一、多階段並存（migratory）。** 判讀分水嶺一：**多發、周邊、下肺基底為主（血行播散）**；判讀分水嶺二：**空洞化＋feeding vessel sign（特徵，非 uncommon）**＋臨床菌血症（IVDU、心內膜炎、導管感染）。
 
 ## Summary

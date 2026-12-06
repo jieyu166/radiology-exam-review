@@ -13,6 +13,11 @@ dateRev: 2026-07-04
 
 # small-airway-disease-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png]]
+> [[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Mosaic attenuation + air trapping 的典型病因是 small airway disease；呼氣相見 air trapping 是把小氣道病因和血管性病因分開的關鍵。**
 
 ## Summary

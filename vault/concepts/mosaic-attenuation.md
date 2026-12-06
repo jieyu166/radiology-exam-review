@@ -16,6 +16,11 @@ same:
 
 # mosaic-attenuation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png]]
+> [[summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-mosaic-attenuation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **馬賽克衰減的三個成因邏輯各異：小氣道病「低密度是病灶，呼氣加重」；血管病「低密度是血流少，呼氣不加重」；浸潤病「GGO 才是高密度病灶」——三者都有深淺交錯，但機轉完全不同。** 判讀分水嶺一：**呼氣相 HRCT 加重→小氣道病；低密度區血管纖細→血管病（oligaemia）；高密度區為 GGO→浸潤**；判讀分水嶺二：**CTEPH 因大血管栓塞，造成符合血管領域的大範圍 mosaic，與小血管型肺高壓（idiopathic PAH、PVOD）的均勻瀰漫型截然不同**。
 
 ## Summary

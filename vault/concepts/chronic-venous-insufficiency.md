@@ -9,6 +9,11 @@ aliases:
   - 慢性靜脈功能不全
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-chronic-venous-insufficiency-v1.png]]
+> [[summary-graphics/images/remaining-transfer-chronic-venous-insufficiency-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-chronic-venous-insufficiency|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **慢性靜脈功能不全（CVI）**是靜脈功能異常導致水腫、皮膚變化或潰瘍的疾病，以 CEAP 分類評估。
 
 ## Summary

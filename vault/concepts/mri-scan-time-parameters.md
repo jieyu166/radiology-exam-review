@@ -16,6 +16,11 @@ nonImagingReason: MRI掃描時間之物理參數公式，非影像判讀
 
 # mri-scan-time-parameters
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-scan-time-parameters-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-scan-time-parameters-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-scan-time-parameters|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **MRI掃描時間公式口訣「TR × Ny × NSA ÷ ETL」：TR（重複時間）、Ny（相位編碼步數）、NSA/NEX（激發次數）都會影響掃描時間，唯獨頻率編碼步數（Nx, frequency-encoding）不影響——因為頻率編碼是在單一次讀出（readout）中一次採樣完成，不需重複。這是本題最容易誤判的陷阱。**
 
 ## Summary

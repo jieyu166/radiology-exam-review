@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # ameloblastoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-ameloblastoma-v1.png]]
+> [[summary-graphics/images/remaining-bph-ameloblastoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-ameloblastoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Ameloblastoma 是最常見的 odontogenic tumor，組織學上為良性但具有 locally aggressive 特性。最常發生於 mandible（下顎骨，約80%），而非 maxilla。典型影像為 multilocular radiolucent lesion（soap bubble appearance）。**
 
 ## Summary

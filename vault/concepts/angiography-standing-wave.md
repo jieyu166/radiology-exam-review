@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # angiography-standing-wave
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-angiography-standing-wave-v1.png]]
+> [[summary-graphics/images/remaining-other-angiography-standing-wave-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-angiography-standing-wave|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Standing arterial wave 是血管攝影中因動脈壁彈性反射產生的波狀偽影，使用 vasodilator（如 nitroglycerin）可消除，增加 filming rate、injection rate 或 contrast volume 則無效。**
 
 ## Summary

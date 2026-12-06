@@ -15,6 +15,11 @@ dateRev: 2026-06-29
 
 # vascular-rings-slings
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png]]
+> [[summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-vascular-rings-slings|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **血管環/吊帶是主動脈弓或肺動脈異常走行包繞（或壓迫）氣管食道的結構；double aortic arch 是最常見的症狀性血管環，aortic coarctation 不在此類中。** 判讀分水嶺一：**最常見症狀性＝double arch；最常見變異但多無症狀＝aberrant right subclavian artery**；判讀分水嶺二：**pulmonary sling＝左肺動脈起自右肺動脈繞氣管後，coarctation 不是血管環成因**——考點就在排除 coarctation。
 
 ## Summary

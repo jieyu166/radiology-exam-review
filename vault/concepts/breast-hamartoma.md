@@ -13,6 +13,11 @@ dateRev: 2026-07-10
 
 # breast-hamartoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-hamartoma-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-hamartoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-hamartoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Breast hamartoma（乳房錯構瘤／fibroadenolipoma）＝良性局部發育性 pseudotumor，含脂肪 + 纖維腺體組織之混合；乳攝典型「breast-within-a-breast」外觀（界清混合密度腫塊 + 周圍受壓正常組織形成 pseudocapsule）；質地柔軟、可壓縮（非堅硬）；典型表現者為 BI-RADS 2 不需切片。** 判讀分水嶺：**混合密度（含脂肪）界清腫塊 + pseudocapsule ＝ hamartoma；US 常與周邊組織融合、界不清、可壓縮；phyllodes 無內部脂肪且快速增大；fibroadenoma 可互相誤認；罕與 PTEN hamartoma tumor syndrome（Cowden）相關——後者乳癌終身風險高。**
 
 ## Summary

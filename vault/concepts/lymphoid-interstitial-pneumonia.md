@@ -15,6 +15,11 @@ dateRev: 2026-07-12
 
 # lymphoid-interstitial-pneumonia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-lymphoid-interstitial-pneumonia-v1.png]]
+> [[summary-graphics/images/remaining-rootch-lymphoid-interstitial-pneumonia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-lymphoid-interstitial-pneumonia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **兒童AIDS的額外定義疾病（AIDS-defining illness）記憶要點：反覆細菌感染與LIP（淋巴性間質性肺炎）——LIP是兒童AIDS第二常見之AIDS-defining疾病，好發於CD4+計數相對較高之兒童，與成人AIDS常見之肺部伺機性感染型態不同。**
 
 **LIP 的招牌組合是毛玻璃混濁「合併囊性病灶」——薄壁囊腫伴隨毛玻璃樣變化，是與其他間質性肺炎最重要的鑑別點。**

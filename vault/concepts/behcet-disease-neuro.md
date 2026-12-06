@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # behcet-disease-neuro
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-behcet-disease-neuro-v1.png]]
+> [[summary-graphics/images/remaining-nma-behcet-disease-neuro-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-behcet-disease-neuro|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **神經貝西氏症實質病灶最常侵犯腦幹；STATdx 進一步細分為中腦 > 橋腦 > 基底核 > 視丘 > 白質，故 2018-291「最常侵犯部位」答案為中腦（A），與官方原答案一致。**
 
 ## Summary

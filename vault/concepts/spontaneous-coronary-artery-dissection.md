@@ -15,6 +15,11 @@ same:
 
 # spontaneous-coronary-artery-dissection
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-spontaneous-coronary-artery-dissection-v1.png]]
+> [[summary-graphics/images/remaining-transfer-spontaneous-coronary-artery-dissection-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-spontaneous-coronary-artery-dissection|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **SCAD 是「非動脈粥樣硬化、非醫源性、非外傷」的心外膜冠狀動脈剝離，好發於年輕至中年女性，是年輕女性與周產期心肌梗塞的重要成因（可造成 ACS 到猝死的全譜表現）。判讀分水嶺：SCAD 最常侵犯「中段至遠段」小口徑血管（proximal 受侵犯 <10%），這與導管攝影/CCTA 的空間解析度限制交織——CCTA 對「近段」較大血管診斷力最佳；而 CCTA 的關鍵優勢正是能非侵入性地評估「血管壁」並直接顯示「壁內血腫(intramural hematoma)」，這是相對於單看管腔的導管攝影的加分點。此外因與 fibromuscular dysplasia(FMD)高度共病，指引建議對所有 SCAD 病患做「腦到骨盆(brain-to-pelvis)」的血管影像篩檢。**
 
 ## Summary

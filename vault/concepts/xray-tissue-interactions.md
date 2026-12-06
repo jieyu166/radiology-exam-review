@@ -17,6 +17,11 @@ nonImagingReason: X光光子與組織作用機轉之物理，非影像判讀
 
 # xray-tissue-interactions
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-xray-tissue-interactions-v1.png]]
+> [[summary-graphics/images/remaining-other-xray-tissue-interactions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-xray-tissue-interactions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **診斷X光能量範圍（~30-150 keV）內、與軟組織作用，主要機轉是康普頓散射（Compton scattering）——這是因為軟組織為低原子序，光電效應在此能量範圍已不主導；成對發生需>1.022 MeV遠超診斷範圍；瑞利散射僅佔少數。記憶鉤：診斷範圍軟組織＝康普頓當家。**
 
 ## Summary

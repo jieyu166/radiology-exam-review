@@ -1,6 +1,7 @@
 ---
 name: 2-Hydroxyglutarate (2-HG) MRS in IDH-mutant Glioma
-subspecialty: [NR]
+subspecialty:
+  - NR
 source_concept: "[[concepts/2-hydroxyglutarate-idh-mutant-glioma]]"
 source_sha256: 1605807617b215656831c2c84756710f28a89cedf4e92015694a5b13d230060f
 publish: false

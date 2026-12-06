@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # balloon-catheter-compliance
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-balloon-catheter-compliance-v1.png]]
+> [[summary-graphics/images/remaining-other-balloon-catheter-compliance-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-balloon-catheter-compliance|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **血管介入使用氣球導管時，「低順應性氣球(low compliance balloon)用於大血管(large vessel)」造成血管破裂的風險最高——低順應性氣球擴張時直徑變化小、但充氣壓力上升快且高，於大血管中若氣球尺寸略有誤判或血管壁薄弱，容易因局部高壓造成血管壁破裂。** 判讀分水嶺：**低順應性氣球(low compliance)特性是充氣壓力增加時直徑變化很小（幾乎維持設定尺寸），故可耐受高壓精確擴張，但也代表若尺寸選擇錯誤時無法「自我讓步」而直接以高壓力傳遞至血管壁;用於大血管時因血管壁本身張力及氣球所需充氣量較大，破裂風險較低順應性氣球用於小血管更高（小血管操作者通常更謹慎控制壓力，且血管彈性回縮空間相對存在）。**
 
 ## Summary

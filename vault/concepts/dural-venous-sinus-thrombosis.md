@@ -17,6 +17,11 @@ same:
 
 # dural-venous-sinus-thrombosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png]]
+> [[summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腦靜脈竇血栓(CVST)的影像分「直接看到血栓」與「間接的實質變化」兩條線。直接徵象陷阱多：急性血栓在 NCCT 高密度、在 T2 反而低訊號→像正常 flow void 易漏診,要靠顯影的 empty delta 或 T2*/SWI blooming 揭露。** 判讀分水嶺一：**靜脈梗塞「不依動脈分布」且常出血**——這是與動脈中風的關鍵差異;分水嶺二：**橫竇發育不全(常左側)與 arachnoid granulation 會模擬血栓**;分水嶺三：**DWI 並非萬用,血栓不一定擴散受限**（「DWI 全看得到」是錯誤敘述）。
 
 ## Summary

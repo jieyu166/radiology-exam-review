@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # bronchiolitis-classification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png]]
+> [[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **細支氣管炎典型CT三徵象是支氣管壁增厚、細支氣管擴張、馬賽克灌注不良——「周淋巴管性微小結節(perilymphatic micronodules)」屬於淋巴路徑病變(如類肉瘤病)，不是細支氣管炎的典型表現。濾泡性細支氣管炎(follicular bronchiolitis)的病因是膠原血管病/免疫缺乏，不是黴菌感染。**
 
 ## Summary（典型CT特徵）

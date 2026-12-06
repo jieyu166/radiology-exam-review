@@ -13,6 +13,11 @@ dateRev: 2026-07-05
 
 # multicystic-dysplastic-kidney
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-multicystic-dysplastic-kidney-v1.png]]
+> [[summary-graphics/images/remaining-bph-multicystic-dysplastic-kidney-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-multicystic-dysplastic-kidney|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **MCDK 與水腎的分水嶺就在「囊之間通不通」：MCDK 的多顆大小不一囊彼此『不相通』、最大囊在周邊、患腎完全無功能；水腎的『囊』（擴張腎盞）大小均勻、向中央『相通』、最大者為中央腎盂。別把 MCDK 當水腎追蹤。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # axillary-lymph-node-levels
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-axillary-lymph-node-levels-v1.png]]
+> [[summary-graphics/images/remaining-bph-axillary-lymph-node-levels-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-axillary-lymph-node-levels|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腋窩淋巴結分level以胸小肌(pectoralis minor)為解剖界標：Level I位於胸小肌下緣外側（下方）、Level II位於胸小肌深面（正後方）、Level III位於胸小肌上緣內側（上方）——「I在下外、II在後、III在上內」是記憶口訣。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # breast-sarcoidosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-sarcoidosis-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-sarcoidosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-sarcoidosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房類肉瘤病（breast sarcoidosis）是全身性非乾酪化肉芽腫疾病在乳房的表現，罕見（占所有 sarcoidosis <1%）、多為疾病晚期、極少為初發表現。判讀分水嶺有二：其一，最常見的影像所見是「腋下／乳內淋巴結腫大」而非乳房實質腫塊——故考題若說「淋巴結腫大罕見」即為錯；其二，一旦形成乳房腫塊，可呈毛刺狀（perigranulomatous 纖維化）而酷似乳癌，且 sarcoid 可與乳癌並存，因此不規則腫塊或可疑淋巴結幾乎都需影像導引切片排除惡性。孤立性乳房實質侵犯極為罕見，見到疑似病灶務必回頭找胸腔／他處證據。**
 
 ## Summary

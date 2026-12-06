@@ -14,6 +14,11 @@ concepts:
 
 # smoke-lung
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-smoke-lung-v1.png]]
+> [[summary-graphics/images/remaining-chcv-smoke-lung-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-smoke-lung|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **吸菸相關肺病橫跨「氣道—氣腫—間質」連續譜，分流靠分布：上肺想 centrilobular 氣腫/RB-ILD/PLCH，下肺想 AMP（原 DIP）/IPF，subpleural 想 paraseptal 氣腫/SRIF。** 判讀分水嶺一：**SR-ILD 第一組（直接吸菸相關）**：AEP、RB/RB-ILD、AMP（原 DIP）、PLCH、SRIF；**第二組（強烈關聯、非純吸菸）**：IPF、CPFE；LAM 不屬此譜。判讀分水嶺二：術語更新——**DIP 現稱 AMP（alveolar macrophage pneumonia）**，與 RB-ILD 同屬巨噬細胞堆積譜系。本筆記整理自 Dulcich RG 2026 綜述。[^1]
 
 ## Summary

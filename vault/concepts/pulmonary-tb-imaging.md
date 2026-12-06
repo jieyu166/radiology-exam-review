@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # pulmonary-tb-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-tb|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Primary TB 最常見影像為 mediastinal/hilar lymphadenopathy；post-primary（reactivation）TB 特徵為上肺區 consolidation 與 cavitation；Primary TB 的 cavitation 並「不」以上肺為主（空洞在 primary TB 少見，上肺優勢為 post-primary 特徵）。**
 
 ## Summary

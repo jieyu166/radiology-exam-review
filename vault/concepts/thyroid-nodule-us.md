@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # thyroid-nodule-us
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-thyroid-nodule-us-v1.png]]
+> [[summary-graphics/images/remaining-other-thyroid-nodule-us-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-thyroid-nodule-us|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **甲狀腺結節的惡性警示訊號記「明暗界微異」：明顯低回音（markedly hypoechoic）、高聳（taller-than-wide）、邊緣不規則/毛刺、微鈣化（microcalcifications）、腺外延伸——「多發」和「腫大」本身反而不算警示。** 判讀分水嶺一：**markedly hypoechoic / taller-than-wide / microcalcifications / 不規則邊緣 / 腺外延伸＝TI-RADS 可疑特徵**；判讀分水嶺二：**多結節甲狀腺腫（多發 + 腫大）本身不增加每顆結節的惡性機率，不屬可疑特徵——常見陷阱**。
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # pulmonary-stenosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pulmonary-stenosis-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pulmonary-stenosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pulmonary-stenosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺動脈瓣狹窄的三個影像要素（狹窄瓣、RV 肥厚、近端肺動脈狹窄後擴張）形成因果鏈：瓣口窄→噴流→RV 後負荷↑→RV 肥厚，同時噴流優先衝入左肺動脈→左側狹窄後擴張。** 判讀分水嶺一：**三要素皆是 MRI 特徵，考「以上皆是」**；判讀分水嶺二：**狹窄後擴張偏左（噴流方向），X 光上 Chen sign＝左肺底血管充盈＞右**。記憶鉤：因果鏈「窄瓣→噴流偏左→左動脈大，RV 撐著後負荷→越來越厚」。
 
 ## Summary

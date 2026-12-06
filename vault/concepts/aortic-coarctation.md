@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # aortic-coarctation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-aortic-coarctation-v1.png]]
+> [[summary-graphics/images/remaining-bph-aortic-coarctation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-aortic-coarctation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **主動脈縮窄判讀分水嶺：縮窄好發於 isthmus（峽部，左鎖骨下動脈遠端／ductus 附近）。分型記時序——preductal（infantile，導管前型）依賴 PDA 供應遠端血流、多在嬰兒期表現、常合併其他心內畸形；postductal（adult，導管後型）為短段狹窄、常晚期才被發現而非嬰兒期。合併症含顱內 berry aneurysm（2.5–10%）、SAH；側支經 subclavian→internal mammary（內乳）→intercostal，造成 inferior rib notching（Roesler 徵，<5 歲罕見）；CXR 有 figure-3 徵。故「post-ductal type presents in infancy（導管後型於嬰兒期表現）」為錯誤敘述。**
 
 ## Summary

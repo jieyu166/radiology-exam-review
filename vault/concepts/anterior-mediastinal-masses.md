@@ -15,6 +15,11 @@ same:
 
 # anterior-mediastinal-masses
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png]]
+> [[summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **前縱膈腔腫瘤口訣「4 T's」：Thymoma（胸腺瘤）、Teratoma/生殖細胞瘤、Thyroid（胸骨後甲狀腺腫goiter）、Terrible lymphoma（淋巴瘤）。神經源性腫瘤（neurogenic tumor）好發於「後縱膈」（脊椎旁），不是前縱膈——這是本題陷阱。**
 
 ## Summary

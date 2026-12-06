@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # fluoroscopy-spatial-resolution-calculation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-fluoroscopy-spatial-resolution-calculation-v1.png]]
+> [[summary-graphics/images/remaining-other-fluoroscopy-spatial-resolution-calculation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-fluoroscopy-spatial-resolution-calculation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **數位影像極限空間解析度（lp/mm）計算兩步：①pixel size = FOV ÷ matrix；②極限解析度 = 1 ÷ (2 × pixel size)——依 Nyquist 抽樣定理，分辨一組 line pair（一亮一暗）至少需 2 個 pixel 寬度，故要「除以 2」。** 判讀分水嶺：**別忘了「÷2」（Nyquist）——只取 1/pixel size 會高估一倍；且這是「取樣/顯示」上限，實際解析度還受焦點大小、幾何放大等限制。**
 
 ## Summary

@@ -16,6 +16,11 @@ dateRev: 2026-07-05
 
 # ultrasound-fresnel-fraunhofer-zone
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-fresnel-fraunhofer-zone-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-fresnel-fraunhofer-zone-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-fresnel-fraunhofer-zone|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波波束以「焦點(focal point)」為界分兩區：焦點近端（proximal）為 near field＝Fresnel zone，波束收斂；焦點遠端（distal）為 far field＝Fraunhofer zone，波束發散。判讀分水嶺：Fraunhofer＝遠場(far field)、Fresnel＝近場(near field)——記住「F­raun­hofer→Far」即可作答。**
 
 ## Summary

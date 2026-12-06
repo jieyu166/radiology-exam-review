@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # pulmonary-artery-sarcoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-pulmonary-artery-sarcoma-v1.png]]
+> [[summary-graphics/images/remaining-rootch-pulmonary-artery-sarcoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-pulmonary-artery-sarcoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺動脈肉瘤是極罕見的原發血管惡性腫瘤，好發於中央或周邊肺動脈，偶可延伸至更小的血管與微血管；因其常酷似肺栓塞（PE）但為腫瘤性血栓，胸部平片常無異常，CECT 上關鍵是看到中央或周邊肺動脈內的填充缺損並「合併強化」——強化是與單純血栓性肺栓塞區分的重要線索。**
 
 ## Summary

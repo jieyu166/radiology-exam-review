@@ -14,6 +14,11 @@ same:
 
 # coronary-artery-aneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-coronary-artery-aneurysm-v1.png]]
+> [[summary-graphics/images/remaining-transfer-coronary-artery-aneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-coronary-artery-aneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **冠狀動脈瘤（CAA）定義為血管節段直徑至少為鄰近正常動脈節段的1.5倍；成人「giant」CAA定義為直徑超過5 cm，兒童則以>8 mm為界。動脈粥樣硬化為CAA最常見病因（占成人至少50%），且動脈粥樣硬化性CAA通常呈囊狀或紡錘狀，發炎後（postinflammatory，如川崎病）CAA則以紡錘狀為主。**
 
 ## Summary

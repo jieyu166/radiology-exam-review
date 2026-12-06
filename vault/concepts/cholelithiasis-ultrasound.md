@@ -12,6 +12,11 @@ dateRev: 2026-07-12
 
 # cholelithiasis-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-cholelithiasis-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-cholelithiasis-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-cholelithiasis-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **膽結石超音波典型三聯徵：echogenic foci + posterior acoustic shadow + gravity-dependent movement。Comet-tail artifact 非膽結石典型表現，而是 adenomyomatosis 的特徵。**
 
 ## Summary

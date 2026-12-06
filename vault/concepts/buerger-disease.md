@@ -10,6 +10,11 @@ aliases:
 dateRev: 2026-07-12
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-buerger-disease-v1.png]]
+> [[summary-graphics/images/remaining-transfer-buerger-disease-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-buerger-disease|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Buerger disease（thromboangiitis obliterans）**是慢性、非動脈粥狀硬化性、發炎性血栓性動脈炎，好發於年輕男性吸菸者。
 
 ## Summary

@@ -16,6 +16,11 @@ dateRev: 2026-06-19
 
 # contrast-enhanced-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png]]
+> [[summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-contrast-enhanced-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 血管期微泡原理可共用；不涵蓋肝腫瘤 washout 分類或完整 CEUS LI-RADS。
+
 **CEUS 的微氣泡是「純血池對比劑」——氣泡不穿血管壁、不進間質，這一點與 CT/MR 對比劑根本不同。** 氣體核心＋脂質外殼在低機械指數下共振產生諧波訊號，用完即散不經腎臟代謝，因此無腎毒性、無輻射、可重複施打。限制面：深部組織衰減穿透受限、一次只能評估一個病灶、操作者依賴，且高 MI 會破壞氣泡。記憶鉤：「氣泡留在血管裡，腎臟放假去」——純血池、免腎毒。
 
 ## Summary

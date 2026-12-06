@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # bowel-wall-us-gut-signature
 
+> [!info] Summary 圖・待醫師覆核
+> ![腸壁超音波五層 gut signature](https://img-hosting.jieyu166.workers.dev/i/upiD86y.png)
+> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/upiD86y.png) · [[concepts/bowel-wall-layers|圖片與引用來源]]
+> 共用腸壁五層回音參考圖，待醫師覆核；不取代本篇組織學界面與厚度條件。
+
 **超音波上正常腸壁呈「5 層交替之高回音/低回音同心圓環（gut signature）」，而非單純一圈高回音——由內而外：淺層黏膜(高)、黏膜肌層(低)、黏膜下層(高，最厚)、固有肌層(低)、漿膜(高)。正常小腸壁 ≤3 mm、大腸壁 ≤4 mm；經腹超音波視野較廣，評估腸道病灶優於經陰道超音波。** 判讀分水嶺：**看到「交替 5 層」＝正常分層保留；分層消失（loss of stratification）提示穿壁性病變（缺血/腫瘤/重度發炎）；分層保留 + target/halo 傾向發炎性（Crohn/感染）。**
 
 ## Summary

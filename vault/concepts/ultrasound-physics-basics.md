@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # ultrasound-physics-basics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-physics-basics-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-physics-basics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-physics-basics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波傳導速率：空氣最慢、骨頭最快（軟組織約 1540 m/s）;診斷頻率 1-20 MHz;高頻＝解析度佳但穿透淺（不能看深部）;調整 focal zone 可改善 lateral resolution。** 判讀分水嶺：**速率 空氣(~330)<軟組織(~1540)<骨(~4080 m/s);高頻探頭穿透淺、適合表淺構造,低頻穿透深;聚焦區（focal zone）為波束最窄處→lateral resolution 最佳,可調聚焦深度對準目標。**
 
 ## Summary

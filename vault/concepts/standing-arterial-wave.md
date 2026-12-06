@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # standing-arterial-wave
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-angiography-standing-wave-v1.png]]
+> [[summary-graphics/images/remaining-other-angiography-standing-wave-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-standing-arterial-wave|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 共用暫時性規則動脈波紋與 FMD 鑑別核心；不把所有波紋均判為良性。
+
 **Standing（或 stationary）arterial wave 是罕見、良性的血管攝影現象，見於『各處周邊動脈』（並非僅侷限下肢），為導管誘發動脈痙攣與對比劑分層流動偽影所致，無病理意義。** 判讀分水嶺：**表現為沿動脈『規則、對稱、等間隔』的多發鋸齒狀/波浪狀凹痕（sinusoidal）；較常見於傳統血管攝影（導管相關機轉），亦可見於 CTA/MRA；有時被誤認為 fibromuscular dysplasia（FMD）——但 FMD 之 string-of-beads 較不規則/不對稱。**
 
 ## Summary

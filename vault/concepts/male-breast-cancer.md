@@ -12,6 +12,11 @@ dateRev: 2026-07-03
 
 # male-breast-cancer
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png]]
+> [[summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-gynecomastia-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **男性乳癌預後與『同齡同分期』女性相近——並非較好;但男性常較晚期診斷（症狀少報），平均診斷年齡 60-64 歲、晚於女性;典型呈乳暈下無鈣化腫塊。** 判讀分水嶺：**Klinefelter 症候群增加風險;乳房攝影／US 見偏心於乳暈下的不規則腫塊,常被同時存在的男性女乳症（gynecomastia）遮蔽;鈣化較女性乳癌少且較粗;預後等同同齡同期女性,延遲診斷才是存活差異主因。**
 
 ## Summary

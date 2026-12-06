@@ -12,6 +12,11 @@ dateRev: 2026-07-01
 
 # gynecomastia-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png]]
+> [[summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-gynecomastia-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **男子女乳症（gynecomastia）主要位置在乳暈下方（subareolar），可以是左右不對稱，並非必定對稱分布。**
 
 **男子女乳症（gynecomastia）＝男性乳房因『導管增生 + 間質增生』之非腫瘤性腫大，位於乳暈下（subareolar）、以乳頭為中心呈扇形/火焰形，融入周邊脂肪；可單側或左右不對稱（非必對稱）。** 判讀分水嶺：**subareolar 為中心 + 融入脂肪＝gynecomastia；偏離乳頭（eccentric）/後緣凸出/毛刺 → 疑男性乳癌須切片；假性男子女乳（pseudogynecomastia）＝純脂肪無導管/間質、乳攝呈輻射透亮；mammogram/US NPV 近 100%，影像符合者不需切片。**

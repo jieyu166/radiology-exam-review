@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # diabetic-mastopathy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-diabetic-mastopathy-v1.png]]
+> [[summary-graphics/images/remaining-bph-diabetic-mastopathy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-diabetic-mastopathy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Diabetic mastopathy（糖尿病乳腺病變）是一種少見的良性乳房疾病，發生於長期胰島素依賴型糖尿病（type 1 或 type 2 insulin-dependent DM）病人，病理特徵為 lymphocytic mastitis（淋巴球性乳腺炎）合併 stromal fibrosis（間質纖維化）。臨床表現為大而無痛之「硬」塊，與乳癌臨床難以區分。** 判讀分水嶺：**超音波典型為 irregular hypoechoic mass 伴「顯著後方聲影（marked posterior acoustic shadowing）」——後方聲影反映病灶質地堅硬緻密，因此本病是「硬」而非「軟」的低回音病灶；把它當成「hypoechoic soft lesion」是錯誤描述。影像可與乳癌高度相似，須靠病史（長期胰島素依賴型 DM）＋core biopsy 確診而非誤判為惡性。**
 
 ## Summary

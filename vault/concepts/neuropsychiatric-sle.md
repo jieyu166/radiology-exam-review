@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # neuropsychiatric-sle
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/npsle-imaging-v1.png]]
+> [[summary-graphics/images/npsle-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-neuropsychiatric-sle|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **神經精神性SLE(NPSLE)的典型影像：新發梗塞(血栓/血管炎/抗磷脂抗體)、局部T2/FLAIR高訊號病灶、以及可逆性廣泛白質變化(如PRES)。腦膿瘍(brain abscess)並非ACR NPSLE定義項目——雖可因心臟瓣膜黴菌性栓子續發，但非NPSLE本身之典型表現，本題陷阱。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # endoleak
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-endoleak-v1.png]]
+> [[summary-graphics/images/remaining-transfer-endoleak-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-endoleak|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **EVAR 後漏血的「從哪進來」決定型別：I＝端點沒封好、II＝側枝回流（最常見）、III＝接合處或fabric破孔、IV＝本身多孔、V＝瘤囊脹大但找不到漏。** 判讀分水嶺：高壓危險型需處理＝**I 和 III**；type II 最常見、壓力低、多觀察即可。記憶鉤：I（入口端點）、II（側枝 In-flow）、III（接合破損）、IV（孔洞 porosity）——依「誰讓血進來」排序。
 
 ## Summary

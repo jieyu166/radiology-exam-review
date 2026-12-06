@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # breast-mri-kinetics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-mri-kinetics-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-mri-kinetics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-mri-kinetics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房 MRI 動態曲線的判讀關鍵在「延遲期」——三型中 washout 最可疑，但定義門檻是 >10%，不是 >20%。** 早期峰值約在注射後 2–3 分鐘；延遲期：persistent（續升，偏良性）→ plateau（平台，良惡皆可）→ washout（峰後降 >10%，惡性常見）。記憶鉤：**「wash『out』→洗掉→惡性洗光光」**；另外 1H-MRS choline 峰升高代表細胞增生，也是惡性指標。
 
 ## 放射科醫師影像判讀重點

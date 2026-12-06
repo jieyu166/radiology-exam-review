@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # mri-larmor-precession
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-larmor-precession-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-larmor-precession-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-larmor-precession|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Larmor 方程式 ω₀ = γB₀ 描述質子磁矩向量（magnetic moment）繞外加靜磁場 B₀ 進動（precession）的角頻率——進動路徑呈『圓錐狀』環繞 B₀ 軸（如陀螺般錐狀擺動），與磁矩向量維持固定夾角，而非任意平面的擺動或偏離 B₀ 軸的路徑。** 判讀分水嶺：**磁矩 μ 因外加磁場而繞 B₀ 軸『圓錐狀』掃描（wobble/陀螺進動）；進動頻率正比於 B₀（場愈強、進動愈快）；正確方向＝與 μ 呈固定張角、繞 B₀ 軸連續圓形旋轉。**
 
 ## Summary

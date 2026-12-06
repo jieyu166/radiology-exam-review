@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # cerebral-infarction-fogging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png]]
+> [[summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **「fogging of a cerebral infarction」（腦梗塞霧化現象）是指在梗塞後第二週左右，CT上原本的低密度區或MRI T2訊號減損暫時恢復至接近正常，造成誤判為病灶消失或漏診；此現象約發生於50%病例，於CT上可靜脈注射對比劑後藉由增強來界定真正梗塞範圍以避免誤判。**
 
 ## Summary

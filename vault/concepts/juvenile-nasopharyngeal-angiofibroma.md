@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # juvenile-nasopharyngeal-angiofibroma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-juvenile-nasopharyngeal-angiofibroma-v1.png]]
+> [[summary-graphics/images/remaining-bph-juvenile-nasopharyngeal-angiofibroma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-juvenile-nasopharyngeal-angiofibroma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **青少年鼻咽血管纖維瘤（JNA）＝青春期男性、起源於蝶顎孔（sphenopalatine foramen）之良性、富血管、無包膜、局部侵犯性腫塊，反覆鼻出血 + 翼齶窩（PPF）增寬 + 上頜竇後壁前弓（Holman-Miller/antral sign）。主要供血為同側『內頷動脈（IMA，ECA 分支）』遠端分支。** 判讀分水嶺：**主要供血＝同側 IMA 遠端（sphenopalatine/descending palatine/posterior superior alveolar）；次要＝ascending pharyngeal；範圍大侵犯顱底/顱內或對側供血時，須考慮 ICA 分支（vidian 等）參與——術前血管攝影評估供血 + 栓塞是關鍵。**
 
 ## Summary

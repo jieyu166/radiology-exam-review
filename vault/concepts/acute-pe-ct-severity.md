@@ -13,6 +13,11 @@ dateRev: 2026-07-12
 
 # acute-pe-ct-severity
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-acute-pe-ct-severity-v1.png]]
+> [[summary-graphics/images/remaining-chcv-acute-pe-ct-severity-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-acute-pe-ct-severity|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CT上判斷高風險（high risk）急性肺栓塞最準確的徵象是右心室/左心室比值（RV/LV ratio）大於1.0，反映右心室壓力負荷與功能障礙；此為預測早期死亡率最可靠之CT徵象，優於單純肺動脈徑擴大或右室游離壁增厚等其他表現。**
 
 ## Summary

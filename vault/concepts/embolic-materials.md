@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # embolic-materials
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-embolic-materials-v1.png]]
+> [[summary-graphics/images/remaining-other-embolic-materials-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-embolic-materials|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **栓塞材料依作用時間分為暫時性（如Gelfoam，數週內被吸收）與永久性（如polyvinyl alcohol/PVA、isobutyl-2-cyanoacrylate/IBC、絕對酒精）；十二指腸出血栓塞治療常用材料為Gelfoam、PVA顆粒與微線圈，Lipiodol並非栓塞材料，而是化療栓塞用之油性顯影劑/藥物載體。**
 
 ## Summary

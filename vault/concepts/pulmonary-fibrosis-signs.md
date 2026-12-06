@@ -18,6 +18,11 @@ same:
 
 # pulmonary-fibrosis-signs
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png]]
+> [[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-honeycombing-lung|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HRCT 纖維化四要素（reticulation、honeycombing、traction bronchiectasis、volume loss）中，蜂巢肺是晚期終點，牽引性支氣管擴張才是早期且預後更敏感的指標。** 判讀分水嶺一：**honeycombing＝subpleural 共壁簇狀小囊（1–3 mm 壁、單層即足）＝established fibrosis，但預後關聯弱**。判讀分水嶺二：**traction bronchiectasis 分三級（周邊→中央→兩者皆有），進展與 mortality 相關，優於 honeycombing 作為預後指標**。判讀分水嶺三：**Gatlin gun sign＝單平面像蜂巢肺，換平面才知是支氣管擴張**，提醒多平面驗證。
 
 ## Summary

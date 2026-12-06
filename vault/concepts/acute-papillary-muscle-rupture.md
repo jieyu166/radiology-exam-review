@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # acute-papillary-muscle-rupture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-acute-papillary-muscle-rupture-v2.png]]
+> [[summary-graphics/images/remaining-transfer-acute-papillary-muscle-rupture-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-acute-papillary-muscle-rupture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **急性乳突肌斷裂＝心肌梗塞後 2–7 天的災難性併發症：突發嚴重「急性」二尖瓣逆流 → 因為是急性，左心房/左心室來不及擴大，血流直衝回未擴張的左心房 → 立刻肺水腫。所以胸片最常見表現是「肺水腫」，不是左心房或左心室擴大。** 判讀鉤：急性 MR ＝肺水腫（尤其不對稱右上肺葉水腫，逆流噴射指向右上肺靜脈）；慢性 MR 才有左心房/左心室擴大。
 
 ## Summary

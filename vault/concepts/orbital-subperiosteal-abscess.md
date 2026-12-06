@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # orbital-subperiosteal-abscess
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-orbital-subperiosteal-abscess-v1.png]]
+> [[summary-graphics/images/remaining-bph-orbital-subperiosteal-abscess-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-orbital-subperiosteal-abscess|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **眼眶骨膜下膿瘍最常繼發於篩竇炎，膿液沿最薄的 lamina papyracea 蔓延，積聚於內側 extraconal space，使內直肌與眼球向外移位。** 判讀分水嶺一：**最常見部位＝medial extraconal（篩竇旁、lamina papyracea 內側）**；判讀分水嶺二：**Chandler 分期 III；CT 見骨膜下低密度積液＋周邊強化＋眼球移位**，可進展至視力威脅。記憶鉤：篩竇→紙板（lamina papyracea）→骨膜下→內直肌被推開→眼球外偏。
 
 ## Summary

@@ -17,6 +17,11 @@ dateRev: 2026-07-05
 
 # left-ventricular-aneurysm-vs-pseudoaneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm-v1.png]]
+> [[summary-graphics/images/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心肌梗塞後左心室膨出（outpouching）分兩種：真性動脈瘤（true aneurysm）瘤壁完整保有三層（心內膜、心肌、心外膜，僅纖維化變薄），有「寬頸（wide neck）」、好發於前壁／心尖，破裂風險低；假性動脈瘤（pseudoaneurysm）是心室游離壁破裂被沾黏心包／血栓包住，瘤壁「不含心肌」（僅心外膜＋心包＋血栓），有特徵性的「窄頸（narrow neck）」、好發於下壁／後外側壁，30–45% 會破裂。判讀分水嶺就是「頸部寬窄」：CT／MR 上量測破口（頸）直徑與瘤體最大徑之比，<0.5（多為 0.25–0.5）＝假性；寬頸＝真性——這正是本題正解 D 的依據。**
 
 ## Summary

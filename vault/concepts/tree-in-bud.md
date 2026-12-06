@@ -16,6 +16,11 @@ same:
 
 # tree-in-bud
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-tree-in-bud-v1.png]]
+> [[summary-graphics/images/remaining-chcv-tree-in-bud-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-tree-in-bud|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **樹芽徵（tree-in-bud）是 CT 上細支氣管或小肺動脈被充填後的空間輪廓，絕大多數來自小氣道感染（TB/NTM 最典型），少數是腫瘤微栓塞或 IV 藥物賦形劑堵塞小血管。** 記憶鉤：看到「發芽的樹枝」先想「小氣道被膿塞住了」，若有惡性病史且無感染線索，才轉換思路到「小血管被瘤栓堵住了」。判讀分水嶺一：**centrilobular 微結節 + 線狀分支（兩型）→ 氣道型（感染、分泌物、吸入）佔多數，最初描述於 endobronchial TB**；判讀分水嶺二：**血管型（tumor microemboli、IV talcosis）→ 隨機分布、惡性病史、無感染跡象時須考慮，易被漏看**。
 
 ## Summary

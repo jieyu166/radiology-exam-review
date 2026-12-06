@@ -9,6 +9,11 @@ aliases:
   - periurethral cyst
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png]]
+> [[summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-urethral-diverticulum|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Skene gland cyst** 來自 Skene（periurethral）導管的囊腫，為管泡狀（tubuloalveolar）結構，位於尿道遠端 2/3 的後外側。
 
 ## Summary

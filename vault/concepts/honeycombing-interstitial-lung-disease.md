@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # honeycombing-interstitial-lung-disease
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png]]
+> [[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-honeycombing-lung|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **蜂窩狀（honeycombing）代表「成熟、末期、不可逆的肺纖維化」——影像上是成叢、共享清楚囊壁的小囊（3-10 mm），典型分布於胸膜下與下肺。它是慢性間質性肺病（末期纖維化）的定義性表現，最常見病因為 UIP（usual interstitial pneumonia）。** 判讀分水嶺：**「胸膜下 + 下肺為主（apicobasilar gradient）」的蜂窩＝UIP pattern，可不需切片診斷；牽引性支氣管擴張（尤其 scleroderma+NSIP）可在軸位模擬蜂窩，需分辨。**
 
 ## Summary

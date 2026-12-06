@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # breast-spiculated-mass
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-spiculated-mass-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-spiculated-mass-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-spiculated-mass|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **毛刺狀腫塊（spiculated mass）的鑑別以惡性、術後疤痕、放射狀疤痕為主——反直覺的是黏液癌不在其中，因為它偏向圓形、邊界清楚。** 毛刺來自腫瘤牽拉周圍纖維組織，黏液腺癌因膠狀基質反而推開邊界形成光滑圓形。記憶鉤：**「毛刺拉≠黏液推——黏液癌邊界清楚」**；radial scar（複雜硬化病灶）和 tubular carcinoma 都是典型毛刺，也是重要鑑別。
 
 ## Summary

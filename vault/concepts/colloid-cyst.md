@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # colloid-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-colloid-cyst-v1.png]]
+> [[summary-graphics/images/remaining-nma-colloid-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-colloid-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **膠樣囊腫三個「2/3」與「大多」記憶：大多位於Monro氏孔、約2/3於非顯影CT呈高密度、約2/3於T1WI呈高訊號。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # ovarian-lesion-t2-signal
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-ovarian-lesion-t2-signal-v1.png]]
+> [[summary-graphics/images/remaining-nma-ovarian-lesion-t2-signal-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-ovarian-lesion-t2-signal|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **卵巢/附件病灶以 T2 訊號（相對「骨盆肌肉」）分群：T2 與肌肉等訊號（相對偏低）＝endometrioma、fibroma/fibrothecoma、cystadenofibroma、struma ovarii；T2 高於肌肉＝hemorrhagic cyst、Krukenberg、mucinous cystic neoplasm。T2 偏低多因「纖維成分、慢性血鐵、或黏液/signet-ring」。** 判讀分水嶺：**若考題問「subacute 出血 T2 高或低」，答案取決 early/late——early subacute（細胞內 methemoglobin，3–7 天）T1 高/T2 低；late subacute（細胞外 metHb，1 週–數月）T1 高/T2「亦高」。含血病灶先定出血分期，勿一律當 T2 高或低。記憶鉤：纖維與 signet-ring 讓 T2 變暗；血的 T2 隨分期翻轉。**
 
 ## Summary

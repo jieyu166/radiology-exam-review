@@ -11,6 +11,11 @@ dateRev: 2026-07-02
 
 # bronchiolitis-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png]]
+> [[summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Bronchiolitis 為累及細支氣管（bronchioles）和/或肺泡管的發炎或纖維化；CT 幾乎總能顯示異常，包括 centrilobular micronodules、bronchial wall thickening、bronchiolar dilatation、mosaic attenuation；infectious bronchiolitis 為最常見類型。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # portal-vein-doppler
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-portal-vein-doppler-v1.png]]
+> [[summary-graphics/images/remaining-other-portal-vein-doppler-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-portal-vein-doppler|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **主門靜脈正常血流為順行（antegrade/hepatopetal，流向肝臟），於頻譜都卜勒基線上方呈現；正常波形為呈現輕微隨呼吸變化的相位性（phasic）波形，而非搏動性（pulsatile）、逆行（hepatofugal）或連續性（continuous）波形。**
 
 ## Summary

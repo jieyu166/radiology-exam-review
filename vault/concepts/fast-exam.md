@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # fast-exam
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-fast-exam-v1.png]]
+> [[summary-graphics/images/remaining-other-fast-exam-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-fast-exam|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **FAST 只問一個問題：「有沒有游離液體？」——腹腔積血或心包積血，不評估器官撕裂程度（那是 CT 的事）。** 標準四視窗空間順序：subxiphoid（心包）→ RUQ Morrison pouch（最敏感）→ LUQ 脾腎間 → suprapubic Douglas pouch；E-FAST 再加雙側胸廓查氣胸/血胸。記憶鉤：四窗由上往下掃——「心、右肝、左脾、骨盆」；陽性液體＋血流動力學不穩＝直送開刀，不等 CT。
 
 ## Summary

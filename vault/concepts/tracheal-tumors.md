@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # tracheal-tumors
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-tracheal-tumors-v1.png]]
+> [[summary-graphics/images/remaining-chcv-tracheal-tumors-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-tracheal-tumors|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **成人的氣管腫瘤多半是惡性的；良性最常見是 squamous cell papilloma（孤立性），惡性最常見是 squamous cell carcinoma 與 adenoid cystic carcinoma。** 記憶鉤：良性→多發/平滑/廣泛；惡性→單一/不規則/穿壁。Adenoid cystic 特點是「沿黏膜下潛行」，影像上範圍常比外觀更廣。判讀分水嶺一：**成人單一不規則氣管腔內腫塊 + 管壁外侵犯 → 惡性**；判讀分水嶺二：**多發 polypoid 結節（尤其兒童） → 先想 papillomatosis（HPV）**。
 
 ## Summary

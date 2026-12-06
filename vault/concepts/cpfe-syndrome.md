@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # cpfe-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cpfe-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cpfe-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cpfe-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CPFE＝『上肺氣腫＋下肺纖維化』常共存於吸菸者，被視為一個獨立疾病實體，凸顯單純把肺氣腫與纖維化二分的侷限;常合併肺高壓、預後差。** 判讀分水嶺：**上肺中央小葉/間隔旁肺氣腫＋下肺 UIP 或 NSIP 型纖維化;肺量測『假性正常』（氣腫使肺容積維持但 DLCO 顯著下降）;常合併嚴重肺高壓、肺癌風險高;非「只是兩種常見病剛好同時出現」,而是有共同（吸菸）易感性的獨立症候群。**
 
 ## Summary

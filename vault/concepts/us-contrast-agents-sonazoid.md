@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # us-contrast-agents-sonazoid
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-us-contrast-agents-sonazoid-v1.png]]
+> [[summary-graphics/images/remaining-other-us-contrast-agents-sonazoid-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-us-contrast-agents-sonazoid|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Sonazoid 為第二代超音波對比劑，具有獨特的 Kupffer phase（post-vascular phase）：約注射 10-15 分鐘後，微氣泡被肝臟庫佛氏細胞（Kupffer cell）吞噬而滯留，惡性病灶因缺乏 Kupffer cell 而呈現 defect。**
 
 ## Summary

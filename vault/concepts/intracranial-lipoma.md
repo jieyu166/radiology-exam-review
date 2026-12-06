@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # intracranial-lipoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-intracranial-lipoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-intracranial-lipoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-intracranial-lipoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **顱內脂肪瘤的成因是「腦膜原基(meninx primitiva)持續存在與分化不良」——這是「間質」組織來源(主要中胚層)，不是「來自所有3個胚層」的組織，這是本題判讀關鍵。**
 
 ## Summary

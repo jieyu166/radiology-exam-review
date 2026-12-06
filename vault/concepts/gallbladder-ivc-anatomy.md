@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # gallbladder-ivc-anatomy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-gallbladder-ivc-anatomy-v1.png]]
+> [[summary-graphics/images/remaining-other-gallbladder-ivc-anatomy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-gallbladder-ivc-anatomy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波上連接膽囊窩與下腔靜脈（IVC）的假想線＝肝臟『主葉裂（main lobar fissure；Cantlie line）』，內含中肝靜脈（MHV），是區分肝右葉與左葉的關鍵標誌；某些切面膽囊呈位於肝臟後方、IVC 前方的無回音構造。** 判讀分水嶺：**main lobar fissure 連接膽囊窩與 IVC/中肝靜脈、分肝左右葉；US 上為膽囊頸/窩至右門靜脈之高回音線；膽囊-IVC-主葉裂之空間關係需與 main portal vein、right hepatic vein、SMV 區分。**
 
 ## Summary

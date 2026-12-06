@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # cavitary-lung-lesions
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **會造成空洞性肺結節的口訣「CAVITY」：Cancer(鱗癌/轉移)、Autoimmune(Wegener/GPA、RA結節)、Vascular(septic emboli敗血性栓子)、Infection(TB、膿瘍、黴菌)、Trauma、Young(先天)。Lipoid pneumonia(脂質性肺炎)通常呈實質化/腫塊而『不』形成空洞——本題陷阱。**
 
 ## Summary

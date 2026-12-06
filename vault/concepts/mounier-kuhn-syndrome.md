@@ -15,6 +15,11 @@ dateRev: 2026-07-02
 
 # mounier-kuhn-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-mounier-kuhn-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-chcv-mounier-kuhn-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-mounier-kuhn-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Mounier-Kuhn syndrome（tracheobronchomegaly）為氣管與主支氣管的彈性纖維及平滑肌萎縮導致異常擴張；氣管直徑>3cm（男性）；可合併結締組織疾病如 Ehlers-Danlos syndrome；動態呼吸時氣管在呼氣期塌陷。**
 
 ## Summary

@@ -13,6 +13,11 @@ dateRev: 2026-07-10
 
 # pericardial-calcification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pericardial-calcification-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pericardial-calcification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pericardial-calcification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心包鈣化＝「發炎/出血後留下的鈣」——凡能造成心包炎或心包積血的病因都可能導致鈣化，反之非發炎性的肌炎（dermatomyositis）不在其列。** 記憶主軸：感染性心包炎（尤其結核，鈣化最厚最典型）、外傷/術後或抗凝血造成的心包積血、放射治療、尿毒症、膠原血管病、風濕性心臟病後遺、腫瘤侵犯、idiopathic。判讀分水嶺：**心包鈣化本身不等於縮窄性心包炎**——須合併縮窄/限制的生理表現才有診斷意義；CT 是偵測鈣化最敏感的模態。
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # primary-pericardial-malignancy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-primary-pericardial-malignancy-v1.png]]
+> [[summary-graphics/images/remaining-transfer-primary-pericardial-malignancy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-primary-pericardial-malignancy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心包原發惡性腫瘤中最常見的是「間皮瘤（mesothelioma）」；但心包腫瘤整體最常見的其實是轉移（metastasis）遠多於原發。判讀鉤：瀰漫性多發結節包覆心臟＋大量心包積液＋縮窄性生理 → 想到心包間皮瘤。** 分水嶺：問「原發惡性」＝mesothelioma；問「心包腫瘤整體最常見」＝轉移；血管肉瘤（angiosarcoma）則是最常見的原發「心臟（心肌）」惡性腫瘤，兩者部位不同勿混淆。
 
 ## Summary

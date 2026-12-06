@@ -13,6 +13,11 @@ dateRev: 2026-07-04
 
 # urethral-diverticulum
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png]]
+> [[summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-urethral-diverticulum|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **區分尿道憩室與其他尿道旁囊性病灶的關鍵，是「與尿道管腔直接相通（direct continuity with the urethral lumen）」——其他囊腫都不與尿道相通，且各有固定位置。**
 
 ## Summary

@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # cerebral-infarction-evolution
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png]]
+> [[summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **「Fogging effect(霧化效應)」是腦梗塞演變的陷阱：亞急性期(約發病第2週)梗塞區在CT一過性回到接近正常密度(hypoattenuation暫時消失)、MR T2訊號一過性減低，使梗塞『看似消失』而易漏診。發生於約發病後6-36天(中位10天)、約50%病人。**
 
 ## Summary

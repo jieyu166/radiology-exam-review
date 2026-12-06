@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # thymic-hyperplasia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png]]
+> [[summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-thymic-hyperplasia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **正常胸腺會隨年齡「退化並被脂肪取代、但保持原本輪廓」；面對壓力（化療、放療、感染、燒傷、類固醇、手術）時胸腺會「先縮小」（可小至原體積的 40%），恢復期才「反彈長大」（rebound hyperplasia，9 個月內回到原大小、甚至可再大 50%）。** 判讀分水嶺：**增生＝瀰漫對稱、輪廓平滑、脂肪與淋巴組織細緻混合、順應鄰近結構（前肋、心緣）、chemical-shift 反相位訊號下降；腫瘤／復發＝結節狀輪廓、壞死或鈣化、強化、指壓變形鄰近血管**。年齡形態：**<5 歲呈四邊形凸緣，長大後轉三角形（arrowhead）並邊緣變直或凹**。
 
 ## Summary

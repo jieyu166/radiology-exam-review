@@ -12,6 +12,11 @@ dateRev: 2026-07-01
 
 # coronary-fistula
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-coronary-fistula-v1.png]]
+> [[summary-graphics/images/remaining-transfer-coronary-fistula-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-coronary-fistula|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **冠狀動脈直接連通到心腔或大血管，形成「短路」產生左→右分流。** 起源以 RCA（~50%）最多、LAD（~42%）次之——「左冠為主」是常見陷阱。引流目的地按頻率記：RV > RA > 肺動脈幹 > 冠狀竇，皆為低壓右側結構；記憶鉤：**「血往低處流，RV 最大最低壓，故最常」**。
 
 ## Summary

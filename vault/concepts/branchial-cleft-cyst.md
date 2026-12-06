@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # branchial-cleft-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-branchial-cleft-cyst-v1.png]]
+> [[summary-graphics/images/remaining-bph-branchial-cleft-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-branchial-cleft-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **第二鰓裂囊腫(2nd branchial cleft cyst)好發於兒童/年輕成人的下頷角(angle of mandible)無痛性頸部腫塊，典型影像特徵是「beak sign」——囊腫的一個組織尖端(beak)指向內外頸動脈分岔之間(between internal and external carotid arteries)，此為高度特異性的解剖定位徵象。** 判讀分水嶺：**第二鰓裂囊腫佔所有鰓裂異常的90%以上，最常見於胸鎖乳突肌前緣、下頷角附近;beak sign之尖端指向頸動脈間隙為關鍵鑑別點，與carotid body tumor（使頸動脈分岔外擴、富血管實質腫塊）或cystic hygroma（多房、常跨頸部多區域）不同。**
 
 ## Summary

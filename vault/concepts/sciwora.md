@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # sciwora
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-sciwora-v1.png]]
+> [[summary-graphics/images/remaining-nma-sciwora-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-sciwora|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **SCIWORA＝『無影像（平片 + CT）異常的脊髓損傷』，好發兒童（韌帶鬆弛/脊柱彈性大/頭身比大）；MRI 是評估必要工具（適應症）；兒童 SCI 整體相對少見。** 判讀分水嶺：**兒童 SCI 相對少見（SCIWORA 約占 SCI 10%）；SCIWORA＝MRI 適應症（X 光/CT 陰性但有持續脊髓病神經症狀）；<8 歲最易；運動傷害約 75%、兒虐近 100% 為 SCIWORA；生長陡增期前受傷者 ~97% 日後脊柱側彎（之後 ~52%）。**
 
 ## Summary

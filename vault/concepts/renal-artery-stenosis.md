@@ -16,6 +16,11 @@ dateRev: 2026-07-10
 
 # renal-artery-stenosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-renal-artery-stenosis-v1.png]]
+> [[summary-graphics/images/remaining-other-renal-artery-stenosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-renal-artery-stenosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腎動脈狹窄 Doppler 的因果鏈：狹窄→局部 PSV ↑（>180 cm/s）→下游水流緩慢（tardus-parvus，AT >0.07 s）；但萎縮小腎（<8 cm）＋高實質 RI（>0.8）代表末期腎硬化，修通血管也無效，即使看到狹窄也不介入。** 判讀分水嶺一：**PSV >180–200 cm/s、RAR >3.5、AT >0.07 s → 血流動力學顯著狹窄**；判讀分水嶺二：**小萎縮腎＋高 RI → 腎實質已纖維化，血管重建無效 → 不介入**。
 
 ## Summary

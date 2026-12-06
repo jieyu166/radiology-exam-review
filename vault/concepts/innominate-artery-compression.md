@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # innominate-artery-compression
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png]]
+> [[summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-vascular-rings-slings|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **無名動脈壓迫症候群（＝brachiocephalic artery compression syndrome）：無名動脈由氣管「左側」發出、走向右上時「橫過氣管前方」，在胸廓入口（thoracic inlet）由前方壓迫氣管；嬰兒氣管相對軟弱（flaccid），故此橫越更易造成前後徑狹窄與症狀（喘鳴、呼吸暫停、呼吸困難）。「anomalous innominate artery」其實是誤稱——動脈走行本屬正常。** 判讀分水嶺：**許多無症狀孩童在側位片/斷層上都有「輕度前方壓迫」屬正常變異；有意義＝症狀＋動態影像顯示 >50–75% 氣管壓迫（本題採症狀性 >70% 建議手術）。判讀時務必用動態 CT/MR 找 tracheomalacia，並排除其他外在壓迫（縱膈腫塊、血管環）。記憶鉤：左發、跨前、嬰兒軟氣管、動態看塌陷。**
 
 ## Summary

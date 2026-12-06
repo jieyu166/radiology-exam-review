@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # renal-ultrasound-normal-anatomy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-renal-ultrasound-normal-anatomy-v1.png]]
+> [[summary-graphics/images/remaining-other-renal-ultrasound-normal-anatomy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-renal-ultrasound-normal-anatomy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **正常成人腎臟超音波回音層級：腎竇（renal sinus，脂肪最亮）> 腎皮質（cortex）> 腎錐體/髓質（medulla/pyramids，最暗）——「腎錐體應較腎皮質『低回音』，不是稍高回音」，這是考題常見對調陷阱。腎長約 11±2 cm（9–13 cm），正常肝臟回音與右腎皮質相似或稍高。** 判讀分水嶺：**以肝腎/脾腎「回音對比」作為疾病篩檢鑰匙——正常肝 ≥ 右腎皮質；若「肝明顯較亮」→ 疑脂肪肝，若「腎皮質較肝/脾亮（corticomedullary differentiation 消失或增強）」→ 疑內科性腎病（medical renal disease）。**
 
 ## Summary

@@ -12,6 +12,11 @@ dateRev: 2026-07-01
 
 # sjogren-syndrome-salivary-gland
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-sjogren-syndrome-salivary-gland-v1.png]]
+> [[summary-graphics/images/remaining-bph-sjogren-syndrome-salivary-gland-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-sjogren-syndrome-salivary-gland|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Sjögren症候群唾液腺表現依病程分期而異：中期腺體瀰漫性腫大並散在多發囊腫（並非無囊性成分），慢性期則萎縮且回音減低，兩者皆可與benign lymphoepithelial lesion（BLL）混淆，且屬MALToma高風險族群。**
 
 ## Summary

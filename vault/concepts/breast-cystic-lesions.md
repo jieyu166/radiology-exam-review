@@ -15,6 +15,11 @@ dateRev: 2026-06-29
 
 # breast-cystic-lesions
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-cystic-lesions-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-cystic-lesions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-cystic-lesions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Galactocele 的靈魂在「脂液平面」，但脂液必須靠重力分層，只有射束水平的側位（ML/MLO）才拍得到，CC view 射束垂直看不見分層。** 這是最常考的誤導選項。附帶記憶：非增生性纖維囊性變化與單純囊腫不增加乳癌風險；表皮包涵囊腫源自毛囊漏斗部阻塞；乳管擴張為乳暈下主乳管的良性非特異性擴張。記憶鉤：**「脂液要浮起來需要水平射束，CC 是垂直射——浮不到」**。
 
 ## Summary

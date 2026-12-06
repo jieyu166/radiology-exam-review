@@ -18,6 +18,11 @@ same:
 
 # ultrasound-attenuation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-attenuation-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-attenuation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-attenuation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Attenuation（衰減）是超音波前進時「吸收＋散射」造成的能量總損耗，也是高頻探頭看得清楚但看不深的原因。** 記憶鉤：把超音波想成「跑步的訊號」——組織的阻礙（吸收成熱＋散射偏向）讓它越跑越弱，頻率越高跑越累（attenuation 係數隨頻率升高）；只有水和血液幾乎不阻礙它。判讀分水嶺一：**散射（scattering）＋吸收（absorption）的合併效應＝attenuation；勿與 acoustic impedance（決定界面反射比例）或 propagation（傳播行進）混淆**；判讀分水嶺二：**attenuation coefficient 隨頻率增加 → 高頻：解析度佳、穿透淺；低頻：穿透深、解析度差**。
 
 ## Summary

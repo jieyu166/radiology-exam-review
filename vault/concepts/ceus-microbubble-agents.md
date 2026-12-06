@@ -17,6 +17,11 @@ same:
 
 # ceus-microbubble-agents
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png]]
+> [[summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ceus-microbubble-agents|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波對比劑（UCA）微泡由「低溶解度氣體（low-solubility gas，如sulfur hexafluoride六氟化硫）」外包生物相容性磷脂質殼組成——低溶解度使微泡在血中穩定持久。所以「高溶解度氣體」是錯誤敘述。微泡不具腎毒性、可注入生理/病理腔隙、增強可持續數分鐘。**
 
 ## Summary

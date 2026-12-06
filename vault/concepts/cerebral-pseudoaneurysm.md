@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # cerebral-pseudoaneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-cerebral-pseudoaneurysm-v1.png]]
+> [[summary-graphics/images/remaining-nma-cerebral-pseudoaneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-cerebral-pseudoaneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腦假性動脈瘤是動脈壁破損（未被正常動脈壁各層包覆的局部動脈擴張），最常見病因為外傷；DSA上典型特徵為對比劑延遲廓清（delayed washout）——顯影劑緩慢填充與排空瘤腔，並非快速填充排空；確定診斷需靠導管血管攝影，治療選項包含血管內支架置放與手術阻斷。**
 
 ## Summary

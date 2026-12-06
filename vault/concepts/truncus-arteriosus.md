@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # truncus-arteriosus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-truncus-arteriosus-v1.png]]
+> [[summary-graphics/images/remaining-root3-truncus-arteriosus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-truncus-arteriosus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Truncus arteriosus（common arterial trunk）＝單一動脈幹同時供應體循環/肺循環/冠狀動脈（conotruncal anomaly），『幾乎都合併 VSD』（單一 truncal valve 跨騎 VSD），出生即發紺 + 早期心衰；常合併 22q11 缺失。** 判讀分水嶺：**Collett-Edwards：Type I 主肺動脈自共同幹發出（最常見）；Type II 兩肺動脈各自從幹『後方』發出（相鄰）；Type III 從幹『兩側』發出（最少）；Type IV（pseudotruncus）＝肺動脈不從幹發出（現視為肺動脈閉鎖+VSD）；右位主動脈弓約 30%。**
 
 ## Summary

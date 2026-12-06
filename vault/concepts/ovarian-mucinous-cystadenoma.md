@@ -12,6 +12,11 @@ dateRev: 2026-07-04
 
 # ovarian-mucinous-cystadenoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-ovarian-mucinous-cystadenoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-ovarian-mucinous-cystadenoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-ovarian-mucinous-cystadenoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **卵巢黏液性囊腺瘤＝良性、常體積大的單側多房囊性腫瘤，各房黏液濃度不同造成 T1/T2 訊號不一的「stained glass（彩繪玻璃）」外觀；「spider web（蜘蛛網）」外觀是腹膜包裹性囊腫的特徵，不是黏液性囊腺瘤。**
 
 ## Summary

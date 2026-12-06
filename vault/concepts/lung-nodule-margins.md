@@ -9,6 +9,11 @@ aliases:
   - Sharpness of nodular margins
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-lung-nodule-margins-v1.png]]
+> [[summary-graphics/images/remaining-root2-lung-nodule-margins-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-lung-nodule-margins|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺結節邊緣銳利度（sharpness of nodular margins）**是鑑別多發肺結節病因的重要影像特徵。
 
 ## Summary

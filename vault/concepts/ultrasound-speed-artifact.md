@@ -18,6 +18,11 @@ same:
 
 # ultrasound-speed-artifact
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-speed-artifact-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-speed-artifact-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-speed-artifact|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **機器永遠假設聲速 1540 m/s，若組織實際較慢（如脂肪），回波晚到→誤判更深；若較快則誤判較淺。** 記憶鉤：「慢→晚回→被認為更深」；脂肪聲速約 1450 m/s，比假設慢，所以脂肪後方的結構在影像上會被向深方錯位。判讀分水嶺一：**深度 = 1540 × 飛行時間 ÷ 2（固定公式）；實際快慢決定回波早晚，進而決定位移方向**；判讀分水嶺二：**較慢 → 置於較深（deeper）、較快 → 置於較淺（shallower）；屬軸向（深度軸）位移，非側向**。
 
 ## Summary

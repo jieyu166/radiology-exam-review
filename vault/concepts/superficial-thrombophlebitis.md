@@ -16,6 +16,11 @@ same:
 
 # superficial-thrombophlebitis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-superficial-thrombophlebitis-v1.png]]
+> [[summary-graphics/images/remaining-other-superficial-thrombophlebitis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-superficial-thrombophlebitis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **表淺血栓性靜脈炎＝表淺靜脈的發炎併血栓，超音波為偵測首選——見「血栓化、管壁增厚、無法壓扁的表淺靜脈，外圍包一圈水腫高回音的皮下脂肪暈（halo），彩色都卜勒可有 perivascular hyperemia」。無顯影劑 CT 常無法診斷，別把 CT/US 的優劣關係搞反。** 判讀分水嶺：**US 優於 CT（US 是所有可及表淺血管病灶的最佳工具）；而且表淺血栓性靜脈炎「可與 DVT 並存或蔓延至深部系統」，所以掃到它務必一併評估深靜脈。記憶鉤：表淺靜脈「壓不扁＋脂肪暈＋US 首選＋順便看深部」。**
 
 ## Summary

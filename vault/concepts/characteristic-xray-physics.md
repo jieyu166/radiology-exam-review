@@ -15,6 +15,11 @@ nonImagingReason: X光物理原理主題，非影像判讀
 
 # characteristic-xray-physics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-characteristic-xray-physics-v1.png]]
+> [[summary-graphics/images/remaining-other-characteristic-xray-physics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-characteristic-xray-physics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **特性輻射（characteristic X-rays）的光子能量是「陽極靶材元素」的專屬指紋——由該元素各殼層結合能之差決定，換靶材就換能量；管電壓/電流只影響「有沒有產生」與「產生多少」，不改變特性輻射本身的能量值。** 判讀分水嶺：**特性輻射＝線光譜（line spectrum），疊在連續的 bremsstrahlung 之上；其能量只取決於靶元素（如鎢 K 線 57.98/59.32 keV、鉬約 17.5/19.6 keV）；kVp 必須「超過」K 殼結合能才產生 K 特性輻射，但不改變其固定能量。**
 
 ## Summary

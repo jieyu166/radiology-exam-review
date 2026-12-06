@@ -9,6 +9,11 @@ aliases:
   - Spontaneous esophageal rupture
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-boerhaave-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-chcv-boerhaave-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-boerhaave-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Boerhaave syndrome** 是因劇烈嘔吐導致的自發性食道破裂，典型臨床表現為 Mackler's triad：嘔吐、劇烈胸痛、**皮下氣腫**。
 
 ## Summary

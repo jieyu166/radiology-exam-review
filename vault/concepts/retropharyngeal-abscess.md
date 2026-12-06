@@ -16,6 +16,11 @@ dateRev: 2026-07-02
 
 # retropharyngeal-abscess
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-retropharyngeal-abscess-v1.png]]
+> [[summary-graphics/images/remaining-bph-retropharyngeal-abscess-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-retropharyngeal-abscess|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **深頸部感染最常見的位置不是咽後間隙（retropharyngeal）而是扁桃體周圍（peritonsillar）——扁桃體炎與扁桃體周圍膿瘍才是青少年及年輕成人最常見的深頸部感染，扁桃體周圍膿瘍佔頭頸部軟組織膿瘍約三分之一。記憶鉤：咽後膿瘍好發於小孩（源自化膿性淋巴腺炎），但整體深頸感染最常見的是扁桃體周圍。**
 
 ## Summary

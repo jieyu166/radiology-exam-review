@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # small-bowel-hemangioma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-small-bowel-hemangioma-v1.png]]
+> [[summary-graphics/images/remaining-nma-small-bowel-hemangioma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-small-bowel-hemangioma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **小腸血管瘤（hemangioma）最常見於空腸（jejunum）。** 小腸血管瘤是小腸良性血管腫瘤中最常見的類型，可以 GI bleeding 表現，影像可見強化的腸壁腸腔內腫瘤，偶合併 phlebolith。
 
 ## Summary

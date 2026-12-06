@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # renal-tuberculosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-renal-tuberculosis-v1.png]]
+> [[summary-graphics/images/remaining-nma-renal-tuberculosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-renal-tuberculosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腎結核之典型特徵＝乳突壞死（早期最常見）＋腎盞漏斗部狹窄（infundibular strictures）＋urothelial 增厚/caseous debris/腎積水＋實質病灶（低強化結節/膿瘍）＋末期鈣化無功能（putty kidney／autonephrectomy，鈣化約 35%）。阻塞性結石（obstructing stone）並非其典型特徵。** 判讀分水嶺：**腎結核是「血行播種後由腎髓質乳突往下依序破壞（腎盞→漏斗→腎盂→輸尿管→膀胱）」的下行性病程，特徵是「狹窄＋鈣化＋壞死」而非結石阻塞——見多發性腎盞漏斗狹窄合併鈣化與 urothelial 增厚就要想腎結核。**
 
 ## Summary

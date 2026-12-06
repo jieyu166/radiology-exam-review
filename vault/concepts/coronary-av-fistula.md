@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # coronary-av-fistula
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-coronary-fistula-v1.png]]
+> [[summary-graphics/images/remaining-transfer-coronary-fistula-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-coronary-fistula|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **冠狀動脈瘻管（coronary AVF）的分流比例（shunt ratio）與症狀『有關』——經由『冠狀動脈竊血（coronary artery steal）』機轉：血流優先走低阻力瘻管，瘻管起源處遠端心肌供血減少，分流越大越易心肌缺血症狀（心絞痛、呼吸困難，尤運動時）。** 判讀分水嶺：**引流最常為右心室（41%）> 右心房（26%）> 肺動脈（17%）；起源最常 RCA（50%）> LAD（42%）；多為單一交通、左向右分流（>90%）；成人多無症狀（兒童無症狀比例反而較低）；左向右分流經冠狀竊血致缺血——故分流與症狀有關，非無關。**
 
 ## Summary

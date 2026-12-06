@@ -15,6 +15,11 @@ dateRev: 2026-07-06
 
 # pectus-excavatum
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pectus-excavatum-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pectus-excavatum-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pectus-excavatum|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **漏斗胸（pectus excavatum）＝胸骨向內凹陷（sternal depression）的前胸壁畸形；嚴重度以 Haller index 量化＝胸廓「橫徑 ÷ 前後徑」，且測量取自「內側」骨性標記（胸椎體前緣到胸骨後緣），而非胸壁外側。判讀分水嶺：Haller index 是「內-內」測量、於最凹陷軸切面計算，數值越大越嚴重（>3.25 常為手術指標）。**
 
 ## Summary

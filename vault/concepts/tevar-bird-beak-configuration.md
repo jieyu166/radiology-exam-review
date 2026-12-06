@@ -13,6 +13,11 @@ dateRev: 2026-07-06
 
 # tevar-bird-beak-configuration
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-tevar-bird-beak-configuration-v1.png]]
+> [[summary-graphics/images/remaining-root3-tevar-bird-beak-configuration-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-tevar-bird-beak-configuration|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **TEVAR 後「鳥嘴徵象（bird-beak）」＝近端支架與主動脈弓「內側／小彎（lesser/inner curvature）」貼合不全，兩者間夾一楔形間隙。分水嶺：它出現在弓的內彎（underside），不是外彎（greater curvature）——這是本題陷阱。鳥嘴與 type Ia endoleak 風險升高相關，也是支架內折（infolding/collapse）的潛在危險因子。**
 
 ## Summary

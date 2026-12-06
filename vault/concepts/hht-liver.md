@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # hht-liver
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-hht-liver-v1.png]]
+> [[summary-graphics/images/remaining-nma-hht-liver-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-hht-liver|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HHT（Osler-Weber-Rendu）為體染色體顯性遺傳，肝臟受侵犯常見但多數無症狀。** CT 表現：dilated hepatic arteries、portal/hepatic vein early filling（A-V/A-P shunting）、biliary abnormality。
 
 ## Summary

@@ -16,6 +16,11 @@ same:
 
 # medullary-sponge-kidney
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-medullary-sponge-kidney-v1.png]]
+> [[summary-graphics/images/remaining-nma-medullary-sponge-kidney-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-medullary-sponge-kidney|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **髓質腔（乳頭壞死空洞、海綿腎擴張集尿小管）的顯影靠『排泄性/順行(excretory/antegrade)』尿路攝影——對比劑經腎絲球濾過、排入擴張的集尿小管而顯影（海綿腎呈firework/paintbrush、bouquet of flower外觀）。本題陷阱：海綿腎的空洞是在『順行』顯影而非『逆行(retrograde)』。**
 
 ## Summary

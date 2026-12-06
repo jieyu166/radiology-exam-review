@@ -17,6 +17,11 @@ same:
 
 # decidualized-endometriotic-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-decidualized-endometriotic-cyst-v1.png]]
+> [[summary-graphics/images/remaining-other-decidualized-endometriotic-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-decidualized-endometriotic-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **懷孕期荷爾蒙變化使異位子宮內膜之基質細胞增生（蛻膜化，decidualization），在 endometrioma 內形成實質壁結節，可被誤認為惡性——關鍵鑑別是『ADC 定量值』：蛻膜化組織 ADC 顯著高於卵巢癌，但兩者的 DWI 高訊號本身皆非特異（無法單靠 DWI 訊號區分）。** 判讀分水嶺：**DWI 高訊號對蛻膜化與惡性壁結節皆非特異；ADC 定量蛻膜化顯著高於惡性（蛻膜化基質富細胞質 + 水腫血管化）；T2 蛻膜化壁結節略高於惡性；蛻膜化通常於生產或終止妊娠後消退。**
 
 ## Summary

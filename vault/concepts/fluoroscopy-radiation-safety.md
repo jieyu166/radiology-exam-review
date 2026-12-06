@@ -17,6 +17,11 @@ nonImagingReason: 透視輻射安全/劑量主題（frame rate、distance/time/s
 
 # fluoroscopy-radiation-safety
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-fluoroscopy-radiation-safety-v1.png]]
+> [[summary-graphics/images/remaining-other-fluoroscopy-radiation-safety-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-fluoroscopy-radiation-safety|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **C 臂透視防護最直接的動作：降 frame rate 少照就少劑量；散射從 X 光管那一側打出來，所以要站影像接收器那一側。** 判讀分水嶺一：**降 frame rate（脈衝透視）→ 直接減少每單位時間劑量**；判讀分水嶺二：**散射來自入射（X 光管）側 → 工作人員站影像接收器側；II 貼近病人（縮短 air gap）亦降劑量**。記憶鉤：想像 X 光是水槍——水槍頭噴最多，你要躲在靶板後面，不要站槍口前。
 
 ## Summary

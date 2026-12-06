@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # pericardial-germ-cell-tumor
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pericardial-germ-cell-tumor-v1.png]]
+> [[summary-graphics/images/remaining-transfer-pericardial-germ-cell-tumor-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pericardial-germ-cell-tumor|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心包生殖細胞瘤（多為畸胎瘤）好發於心包前方偏「右」側（非偏左），可產前診斷，鈣化常見——依常見度排序：多囊性 > 脂肪 > 鈣化。**
 
 ## Summary

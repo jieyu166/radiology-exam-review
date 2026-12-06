@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # testicular-seminoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-testicular-seminoma-v1.png]]
+> [[summary-graphics/images/remaining-bph-testicular-seminoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-testicular-seminoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **睪丸精細胞瘤（seminoma）為睪丸癌最常見亞型，即使晚期仍高度可治癒（治癒率>90%），臨床表現最常見為第一期疾病；杜卜勒超音波上精細胞瘤相對於周圍正常睪丸組織呈現血流增加。**
 
 ## Summary

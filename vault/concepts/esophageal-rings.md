@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # esophageal-rings
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-esophageal-rings-v1.png]]
+> [[summary-graphics/images/remaining-nma-esophageal-rings-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-esophageal-rings|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **食道環分兩種：A ring（肌肉環，muscular ring）位於 GE junction 近端，由平滑肌構成，可收縮；B ring（Schatzki ring，mucosal ring）位於 squamocolumnar junction（GE junction 處），由黏膜及黏膜下層構成。**
 
 ## Summary

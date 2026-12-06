@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # pulmonary-vein-anatomy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-pulmonary-vein-anatomy-v2.png]]
+> [[summary-graphics/images/remaining-transfer-pulmonary-vein-anatomy-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-pulmonary-vein-anatomy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **多數人（約 70%）為「兩上兩下」共四條主要肺靜脈直接引流入左心房：右上（RSPV）收右上葉＋右中葉、左上（LSPV）收左上葉（含舌葉）、兩下靜脈各收同側下葉。判讀分水嶺有二：(1) 管徑排序——RSPV 最大、LIPV 最小（考試常把「最小」誤植為 RIPV）；(2) 變異的左右偏側——common trunk（合幹）好發於「左」側、accessory/副肺靜脈（如 middle lobe vein 獨立入房）好發於「右」側。此為 anomalous pulmonary venous return（異常回流）以外的「正常解剖與變異」概念。**
 
 ## Summary

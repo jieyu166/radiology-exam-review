@@ -17,6 +17,11 @@ dateRev: 2026-07-10
 
 # ct-attenuation-hounsfield-units
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ct-attenuation-hounsfield-units-v1.png]]
+> [[summary-graphics/images/remaining-other-ct-attenuation-hounsfield-units-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ct-attenuation-hounsfield-units|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CT 值（Hounsfield unit, HU）是「衰減係數經線性轉換」所得之無因次量（水=0、空氣=−1000 HU），並非直接等同物理密度（衰減還受原子序、光子能量影響）。以 Godfrey Hounsfield 單獨命名——他與 Allan Cormack 共獲 1979 諾貝爾醫學獎，但 CT 值僅冠 Hounsfield 一人之名。** 判讀分水嶺：**HU 是相對水/空氣的標準化刻度（線性轉換），不是密度；記關鍵值——正常肺 −700~−950、冠狀 CTA 最佳血管內強化 250-300 HU（非 800）、鈣化斑塊 >130 HU。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # congenital-diaphragmatic-hernia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-congenital-diaphragmatic-hernia-v1.png]]
+> [[summary-graphics/images/remaining-bph-congenital-diaphragmatic-hernia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-congenital-diaphragmatic-hernia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **先天性橫膈疝氣（CDH）兩大型：Bochdalek（後外側 posterolateral 缺損，左側為主、最常見）與 Morgagni（前方 anterior/胸骨旁缺損，右側為主、少見）——關鍵是 Morgagni 為『前方』缺損（非後方），且好發『右側』（非左側）。** 判讀分水嶺：**Bochdalek：後外側、左側 75-90%、最常見；Morgagni：前方、右側為主（~90%）、小、少見（~2%）、疝出風險低，內容物最常大網膜脂肪（橫結腸 60%/胃 12% 亦可）；CDH 約 10% 非症候群病例合併 CNS 異常（最常神經管缺損 + 水腦）。**
 
 ## Summary

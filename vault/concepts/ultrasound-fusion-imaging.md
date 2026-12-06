@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # ultrasound-fusion-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-fusion-imaging-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-fusion-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-fusion-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波融合影像：超音波與 CT/MRI 對位時，移動的是 CT/MRI 影像（非超音波，因 US 為 real-time），通常 MRI 對位較 CT 準。左肝以左門靜脈臍部為標定，右肝以右門靜脈分叉為標定。**
 
 ## Summary

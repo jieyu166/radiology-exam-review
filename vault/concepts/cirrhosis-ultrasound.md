@@ -12,6 +12,11 @@ dateRev: 2026-07-10
 
 # cirrhosis-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/abd-cirrhosis-morphology-imaging-v1.png]]
+> [[summary-graphics/images/abd-cirrhosis-morphology-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/abd-cirrhosis-morphology-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 共用既有肝硬化形態圖的表面結節與尾狀葉代償肥大核心；不取代 US 真實影像、脾腫大或腹水判讀。
+
 **肝硬化超音波典型表現：nodular contour、increased parenchymal echogenicity、caudate lobe HYPERTROPHY（非 atrophy）、splenomegaly。**
 
 ## Summary

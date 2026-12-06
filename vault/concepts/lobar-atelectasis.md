@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # lobar-atelectasis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-lobar-atelectasis-v1.png]]
+> [[summary-graphics/images/remaining-chcv-lobar-atelectasis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-lobar-atelectasis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **各肺葉塌陷如倒塌的空間——向哪裡倒、塌成什麼形狀是固定的，靠幾個標誌性徵象快速辨認。** 判讀分水嶺一：**側位片——RUL 呈三角形；LUL 呈自肺尖延至橫膈的前移緻密影**；判讀分水嶺二：**Luftsichel＝LUL 塌陷時 LLL 上節段疝入主動脈旁形成 PA 片新月透亮；右中葉症候群經典為非阻塞性（窄 ostium＋差的側枝通氣），非源自內支氣管腫瘤**。
 
 ## Summary

@@ -12,6 +12,11 @@ dateRev: 2026-07-01
 
 # lymphangitic-carcinomatosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-lymphangitic-carcinomatosis-v1.png]]
+> [[summary-graphics/images/remaining-rootch-lymphangitic-carcinomatosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-lymphangitic-carcinomatosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺淋巴管癌病常見腫瘤原發部位包括子宮頸癌、大腸癌、甲狀腺癌、乳癌、肺癌、胃癌與胰臟癌；腦部腫瘤（brain cancer）並非肺淋巴管癌病的常見腫瘤原發來源，因原發腦腫瘤極少經淋巴系統轉移至肺部。**
 
 ## Summary

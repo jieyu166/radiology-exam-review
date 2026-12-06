@@ -20,6 +20,11 @@ same:
 
 # ultrasound-prf-depth
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-prf-depth-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-prf-depth-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-prf-depth|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **加深成像深度只改變一件事：PRF 下降——因為機器必須等最深的回波返回才能發下一個脈衝，深度越大、等待越久、頻率越低。** 記憶鉤：PRF＝「每秒能打幾發」，深度越深「來回時間越長」→ 每秒能打的發數（PRF）越少；SPL、pulse duration、波長都由探頭頻率決定，不受深度影響。判讀分水嶺一：**PRF = c / (2R)：深度 R↑ → PRF↓（成反比）；連帶 frame rate 也下降**；判讀分水嶺二：**SPL / pulse duration / wavelength 由探頭/頻率/介質決定，與成像深度無關——此三者為常見干擾選項**。
 
 ## Summary

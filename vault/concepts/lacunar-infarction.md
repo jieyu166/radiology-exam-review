@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # lacunar-infarction
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-lacunar-infarction-v1.png]]
+> [[summary-graphics/images/remaining-nma-lacunar-infarction-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-lacunar-infarction|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腔隙性梗塞＝單一深部穿通端動脈（lenticulostriate、thalamoperforate、pontine perforator、anterior choroidal、Heubner 返動脈）阻塞造成的小型深部缺血。大小爭議由 STRIVE-2 釐清：急性「recent small subcortical infarct（RSSI）」軸位徑 ≤20 mm；慢性 lacune 空洞多 ≤15 mm——「15 vs 20 mm」之差即急性(≤20)與慢性(≤15)之別。** 判讀分水嶺：**源自深部穿通動脈（非皮質分支）；多數無症狀；首次「有症狀」腔隙梗塞最常見於內囊後肢（anterior choroidal artery 供血區）；急性 DWI 陽性、慢性呈 CSF 密度小空洞。**
 
 ## Summary

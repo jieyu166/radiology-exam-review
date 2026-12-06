@@ -18,6 +18,11 @@ same:
 
 # scrotal-emergencies
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-scrotal-emergencies-v1.png]]
+> [[summary-graphics/images/remaining-nma-scrotal-emergencies-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-scrotal-emergencies|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **陰囊急症的解剖與影像要點：附睪尾（epididymal tail）位於附睪頭（head）尾側/下方，附睪炎多從尾部開始向頭部蔓延；Fournier壞疽並非男性專屬（女性/會陰亦可）；陰囊外傷首選是超音波（非MRI）；bell-clapper deformity（鐘擺畸形）反而是睪丸扭轉的危險因子（睪丸活動度增加），不是保護因子。**
 
 ## Summary

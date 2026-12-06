@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # breast-mastitis-abscess
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-mastitis-abscess-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-mastitis-abscess-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-mastitis-abscess|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳腺炎多發生於哺乳期、屬化膿性，主因 Staph. aureus／Streptococcus;懷疑乳房膿瘍時『超音波』是首選與追蹤工具,不是 MRI。** 判讀分水嶺：**急性乳腺炎＝皮膚增厚／間質水腫／脂肪回音增強;形成膿瘍→US 見壁厚、內部碎屑、後方增強的積液,可見都卜勒充血環但中心無血流;若紅腫但無膿瘍且抗生素無效,須 skin punch biopsy 排除發炎性乳癌（inflammatory breast cancer）。**
 
 ## Summary

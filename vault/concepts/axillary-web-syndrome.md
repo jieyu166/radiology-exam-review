@@ -16,6 +16,11 @@ dateRev: 2026-07-12
 
 # axillary-web-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-axillary-web-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-bph-axillary-web-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-axillary-web-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腋網症候群（AWS）是腋部手術（尤其乳癌 ALND/SLNB）後常見之自限性併發症，特徵是腋下到上臂/胸壁出現一條或多條可觸/可見的緊繃索狀帶（"cords"），伴疼痛與肩臂活動受限。** 判讀分水嶺：AWS 診斷**以臨床（觸診索狀構造）為主**，影像非必需；病生理**以淋巴管損傷（lymphatic cording）為主**、常合併淺層靜脈受累，故 US 上表現為無/低回音索狀構造、Doppler 無血流——但「一定是血栓化淺靜脈」是過度簡化（見下方陷阱與 ⚠️ 題目衝突）。
 
 ## Summary

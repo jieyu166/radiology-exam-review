@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # cpam-congenital-pulmonary
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cpam-congenital-pulmonary-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cpam-congenital-pulmonary-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cpam-congenital-pulmonary|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CPAM（先天性肺腺瘤樣畸形）最常見類型為 Type I，含大囊（>2 cm）。Type II 含中等大小囊（0.5-2 cm），Type III 為微囊/實質型。**
 
 ## Summary

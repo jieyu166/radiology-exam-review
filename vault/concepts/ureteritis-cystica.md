@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # ureteritis-cystica
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-ureteritis-cystica-v1.png]]
+> [[summary-graphics/images/remaining-nma-ureteritis-cystica-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-ureteritis-cystica|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Ureteritis cystica是『良性』黏膜下多發小囊病變（非惡性、無惡性潛能）——這是本題陷阱。源自慢性感染/發炎使Brunn上皮巢囊性轉化；好發於慢性UTI的成年女性、近端輸尿管（proximal 1/3）為主；影像呈多發小圓形充盈缺損，一般不造成阻塞。**
 
 ## Summary

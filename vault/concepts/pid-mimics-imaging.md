@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # pid-mimics-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-pid-mimics-imaging-v1.png]]
+> [[summary-graphics/images/remaining-nma-pid-mimics-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-pid-mimics-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PID 影像鑑別的關鍵是「認出輸卵管」——香腸狀管狀構造合併「壁結節（＝增厚之 endosalpingeal folds，橫切呈 cogwheel sign）與 incomplete septa（管道折疊）」是輸卵管積膿/積水（pyosalpinx/hydrosalpinx），不是卵巢扭轉；卵巢扭轉為卵巢腫大＋周邊濾泡、「架構保留」、whirlpool sign（扭轉蒂）、血流正常至減少、骨盆發炎輕微。** 判讀分水嶺：**用「多平面追蹤把囊狀腫塊證明為擴張輸卵管」——輸卵管性（cogwheel／incomplete septa／管狀）→ PID；卵巢性（周邊濾泡、架構保留、whirlpool）→ 扭轉；兩者處置與急迫性不同。**
 
 ## Summary

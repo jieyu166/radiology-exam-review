@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # paget-disease-nipple
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-paget-disease-nipple-v1.png]]
+> [[summary-graphics/images/remaining-bph-paget-disease-nipple-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-paget-disease-nipple|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳頭 Paget disease 的本質是乳頭-乳暈表皮內腺癌細胞浸潤，臨床呈持續性濕疹樣鱗屑，>85–95% 合併下方 DCIS 或浸潤癌——「合併癌罕見」是考試陷阱。** 記憶鉤：外觀像濕疹、治不好→想到 Paget→必找下方乳癌（wedge biopsy 見 Paget cells 確診）。判讀分水嶺一：**臨床似濕疹卻治療無效的乳頭病變**；判讀分水嶺二：**絕大多數合併下方乳癌，需乳攝/MRI 尋找潛在病灶**。
 
 ## Summary

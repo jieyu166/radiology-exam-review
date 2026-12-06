@@ -16,6 +16,11 @@ nonImagingReason: X光管輸出/曝光量與kVp/mAs關係之物理計算，非�
 
 # xray-tube-output
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-xray-tube-output-v1.png]]
+> [[summary-graphics/images/remaining-other-xray-tube-output-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-xray-tube-output|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **X光強度（intensity/exposure）與管電壓平方（kVp²）成正比、與mAs成線性正比。所以電壓從110→125 kVp時，強度變為原本的(125/110)²倍。記憶鉤：電壓「平方」、電流時間「一次方」。**
 
 ## Summary

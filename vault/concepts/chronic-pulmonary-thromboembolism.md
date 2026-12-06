@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # chronic-pulmonary-thromboembolism
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **慢性肺栓塞 CT 徵象包括：鈣化血栓、transpleural systemic collateral vessels（如 intercostal arteries）、bilateral lower lobe peripheral linear opacities（= organized infarcts/fibrosis）。**
 
 ## Summary

@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # cerebral-venous-thrombosis-mri
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png]]
+> [[summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腦靜脈竇栓塞在傳統 MRI 上的直接徵象，核心是「血栓訊號隨時間演變」加上「T2* 磁化率效應造成訊號流失」——急性血栓 T1 等訊號、T2 低訊號（易與正常流空 flow void 混淆），亞急性血栓 T1 轉為高訊號；T2* 梯度回訊序列因磁化率效應使血栓區訊號誇大流失，是敏感度最高的序列之一。FLAIR 上血栓處呈「訊號缺失」並非典型直接徵象的標準描述方式，是本題最容易誤判之處。**
 
 ## Summary

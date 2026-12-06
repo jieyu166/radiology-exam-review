@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # mri-tissue-signal-t1-t2-basics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-tissue-signal-t1-t2-basics-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-tissue-signal-t1-t2-basics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-tissue-signal-t1-t2-basics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **MRI 訊號的兩條記憶主線：脂肪（fat）縱向磁化回復快（短 T1）→ 在 T1WI 呈亮（bright）；水／體液（fluid）的橫向磁化衰減慢（長 T2）→ 在 T2WI 呈亮（bright）。** 判讀分水嶺：**「亮」要先問是哪一種加權**——T1WI 上發亮多來自脂肪（也含 methemoglobin、釓對比劑、黑色素、蛋白性液體等）；T2WI 上發亮多來自高含水量（水腫、囊液、CSF、多數病灶）。本題（fat 於 T1、fluid 於 T2）兩者皆 bright，故答案為 bright; bright。[^1][^2]
 
 ## Summary

@@ -10,6 +10,11 @@ aliases:
   - 急性間質性肺炎
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-acute-interstitial-pneumonia-v1.png]]
+> [[summary-graphics/images/remaining-chcv-acute-interstitial-pneumonia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-acute-interstitial-pneumonia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **急性間質性肺炎（AIP）**為快速進展的特發性間質性肺炎，CT 表現依病程分三期。
 
 ## Summary

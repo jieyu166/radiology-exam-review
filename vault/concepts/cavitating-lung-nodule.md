@@ -13,6 +13,11 @@ dateRev: 2026-07-04
 
 # cavitating-lung-nodule
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **空洞＝實質化/腫塊/結節內的含氣空間；感染（TB、黴菌、septic emboli）與惡性（squamous cell carcinoma）是主因；Lipoid pneumonia 呈脂肪密度實質化、「不」形成空洞。**
 
 ## Summary

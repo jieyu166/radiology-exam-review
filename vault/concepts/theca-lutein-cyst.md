@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # theca-lutein-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-theca-lutein-cyst-v1.png]]
+> [[summary-graphics/images/remaining-nma-theca-lutein-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-theca-lutein-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Theca lutein cyst 的三特徵「多、雙、良」——多發（multiple）、雙側（bilateral）、良性（無惡性潛能）；因循環中過量 β-hCG 或卵巢對其反應過度所致，與妊娠滋養層疾病（GTD/GTN）高度相關（25–45% GTN 病人有此囊腫）。** 判讀分水嶺：**在 β-hCG 陽性或排卵誘導病史＋雙側多囊卵巢時，必須「先想 theca lutein cyst 再想卵巢腫瘤」——誤判會導致不必要的卵巢切除。關鍵鑑別：本病囊之間是「殘存卵巢組織」而非真正分隔（thick nodular septa 才提示上皮腫瘤），卵巢間質 ADC 明顯高於卵巢癌實質。**
 
 ## Summary

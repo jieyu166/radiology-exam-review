@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # cardiac-mediastinal-contours-cxr
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **正面胸片上心臟／縱膈的每一段輪廓由特定構造構成；記熟「哪條邊由誰形成」，才能反推某條邊消失或膨出代表什麼病灶（silhouette sign 的解剖基礎）。** 判讀分水嶺：**右緣主要是「靜脈系＋右心房」（SVC → 右心房 → IVC），左緣才是「動脈系＋左心」（主動脈結 → 肺動脈幹 → 左心耳 → 左心室）**。因此「主動脈」屬**左緣**（主動脈結），並非右心緣——這正是本題答案。唯一陷阱：**年長者升主動脈可因主動脈迂曲（unfolding）投影到 SVC 右側**，但那是右上縱膈輪廓，不是心臟（右心房）的邊界。記憶鉤：**右邊看靜脈與右房，左邊看主動脈與左心。**
 
 ## Summary

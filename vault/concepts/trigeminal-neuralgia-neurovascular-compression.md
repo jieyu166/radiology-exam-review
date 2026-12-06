@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # trigeminal-neuralgia-neurovascular-compression
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-trigeminal-neuralgia-neurovascular-compression-v1.png]]
+> [[summary-graphics/images/remaining-nma-trigeminal-neuralgia-neurovascular-compression-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-trigeminal-neuralgia-neurovascular-compression|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **三叉神經痛（TN）最常見病因是小腦橋腦角處血管環壓迫三叉神經之「root entry zone（REZ）」——即池段近端、中央有髓鞘（oligodendrocyte myelin）處；此處受壓才造成臨床顯著神經痛，遠端周邊有髓鞘（Schwann）處受壓則否。血管環約 80-90%（AJNR 稱 ~95%），~90% 為動脈（最常見 SCA 75-88%）、~10% 靜脈。** 判讀分水嶺：**壓迫點在 REZ（近端/中央有髓鞘）；受累血管 SCA > AICA > PICA > VA/BA；分支 V2 最常受累、V1 最少；右側 > 左側（1.5:1）、~3% 雙側；60-70 歲高峰；影像用高解析 T2（FIESTA/CISS）+ MRA 找 REZ 神經血管接觸。**
 
 ## Summary

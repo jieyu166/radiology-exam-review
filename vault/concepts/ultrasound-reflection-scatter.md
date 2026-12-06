@@ -16,6 +16,11 @@ dateRev: 2026-07-01
 
 # ultrasound-reflection-scatter
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-reflection-scatter|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **聲波垂直（90度角）撞擊大而平滑的界面時發生鏡面反射（specular reflection）；預測流體是否呈紊流（turbulent flow）最一致的指標是雷諾數（Reynolds number），而非都卜勒偏移、阻力指數或壓力梯度。**
 
 ## Summary

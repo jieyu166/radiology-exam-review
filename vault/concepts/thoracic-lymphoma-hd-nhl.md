@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # thoracic-lymphoma-hd-nhl
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-thoracic-lymphoma-hd-nhl-v1.png]]
+> [[summary-graphics/images/remaining-chcv-thoracic-lymphoma-hd-nhl-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-thoracic-lymphoma-hd-nhl|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **胸腔淋巴瘤兩型皆好發於前上縱膈（血管前與氣管旁淋巴結），治療前鈣化皆罕見；Hodgkin disease（HD）胸腔侵犯比例更高、CT 為初始分期與追蹤首選；Non-Hodgkin lymphoma（NHL）胸腔內侵犯約半數新診斷病人可見。**
 
 ## Summary（Non-Hodgkin lymphoma）

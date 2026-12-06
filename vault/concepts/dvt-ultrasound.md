@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # dvt-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-dvt-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-dvt-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-dvt-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **DVT 的超音波診斷核心只有一個：正常靜脈可以壓扁，血栓靜脈壓不扁（non-compressible）。** 加壓法是首選技術，不是禁忌。急性血栓讓靜脈擴張、管腔呈低回音；慢性後血栓變化則相反——靜脈縮小、管壁增厚、回音增強。記憶鉤：**「能壓扁＝正常，壓不扁＝血栓，這是 DVT 超音波的唯一金準則」**。
 
 ## Summary

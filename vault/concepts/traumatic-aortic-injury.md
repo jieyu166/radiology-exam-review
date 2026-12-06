@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # traumatic-aortic-injury
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-traumatic-aortic-injury-v1.png]]
+> [[summary-graphics/images/remaining-root3-traumatic-aortic-injury-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-traumatic-aortic-injury|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **懷疑急性外傷性主動脈損傷時，安排胸部CT的主要依據是受傷機轉（mechanism of trauma），而非單純依賴胸部X光是否異常、病人主訴胸痛或病人要求。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # consolidation-vs-atelectasis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-consolidation-vs-atelectasis-v1.png]]
+> [[summary-graphics/images/remaining-chcv-consolidation-vs-atelectasis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-consolidation-vs-atelectasis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺實變（consolidation）＝肺泡內空氣被液體/細胞/組織「取代」，但體積不變；肺塌陷（atelectasis）＝肺泡「塌陷」造成體積減少。關鍵區分在「體積」：葉裂移位/牽引（displaced fissures）是塌陷的招牌（體積減少牽引葉裂），實變不造成體積減少、故不使葉裂移位。** 判讀分水嶺：**air bronchogram 兩者都可能有（不具鑑別力）；真正分水嶺是「有無體積減少徵象」——葉裂牽向病灶、橫膈上抬、同側縱膈移位、血管/支氣管擠聚＝塌陷。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # extrapulmonary-lesion-signs
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-extrapulmonary-lesion-signs-v1.png]]
+> [[summary-graphics/images/remaining-root2-extrapulmonary-lesion-signs-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-extrapulmonary-lesion-signs|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺外病灶是「推」，肺內病灶是「吃」：肺外（胸壁/肋膜）病灶推擠(displace)肺血管、與胸壁成鈍角、內緣清外緣不清（incomplete border sign）；肺內病灶則包覆吞噬(engulf)血管、與胸壁成銳角、邊緣不圓滑。**
 
 ## Summary

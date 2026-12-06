@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # coronary-allograft-vasculopathy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-coronary-allograft-vasculopathy-v1.png]]
+> [[summary-graphics/images/remaining-transfer-coronary-allograft-vasculopathy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-coronary-allograft-vasculopathy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **冠狀動脈同種異體移植血管病變（coronary allograft vasculopathy）為心臟移植病人主要死因之一，CT典型特徵為瀰漫性、向心性血管壁增厚（diffuse concentric wall thickening），造成管腔逐漸瀰漫性狹窄，而非局部侷限性狹窄或好發於分叉處的病灶。**
 
 ## Summary

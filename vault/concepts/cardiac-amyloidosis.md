@@ -15,6 +15,11 @@ same:
 
 # cardiac-amyloidosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-amyloidosis-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-amyloidosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-amyloidosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心臟類澱粉沉積典型MRI表現是延遲強化型態（心內膜下或透壁性）與心室壁增厚，「心室壁運動不能」不是其典型特徵描述。**
 
 ## Summary

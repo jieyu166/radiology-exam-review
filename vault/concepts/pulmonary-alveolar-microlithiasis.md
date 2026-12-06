@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # pulmonary-alveolar-microlithiasis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-alveolar-microlithiasis-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-alveolar-microlithiasis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-alveolar-microlithiasis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺泡微石症(PAM)的分布是『雙側、中下肺野為主(middle-lower zone predominance)』——不是apical(上肺)predominance；apical predominance是轉移性肺鈣化(metastatic pulmonary calcification)的特徵。PAM其他特徵：好發20-50歲、X光呈瀰漫細砂樣緻密肺(sandstorm)、沿肋膜有黑胸膜線(black pleural line)。**
 
 ## Summary

@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # optic-nerve-meningioma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/optic-nerve-sheath-meningioma-v1.png]]
+> [[summary-graphics/images/optic-nerve-sheath-meningioma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-optic-nerve-meningioma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **視神經腦膜瘤起源於視神經鞘、包繞視神經生長，強化後呈現「中間不強化的視神經＋周邊明顯強化的腫瘤」——軸位切面看起來像兩條平行軌道，即「軌道徵(tram-track sign)」。**
 
 ## Summary

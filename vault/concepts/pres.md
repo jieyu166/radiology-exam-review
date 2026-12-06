@@ -18,6 +18,12 @@ dateRev: 2026-12-04
 
 # pres
 
+> [!info] Summary 圖・待醫師覆核
+> ![Summary 圖：PRES：典型影像與背景](https://img-hosting.jieyu166.workers.dev/i/yjAetfW.png)
+> [開啟原尺寸圖片](https://img-hosting.jieyu166.workers.dev/i/yjAetfW.png)
+>
+> 教學摘要圖，內容仍待醫師覆核。
+
 
 **PRES 是「誘因 ＋ 雙側皮質下 vasogenic edema（以頂枕葉為主）＋ 多半可逆」的臨床影像症候群。** 誘因很多，但可以記成兩大類[^9][^8]：
 - **血壓失調**：高血壓急症、血壓劇烈波動、子癇前症／子癇、腎病。

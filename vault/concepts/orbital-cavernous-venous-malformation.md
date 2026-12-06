@@ -16,6 +16,11 @@ dateRev: 2026-07-10
 
 # orbital-cavernous-venous-malformation
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-orbital-cavernous-venous-malformation-v1.png]]
+> [[summary-graphics/images/remaining-bph-orbital-cavernous-venous-malformation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-orbital-cavernous-venous-malformation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **成人最常見的眼眶良性腫塊，多位於外側肌錐內（intraconal）、界限清楚且與視神經與眼外肌分離；影像關鍵是「慢流」——動態增強呈由中央漸進填充（progressive fill-in），DSA 上呈 occult。** 判讀分水嶺一：**鈣化/靜脈石（phlebolith）只是「偶爾」出現、鑑別價值有限，絕非典型徵象**——考題常以「macroscopic calcification/phlebolith 為典型」設陷阱。判讀分水嶺二：**與其他肌錐內腫塊（optic nerve sheath meningioma、schwannoma、hemangiopericytoma）鑑別靠「與視神經分離＋漸進填充＋纖維假包膜」**；MRI 上 T2 內部 septation 與低訊號假包膜比 CT 更具特異性。記憶鉤：慢流→中央慢慢填。
 
 ## Summary

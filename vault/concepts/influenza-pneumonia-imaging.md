@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # influenza-pneumonia-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png]]
+> [[summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-covid19-chest-ct|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **流感肺炎胸部影像典型呈「雙側（或單側）、下肺葉」為主之網狀結節狀混濁 + 斑片狀 GGO/實變（bronchopneumonia 型態），邊界不清之斑片可迅速融合、進展為 ARDS/瀰漫性肺泡損傷（DAD）；多於約 3 週內消退。** 判讀分水嶺：**下肺為主的斑片 GGO/實變 + centrilobular nodule/tree-in-bud ＝流感；若出現「空洞」要想 Staph 二次感染、出現「肋膜積液」多代表細菌重疊感染。**
 
 ## Summary

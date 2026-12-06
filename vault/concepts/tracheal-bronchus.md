@@ -15,6 +15,11 @@ dateRev: 2026-06-28
 
 # tracheal-bronchus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png]]
+> [[summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-tracheal-bronchus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Tracheal bronchus 是起自氣管（隆突上方）或主支氣管近端的異常支氣管，最常由右側壁分出、距隆突 <2 cm，通常供應右上葉（RUL）或其尖段。** 記憶鉤：「右牆、近叉、不到 2」——右側壁、隆突上方、<2 cm。依與正常 RUL 支氣管的關係分兩型：**displaced（正常 RUL 分支缺一支，由 tracheal bronchus 取代）vs supernumerary（RUL 分支正常、額外多一支）**；當整個 RUL 都由其供應時稱 **pig bronchus / bronchus suis（豬支氣管）**。判讀分水嶺一：**右側壁 + 隆突上方 <2 cm＝最常見定義**；判讀分水嶺二：**整個上葉由其供應＝pig bronchus；臨床：反覆右上葉感染/塌陷、麻醉插管時阻塞風險**。鑑別要點：與起自 bronchus intermedius 內側壁、朝心臟走的 accessory cardiac bronchus 不同。
 
 ## Summary

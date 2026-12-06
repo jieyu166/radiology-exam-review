@@ -17,6 +17,11 @@ nonImagingReason: 純數位 X 光偵測器物理/工程主題（direct/indirect 
 
 # digital-radiography-detectors
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-digital-radiography-detectors-v1.png]]
+> [[summary-graphics/images/remaining-other-digital-radiography-detectors-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-digital-radiography-detectors|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **記住兩步驟 vs 三步驟：直接（direct）只需 X 光→電荷（靠 a-Se 光導體），間接（indirect）多一步 X 光→可見光（靠 CsI 閃爍體）→電荷。** 考試問「直接偵測器的正確描述」，答案就是「X 光直接轉成電荷」。記憶鉤：**「direct＝直達電荷，中間沒有光；indirect＝多一道光」**。
 
 ## Summary

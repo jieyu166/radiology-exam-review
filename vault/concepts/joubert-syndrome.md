@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # joubert-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-joubert-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-nma-joubert-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-joubert-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Joubert 症候群（體染色體隱性 ciliopathy）的『molar tooth sign（磨牙齒徵）』由三構造形成：延長、增厚、水平走向的上小腦腳 + 深腳間窩（interpeduncular fossa）+ 蚓部發育不全；第四腦室因蚓部缺失呈『bat wing（蝙蝠翅膀）』外觀，而非『囊狀擴大』。** 判讀分水嶺：**molar tooth 三要素（軸位中腦似臼齒）＝上小腦腳延長增厚水平化 + 深腳間窩 + 蚓部發育不全；DTI 見上小腦腳與錐體束無交叉（decussation 缺失）；第四腦室 bat wing（非 cystic dilation）；為 JSRD 一環（腎消耗症/視網膜失養/多指/肝纖維化）。與 [[corpus-callosum-agenesis-signs]] 之 molar tooth 陷阱互參。**
 
 ## Summary

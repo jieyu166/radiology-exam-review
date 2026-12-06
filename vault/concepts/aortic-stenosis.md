@@ -14,6 +14,11 @@ dateRev: 2026-07-12
 
 # aortic-stenosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-aortic-stenosis-v2.png]]
+> [[summary-graphics/images/remaining-transfer-aortic-stenosis-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-aortic-stenosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **主動脈瓣狹窄用CT評估瓣口面積時，要在「收縮中期（midsystole）」取像——此時瓣膜開啟、相對靜止，能量測最大開口。用ECG-gated cardiac CTA的『舒張期』取像量瓣口是錯誤的（舒張期瓣膜關閉）。這是本題陷阱。其餘：AS好發70歲以上老人、severe AS瓣口<1cm²(<100mm²)常伴嚴重鈣化、最新治療為經導管置換人工瓣膜(TAVI/TAVR)。**
 
 ## Summary

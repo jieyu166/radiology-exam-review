@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # herpes-simplex-encephalitis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-herpes-simplex-encephalitis-v1.png]]
+> [[summary-graphics/images/remaining-nma-herpes-simplex-encephalitis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-herpes-simplex-encephalitis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HSV 腦炎的影像判讀口訣：侵犯顳葉（含邊緣系統）而「保留豆狀核（lentiform nuclei）」——這個保留基底核灰質核團的特徵，是與其他侵犯基底核之腦炎/病灶（如深部靜脈栓塞、缺氧缺血）的重要鑑別點。**
 
 ## Summary

@@ -17,6 +17,11 @@ same:
 
 # aortic-dissection
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-aortic-dissection-v1.png]]
+> [[summary-graphics/images/remaining-chcv-aortic-dissection-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-aortic-dissection|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **分類分水嶺只看「有沒有吃到 ascending aorta」：吃到＝Stanford A（開刀），沒吃到＝Stanford B（先內科控血壓）。破口在哪、往哪延伸都不影響 Stanford 分類——只從 arch 到 descending、不侵犯升主動脈者，即 Type B。**
 
 ## Summary

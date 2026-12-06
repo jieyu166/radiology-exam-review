@@ -13,6 +13,11 @@ dateRev: 2026-07-06
 
 # dorsal-dermal-sinus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-dorsal-dermal-sinus-v1.png]]
+> [[summary-graphics/images/remaining-bph-dorsal-dermal-sinus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-dorsal-dermal-sinus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Dorsal dermal sinus＝上皮襯裡的竇道，自皮膚中線凹陷延伸向脊髓管；好發『腰薦部（lumbosacral）』而非頸胸段——記住位置是常見陷阱；常伴皮膚徵象、脊髓皮樣/表皮樣囊腫，並可因逆行感染引發腦膜炎/膿瘍。**
 
 ## Summary

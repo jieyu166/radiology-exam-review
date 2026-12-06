@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # testicular-torsion
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-testicular-torsion-v1.png]]
+> [[summary-graphics/images/remaining-other-testicular-torsion-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-testicular-torsion|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **睪丸扭轉是泌尿外科急症,核心是『精索像擰毛巾一樣扭起來』。記住一條因果鏈:扭轉先壓扁壓力低的『靜脈』（血回不來）、再壓到壓力高的『動脈』——所以不完全扭轉時動脈血流可能還在,只是被擠成『高阻力波形』,這也是為什麼『有血流不能排除扭轉』。** 判讀分水嶺一：**完全扭轉＝睪丸與附睪『無血流』、whirlpool/睪丸腫大、均質（早期）→ 異質（壞死）**;判讀分水嶺二：**不完全/部分扭轉＝動脈血流可保留但呈『高阻力（RI >0.75、舒張期血流喪失/逆轉）』,可能是『唯一』所見**。誘因為 **bell clapper deformity**（最常見、會增加風險）;Doppler 在兒童敏感度低於成人（睪丸小、流速低）。
 
 ## 定義與機轉

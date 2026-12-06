@@ -13,6 +13,11 @@ dateRev: 2026-07-01
 
 # alcapa-bland-white-garland
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-alcapa-bland-white-garland-v1.png]]
+> [[summary-graphics/images/remaining-transfer-alcapa-bland-white-garland-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-alcapa-bland-white-garland|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Bland-White-Garland syndrome即ALCAPA（左冠狀動脈異常起源自肺動脈），非ARCAPA（右冠狀動脈異常起源）；嬰兒型因側支循環發育不足（deficient collaterals）而非豐富，導致冠狀動脈竊血現象為左向右分流（非右向左），可造成乳頭肌與鄰近心肌缺血性功能障礙引起二尖瓣閉鎖不全。**
 
 ## Summary

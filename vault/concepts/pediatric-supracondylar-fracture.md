@@ -14,6 +14,11 @@ dateRev: 2026-07-05
 
 # pediatric-supracondylar-fracture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png]]
+> [[summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **髁上骨折（supracondylar fracture）是兒童最常見的肘部骨折（約占小兒肘部骨折 55–80%），好發於 10 歲以下、尖峰 5–7 歲；X 光正／側位常看不到明顯骨折線，判讀關鍵在間接徵象——前脂肪墊上抬呈「帆船徵（sail sign）」＋後脂肪墊出現、以及前肱骨線（anterior humeral line）是否通過肱骨小頭中三分之一。**
 
 ## Summary

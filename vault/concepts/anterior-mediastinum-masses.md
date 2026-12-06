@@ -13,6 +13,11 @@ dateRev: 2026-07-04
 
 # anterior-mediastinum-masses
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png]]
+> [[summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **前縱膈腔（ITMIG 分類的 prevascular compartment）腫塊記「4T」；neurogenic tumor 屬後縱膈（paravertebral），不是前縱膈；cardiophrenic angle 病灶另成一組。**
 
 ## Summary

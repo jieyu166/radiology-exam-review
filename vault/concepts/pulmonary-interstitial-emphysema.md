@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # pulmonary-interstitial-emphysema
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-interstitial-emphysema-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-interstitial-emphysema-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-interstitial-emphysema|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PIE＝氣體由破裂肺泡進入肺間質與淋巴管，好發『新生兒』（早產、機械通氣/CPAP 的 air-block 現象，barotrauma）。** 判讀分水嶺：**新生兒/早產接受正壓通氣者；氣體沿支氣管血管周圍間質積聚（線狀/囊狀透亮）；NICU 發生率 2–3%、早產兒升至 20–30%、低體重最高；可進展為 pseudocyst、氣胸、縱膈氣腫；偶見於成人。**
 
 ## Summary

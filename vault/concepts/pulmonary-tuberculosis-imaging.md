@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # pulmonary-tuberculosis-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-tb|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺結核依感染階段分兩型：原發性結核（primary TB）以淋巴結腫大、實質化、肋膜積液、粟粒狀結節為主；後原發性結核（postprimary TB）好發上肺尖與上葉，呈實質化、結節與空洞。典型（空洞型）非結核分枝桿菌感染影像上可與後原發性結核幾乎無法區分，兩者皆好發上肺葉空洞病灶合併中心小葉與樹芽狀結節——「非結核分枝桿菌好發下肺葉」是常見誤判陷阱，正確應為上肺葉。**
 
 ## Summary

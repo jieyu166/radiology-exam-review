@@ -14,6 +14,11 @@ dateRev: 2026-07-06
 
 # diastematomyelia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-diastematomyelia-v1.png]]
+> [[summary-graphics/images/remaining-bph-diastematomyelia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-diastematomyelia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Diastematomyelia（split cord malformation）分型的唯一分水嶺＝「硬膜囊」：Type I＝兩個 hemicord 各在『獨立的硬膜囊』內、被中線『堅硬骨性/軟骨性 spur』隔開（多有症狀）；Type II＝兩個 hemicord 共用『單一硬膜囊』、僅有柔軟纖維性中隔（症狀較輕）。**
 
 ## Summary

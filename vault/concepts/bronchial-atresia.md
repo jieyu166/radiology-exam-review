@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # bronchial-atresia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-bronchial-atresia-v1.png]]
+> [[summary-graphics/images/remaining-chcv-bronchial-atresia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-bronchial-atresia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **支氣管閉鎖＝近端節段/次節段支氣管局部中斷，遠端氣道仍通——造成兩個標誌：①中央「黏液嵌塞（bronchocele/mucocele）」呈卵圓/管狀分支之 finger-in-glove 影，②其周圍「過度充氣、血管稀少（oligemia）」之肺。最常發生於「左上肺葉尖後段（apicoposterior segment）」，其次右上肺葉——與『右側較常見』的直覺相反，是常考陷阱。** 判讀分水嶺：**肺門旁 finger-in-glove 分支狀腫塊 + 周圍過度透亮/血管稀少肺 + 呼氣相 air-trapping ＝支氣管閉鎖；多無症狀偶然發現。**
 
 ## Summary

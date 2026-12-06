@@ -13,6 +13,11 @@ dateRev: 2026-07-10
 
 # invasive-lobular-carcinoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-invasive-lobular-carcinoma-v1.png]]
+> [[summary-graphics/images/remaining-bph-invasive-lobular-carcinoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-invasive-lobular-carcinoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **ILC 的危險是「容易躲過」：細胞排單列鑽過正常組織（Indian file），不成團不引發纖維反應，mammography 可以完全正常；最重要的陷阱是「鈣化不是 ILC 的特徵（<10%）」，別因無鈣化就排除。** 判讀分水嶺一：**影像以 spiculated mass 最常見，其次架構扭曲/不對稱密度；16% mammographically occult 或看似良性**；判讀分水嶺二：**微鈣化 <10%、非 ILC 特徵**——考題若說「鈣化是其特徵」即為錯誤答案。
 
 ## Summary

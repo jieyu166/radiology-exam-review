@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # renal-av-shunt-classification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-renal-av-shunt-classification-v1.png]]
+> [[summary-graphics/images/remaining-other-renal-av-shunt-classification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-renal-av-shunt-classification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腎動靜脈瘻管血管攝影分類靠「創傷史＋血管構造」兩軸判讀：外傷性（traumatic）呈單一動脈對單一引流靜脈的直接瘻管，常合併假性動脈瘤；非外傷性再依供血動脈數目與引流複雜度分三型（I：單/少數動脈對單一擴張引流靜脈；II：多條小動脈對單一擴張引流靜脈；III：多重動靜脈間分流形成複雜血管網）。**
 
 ## Summary

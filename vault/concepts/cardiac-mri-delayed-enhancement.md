@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # cardiac-mri-delayed-enhancement
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-mri-lge|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心臟 MRI 延遲強化（LGE）模式是鑑別心肌病變的關鍵：subendocardial/transmural = ischemic（梗塞）；mid-wall/subepicardial = non-ischemic（myocarditis, sarcoid）；global subendocardial with abnormal kinetics = amyloidosis。**
 
 ## Summary

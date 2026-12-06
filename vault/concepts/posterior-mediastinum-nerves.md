@@ -15,6 +15,11 @@ dateRev: 2026-07-12
 
 # posterior-mediastinum-nerves
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-posterior-mediastinum-nerves-v1.png]]
+> [[summary-graphics/images/remaining-chcv-posterior-mediastinum-nerves-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-posterior-mediastinum-nerves|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **後縱膈腫瘤最少侵犯的神經是phrenic nerve——因為phrenic nerve走行於前縱膈（沿心包外側），根本不在後縱膈的路徑上；vagus nerve、recurrent laryngeal nerve、intercostal nerve則皆走行於後縱膈範圍內，容易受後縱膈腫瘤侵犯。記憶鉤：「膈神經走前面，後縱膈腫瘤攻不到它」。**
 
 ## Summary

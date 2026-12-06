@@ -15,6 +15,11 @@ same:
 
 # lam
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-lam-plch-v1.png]]
+> [[summary-graphics/images/remaining-chcv-lam-plch-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-lam-plch|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **LAM 的囊腫是「滿天星」：育齡女性、薄壁圓形囊腫瀰漫均勻遍佈全肺、連肋膈角都不放過；對比 PLCH 只住上中肺、保留肋膈角。** 判讀分水嶺一：**囊腫分布瀰漫均勻、無肺野偏好、不保留肋膈角**——這是與 PLCH 最重要的影像鑑別點；判讀分水嶺二：**LAM 非吸菸相關（PLCH 才是），且肺容積正常或增加**（非纖維化的縮小）；合併腎 AML、乳糜胸、反覆氣胸是臨床線索。
 
 ## Summary

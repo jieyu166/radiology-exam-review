@@ -12,6 +12,11 @@ dateRev: 2026-06-29
 
 # sternalis-muscle
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-sternalis-muscle-v1.png]]
+> [[summary-graphics/images/remaining-bph-sternalis-muscle-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-sternalis-muscle|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Sternalis 是胸骨旁少見副肌（~1–8% 人群），乳房攝影上現身於 CC view 內側，形態多變易誤為腫塊——考題常問「哪個 view 可見」或「是否僅見於 MLO」。** 判讀分水嶺一：**典型見於 CC view 內側**，非「僅 MLO」（MLO 通常看不到它）。判讀分水嶺二：**形態多變**（火焰狀、三角形、不規則圓形），確認為肌肉可加照 CC 對側比較或行 CT/MRI/US。記憶鉤：Sternalis 在乳房攝影上從 CC 的「內側」緊貼胸壁出現，就像胸骨旁的「影子肌」。
 
 ## Summary

@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # penile-fracture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-penile-fracture-v1.png]]
+> [[summary-graphics/images/remaining-nma-penile-fracture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-penile-fracture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **陰莖骨折的定義是「corpus cavernosum（陰莖海綿體）及其外圍tunica albuginea（白膜）的破裂」——不是corpus spongiosum（尿道海綿體）。這是本題陷阱。機轉為勃起狀態下高海綿體內壓+外力使白膜破裂；MRI特徵為低訊號tunica albuginea的不連續；尿道受累時併發症率較高。**
 
 ## Summary

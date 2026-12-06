@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # d-tga
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-d-tga-v1.png]]
+> [[summary-graphics/images/remaining-transfer-d-tga-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-d-tga|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **D-TGA 判讀分水嶺：房室一致（AV concordance）＋心室大動脈不一致（VA discordance），形成平行循環；主動脈位於肺動脈「前方偏右」（anterior & rightward，故名 D-）。與之對照，L-TGA（先天矯正型）為 AV discordance ＋ VA discordance，生理上互相抵銷。**
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-06
 
 # dce-mri-perfusion
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-dce-mri-perfusion-v1.png]]
+> [[summary-graphics/images/remaining-other-dce-mri-perfusion-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-dce-mri-perfusion|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **DCE-MRI 的時間-訊號強度曲線（time–signal intensity curve）反映的是「組織灌流／血管通透性（perfusion / permeability）」，而非氧合、代謝或細胞密度——它利用釓對比劑通過組織所造成的 T1 縮短效應，連續取像後以曲線描繪對比劑進出組織的速率。判讀分水嶺：DCE＝T1-based，量的是「血流＋血管通透」；氧合看 BOLD、代謝看 FDG-PET/MRS、細胞密度看 DWI/ADC。**
 
 ## Summary

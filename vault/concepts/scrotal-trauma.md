@@ -15,6 +15,11 @@ dateRev: 2026-12-04
 
 # scrotal-trauma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png]]
+> [[summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **陰囊鈍傷的主要機轉是睪丸被擠壓於恥骨聯合或大腿間；睪丸可能破裂（rupture＝白膜 tunica albuginea 破裂±實質脫出）、骨折（fracture＝實質斷裂，白膜可完整）或扭轉（torsion，可自發或輕傷後發生）。** 判讀分水嶺：**超音波是首選（10–14 MHz、敏感度/特異度 >95%），須與健側並排比較；「白膜連續性中斷＋實質異質＋輪廓變形＋血流消失」中≥2 項＝睪丸破裂，屬泌尿科急症，因 salvage rate 72 小時後由 90% 掉到 45%。**
 
 ## Summary

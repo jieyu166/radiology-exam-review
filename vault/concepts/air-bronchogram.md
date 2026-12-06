@@ -12,6 +12,11 @@ dateRev: 2026-07-10
 
 # air-bronchogram
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-air-bronchogram-v1.png]]
+> [[summary-graphics/images/remaining-chcv-air-bronchogram-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-air-bronchogram|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Air bronchogram＝含氣支氣管在增高之肺不透光背景中顯影，代表「肺泡腔內空氣被非空氣物質（液體/發炎細胞/血/腫瘤/間質增厚）取代、而近端支氣管仍通暢」——本質是「肺實質內」病變的徵象，故縱膈腔腫瘤（位於肺實質外）不會造成，是最常見的排除選項。** 判讀分水嶺：**air bronchogram＝肺內 airspace/間質過程＋近端氣道通暢；縱膈/胸壁等肺外病灶不會有；阻塞性肺塌陷（近端阻塞）也常無 air bronchogram。惡性提醒：air bronchogram 在「惡性」孤立肺結節/腫塊比良性更常見（且腺癌因扭曲/擴張之內在氣道，SCC 反而較少見）——持續不退之 consolidation 帶 air bronchogram 要排除惡性。記憶鉤：肺內＋近端通暢、久不退想腫瘤。**
 
 ## Summary

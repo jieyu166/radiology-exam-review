@@ -14,6 +14,11 @@ dateRev: 2026-06-28
 
 # ascending-aortic-aneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-ascending-aortic-aneurysm-v1.png]]
+> [[summary-graphics/images/remaining-transfer-ascending-aortic-aneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-ascending-aortic-aneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **升主動脈瘤的判讀核心是兩件事：把直徑量「對」，以及看出「快破了沒」。** 量測必須在垂直血流軸的雙斜面（double-oblique）上做，並用 ECG-gated CTA/MRA 減少搏動假影，否則會高估尺寸；報告要報固定 landmark（sinus of Valsalva、sinotubular junction、mid-ascending）。手術門檻不是單一數字，而是「風險高低決定急不急」：一般退化性傳統閾值 **5.5 cm**，Marfan / 遺傳性胸主動脈病（HTAD）/ 二葉式主動脈瓣（BAV）等高風險族群降至約 **5.0 cm**，快速增大本身就是指徵。即將破裂的影像紅旗（crescent sign、鈣化不連續、draped aorta、快速增大）要能一眼認出。
 
 ## Summary（手術門檻）

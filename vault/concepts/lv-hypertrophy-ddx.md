@@ -16,6 +16,11 @@ same:
 
 # lv-hypertrophy-ddx
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-lv-hypertrophy-ddx-v1.png]]
+> [[summary-graphics/images/remaining-chcv-lv-hypertrophy-ddx-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-lv-hypertrophy-ddx|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **造成左心室心肌肥厚（LVH）的病因口訣：肥厚型心肌病(HCM)、系統性高血壓、Fabry disease等浸潤性/儲積性疾病皆可致心肌增厚。唯獨「鐵過載心肌病(iron overload cardiomyopathy)」表現為『擴張型心肌病(dilated cardiomyopathy)』——心室擴大、LVEF下降，而非肥厚，故最不可能表現LVH。**
 
 ## Summary

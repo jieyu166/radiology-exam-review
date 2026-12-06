@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # rfa-ultrasound-monitoring
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-rfa-ultrasound-monitoring-v1.png]]
+> [[summary-graphics/images/remaining-other-rfa-ultrasound-monitoring-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-rfa-ultrasound-monitoring|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波監測射頻消融（RFA）時，消融區即時變為「高回音（hyperechoic）」——這是組織加熱（尤其 >100°C）產生微氣泡、汽化與氣體所致。此高回音是術中即時概估消融範圍的徵象，但因氣體遮蔽而常與真正壞死範圍不完全一致，須以術後對比影像確認完整消融。** 判讀分水嶺：**RFA 之目標溫度 60–100°C；一旦 >100°C 產生的氣體既造成 US 高回音、又「當作絕緣體」阻礙熱擴散——所以高回音雲會遮蔽深部與真實邊界，不能只憑它判斷消融是否足夠。**
 
 ## Summary

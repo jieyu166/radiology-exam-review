@@ -13,6 +13,11 @@ dateRev: 2026-07-04
 
 # ovarian-fibrothecoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-ovarian-fibrothecoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-ovarian-fibrothecoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-ovarian-fibrothecoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **卵巢纖維莢膜瘤＝富含纖維基質的實質性腫塊，T2WI 呈低訊號，動態增強為「延遲弱增強（delayed weak enhancement）」而非早期強化——early enhancement 是錯誤敘述。**
 
 ## Summary

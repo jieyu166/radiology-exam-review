@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # temporomandibular-joint-disorder-mri
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/msk-tmj-internal-derangement-v3.png]]
+> [[summary-graphics/images/msk-tmj-internal-derangement-v3.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-temporomandibular-joint-disorder-mri|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **顳顎關節障礙（TMD）以 MRI 為評估標準；最常見成因是 internal derangement（關節盤與髁狀突的異常相對關係），好發女性（F:M ≈ 8:1）。** 判讀分水嶺：閉口位時**厚的關節盤後帶（posterior band）應位於髁狀突正上方約「12 點鐘」**；後帶-髁狀突垂直線（12 點鐘線）夾角**在 10° 以內屬正常（95 百分位），超過 10° 即視為異常/病理性位移**——**30° 只是 Rammelsberg 等人為了與症狀更相關而『放寬』的替代建議，並非「異常」的標準定義**（本題答案 B 稱「超過 30° 才算異常」為錯誤敘述）。記憶鉤：**盤位＝12 點鐘、標準閾值＝10°、30° 是放寬版**；前移位盤在無症狀者高達約三分之一（34%），所以「盤位移」需搭配其他徵象才能診斷。
 
 ## Summary

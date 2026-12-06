@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # crazy-paving
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-crazy-paving-v1.png]]
+> [[summary-graphics/images/remaining-chcv-crazy-paving-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-crazy-paving|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Crazy-paving 就像濕地上的亂鋪石板：毛玻璃（地面）＋小葉間隔/內隔增厚（縫隙）；原型是 PAP，但 DDx 廣泛，幾乎「填充肺泡＋增厚間隔」的病都會有。** 判讀分水嶺：**crazy-paving＝GGO + 疊加 interlobular + intralobular 間隔增厚（非特異性）；常見 PAP（絕大多數 PAP 有）、肺水腫（最常見）、ARDS/AIP、肺泡出血、PCP、病毒（COVID-19）、COP、NSIP、lipoid pneumonia、黏液腺癌；『最不會出現』想 RB-ILD——它以上肺氣道中心結節為主，兩要件都不齊。** 記憶鉤：**「RB-ILD 是煙民小結節，不是鋪路病」**。
 
 ## Summary

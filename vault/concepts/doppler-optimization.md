@@ -18,6 +18,11 @@ same:
 
 # doppler-optimization
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-doppler-optimization-v1.png]]
+> [[summary-graphics/images/remaining-other-doppler-optimization-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-doppler-optimization|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **都卜勒頻移＝2f₀(v/c)cosθ，cosθ 在 0° 時最大、90° 時歸零——角度越小訊號越強，不是越大。** 四項提升敏感度的操作：增 gain、增 power、降 PRF（scale）、縮小角度趨近 0°；「增大角度」是唯一反向操作，也是考題陷阱。記憶鉤：**「探頭要跟血流平行（角度越小）才聽得到，垂直就聾了」**。
 
 ## Summary

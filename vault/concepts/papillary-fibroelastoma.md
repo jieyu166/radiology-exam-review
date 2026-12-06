@@ -14,6 +14,11 @@ up: "[[cardiac-tumors]]"
 
 # papillary-fibroelastoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-papillary-fibroelastoma-v1.png]]
+> [[summary-graphics/images/remaining-transfer-papillary-fibroelastoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-papillary-fibroelastoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Papillary fibroelastoma 是最常見的瓣膜腫瘤（myxoma 後第二常見良性心臟瘤），多無症狀偶然發現，但瓣膜上小蒂活動性腫塊可脫落造成栓塞（中風/TIA）——「與栓塞無關」是考試陷阱。** 記憶鉤：良性卻危險在於「小蒂震顫→碎屑飛走→腦梗」。判讀分水嶺一：**瓣膜上小（<1.5 cm）、有蒂、可活動的腫塊，主動脈瓣最常見**；判讀分水嶺二：**雖良性仍可栓塞致中風/TIA**。
 
 ## Summary

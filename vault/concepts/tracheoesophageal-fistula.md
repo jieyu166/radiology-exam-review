@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # tracheoesophageal-fistula
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-tracheoesophageal-fistula-v1.png]]
+> [[summary-graphics/images/remaining-bph-tracheoesophageal-fistula-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-tracheoesophageal-fistula|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **氣管食道瘔管（TEF）依 Gross 分類，最常見為 Type C（食道閉鎖＋遠端瘔管），約占 85-86%。** 記憶口訣：Type C = most Common。X 光可見上端食道閉鎖（proximal pouch），遠端腸氣存在（因遠端瘔管通氣）。
 
 ## Summary

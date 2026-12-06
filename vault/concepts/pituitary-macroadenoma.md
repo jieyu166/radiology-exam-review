@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # pituitary-macroadenoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-pituitary-macroadenoma-v1.png]]
+> [[summary-graphics/images/remaining-nma-pituitary-macroadenoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-pituitary-macroadenoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **垂體大腺瘤（PitNET，>10 mm）復發之風險因子包括 cavernous sinus invasion（Knosp 3-4）、low ADC value、tumor size、subtotal resection（及高 MIB-1/Ki-67）——Apoplexy（垂體卒中）是急性併發症，「不是」復發之獨立風險因子（常考陷阱）。** 判讀分水嶺：**「蝶鞍腫塊且找不到獨立的正常垂體＝腫塊本身就是垂體」＝macroadenoma；用 Knosp 0-4 判海綿竇侵犯（腫瘤越過海綿竇 ICA 外側緣＝grade 3-4＝侵犯）；不論看起來多具侵襲性，垂體腫瘤幾乎都不是惡性（carcinoma <0.4%，須有轉移才算）。**
 
 ## Summary

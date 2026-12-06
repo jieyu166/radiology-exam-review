@@ -16,6 +16,11 @@ dateRev: 2026-07-12
 
 # breast-implant-rupture-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png]]
+> [[summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-breast-implant-rupture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **乳房植入物破裂判讀核心陷阱：「keyhole/stepladder/linguine ＝腔內（intracapsular）破裂」、「snowstorm ＝腔外（extracapsular）破裂」，兩者絕不可對調。MRI 是評估植入物完整性最準確的工具（尤其腔內破裂，佔破裂約 80%）；乳房攝影基本上偵測不到腔內破裂（敏感度低於超音波）。** 判讀分水嶺：**外殼在完整纖維囊「內」塌陷＝intracapsular（US stepladder、MRI linguine/subcapsular line/keyhole）；矽膠「越過」纖維囊進入乳腺/腋下＝extracapsular（US snowstorm、siliconoma、MRI 矽膠特異序列顯示囊外矽膠）。**
 
 ## Summary

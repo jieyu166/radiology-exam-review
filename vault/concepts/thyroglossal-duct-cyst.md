@@ -17,6 +17,11 @@ dateRev: 2026-07-03
 
 # thyroglossal-duct-cyst
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-thyroglossal-duct-cyst-v1.png]]
+> [[summary-graphics/images/remaining-other-thyroglossal-duct-cyst-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-thyroglossal-duct-cyst|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **甲狀舌管囊腫（TGDC）最常見在舌骨層級（~50%）——「舌骨上與舌骨層級」典型呈頸前「正中線」腫塊，「舌骨下層級」則可正中或偏中線並可嵌入頸帶肌（strap muscles，呈 claw sign）；越往下越易偏離中線。此定位規則常被考題對調設陷阱。** 判讀分水嶺：**TGDC 為最常見之先天頸部病灶，術前務必以超音波確認頸部有正常雙葉甲狀腺（避免誤切唯一功能性之異位/舌根甲狀腺）；囊內出現結節或鈣化要警覺併發甲狀腺癌（<1%，多為乳突癌）。**
 
 ## Summary

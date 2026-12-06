@@ -16,6 +16,11 @@ same:
 
 # air-trapping
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png]]
+> [[summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-mosaic-attenuation|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **少量 air trapping 是正常人的常客，不等於疾病——約 50% 的胸部 CT 都能看到。** 呼氣時正常肺密度上升、滯留區維持低密度，才顯現為小葉界線清楚的馬賽克低密度；呼氣相 HRCT 才看得到。輕度（<25% 肺實質）多無臨床意義；廣泛/地圖狀才提示小氣道病。記憶方向：隨年齡增加、吸菸者更多——凡說「air trapping 少見/隨年齡減少/吸菸者較少」皆為錯選項。
 
 ## Summary

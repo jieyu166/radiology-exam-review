@@ -16,6 +16,11 @@ dateRev: 2026-07-12
 
 # mri-bowel-contrast
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-bowel-contrast-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-bowel-contrast-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-bowel-contrast|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **MR 腸道對比劑的三類記法：positive 讓 T1 亮（脂/Gd/Mn）、negative 讓 T2 暗（SPIO/鋇/氣）、biphasic 是水性（T1 暗 T2 亮），腸鏡 MRI 最愛用 biphasic 讓腸腔 T2 亮背景下看強化腸壁。** 判讀分水嶺一：**稀釋鋇劑屬 water-based（biphasic），MRI 呈 T2 亮——「T2 暗」為常見錯誤認知**；判讀分水嶺二：**biphasic（水/mannitol/PEG）在 T1 暗、T2 亮，是 MR enterography 標準選項**。
 
 ## Summary

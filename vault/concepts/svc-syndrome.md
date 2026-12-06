@@ -14,6 +14,11 @@ dateRev: 2026-06-30
 
 # svc-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-svc-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-transfer-svc-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-svc-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **SVC 症候群現多由惡性腫瘤造成——最常見為『肺癌與淋巴瘤』（非籠統的轉移腫瘤）;良性病因（中心靜脈導管致狹窄/血栓）佔比漸增;血管內治療（支架）可快速且持久緩解症狀。** 判讀分水嶺：**典型臨床＝顏面/頸/上肢腫脹、靜息呼吸困難、咳嗽;惡性主因肺癌（尤其右上肺/小細胞）與淋巴瘤;導管相關良性狹窄/血栓比例上升;endovascular stent 為重要輔助治療,快速緩解。**
 
 ## Summary

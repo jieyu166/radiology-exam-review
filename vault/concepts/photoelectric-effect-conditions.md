@@ -16,6 +16,11 @@ nonImagingReason: 光電效應物理機轉為輻射物理主題，無可判讀�
 
 # photoelectric-effect-conditions
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-photoelectric-effect-conditions-v1.png]]
+> [[summary-graphics/images/remaining-other-photoelectric-effect-conditions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-photoelectric-effect-conditions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **光電效應（photoelectric absorption）＝入射光子與「內層電子（如 K 層）」作用、光子被完全吸收並打出光電子；機率 ∝ Z³/E³×ρ——原子序（Z）愈大、光子能量（E）愈低、密度愈高愈易發生。發生機率最大之條件是「光子能量等於或略高於電子結合能（K-absorption edge）且電子束縛緊（K 層）」。** 判讀分水嶺：**「Z 加倍→機率 8 倍（2³）、E 加倍→機率降至 1/8」——這解釋了為何高 Z 之骨與含碘/鋇對比劑在低 kVp 下對比最強，也是「入射能量愈低愈易發生、非愈高」之陷阱根源。**
 
 ## Summary

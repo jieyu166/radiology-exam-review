@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # neonatal-lung-disease
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png]]
+> [[summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-neonatal-lung-disease|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **新生兒肺部疾病三大類各有特徵性好發族群與機轉：玻璃樣膜病(HMD/RDS)因肺第二型肺泡細胞不成熟致表面張力素不足，好發早產兒；暫時性呼吸急促(TTN)因出生前肺液清除不完全所致；胎便吸入症候群(MAS)則好發於「足月或過期產」嬰兒（非早產兒），因胎便通常在較成熟胎兒的腸道蠕動反應下才排出並吸入。** 判讀分水嶺：**MAS好發足月/過期產兒（發生率隨妊娠週數增加而上升，31週後遞增），非早產兒;HMD因表面張力素不足致肺泡塌陷，通常「不會」合併肋膜積液（肋膜積液出現需考慮合併感染或其他病因）;TTN機轉是出生前肺液清除不完全（非過度清除）。**
 
 ## Summary

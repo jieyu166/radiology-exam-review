@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # silhouette-sign
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Silhouette sign 原理一句話:X 光看得到邊界,是因為兩個『不同密度』的東西相鄰（如心臟 vs 含氣肺）;若病灶跟某結構『同密度又貼在一起』,中間的邊界就糊掉消失——邊界消失在哪,病灶就落在那個結構的同一前後平面。incomplete border sign 則反過來,用『邊界不全』辨別肺外病灶。** 判讀分水嶺一：**邊界消失＝病灶與該軟組織邊界相鄰（同密度、同平面）→ 定位**;判讀分水嶺二：**incomplete border sign＝肺外（pleural/extrapleural/胸壁）病灶部分邊緣清楚、部分糊;但肺內病灶若向胸膜/肺外延伸亦可有**。
 
 ## Summary

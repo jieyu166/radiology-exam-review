@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # accessory-cardiac-bronchus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png]]
+> [[summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-tracheal-bronchus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **副心臟支氣管（accessory cardiac bronchus）最常見起源自中間支氣管內側壁（medial wall of bronchus intermedius）。**
 
 ## Summary

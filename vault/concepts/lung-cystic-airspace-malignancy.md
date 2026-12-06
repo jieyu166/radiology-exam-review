@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # lung-cystic-airspace-malignancy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-lung-cystic-airspace-malignancy-v1.png]]
+> [[summary-graphics/images/remaining-root2-lung-cystic-airspace-malignancy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-lung-cystic-airspace-malignancy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺囊腔（cystic airspace）進展性壁增厚或出現新結節，應懷疑可疑肺癌並警覺進一步追蹤或檢查以排除早期肺癌，而非一律當作發炎、結締組織病或分枝桿菌感染處理。Maschlchi分類（依Maki分類為基礎）依囊腔與結節/壁增厚的空間關係分四型，用於描述肺囊腔相關肺癌的型態。**
 
 ## Summary

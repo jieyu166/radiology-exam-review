@@ -14,6 +14,11 @@ dateRev: 2026-07-04
 
 # renal-aml-tuberous-sclerosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/abd-renal-angiomyolipoma-v1.png]]
+> [[summary-graphics/images/abd-renal-angiomyolipoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-renal-aml-tuberous-sclerosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **AML 最相關的疾病是結節性硬化症（TSC），不是 VHL 或 NF；影像上 CT 見肉眼可辨脂肪（<-10 至 -20 HU）即可確診典型 AML，但「乏脂肪型 AML」與 RCC 難分。**
 
 ## Summary

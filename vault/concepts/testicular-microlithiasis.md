@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # testicular-microlithiasis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-testicular-microlithiasis-v1.png]]
+> [[summary-graphics/images/remaining-nma-testicular-microlithiasis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-testicular-microlithiasis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **睪丸微石症＝睪丸實質內散在、點狀、「不具聲影（nonshadowing）」之強回音灶（starry-sky），需用高頻/高解析度探頭偵測（非 ≤3.5 MHz 低頻）。多數特發性；本身多良性，但與生殖細胞瘤（GCT）相關，尤其「微石叢集鄰近實質/低回音腫塊」要警覺 GCT。** 判讀分水嶺：**單純 TM（無其他風險因子）不需常規追蹤 US/切片；TM + 風險因子（GCT 個人/家族史、隱睪/下降不全、orchidopexy、睪丸萎縮、不孕）才建議追蹤 US；見鄰近低回音腫塊→查 GCT。**
 
 ## Summary

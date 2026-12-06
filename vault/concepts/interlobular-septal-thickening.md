@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # interlobular-septal-thickening
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-interlobular-septal-thickening-v1.png]]
+> [[summary-graphics/images/remaining-chcv-interlobular-septal-thickening-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-interlobular-septal-thickening|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **小葉間隔增厚看「質地」定方向：平滑→液體（肺水腫）；串珠 beading→細胞/沉積（sarcoid、淋巴管癌、lymphoma、amyloid）；不規則→纖維化。** 判讀分水嶺一：**肺水腫＝平滑型——它「最不會」造成串珠/不規則增厚**，考題若問「最不可能 beading」答案即肺水腫；判讀分水嶺二：**sarcoidosis、lymphoma、amyloidosis 皆可造成結節/串珠型，lymphangitic carcinomatosis 兩型（smooth 或 nodular）皆可**。
 
 ## 判讀骨架

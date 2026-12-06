@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # pulmonary-hamartoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-hamartoma-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-hamartoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-hamartoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺錯構瘤＝良性間葉腫瘤（含軟骨/脂肪/骨/結締組織/平滑肌），為最常見良性肺腫瘤之一（~8% 肺腫瘤、6% SPN）；特徵『爆米花（popcorn）鈣化』（非層狀 lamellated）＋『脂肪密度（-40~-120 HU，約 60% 含脂肪）』；鈣化僅約 20-40%、無空洞化。** 判讀分水嶺：**邊界清楚孤立結節（>90% 周邊）、smooth/lobulated；popcorn 鈣化為特徵但僅 ~20-40% 可見（非 75%）；CT 見脂肪密度助診斷；偶位支氣管內致阻塞/咳血。**
 
 ## Summary

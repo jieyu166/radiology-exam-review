@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # pinch-off-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-pinch-off-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-other-pinch-off-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-pinch-off-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Pinch-off syndrome 是中心靜脈導管被鎖骨與第一肋骨夾擠，可致導管斷裂與碎片栓塞。Medial（內側）穿刺比 lateral（外側）更容易發生，因路徑穿過 costoclavicular space。可在 CXR 上辨識。**
 
 ## Summary

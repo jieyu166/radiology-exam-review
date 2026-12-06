@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # biliary-tree-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-biliary-tree-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-biliary-tree-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-biliary-tree-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **膽道超音波要點：肝內膽管沿門靜脈分支走行、通常「緊貼門脈枝前方」，擴張時與門靜脈呈 parallel channel sign（雙管/shotgun）；肝門總膽管走行於門靜脈與右肝動脈前方；central dot sign（門脈枝被擴張膽管環繞）為 Caroli 病典型；約 20% 總膽管結石『不』產生聲影——故總膽管結石較膽囊結石『較不』容易產生聲影（非更容易），此為考題陷阱。** 判讀分水嶺：**肝內見兩條平行管道＝擴張膽管＋門靜脈（Color Doppler：膽管無血流、門脈有）；CBD 正常 <6–7 mm、肝內膽管 <2 mm 或 <40% 伴行門脈徑，看到 3rd-order 以上分支＝擴張；找 CBD 結石記得約 1/5 不打影、且 Heister 瓣/GB 頸/腸氣可假性打影、pneumobilia 之 reverberation 會限制偵測。記憶鉤：膽管貼門脈前、CBD<7mm、20% 結石無聲影。**
 
 ## Summary

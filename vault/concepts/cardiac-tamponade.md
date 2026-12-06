@@ -12,6 +12,11 @@ dateRev: 2026-07-10
 
 # cardiac-tamponade
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-cardiac-tamponade-v1.png]]
+> [[summary-graphics/images/remaining-transfer-cardiac-tamponade-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-cardiac-tamponade|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心包填塞的血流動力學核心是心包積液造成心包內壓升高，壓迫心臟使心腔容積減少，但舒張期充盈壓力反而因外在壓迫而升高（並非減少）——此為與單純低容積狀態的關鍵區別。**
 
 ## Summary

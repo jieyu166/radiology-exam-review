@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # cardiac-thrombus
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-cardiac-thrombus-v1.png]]
+> [[summary-graphics/images/remaining-transfer-cardiac-thrombus-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-cardiac-thrombus|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心臟血栓的形態不是「全都圓形或卵圓形」——鄰近梗塞或異常心肌壁節段的附壁血栓常呈『新月形(crescent-shape)』。這是本題陷阱。心臟血栓是最常見的心臟內腫塊，約佔15%缺血性中風的來源，人工裝置(如節律器導線)為重要危險因子。**
 
 ## Summary

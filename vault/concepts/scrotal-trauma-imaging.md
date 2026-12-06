@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # scrotal-trauma-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png]]
+> [[summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **陰囊創傷多為單一鈍傷（睪丸被擠壓於恥骨聯合或大腿間）；睪丸可能破裂（rupture＝白膜撕裂±實質脫出）、骨折（fracture＝實質破裂）或扭轉（可自發或輕傷後）；另有睪丸脫位（ectopia）、devascularization、睪丸內血腫。超音波首選，須優先排除「睪丸破裂」與「缺血/梗塞」兩項急症。** 判讀分水嶺：**破裂判準為「白膜中斷＋實質異質＋輪廓變形＋血流消失」中≥2 項；破裂會撕裂 tunica vasculosa 而致高比率去血管化——salvage rate 72 小時後由 90% 掉到 45%，故是要立即通報的泌尿科急症。**
 
 ## Summary

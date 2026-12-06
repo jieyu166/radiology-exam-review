@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # desmoplastic-small-round-cell-tumor
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-desmoplastic-small-round-cell-tumor-v1.png]]
+> [[summary-graphics/images/remaining-bph-desmoplastic-small-round-cell-tumor-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-desmoplastic-small-round-cell-tumor|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **促結締組織增生性小圓細胞瘤（DSRCT）是一種罕見、高度侵襲性的間葉性小圓藍細胞腫瘤，典型好發於青少年／年輕成年男性，以腹膜腔內多發軟組織腫塊、無明顯原發臟器為特徵，預後差。** 判讀分水嶺：**年輕男性＋腹膜／骨盆腔（retrovesical／rectouterine 空間）多發軟組織腫塊、無明確器官起源＋廣泛腹膜播散／肝轉移 → 想到 DSRCT；它不是「預後良好」的腫瘤，而是高度惡性、預後不佳。** 記憶鉤：**年輕男孩、腹膜滿佈腫塊、找不到原發臟器、預後很差。**
 
 ## Summary

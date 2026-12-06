@@ -15,6 +15,11 @@ dateRev: 2026-07-12
 
 # pulmonary-sequestration
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-sequestration-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-sequestration-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-sequestration|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺隔離症的兩型共同點是「無氣道通連、體循環動脈供血」，分水嶺在靜脈引流：extralobar 引回體循環，intralobar 引入肺靜脈。** 判讀分水嶺一：兩型**供血皆為體循環動脈**（常自主動脈），這點一樣；判讀分水嶺二：**靜脈引流——extralobar→體循環（azygos/IVC/portal）；intralobar→肺靜脈**，答「extralobar 靜脈引流入肺靜脈」為非。附加記憶：extralobar 有自己的胸膜包覆、左下葉為主（~90%）、男性多（4:1）、易合併先天膈疝；intralobar 反覆感染、成人多見。記憶鉤：Extra（獨立包覆）→ 靜脈也走體循環，Intra（共膜同住）→ 靜脈混入肺靜脈。
 
 ## Summary

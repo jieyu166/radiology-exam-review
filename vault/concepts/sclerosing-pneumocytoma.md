@@ -14,6 +14,11 @@ dateRev: 2026-06-14
 
 # sclerosing-pneumocytoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-sclerosing-pneumocytoma-v1.png]]
+> [[summary-graphics/images/remaining-rootch-sclerosing-pneumocytoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-sclerosing-pneumocytoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Sclerosing pneumocytoma 的關鍵：「圓、清楚、強烈強化」的良性肺結節，好發中年亞洲女性；「不規則」是惡性腫瘤的特徵，不屬於 sclerosing pneumocytoma，此點是常考陷阱。** 判讀分水嶺一：**圓/卵圓＋邊界清楚＋均質（非不規則）→ 良性傾向**；判讀分水嶺二：**顯著強化（hemangiomatous 成分）＋air-meniscus sign**；生長緩慢，手術根治。
 
 ## Summary

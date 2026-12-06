@@ -9,6 +9,11 @@ aliases:
   - Pulmonary fibrosis honeycombing
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png]]
+> [[summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-honeycombing-lung|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **蜂窩肺（honeycombing）**是 UIP pattern 的特徵表現，可見於多種纖維化肺疾病，但**氣喘不會產生蜂窩肺**。
 
 ## Summary

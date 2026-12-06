@@ -14,6 +14,11 @@ dateRev: 2026-06-19
 
 # ultrasound-transducer-physics
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-transducer-physics-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-transducer-physics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-transducer-physics|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **超音波探頭依『壓電效應(piezoelectric effect)』運作——電能與機械能互換。** 判讀分水嶺：**逆壓電效應＝施加電壓使晶體變形產生聲波（發射）;正壓電效應＝聲波壓迫晶體產生電壓（接收）;材料如 PZT 等介電質**。非光電/光聲效應。
 
 ## Summary

@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # congenital-aural-atresia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-congenital-aural-atresia-v1.png]]
+> [[summary-graphics/images/remaining-nma-congenital-aural-atresia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-congenital-aural-atresia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **判讀分水嶺：先天性外耳道閉鎖／外中耳畸形（CEMEM）病變侷限在「聲音傳導路徑」——外耳道、鼓膜、中耳腔、聽小骨；而內耳（耳蝸、前庭、CN VIII）因胚胎期較早由 otocyst 形成、通常正常。故外耳道閉鎖＋中耳腔發育不良＋聽小骨缺如的病人＝『傳導性』聽力障礙（conductive hearing loss），除非合併症候群才會有內耳異常（<30%）。**
 
 ## Summary

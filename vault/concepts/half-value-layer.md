@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # half-value-layer
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-half-value-layer-v1.png]]
+> [[summary-graphics/images/remaining-other-half-value-layer-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-half-value-layer|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HVL＝使單能光子束強度（air kerma）衰減一半所需的物質厚度;每經過 n 個 HVL，穿透比例＝(1/2)ⁿ。** 判讀分水嶺：**n 個 HVL 後穿透分率＝2⁻ⁿ → 1 HVL=50%、2=25%、3=12.5%、4=6.25%、5≈3.1%、7≈0.8%;乳攝/診斷 X 光 HVL 以『mm 鋁』表示;HVL 反映束質（硬度），與半衰期（時間）不同。**
 
 ## Summary

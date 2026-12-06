@@ -16,6 +16,11 @@ nonImagingReason: CT影像品質物理參數（低對比/雜訊/解析度取捨�
 
 # ct-image-quality-parameters
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ct-image-quality-parameters-v1.png]]
+> [[summary-graphics/images/remaining-other-ct-image-quality-parameters-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ct-image-quality-parameters|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **CT低對比度偵測靠「降低雜訊」——增加切片厚度是唯一能同時提高SNR、改善低對比度的選項；反直覺的是它會犧牲空間解析度。降mAs、用銳利骨核心、縮小FOV都會增加雜訊或只改善空間解析度，反而傷害低對比度。記憶鉤：低對比＝比雜訊，厚切片壓雜訊、薄切片看細節。**
 
 ## Summary

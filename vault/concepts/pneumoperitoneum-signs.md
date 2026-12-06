@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # pneumoperitoneum-signs
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-pneumoperitoneum-signs-v1.png]]
+> [[summary-graphics/images/remaining-nma-pneumoperitoneum-signs-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-pneumoperitoneum-signs|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **氣腹徵象眾多且依「拍攝姿勢」而異——立位看橫膈下透亮＋continuous diaphragm sign；仰臥看 Rigler sign（腸壁雙側可見）、football sign（大量游離氣體＋falciform 如球縫線）、cupola sign（氣體勾勒橫膈中央腱）、ligamentum teres/falciform sign、urachus sign、inverted V sign 等；CT（尤肺窗）最敏感。** 判讀分水嶺：**見游離氣體先想「85–95% 為腸道穿孔」之外科急症，但要排除術後（多 3 天內吸收）、由氣胸/縱膈氣腫沿橫膈下延、腹膜透析等非穿孔性原因——區分「該開刀 vs 觀察」是判讀的臨床價值。**
 
 ## Summary

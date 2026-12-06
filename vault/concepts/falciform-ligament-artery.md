@@ -13,6 +13,11 @@ dateRev: 2026-06-29
 
 # falciform-ligament-artery
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-falciform-ligament-artery-v1.png]]
+> [[summary-graphics/images/remaining-other-falciform-ligament-artery-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-falciform-ligament-artery|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HFLA（hepatic falciform ligament artery，又稱 hepatic falciform artery, HFA）是一條沿鐮狀韌帶走向臍部、溝通肝動脈與腹壁（內胸動脈系統）的細小側支；TACE 時若沒認出它，化療栓塞劑會沿吻合跑到臍上腹壁皮膚造成缺血、紅疹、疼痛甚至脂肪壞死。** 起源多為肝中動脈（A4）或肝左動脈（A3），沿 falciform ligament 前下走行至臍周，與 internal thoracic（superior epigastric）系統吻合。記憶鉤：HFLA 是「肝到肚臍的暗道」，血流慢、顯影延遲是辨識關鍵；TACE 前若見到，須超選或預防性栓塞保護腹壁。
 
 ## 放射科醫師影像判讀重點

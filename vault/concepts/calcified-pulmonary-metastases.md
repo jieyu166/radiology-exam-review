@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # calcified-pulmonary-metastases
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png]]
+> [[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-pulmonary-calcification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺轉移會鈣化，通常是因為原發腫瘤「會造骨、含軟骨、產黏液、或像甲狀腺鈣化」——記住這四個機轉就能推出清單。** 成骨：osteosarcoma；軟骨：chondrosarcoma、synovial sarcoma；黏液：大腸/卵巢/乳房 mucinous adenocarcinoma；甲狀腺：papillary/medullary carcinoma。**HCC 不在清單**——雖然 HCC 本身肝內有鈣化，但肺轉移通常不鈣化，是考題的「除外」選項。
 
 ## Summary

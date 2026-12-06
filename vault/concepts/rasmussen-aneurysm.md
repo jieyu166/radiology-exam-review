@@ -15,6 +15,11 @@ dateRev: 2026-07-03
 
 # rasmussen-aneurysm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-rasmussen-aneurysm-v1.png]]
+> [[summary-graphics/images/remaining-rootch-rasmussen-aneurysm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-rasmussen-aneurysm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Rasmussen aneurysm（1868 首述）＝肺動脈假性動脈瘤（PAP），由結核空洞「內或鄰近」之肺動脈壁破壞/弱化所致；見於約 5% 空洞性肺結核。位置在空洞旁（結核空洞多在上肺葉），呈周邊、超出主肺動脈分支範圍，並非侷限下肺葉。** 判讀分水嶺：**Rasmussen＝空洞旁的肺動脈假瘤（周邊、多上肺）；但肺結核咳血最常見來源仍是『支氣管循環（~90%）』，肺動脈來源 <10%——Rasmussen 相對少見但可致命性大咳血。**
 
 ## Summary

@@ -12,6 +12,11 @@ dateRev: 2026-07-02
 
 # pyogenic-liver-abscess-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-pyogenic-liver-abscess-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-pyogenic-liver-abscess-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-pyogenic-liver-abscess-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **化膿性肝膿瘍超音波：variable echogenicity、irregular border、thick wall with vascularity on color Doppler。Posterior acoustic shadow 非典型表現（那是 solid lesion/calcification 特徵）。**
 
 ## Summary

@@ -21,6 +21,11 @@ same:
 
 # ntm
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-ntm-v1.png]]
+> [[summary-graphics/images/remaining-chcv-ntm-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-ntm|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **NTM 肺病以 MAC（~60%）為主，兩大型態對應兩類宿主：上肺空洞型像 TB（老年男/COPD/吸菸），結節支氣管擴張型像 Lady Windermere（老年瘦高女、抑制咳嗽、RML/舌葉受累＋tree-in-bud）；單純培養陽性不能確診。** 判讀分水嶺一：**RML/lingula 支氣管擴張＋centrilobular nodule/tree-in-bud＝Lady Windermere 型**；判讀分水嶺二：**培養陽性僅代表定植，須臨床＋影像＋微生物三者吻合（ATS/IDSA）才算致病**；熱水浴缸肺（hot tub lung）為 MAC 過敏性肉芽腫肺炎。記憶鉤：Lady Windermere「不咳→菌積右中葉＋舌葉」，fibrocavitary「菸酒男→上肺空洞像 TB」。
 
 ## Summary

@@ -17,6 +17,11 @@ dateRev: 2026-10-09
 
 # allergic-bronchopulmonary-aspergillosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-allergic-bronchopulmonary-aspergillosis-v2.png]]
+> [[summary-graphics/images/remaining-chcv-allergic-bronchopulmonary-aspergillosis-v2.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-allergic-bronchopulmonary-aspergillosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **ABPA 是對氣道裡的麴菌（*Aspergillus*）「過敏」，不是麴菌侵入肺組織。** 病人多半有氣喘或囊狀纖維化（cystic fibrosis, CF），不是免疫低下者[^1][^3]。
 
 影像上要記三件事：

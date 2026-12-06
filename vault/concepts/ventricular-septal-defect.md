@@ -15,6 +15,11 @@ dateRev: 2026-06-29
 
 # ventricular-septal-defect
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-vsd-types-v1.png]]
+> [[summary-graphics/images/remaining-root3-vsd-types-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-vsd-types|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **VSD 依右心室視角的位置分為四型，最常見是 perimembranous；最大陷阱是 subarterial 型——名稱含「artery」卻是在肺動脈瓣下（subpulmonary），不在主動脈瓣下。** 判讀分水嶺一：**perimembranous＝最常見；muscular＝可多發成 Swiss-cheese；inlet＝延伸至房室瓣插入處（見於 ECD）**；判讀分水嶺二：**subarterial（supracristal）＝subpulmonary 位置＋易合併主動脈瓣脫垂**，勿把「artery」誤讀為主動脈瓣下。
 
 ## Summary

@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # mri-pulse-sequence-identification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-mri-pulse-sequence-identification-v1.png]]
+> [[summary-graphics/images/remaining-other-mri-pulse-sequence-identification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-mri-pulse-sequence-identification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **依 RF 脈衝圖辨識 MRI 序列：只用「<90° 的可變翻轉角（α°）」重複激發、無 180° 重聚脈衝者＝Gradient echo；每個 TR 以「90° 激發 + 一個或多個 180° 重聚」組成者＝Spin echo（多個 180° 重聚＝Fast/Turbo spin echo）。** 判讀分水嶺：**GRE＝梯度反轉造回訊、無 RF 重聚、翻轉角 α 常 10-80°（<90°）以縮短 TR；SE＝必有 180° RF 重聚抵消靜磁場不均勻（T2 非 T2\*）；FSE＝同一 TR 內接續多個 180° 產多回訊填 k-space 不同列加速。**
 
 ## Summary

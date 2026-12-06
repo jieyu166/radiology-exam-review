@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # pulmonary-ossification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png]]
+> [[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-pulmonary-calcification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **瀰漫性肺骨化（DPO）＝肺間質/肺泡腔內慢性進行性化生性成熟骨形成，分兩型：Nodular（NDPO，結節型、肺泡腔內圓形骨化、「不含骨髓」、與慢性肺靜脈壓升高之心臟病相關）與 Dendriform（DDPO，樹枝狀、間質內分枝狀骨化、「含骨髓（脂肪/造血）」、與間質性肺炎/慢性胃酸吸入/類澱粉等相關）。HRCT 呈下肺周邊高密度微結節/線狀分枝影。** 判讀分水嶺：**病灶小、在肺窗常被漏掉——「骨窗（bone window）與 MIP 重組」是把肺骨化找出來的鑰匙；且血鈣/磷正常，可與 metastatic pulmonary calcification（高血鈣、subpleural sparing、桑椹/棉球狀）區分。**
 
 ## Summary

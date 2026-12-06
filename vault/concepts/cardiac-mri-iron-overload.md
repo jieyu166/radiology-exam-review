@@ -14,6 +14,11 @@ dateRev: 2026-07-02
 
 # cardiac-mri-iron-overload
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-cardiac-mri-iron-overload-v1.png]]
+> [[summary-graphics/images/remaining-chcv-cardiac-mri-iron-overload-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-cardiac-mri-iron-overload|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **心臟鐵沉積以 T2* mapping 評估：T2* <20 ms 異常，<10 ms 嚴重。Thalassemia major 病人 T2* 下降提示預後不佳。**
 
 ## Summary

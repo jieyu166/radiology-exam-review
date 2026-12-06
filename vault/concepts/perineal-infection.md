@@ -8,6 +8,11 @@ aliases:
   - 會陰感染影像
 ---
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-perineal-infection-v1.png]]
+> [[summary-graphics/images/remaining-nma-perineal-infection-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-perineal-infection|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **會陰感染**包含多種空間的膿瘍，正確辨識膿瘍位置對治療計畫至關重要。
 
 ## Summary

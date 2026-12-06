@@ -16,6 +16,11 @@ dateRev: 2026-07-03
 
 # pulmonary-embolism-acute-vs-chronic
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **嚴重肺動脈高壓/肺心症是「慢性」血栓栓塞（CTEPH＝急性 PE 後血栓機化、併入血管壁致慢性阻塞與遠端小血管病變）才會導致——多數急性肺栓塞可自行溶解消退，只有約 5% 演變為 CTEPH；「急性 PE 導致比慢性更嚴重之肺高壓/肺心症」是常考的直覺陷阱（假）。** 判讀分水嶺：**影像上分辨急慢性——急性＝中央性充填缺損、無 web、RV 擴大但不肥厚、無馬賽克；慢性＝偏心貼壁血栓/web、血管漸窄或阻塞、周邊 pruning、偏心鈣化、馬賽克灌流、支氣管動脈側枝肥大＋RV 肥厚/PAH 徵象。**
 
 ## Summary

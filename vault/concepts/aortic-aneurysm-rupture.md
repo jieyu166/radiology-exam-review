@@ -15,6 +15,11 @@ dateRev: 2026-06-19
 
 # aortic-aneurysm-rupture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-aortic-aneurysm-rupture-v1.png]]
+> [[summary-graphics/images/remaining-transfer-aortic-aneurysm-rupture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-aortic-aneurysm-rupture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **AAA 快破了，CT 會出現幾個「紅旗」警訊——最重要的是壁內出血形成的高密度新月（crescent sign）。** 記憶鉤：crescent sign 的高密度來自新鮮出血滲入壁內或血栓，形如新月貼著管壁；鈣化局部中斷代表管壁已脆；draped aorta sign 是主動脈後緣失去正常脂肪間隙、直接「披」在椎體上，代表後壁破裂受椎體支撐（包覆性破裂）。考試陷阱：**單純 mural thrombus 增厚不是即將破裂的指標**，不要選它。
 
 ## Summary

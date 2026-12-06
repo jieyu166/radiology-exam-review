@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # pulmonary-calcification
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png]]
+> [[summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-pulmonary-calcification|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺結節的鈣化型態直接告訴你良惡性：中央、層狀（laminated）、爆米花屬良性，偏心或不定形才可疑。** 判讀分水嶺一：**層狀／同心圓＝良性**——「層狀與惡性相關」是考題陷阱，答案為非。判讀分水嶺二：瀰漫鈣化成因需記三組——**IPF→樹枝狀骨化（支氣管血管束分布）；慢性腎衰→轉移性鈣化好發上肺（V/Q 高→偏鹼）；末期二尖瓣狹窄→含鐵血黃素＋骨化結節**。記憶鉤：良性鈣化「中滿層爆米花」；瀰漫鈣化「腎上肺、心瓣血、肺纖維枝」。
 
 ## Summary

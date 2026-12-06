@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # kawasaki-disease-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-kawasaki-disease-imaging-v1.png]]
+> [[summary-graphics/images/remaining-bph-kawasaki-disease-imaging-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-kawasaki-disease-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **川崎病(Kawasaki disease)是好發於5歲以下兒童的中血管血管炎(medium-vessel vasculitis)，最重要的併發症是「冠狀動脈擴張伴動脈瘤形成(coronary dilatation with aneurysm)」——不同於巨細胞動脈炎(giant cell arteritis)好發顳淺動脈，川崎病並不特別侵犯顳淺動脈。** 判讀分水嶺：**川崎病屬中血管血管炎（非大血管）;好發冠狀動脈病變（擴張/動脈瘤）為最重要的長期併發症與死亡原因;中樞神經系統侵犯相對少見（並非高達30%這麼高的比例，此為常見誤答陷阱）。**
 
 ## Summary

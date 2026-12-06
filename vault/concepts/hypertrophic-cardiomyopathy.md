@@ -15,6 +15,11 @@ dateRev: 2026-06-28
 
 # hypertrophic-cardiomyopathy
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-hypertrophic-cardiomyopathy-v1.png]]
+> [[summary-graphics/images/remaining-chcv-hypertrophic-cardiomyopathy-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-hypertrophic-cardiomyopathy|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **HCM 形態記「6-2」：asymmetric septal 佔 60–70%（最常見），apical 僅 ~2%；LGE 要看中壁（midwall），不是心內膜下——後者才是缺血。** 判讀分水嶺一：**asymmetric septal 為最常見型（60–70%），apical 少見（~2%，日本人 ~15%）**；判讀分水嶺二：**LGE 典型＝midwall patchy/punctate，非 subendocardial 冠狀動脈分布**；不對稱中隔肥厚定義＝中隔/下側壁厚度比 ≥1.5。
 
 ## Summary

@@ -15,6 +15,11 @@ nonImagingReason: PD 加權序列物理；判讀向度已涵蓋、餘為物理�
 
 # proton-density-mri
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-proton-density-mri-v1.png]]
+> [[summary-graphics/images/remaining-other-proton-density-mri-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-proton-density-mri|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PD 加權的參數記憶：「長 TR 抑制 T1、短 TE 抑制 T2，剩下的就是質子密度本身」。** 兩個參數都「一長一短」，把 T1 和 T2 對比都壓下去才讓質子密度主導；長 TR 同時帶來高 SNR。考試陷阱是「短 TR ＋ 長 TE」——那個組合根本不存在有意義的權重，是 PD 的完全相反。判讀分水嶺一：**PD ＝ 長 TR ＋ 短 TE**；判讀分水嶺二：**長 TR → 高 SNR；後顱窩 MS 斑塊在 PD 較 T2 明顯（CSF 不過亮）**。
 
 ## Summary

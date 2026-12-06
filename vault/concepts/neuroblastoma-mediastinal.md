@@ -14,6 +14,11 @@ dateRev: 2026-07-01
 
 # neuroblastoma-mediastinal
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-bph-neuroblastoma-mediastinal-v1.png]]
+> [[summary-graphics/images/remaining-bph-neuroblastoma-mediastinal-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-bph-neuroblastoma-mediastinal|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **小兒後縱膈腫塊合併鈣化，最先想到神經母細胞瘤——鈣化在此反而是「支持」診斷的特徵，這與髓外造血（後縱膈另一常見鑑別，鈣化極少見）恰好相反。**
 
 ## Summary

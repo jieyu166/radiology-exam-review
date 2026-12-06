@@ -13,6 +13,11 @@ dateRev: 2026-07-12
 
 # renal-venous-thrombosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-renal-venous-thrombosis-v1.png]]
+> [[summary-graphics/images/remaining-nma-renal-venous-thrombosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-renal-venous-thrombosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **腎靜脈血栓要分「血栓性」與「腫瘤性癌栓」：成人良性血栓最常見於腎病症候群等高凝血狀態，兒童多為敗血症/脫水；腫瘤性侵犯以原發腎腫瘤（RCC）遠多於轉移性腫瘤。**
 
 ## Summary

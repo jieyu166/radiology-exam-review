@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # soft-tissue-lipoma-ultrasound
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-soft-tissue-lipoma-ultrasound-v1.png]]
+> [[summary-graphics/images/remaining-other-soft-tissue-lipoma-ultrasound-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-soft-tissue-lipoma-ultrasound|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **軟組織脂肪瘤在超音波上「回音多變」是最該記住的一句話：從 hypoechoic 到 hyperechoic 都可能，但相對於肌肉，多數為 isoechoic 或 hyperechoic。** 原因是回音取決於瘤內脂肪-水界面數量：純脂肪幾乎無界面 → 近乎無回音；脂肪混水/結締組織界面多 → 偏高回音。也因此**超音波單獨診斷脂肪瘤的準確度偏低**（文獻約 49–64%），典型型態是**橢圓形、長軸與皮膚平行、內見與皮膚平行的線狀高回音條紋、可壓縮、乏血流**。
 
 ## Summary

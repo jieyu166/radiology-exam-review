@@ -18,6 +18,11 @@ dateRev: 2026-07-03
 
 # portal-venous-gas
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-portal-venous-gas-v1.png]]
+> [[summary-graphics/images/remaining-nma-portal-venous-gas-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-portal-venous-gas|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **門靜脈氣體（hepatic portal venous gas, HPVG）在超音波上＝隨門靜脈血流移動、延伸到肝臟「周邊」的高反射亮點；彩色都卜勒見亮反射（±twinkling），脈衝都卜勒見「高強度短暫訊號（HITS）」疊在門脈波形上並發出 pinging 聲——US 比 CT 更敏感（尤其小兒）。** 判讀分水嶺：**HPVG（周邊、斑塊狀、可動、隨血流）vs 氣膽症/膽道氣（中央、近肝門、靜止或隨體位移動、無實質斑塊）——這是最常考的鑑別；且見到 HPVG 務必先排除「致命病因」（腸缺血/梗塞、新生兒壞死性腸炎 NEC），因為它也可能只是良性偶見（腸脹氣、術後）。記憶鉤：門脈氣「往周邊跑、隨血流動、Doppler 有 HITS」。**
 
 ## Summary

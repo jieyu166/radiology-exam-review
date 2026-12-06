@@ -15,6 +15,11 @@ dateRev: 2026-07-01
 
 # bronchiectasis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-bronchiectasis-v1.png]]
+> [[summary-graphics/images/remaining-chcv-bronchiectasis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-bronchiectasis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **支氣管擴張的鑑別核心是「哪一層級的氣道受累」——中央、中段（第 4–6 級）、周邊各有對應病因與症候群。** 記憶三個具名症候群：**Williams-Campbell＝中段（mid-order）軟骨缺損，選擇性中段擴張**；**Mounier-Kuhn＝中央氣道（氣管/主支氣管）擴大，非中段**；**Swyer-James＝感染後 bronchiolitis obliterans，單側透亮肺**。記憶鉤：**「W（中段）、M（中央）、S（單側）」——W/M/S 層級由內到外顛倒」**。
 
 ## Summary

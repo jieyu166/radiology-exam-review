@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # anomalous-pulmonary-venous-return
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-anomalous-pulmonary-venous-return-v1.png]]
+> [[summary-graphics/images/remaining-transfer-anomalous-pulmonary-venous-return-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-anomalous-pulmonary-venous-return|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺靜脈沒接回左心房，而是拐彎引流到右側循環——這就是 APVR 的核心。** 正常四條肺靜脈「左2右2」全開口於左心房；TAPVR 依引流終點分四型：supracardiac（上縱膈）、cardiac（冠狀竇/右房）、infracardiac（橫膈下）、mixed。記憶鉤：阻塞風險最高的是「往下鑽過橫膈」的 infracardiac 型，因靜脈需穿越橫膈孔，易受壓；supracardiac 型阻塞點在垂直靜脈「跨越左肺動脈」前方；cardiac 型外觀可酷似 cor triatriatum，兩者都是左心房被膜或異常靜脈隔開。
 
 ## Summary

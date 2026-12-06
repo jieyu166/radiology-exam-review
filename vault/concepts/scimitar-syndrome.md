@@ -17,6 +17,11 @@ dateRev: 2026-07-02
 
 # scimitar-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-scimitar-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-chcv-scimitar-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-scimitar-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **彎刀症候群(Scimitar syndrome)於胸部X光正面呈罕見先天異常，表現為心臟右側、朝橫膈延伸之彎曲管狀陰影（彎刀徵象），主要發生於右肺，本質為全部或部分肺「靜脈」異常回流（非動脈）——「Chinese ring sword sign」則是完全不同的實體，指主動脈壁內血腫之血池徵象，考題常將兩者混淆設陷阱。**
 
 **彎刀症候群的彎刀靜脈走行於「右側」內側肋膈角、注入下腔靜脈——這是部分肺靜脈異位回流(PAPVR)的一種亞型，常合併右心房突出（因左向右分流），「左側」是本題最易誤判之陷阱。**

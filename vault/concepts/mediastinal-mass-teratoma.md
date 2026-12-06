@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # mediastinal-mass-teratoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-mediastinal-mass-teratoma-v1.png]]
+> [[summary-graphics/images/remaining-rootch-mediastinal-mass-teratoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-mediastinal-mass-teratoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **前（血管前，prevascular）縱膈成熟畸胎瘤判讀口訣「界清、多囊、含脂」——邊界清楚以推移而非侵犯、多為多房囊性、內含脂肪；「含脂肪之囊性血管前縱膈腫塊」即可診斷成熟畸胎瘤，脂肪-液面與牙齒骨骼雖罕見但具診斷性。** 判讀分水嶺：**成熟(良性)vs 惡性看「以囊為主含脂肪＝良性；以實質為主、厚壁強化、邊界不清、侵犯/淋巴結/轉移、脂肪較少＝惡性生殖細胞瘤」。前縱膈四大腫瘤（4T：Thymoma、Teratoma/生殖細胞瘤、Thyroid、Terrible lymphoma）中，含脂肪多房囊性者指向畸胎瘤。**
 
 ## Summary

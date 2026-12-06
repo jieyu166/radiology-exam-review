@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # pulmonary-bulla-cyst-definitions
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-pulmonary-bulla-cyst-definitions-v1.png]]
+> [[summary-graphics/images/remaining-chcv-pulmonary-bulla-cyst-definitions-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-pulmonary-bulla-cyst-definitions|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺大泡（bulla）定義關鍵在「壁極薄或幾乎看不見（fine/imperceptible wall，<1 mm，由一層塌陷肺組織構成）」，而非「壁厚 >1 mm」——這是最常見誤解。** 判讀分水嶺：**bulla＝薄壁（<1 mm）/無明顯壁之含氣腔（>1 cm、通常比 bleb 大、常胸膜下且好發肺尖）；bleb＝更小之胸膜下含氣腔；pulmonary cyst＝壁較明顯（~<3 mm）；pneumatocele＝深部肺實質內、多與感染/創傷相關之暫時性含氣腔。**
 
 ## Summary

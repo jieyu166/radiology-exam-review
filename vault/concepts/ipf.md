@@ -15,6 +15,11 @@ concepts:
 
 # ipf
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-ipf-v1.png]]
+> [[summary-graphics/images/remaining-chcv-ipf-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-ipf|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **IPF/UIP 住在肺的「底層邊邊」——基底＋subpleural predominant（向周邊偏、非向中間偏），出現 honeycombing 和牽引性支氣管擴張；如果看到 subpleural sparing（邊緣留白）反而要改想 NSIP。** 判讀分水嶺一：**分布＝基底（basal）＋subpleural predominant**；低肺容積；GGO 少於網狀影；判讀分水嶺二：**Probable UIP 無 honeycombing（僅網狀＋牽引性支氣管擴張）；Typical UIP 有 honeycombing**——2022 起 Probable UIP 於臨床相符時可免切片診斷 IPF。
 
 ## Summary

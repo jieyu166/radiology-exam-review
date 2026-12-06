@@ -15,6 +15,11 @@ dateRev: 2026-07-02
 
 # aortic-intramural-hematoma-ibp
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-transfer-aortic-intramural-hematoma-ibp-v1.png]]
+> [[summary-graphics/images/remaining-transfer-aortic-intramural-hematoma-ibp-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-transfer-aortic-intramural-hematoma-ibp|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **主動脈壁內血腫(IMH)中的「壁內血池」(intramural blood pool, IBP)是相對新的影像學概念（2011年才定義），與外觀類似的「潰瘍樣突出」(ULP)容易混淆——關鍵鑑別在開口大小：IBP開口極小（<2mm或缺如），ULP開口寬（>3mm）。**
 
 ## Summary

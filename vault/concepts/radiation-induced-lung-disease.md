@@ -15,6 +15,11 @@ dateRev: 2026-07-10
 
 # radiation-induced-lung-disease
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-radiation-induced-lung-disease-v1.png]]
+> [[summary-graphics/images/remaining-rootch-radiation-induced-lung-disease-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-radiation-induced-lung-disease|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **放射性肺損傷（RILD）是胸部放療對正常肺組織的預期反應，涵蓋早期的放射性肺炎（radiation pneumonitis）與晚期的放射性肺纖維化（radiation fibrosis）。判讀分水嶺：以放療『完成日（completion date）』而非開始日為計時基準；影像變化通常侷限於『治療野（treatment field）』內、呈不循肺葉/肺節分界的異質性 opacity/consolidation；CT 比胸片更早、更敏感偵測到變化。**
 
 ## Summary

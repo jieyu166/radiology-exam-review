@@ -16,6 +16,11 @@ same:
 
 # tissue-harmonic-imaging
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-tissue-harmonic-imaging|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 共用諧波原理與雜波改善核心；不沿用原筆記瘦病人一定無益的絕對說法。
+
 **組織諧波成像對「大體型或回音雜訊多」的病人特別有幫助（如脂肪肝、肥胖病人），而非瘦(thin)病人——這是本主題最常見的方向誤判陷阱。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-06-30
 
 # ards-pulmonary-edema-differential
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-ards-pulmonary-edema-differential-v1.png]]
+> [[summary-graphics/images/remaining-chcv-ards-pulmonary-edema-differential-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-ards-pulmonary-edema-differential|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **三種肺水腫的影像分布型態各異：心因性(cardiogenic)呈『均勻分布(even, ~90%)』、腎因性(renal-based)呈『中央分布(central, ~70%)』、ARDS 則以『周邊(peripheral, ~45%)』為主（僅約35%均勻）——ARDS的鑑別診斷涵蓋心因性肺水腫、間質性肺炎、腎因性肺水腫。** 判讀分水嶺：**分布型態是三者鑑別的關鍵：心因性均勻>>腎因性中央>ARDS周邊;Kerley B lines/支氣管周圍套袖：心因性與腎因性皆約30%可見，ARDS則幾乎『無』;胸腔積液：心因性(40%)>腎因性(30%)>ARDS(10%);air bronchograms：ARDS(70%)遠高於心因性與腎因性(各20%)。**
 
 ## Summary

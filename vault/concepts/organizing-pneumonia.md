@@ -20,6 +20,11 @@ same:
 
 # organizing-pneumonia
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-organizing-pneumonia-v1.png]]
+> [[summary-graphics/images/remaining-chcv-organizing-pneumonia-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-organizing-pneumonia|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **OP 是「周邊/支氣管中心 consolidation＋atoll（reversed halo）sign＋移行性＋類固醇反應佳」的肺病，COP 多可逆，但合併 CTD（polymyositis/antisynthetase）的 fibrosing OP 則不易消退。** 判讀分水嶺一：**周邊或 bronchocentric consolidation＋GGO＋air bronchogram＋perilobular opacities＋atoll sign＋migratory**；判讀分水嶺二：**COP（cryptogenic）類固醇反應佳；fibrosing OP（fOP）不完全消退、與 fibrotic NSIP 重疊、好發 polymyositis/antisynthetase syndrome**。記憶鉤：atoll sign＝環礁（外圍 consolidation 包住中央 GGO），是 OP 的看圖標誌。
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-06-29
 
 # egpa-churg-strauss
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-egpa-churg-strauss-v1.png]]
+> [[summary-graphics/images/remaining-rootch-egpa-churg-strauss-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-egpa-churg-strauss|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **EGPA 的三聯是氣喘＋嗜酸性球增多＋壞死性血管炎，ANCA 陽性時記得是 pANCA（MPO），不是 cANCA。** cANCA（PR3）屬於 GPA/Wegener，兩者在考題常互換作陷阱。記憶鉤：**「EGPA 有氣喘和好多嗜酸球（p 型），GPA 靠 c 型抗體」**——p vs c 對應 EGPA vs GPA，背起來就不混淆。
 
 ## Summary

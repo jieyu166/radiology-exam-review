@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # evali-vaping-lung-injury
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-evali-vaping-lung-injury-v1.png]]
+> [[summary-graphics/images/remaining-chcv-evali-vaping-lung-injury-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-evali-vaping-lung-injury|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **電子煙/vaping 相關肺損傷（EVALI）是「排除性診斷」，影像為非特異急性肺損傷型態，可涵蓋幾乎所有急性肺發炎反應模式——這是此題型核心：別只記單一型態，要記「涵蓋範圍廣」這個大原則。** 判讀分水嶺：**年輕、近數週~數月有 vaping 史 + 雙側對稱磨玻璃影且常見「subpleural sparing（胸膜下倖免）」與 perilobular/OP 型態 → 先想 EVALI，但必須排除感染。**
 
 ## Summary

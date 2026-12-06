@@ -14,6 +14,11 @@ dateRev: 2026-07-03
 
 # ureteroenteric-anastomotic-stricture
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-ureteroenteric-anastomotic-stricture-v1.png]]
+> [[summary-graphics/images/remaining-nma-ureteroenteric-anastomotic-stricture-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-ureteroenteric-anastomotic-stricture|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **根治性膀胱切除＋尿路重建（urinary diversion）後，輸尿管腸道吻合處狹窄最常見原因是「缺血（ischemia）造成之遠端輸尿管纖維化」之良性狹窄，而非腫瘤復發——題幹「confined tumor（局限性腫瘤）」正是暗示此狹窄為良性、非惡性復發的關鍵陷阱。** 判讀分水嶺：**狹窄好發吻合處、且左側多於右側（左輸尿管需跨中線至右下腹迴腸導管、角度大、血供更易受損）；影像須以延遲排泄期 CT/MR urography 判斷是良性狹窄還是復發腫瘤軟組織腫塊。**
 
 ## Summary

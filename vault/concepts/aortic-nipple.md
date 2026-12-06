@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # aortic-nipple
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root2-aortic-nipple-v1.png]]
+> [[summary-graphics/images/remaining-root2-aortic-nipple-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root2-aortic-nipple|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Aortic nipple 在 PA chest X-ray 上為主動脈弓（aortic knob）外側緣的圓形或三角形小突起，代表「左上肋間靜脈（left superior intercostal vein）」匯入左頭臂靜脈前之投影——見於 <5% 正常人。它是正常變異，但「放大」時提示側支靜脈血流增加。** 判讀分水嶺：**aortic nipple＝left superior intercostal vein（非肺靜脈、非鎖骨下靜脈、非支氣管動脈）；正常 <5% 可見、通常小；『變大』要想側支循環——上腔靜脈阻塞、下腔靜脈/azygos 阻塞、門脈高壓、中央靜脈壓升高（此靜脈與 accessory hemiazygos 相連，成為替代引流路徑）。記憶鉤：主動脈弓外緣小凸＝左上肋間靜脈、變大想側支。**
 
 ## Summary

@@ -14,6 +14,11 @@ dateRev: 2026-07-10
 
 # progressive-massive-fibrosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-progressive-massive-fibrosis-v1.png]]
+> [[summary-graphics/images/remaining-rootch-progressive-massive-fibrosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-progressive-massive-fibrosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **PMF 的記憶鉤：「上肺兩顆對稱香腸，往肺門爬、周圍留下蟲蛀氣腫；離開礦場也不會停」。** 這「自我延續」的特性是最常考的陷阱——說「停止暴露後絕不發展」即錯。判讀分水嶺一：**幾乎限上肺後段/下肺上段、雙側對稱、大團塊伴放射狀條索**；判讀分水嶺二：**可在停止粉塵暴露後仍出現或進展**（自我延續）、需與肺癌鑑別（PMF 雙側對稱、含鈣化、穩定/向肺門遷移）。
 
 ## Summary

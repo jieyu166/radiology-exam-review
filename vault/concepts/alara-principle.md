@@ -16,6 +16,11 @@ dateRev: 2026-07-10
 
 # alara-principle
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-alara-principle-v1.png]]
+> [[summary-graphics/images/remaining-other-alara-principle-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-alara-principle|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **ALARA（As Low As Reasonably Achievable，合理抑低）是輻射防護三大原則中「最適化（optimization）」的操作性表述——核心不是「把病人劑量壓到最低」，而是「消除一切不必要之輻射、在兼顧社會與經濟因素下把殘餘風險降到合理可接受的最低」。** 判讀分水嶺：ALARA 的對象**同時涵蓋病人、工作人員與一般大眾**（並含輻射源本身之屏蔽），因此「只降病人劑量」不夠全面；ALARA 也**不等於成本最小化或成本效益**——它談的是輻射風險的最適化，經濟只是被納入權衡的因素之一。
 
 ## Summary

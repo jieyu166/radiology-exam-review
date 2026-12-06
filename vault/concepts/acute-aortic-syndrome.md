@@ -13,6 +13,11 @@ dateRev: 2026-07-05
 
 # acute-aortic-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-chcv-acute-aortic-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-chcv-acute-aortic-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-chcv-acute-aortic-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **急性主動脈症候群（AAS）2001 年提出的三大核心＝主動脈剝離（AD）＋壁內血腫（IMH）＋穿透性動脈粥狀潰瘍（PAU）。"Intramural blood pool（IBP）" 不是 AAS 的一員——它只是 IMH 內的一種局部對比劑聚積（focal aortic projection）之良性亞型。**
 
 ## Summary

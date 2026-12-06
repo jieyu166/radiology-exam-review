@@ -18,6 +18,11 @@ dateRev: 2026-07-12
 
 # color-vs-power-doppler
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-color-vs-power-doppler-v1.png]]
+> [[summary-graphics/images/remaining-other-color-vs-power-doppler-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-color-vs-power-doppler|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Power Doppler 以訊號振幅（power/amplitude）而非頻移編碼，優勢為對慢血流敏感度高、且『不依賴』都卜勒角度（無 aliasing）；Color Doppler 依平均頻移（mean frequency shift）編碼（與流速相關、依賴角度），優勢為可判斷流向且較不受組織/探頭移動干擾。** 判讀分水嶺：**Power Doppler＝振幅編碼、角度無關、對慢/小流敏感、但無法判流向且易 flash artifact；Color Doppler＝平均頻移、有方向與流速資訊、高速時 aliasing。任何 color/power Doppler 假影可用「不典型頻譜波形」查證；aliasing 與 twinkle artifact 反而有診斷用途。記憶鉤：power 看「有沒有血流（慢流敏感、無方向）」、color 看「方向與速度」。**
 
 ## Summary

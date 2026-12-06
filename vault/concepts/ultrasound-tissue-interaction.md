@@ -19,6 +19,11 @@ same:
 
 # ultrasound-tissue-interaction
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png]]
+> [[summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-other-ultrasound-tissue-interaction|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 共用鏡面反射與散射核心；不涵蓋聲阻抗公式或折射細節。
+
 **超音波在組織裡做兩件不同的事：大界面靠「聲阻抗差（impedance mismatch）」決定反射/穿透比例；各組織肉眼可見的回音紋理則靠「小界面散射（scattering/backscatter）」產生。** 記憶鉤：「大邊界靠阻抗、細紋理靠散射」——impedance 決定有多少能量能穿過去，scattering 決定肝腎脾各自看起來什麼樣。判讀分水嶺一：**acoustic impedance（Z＝密度×聲速）差 → 決定界面反射與穿透比例；差值越大反射越多（如組織/氣體、組織/骨）**；判讀分水嶺二：**各組織 echogenicity 與紋理（speckle）← backscatter（散射）；非鏡面反射（reflection）所致**。
 
 ## Summary

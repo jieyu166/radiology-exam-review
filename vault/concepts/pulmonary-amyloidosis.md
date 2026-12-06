@@ -15,6 +15,11 @@ dateRev: 2026-06-14
 
 # pulmonary-amyloidosis
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-pulmonary-amyloidosis-v1.png]]
+> [[summary-graphics/images/remaining-rootch-pulmonary-amyloidosis-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-pulmonary-amyloidosis|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Amyloidosis 是錯誤摺疊蛋白纖維的細胞外沉積（名稱誤稱澱粉，本質是蛋白），胸部依形態分三型，各有影像指紋。** 判讀分水嶺一：三型對應——**nodular（AL，結節可鈣化、預後佳）→ tracheobronchial（環狀壁厚、累及後壁膜）→ diffuse alveolar-septal（網狀結節、預後差）**。判讀分水嶺二：**tracheobronchial amyloidosis 累及後壁膜**，而 relapsing polychondritis 與 TBO「保留後壁」——前後壁是中央氣道病的關鍵分流。記憶鉤：「澱粉非澱粉（Congo red 染蛋白）；後壁被侵是 amyloid，後壁留著是軟骨炎」。
 
 ## Summary

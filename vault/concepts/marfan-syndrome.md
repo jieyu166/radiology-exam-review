@@ -17,6 +17,11 @@ dateRev: 2026-06-30
 
 # marfan-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-root3-marfan-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-root3-marfan-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-root3-marfan-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Marfan 診斷的『主要』標準核心三項：升主動脈擴大/剝離（Ao）、水晶體異位（ectopia lentis, EL）、FBN1 致病突變（或加上全身評分 Syst≥7）;40歲前二尖瓣環鈣化屬『次要』標準，非主要。** 判讀分水嶺（Revised Ghent 2010）：**無家族史時，Ao(Z≥2)+EL、或 Ao+FBN1、或 Ao+Syst≥7、或 EL+FBN1（已知致病 Ao 突變）皆可診斷 MFS;骨骼系統本身『無』單獨的主要標準——臂展身高比>1.05 只是全身評分（Syst）的一項（1分），非獨立主要標準。**
 
 ## Summary

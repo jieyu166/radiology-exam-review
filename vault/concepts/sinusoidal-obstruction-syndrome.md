@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # sinusoidal-obstruction-syndrome
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-nma-sinusoidal-obstruction-syndrome-v1.png]]
+> [[summary-graphics/images/remaining-nma-sinusoidal-obstruction-syndrome-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-sinusoidal-obstruction-syndrome|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **Chemotherapy-induced sinusoidal injury（= SOS）影響肝臟非腫瘤部分，病理表現為 sinusoidal dilatation、peliosis、NRH。MRI 上 SOS 結節在 DWI 呈 iso-signal（非 restricted diffusion），ADC 比 metastasis 高。**
 
 ## Summary

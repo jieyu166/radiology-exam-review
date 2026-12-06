@@ -13,6 +13,11 @@ dateRev: 2026-07-02
 
 # dural-av-fistula
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/dural-avf-v1.png]]
+> [[summary-graphics/images/dural-avf-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-nma-dural-av-fistula|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。 本輪逐圖讀回，同疾病核心影像可重用；保留原筆記較完整的分期／處置／鑑別，並未宣稱一圖覆蓋全文。
+
 **DAVF最好發的位置不是cavernous sinus，而是transverse/sigmoid sinus——這是常見誤植的陷阱。其餘特徵記憶：血栓化靜脈竇壁上一堆細小血管網是最佳診斷線索；侵犯性DAVF的關鍵影像徵象是皮質引流靜脈擴大（代表逆流入蜘蛛膜下腔）；本質是後天性硬腦膜動脈與靜脈竇/皮質靜脈間的直接分流。**
 
 ## Summary

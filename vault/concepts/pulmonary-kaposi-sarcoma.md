@@ -13,6 +13,11 @@ dateRev: 2026-07-03
 
 # pulmonary-kaposi-sarcoma
 
+> [!info] Summary 圖・待醫師覆核
+> ![[summary-graphics/images/remaining-rootch-pulmonary-kaposi-sarcoma-v1.png]]
+> [[summary-graphics/images/remaining-rootch-pulmonary-kaposi-sarcoma-v1.png|開啟原尺寸圖片]] · [[summary-graphics/briefs/remaining-rootch-pulmonary-kaposi-sarcoma|圖稿與覆核紀錄]]
+> 教學示意，待醫師覆核。
+
 **肺卡波西肉瘤＝AIDS 相關（HHV-8 驅動），典型『沿支氣管血管束自肺門放射的火焰狀（flame-shaped）邊界不清結節』，雙側大致對稱、下肺為主；幾乎都先有皮膚/內臟 KS。** 判讀分水嶺：**bilateral、roughly symmetric、ill-defined（flame-shaped）結節（多 >1 cm、1-3 cm），perihilar/peribronchovascular 分布、下肺為主；伴 interlobular septal thickening、（出血性）胸水、縱膈/肺門淋巴腫（~50%，CT 高衰減）；KS 為 AIDS 最常見相關惡性腫瘤，但肺受侵時多已有皮膚/內臟病灶。**
 
 ## Summary
