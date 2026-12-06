@@ -37,3 +37,9 @@ worker/.bootstrap-code.txt
 # D1 backups (scripts/backup_d1.py writes them outside the repo; this is a second safety net)
 rex-backups/
 rex-progress-*.sql
+
+# 本機 Summary 原圖走 Cloudflare 圖床（筆記以 URL 嵌入），原圖不進 git
+vault/summary-graphics/images/
+
+# 版權：交換考原始試卷，僅供本機參考
+交換考/
