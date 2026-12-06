@@ -34,6 +34,8 @@ dateRev: 2026-07-10
 - **模態**：**US 為第一線**；**MR 對進一步特徵化優於 CT**（軟組織解析佳，判實質/脂肪/出血/血流）。[^2]
 - **併發症**：任何卵巢腫塊皆增加**卵巢扭轉**風險，判讀時留意。[^2]
 - **O-RADS MRI 分數（0–5）**：**0＝incomplete evaluation**；**1＝normal ovaries**（無卵巢病灶，含停經前 ≤3 cm 的濾泡、出血性囊腫、黃體）；**2＝almost certainly benign（<0.5%）**，如無壁強化的單房囊腫、含脂質而無強化實質組織、「T2 暗／DWI 暗」實質組織、單純輸卵管擴張、卵巢旁囊腫；**3＝low risk（約 5%）**，如蛋白／出血／黏液液體的單房囊腫、無實質組織的多房囊腫、實質組織呈 low-risk 時間－強度曲線；**4＝intermediate risk（約 50%）**，實質組織呈 intermediate-risk 曲線（無 DCE 時強化 ≤ 30–40 秒的子宮肌層）或含脂病灶帶大量強化實質組織；**5＝high risk（約 90%）**，實質組織呈 high-risk 曲線（或強化 > 30–40 秒的子宮肌層）、腹膜／腸繫膜／網膜結節或不規則增厚。多發病灶各自評分，以最高分決定處置。[^5]
+- **O-RADS MRI lexicon（2024-316）**：附件病灶 MRI 報告因缺乏標準化描述用語而不一致；ACR 成立 O-RADS MRI 委員會，以**共識流程建立標準化 lexicon**，目的在提升報告品質與一致性、改善放射科與轉介醫師間的判讀一致與溝通。MRI 可進一步定性 US 發現的病灶，減少偽陽性與良性病灶的不必要手術。[^6]
+- **實質組織（solid tissue）定義與強化評估**：會強化且呈 papillary projection、mural nodule、不規則分隔／壁或其他較大實質部分之一；**實質組織不等於惡性**——「T2 暗／DWI 暗」實質組織屬 2 分。強化評估首選 DCE 時間－強度曲線；無法做 DCE 時，以注射後 **30–40 秒**的非動態增強和子宮肌層比較（≤ 肌層＝4、> 肌層＝5）。[^5]
 
 ## 臨床重點（5 句）
 1. 卵巢腫塊之良惡性判定影響手術與轉介，**惡性特徵越多、風險越高**（O-RADS 分級化）。[^1]
@@ -58,6 +60,7 @@ dateRev: 2026-07-10
 [^3]: **Radiopaedia** — *Hemorrhagic ovarian cyst*（rID 13081，DOI 10.53347/rID-13081，accessed 2026-07-10）。出血多源自 corpus luteum 等 functional cyst；US 網狀回音/退縮血塊、fluid-fluid level、囊內無內部血流（血塊貼壁無都卜勒訊號）；MR 隨出血期而變（T1 常低含高訊號成分、T2 高、無強化）。
 [^4]: **Tier 1（RadioGraphics）** — Lubner M, Menias C, Rucker C, et al. *Blood in the Belly: CT Findings of Hemoperitoneum.* RadioGraphics 2007;27(1):109–125（DOI 10.1148/rg.271065042，正文查證 accessed 2026-07-10）。**未凝血 30–45 HU、凝血塊 45–70 HU、水樣液體 0–15 HU**（低血比容/>48h 出血可 <30 HU）；hemorrhagic ovarian cyst 通常為 corpus luteal 或 follicular cyst，破裂可致 hemoperitoneum，呈高衰減腹水、hematocrit level、混合衰減附件腫塊含 fluid-fluid level——支持 CT HU 可用於偵測與鑑別（2021-354 選項 C 為錯誤）。
 [^5]: Radiopaedia: *Ovarian-Adnexal Reporting and Data System Magnetic Resonance Imaging (O-RADS MRI)*, last revised 17 Sep 2026（實際查證 accessed 2026-12-06）：O-RADS MRI 0＝incomplete evaluation、1＝normal ovaries、2＝almost certainly benign（<0.5%）、3＝low risk（~5%）、4＝intermediate risk（~50%）、5＝high risk（~90%）；各分數的病灶條件（實質組織定義、DCE 時間－強度曲線、無 DCE 時與 30–40 秒子宮肌層強化比較、腹膜結節屬 5）；多發病灶以最高分處置。
+[^6]: Reinhold C, Rockall A, Sadowski EA, et al. Ovarian-Adnexal Reporting Lexicon for MRI: A White Paper of the ACR Ovarian-Adnexal Reporting and Data Systems MRI Committee. J Am Coll Radiol 2021;18(5):713-729. DOI 10.1016/j.jacr.2020.12.022（PubMed 摘要，accessed 2026-12-06）：MRI 可進一步定性 US 病灶、減少偽陽性與不必要手術；附件 MRI 報告因缺乏標準化用語而不一致；統一描述語可改善判讀一致性與放射科—轉介醫師溝通；ACR O-RADS MRI 委員會以共識流程建立標準化 lexicon，以提升報告品質與一致性。
 
 ## 題目
 > [!question]- Which of the following feature is least likely seen in benign ovarian mass? (2020-304)
@@ -68,6 +71,9 @@ dateRev: 2026-07-10
 
 > [!question]- 關於 O-RADS MRI 報告附件病灶，下列何者正確？(2024-274)
 > **官方答案 D（O-RADS 4: incomplete evaluation）**，但依 O-RADS MRI，incomplete evaluation 是 **O-RADS 0**，4 為 intermediate risk（約 50%）；反而 **A（O-RADS 1＝normal ovaries）才符合定義**——⚠️ 答案疑義，待人工裁決。B 錯：2 為 almost certainly benign（非 intramural myomas）；C 錯：3 為 low risk，high risk 是 5。[^5]
+
+> [!question]- 關於 O-RADS MRI lexicon，下列何者正確？(2024-316)
+> **E（以上皆是）**——A：由 ACR O-RADS MRI 委員會以共識流程建立的附件病灶 MRI 標準化用語（「multidisciplinary international」措辭依出題來源）；B：統一用語可改善判讀一致與跨科溝通（提升準確度與優化處置部分依出題來源）；C：首選 DCE，無法做時以注射後 30–40 秒非動態增強評估；D：實質組織也見於良性病灶（如 T2 暗／DWI 暗屬 2 分）。[^6][^5]
 
 ## 考題
 ```dataview

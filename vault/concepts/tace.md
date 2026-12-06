@@ -61,6 +61,7 @@ up: "[[bclc-hcc]]"
 - **抽吸循環次數**：建議透過三通接頭(stopcock)進行**至少20次**來回抽吸交換，惟研究顯示10次與20次完整循環對液滴大小差異不大。[^10]
 - **體積比例**：**epirubicin溶液與Lipiodol之體積比以1:2為最佳參數**，可產生穩定之W/O乳劑（優於傳統常用之1:1比例）。[^10]
 - **Epirubicin水溶液配製**：Epirubicin hydrochloride應溶於**顯影劑(contrast material)**中配製（而非單純生理食鹽水），使溶液比重(specific gravity)與Lipiodol相近（約1.27），以利乳化穩定；**單純以生理食鹽水配製並非建議做法**。[^10]
+- **Lipiodol 與注射器材材質（2024-345）**：美國仿單只寫「以拋棄式針筒抽取 Lipiodol」，未列各材質相容性；Guerbet 另推出 **Vectorio**（針筒、專利三向活塞、取樣器）標示為 **Lipiodol-resistant、不易破裂**，可維持封閉系統、降低滲漏風險——顯示一般塑膠器材未必耐受 Lipiodol。「**polycarbonate 製針筒／三向活塞最不適合**」之說本次未在可讀來源中讀到，依出題來源（Essential Interventional Radiology Review 2022, p.72）。碘油作為栓塞劑另見 [[embolic-materials]]。[^11]
 
 ## HCC 肝外側枝供血動脈的發展因子（2018-188）
 - **促進肝外側枝（extrahepatic collateral, EHC）動脈發展的因子**：**腫瘤大小 >5 cm**、腫瘤位於**肝裸區（bare area）**、**曾接受 TACE**、**曾接受手術**、**外突性（exophytic）腫瘤**、**肝外腫瘤浸潤**。[^9]
@@ -69,6 +70,7 @@ up: "[[bclc-hcc]]"
 ### 參考來源
 [^9]: *Chemoembolization of Hepatocellular Carcinoma with Extrahepatic Collateral Blood Supply: Anatomic and Technical Considerations.* RadioGraphics 2017;37:963-977（2018 交換考題詳解 p.80/111/112 引用；Tier 1）。EHC 動脈發展因子含腫瘤>5cm、肝裸區位置、曾TACE、曾手術、外突性腫瘤、肝外浸潤；多發病灶非公認因子；膈下動脈栓塞緊鄰橫膈易誘發呃逆；各肝段常見肝外側枝供血動脈列表(含尾狀葉最常見為右膈下動脈)。
 [^10]: 官方2020詳解；Ref: J Vasc Interv Radiol 2017;28:1461-1466（題目所引）——cTACE碘油-epirubicin乳劑以W/O型態為佳；建議至少20次stopcock抽吸交換（10次與20次差異不大）；epirubicin溶液與Lipiodol體積比1:2為最佳參數；epirubicin應溶於顯影劑（比重與Lipiodol相近~1.27）而非生理食鹽水配製。
+[^11]: DailyMed: *LIPIODOL (ethiodized oil) injection* 美國仿單（setid 511d1f64-5cb9-4baa-a123-96205467e59a；實際查證 accessed 2026-12-06）：2.1 Dosing Guidelines 寫以拋棄式針筒抽取 Lipiodol，未列材質相容性；Guerbet: *Vectorio® – Mixing and injection system for cTACE* 產品頁（實際查證 accessed 2026-12-06）：Vectorio 為 Lipiodol-resistant 醫材組（針筒、專利三向活塞、取樣器），不易破裂、可形成封閉系統降低滲漏。兩者皆未點名 polycarbonate；材質判斷依出題來源。
 
 ## 判讀陷阱
 - **碘油偽影**：CT 上碘油高密度會**遮蔽底下強化**，亦造成 beam-hardening 偽影；勿把「碘油緻密沉積」直接當「完全壞死」，亦勿把碘油密度誤判為存活腫瘤——存疑改 MRI 減影。[^3][^5]
@@ -87,12 +89,17 @@ up: "[[bclc-hcc]]"
 [^6]: Tier 1（RSNA）：*CT/MRI LI-RADS 2024 Update: Treatment Response Assessment*. Radiology 2024. DOI 10.1148/radiol.232408——LR-TR Viable/Nonviable/Equivocal/Nonevaluable 以動脈期強化為主軸；涵蓋 cTACE、DEB-TACE、bland TAE；Equivocal 多數病理仍有殘存腫瘤。
 [^8]: Georgiades CS, et al. *Safety and efficacy of transarterial chemoembolization in patients with unresectable hepatocellular carcinoma and portal vein thrombosis.* J Vasc Interv Radiol 2005;16:1653-9；Brown DB, et al. *Hepatic arterial chemoembolization for hepatocellular carcinoma: Comparison of survival rates with different embolic agents.* J Vasc Interv Radiol 2005;16:1661-6（2018 交換考題詳解 p.11 引用；Tier 2 原始研究）。
 [^7]: Tier 2（Korean J Radiol，PMC）：*Complications Related to Transarterial Treatment of HCC: A Comprehensive Review*. Korean J Radiol 2022. DOI 10.3348/kjr.2022.0395——PES 無特異影像（純臨床）；肝膿瘍見含氣＋散在碘油（高風險膽腸吻合/乳頭切開/膽道阻塞）；肝梗塞無強化楔狀低密度＋碘油內氣泡；膽道缺血致 biloma/狹窄；肺碘油栓塞、胃十二指腸潰瘍、膽囊缺血為異位栓塞表現。
+
+## 題目
 
 > [!question]- 關於 TACE 的禁忌/風險，哪項敘述錯誤？
 > 「**TIPS 與 TACE 後『低』肝衰竭風險相關**」錯——TIPS **增加**肝衰竭風險。主門脈阻塞、膽紅素>3 為禁忌；膽道擴張/乳頭切開/膽腸吻合增加肝膿瘍風險。[^1]
 
 > [!question]- Which of the followings is NOT a recommended technique forming a suitable lipiodol-epirubicin emulsion for conventional TACE(cTACE) of hepatoma? (2020-273)
 > **Normal saline is recommended for preparation of epirubicin aqueous solution（D）**為非建議——epirubicin應溶於顯影劑（比重與Lipiodol相近），而非生理食鹽水。W/O型態、至少20次stopcock抽吸交換、epirubicin溶液與Lipiodol體積比1:2皆為建議技術。[^10]
+
+> [!question]- 下列何種材質製造的針筒或 3-way stopcock 最不適合用來施打 Lipiodol？(2024-345)
+> **D（polycarbonate）**——依出題來源，polycarbonate 器材與 Lipiodol 接觸可能被侵蝕破裂；金屬、玻璃、polypropylene 可用（亦依出題來源）。可讀到的來源只顯示：美國仿單僅寫以拋棄式針筒抽取，廠商另售 Lipiodol-resistant 的專用針筒與三向活塞（Vectorio）。[^11]
 
 ## 考題
 ```dataview

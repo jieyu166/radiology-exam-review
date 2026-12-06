@@ -38,6 +38,9 @@ dateRev: 2026-07-12
 - **依伴隨徵象縮小病因**：中央擴大＋周邊 pruning→PAH；主+左肺動脈不成比例＋RV 大→瓣膜性 PS 狹窄後擴張；RA/RV 大＋肺血流增→ASD；壁增厚/動脈瘤＋主動脈受累→Takayasu；左房大→二尖瓣病變。[^1]
 - **PVOD/肺微血管血管瘤病**：罕見 PAH 病因，見**小葉間隔增厚＋中心小葉毛玻璃、肺微血管楔壓正常**——PAH 徵象但實質異常時要想到。[^1]
 - **結構性線索**：孤立性主肺動脈幹擴大想特發性/瓣膜逆流；心臟異常左移＋主肺動脈突出想**左側心包缺如**。[^2]
+- **肺動脈瘤（PAA）定義與分布（2024-315）**：肺動脈局部擴張且**累及動脈壁三層**（否則為假性動脈瘤）；**主／中央肺動脈明顯擴張**多見於肺高壓、先天性與症候群性病因，**較周邊**的局部或長段擴張多見於血管炎、感染與外傷；可有壁內血栓，周圍出血或囊狀外形要懷疑假性動脈瘤。[^5]
+- **PAA 病因鑑別清單**：先天（增流性先天性心臟病、先天性肺動脈瓣異常）；症候群（Marfan、Loeys-Dietz、vascular Ehlers-Danlos，常併升主動脈瘤／annuloaortic ectasia）；血管炎（**Behçet**：假性多於真性、周圍出血毛玻璃、原位血栓、DVT 與右心室血栓；**Hughes-Stovin**：單發或多發 PAA／假性動脈瘤＋全身動脈瘤＋腔靜脈／頸靜脈／心腔血栓；巨細胞與 Takayasu arteritis）；感染（細菌、病毒、黴菌，可伴敗血症或 septic emboli，真性與假性皆可）；惡性腫瘤（多為假性）；**外傷或醫源性（Swan-Ganz 導管、經胸或支氣管鏡切片、消融、手術；多形成假性動脈瘤）**。結核相關的肺動脈假性動脈瘤另見 [[rasmussen-aneurysm]]。[^5]
+- **PAA 影像選擇**：CTA＋多平面重組對小而周邊的 PAA 最敏感；Behçet 病人血管穿刺本身可能誘發動脈瘤，故以 CTA 診斷優於血管攝影；MR 較易顯示壁增厚強化、評估先天性心臟病較佳。[^5]
 
 ## 臨床重點（5 句）
 1. 主肺動脈擴大本身是「徵象」而非診斷——**先確認是真擴大（量測＋hilum convergence sign），再依伴隨徵象找病因**。[^1]
@@ -54,6 +57,7 @@ dateRev: 2026-07-12
 [^2]: 官方 2020 詳解（題目所引）；原引 Webb WR, Higgins CB. *Thoracic Imaging: Pulmonary and Cardiovascular Radiology*. LWW 2005, p.675——主肺動脈擴大病因含肺動脈高壓、肺血流過多、肺動脈瓣狹窄/逆流、先天性肺動脈瓣缺失、左側心包缺如、肺動脈瘤、特發性肺動脈擴張，已由 [^1] STATdx 一手來源查核並補強量測標準與 hilum convergence sign。
 [^3]: **Radiopaedia（snippet/403）** *Idiopathic pulmonary arterial hypertension*. Radiopaedia.org, rID 8845（正文 403、DOI 未取得；搜尋摘要 accessed 2026-07-12）——main PA >3 cm 提示肺高壓、main PA:aorta >1 為 CTPA 最常見徵象、周邊血管 pruning。
 [^4]: **Tier 1（snippet/引用級）** Peña E, Dennie C, Veinot J, et al. *Pulmonary Hypertension: How the Radiologist Can Help.* / *From CT to Clinical Diagnosis.* RadioGraphics 2018（DOI [10.1148/rg.2018170046](https://doi.org/10.1148/rg.2018170046)；搜尋 snippet，全文需登入 accessed 2026-07-12）——main PA >29 mm、PA:ascending aorta >1、segmental artery:bronchus >1 為 CT 提示肺高壓之量測指標。main PA 正常上限一手數據：Framingham 世代 男 28.9 mm／女 26.9 mm（Truong QA, et al. Circ Cardiovasc Imaging 2012, DOI 10.1161/CIRCIMAGING.111.968610，**非白名單**）；PA:AA >1 之出處 Ng CS, et al. J Thorac Imaging 1999（PMID 10524808，**非白名單**）。
+[^5]: **Tier 1** Kligerman S, Little BP, Tsai E. *Pulmonary Aneurysm*. STATdx Chest, Dx topic, updated 01/24/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-06）：PAA＝累及三層壁之局部擴張；中央型多見於肺高壓、先天、症候群，周邊型多見於血管炎、感染、外傷；病因含增流性先天心臟病、先天肺動脈瓣異常、Marfan／Loeys-Dietz／vascular EDS、Behçet（假性多於真性）、Hughes-Stovin、巨細胞／Takayasu arteritis、感染（細菌／病毒／黴菌）、惡性腫瘤、外傷或醫源性（Swan-Ganz、經胸或支氣管鏡切片、消融、手術，多致假性動脈瘤）；CTA＋MPR 最敏感、Behçet 穿刺可誘發動脈瘤故宜 CTA。
 
 ## 題目
 > [!question]- The etiology of enlargement of main pulmonary artery includes (2020-311)
@@ -61,6 +65,9 @@ dateRev: 2026-07-12
 
 > [!question]- What is the upper limit diameter for a normal pulmonary arterial (main PA) segment on CT or MR? (2021-293)
 > **B（29 mm）**——主肺動脈幹於軸位、肺動脈分叉處、與長軸垂直量測，>29 mm 即判定為擴大，常作為肺高壓的預測切點；正常上限即約 29 mm（≈3 cm）。20 mm（A）過小，30 mm（C）／39 mm（D）已落在擴大範圍。
+
+> [!question]- 肺動脈瘤的鑑別診斷中，下列何者最不需考慮？(2024-315)
+> **D（chemoport 置放相關）**——STATdx 列的醫源性原因是 Swan-Ganz 肺動脈導管、經胸或支氣管鏡切片、消融與手術（多致假性動脈瘤）；chemoport 導管尖端一般不在肺動脈內（依題幹推理）。A 肺高壓、B 先天性肺動脈瓣異常（含瓣膜狹窄的狹窄後擴張）皆列為 PAA 病因；C 肺動脈幹特發性擴張也是局部肺動脈擴大的鑑別。[^5][^1]
 
 ## 考題
 ```dataview
