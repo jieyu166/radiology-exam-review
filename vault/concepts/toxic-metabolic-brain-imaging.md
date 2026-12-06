@@ -48,6 +48,11 @@ dateRev: 2026-07-12
 - **T1 高訊號（免顯影）**：慢性肝性腦病之**錳沉積**呈雙側蒼白球（±黑質）T1 高訊號；糖尿病性紋狀體病變呈單側紋狀體 T1 高訊號。[^4][^6]
 - **Metronidazole 毒性**：**雙側對稱齒狀核** T2/FLAIR 高訊號（±中腦、胼胝體壓部），停藥後多可逆——為 2021-062 之對應實體。[^6]
 - **對稱皮質型**：低血糖侵犯頂枕葉/海馬/內囊後肢；急性高血氨侵犯扣帶回/腦島/視丘且**特徵性保留枕葉與 peri-rolandic 皮質**。[^6]
+- **Lentiform fork sign（豆狀核叉子徵）**：MRI 見雙側對稱基底核高訊號，外圍一圈高訊號框住豆狀核——為豆狀核周圍白質（內囊、外囊與 medullary laminae）T2/FLAIR 高訊號，形似叉子；為 **uremic encephalopathy 之特徵表現**，推測源自**各種原因之代謝性酸中毒**（如末期腎病），少數亦見於自體免疫腦炎等。[^7]
+- **Lentiform fork sign 的病因清單**：個案文獻列出尿毒症、粒線體疾病、**甲醇／乙二醇中毒**等代謝性酸中毒狀態，多認為代表血管源性水腫、常可逆；**metformin 腦病變**（末期腎病誤用 metformin）亦可出現，密集洗腎後神經症狀完全恢復。[^8]
+- **Acquired hepatocerebral degeneration ≠ fork sign**：其典型影像為蒼白球、視丘下區與中腦黑質之 **T1 內生性高訊號**（推測為錳沉積），另可見中小腦腳 T2/FLAIR 高訊號（MCP sign）；肝移植後可能逆轉。[^7]
+- **低血糖腦病變（hypoglycemic encephalopathy）分布**：典型為**雙側**內囊後肢、大腦皮質（尤其頂枕葉與島葉）、海馬與基底核受侵犯（T1 低、T2 高訊號）；**成人通常不侵犯小腦、腦幹與視丘，但新生兒可侵犯**；胼胝體壓部亦可受累（boomerang sign）；DWI 擴散受限出現較早且敏感，**常為可逆**。[^9]
+- **低血糖 vs 缺氧缺血／中風**：缺氧缺血性腦損傷可見對稱視丘病灶（低血糖成人通常不侵犯視丘）[^9]；系統性回顧（65 例＋2 新例）中約 **20% 影像類似皮質或腔隙性中風**，急性病灶 DWI 擴散受限（CT 低密度）伴腫脹，舊病灶可局部萎縮或消失，與低血糖深度／時間關聯弱——急性神經學缺損應常規驗血糖。[^10]
 
 ### 糖尿病性紋狀體病變（Diabetic striatopathy）與其他代謝性腦病鑑別
 - **糖尿病性紋狀體病變**：控制不良之第二型糖尿病合併**非自主運動(舞蹈症)**，MRI呈現**單側紋狀體(unilateral striatum)T1高訊號**，為其特徵表現。[^4]
@@ -91,6 +96,10 @@ dateRev: 2026-07-12
 [^4]: **Tier 1（全文已讀）** 同上（doi:10.1148/rg.2019190016）：糖尿病性紋狀體病變單側紋狀體 T1 高訊號；慢性肝性腦病雙側蒼白球/黑質 T1 高訊號(錳沉積)；CO 中毒與海洛因過量典型侵犯雙側蒼白球；**甲醇中毒選擇性侵犯殼核、相對保留蒼白球、可伴視神經壞死**。
 [^5]: **Tier 1（全文已讀）** 同上（doi:10.1148/rg.2019190016）：PRES 可進展為 SAH(~15%)與梗塞(10-25%)、多數僅輕度血壓上升、20-30% 血壓正常；CO 遲發性白質腦病於亞急性期（數週後）出現、雙側對稱融合性 T2/FLAIR 白質高訊號、數月後可（部分）消退（可逆），為第二常見侵犯部位（僅次雙側蒼白球）。
 [^6]: **Radiopaedia（snippet／403，正文未實讀全文）** *Osmotic demyelination syndrome*（rID 1077, DOI 10.53347/rID-1077）、*Wernicke encephalopathy*（rID 5627, DOI 10.53347/rID-5627）、及 *carbon monoxide poisoning*／*methanol poisoning*／*metronidazole-induced CNS toxicity*／*hepatic encephalopathy*／*hypoglycaemic encephalopathy*／*acute hyperammonaemic encephalopathy*（後六者 rID 未取得，正文 403）。Radiopaedia.org（搜尋摘要 accessed 2026-07-12）：CO/肝性腦病侵犯雙側蒼白球（CO 保留殼核）、甲醇選擇性殼核壞死保留蒼白球；錳沉積雙側蒼白球 T1 高訊號；metronidazole 雙側對稱齒狀核 T2 高、多可逆；低血糖頂枕葉/海馬、急性高血氨保留枕葉與 peri-rolandic 皮質。
+[^7]: **Radiopaedia（全文已讀）** *Lentiform fork sign (basal ganglia)*（rID 33138, DOI 10.53347/rID-33138，last revised 22 Mar 2026）：雙側對稱基底核高訊號外圍高訊號框、推測源自任何原因之代謝性酸中毒（如末期腎病尿毒症腦病）、少數見於自體免疫腦炎；*Uremic encephalopathy*（rID 37902, DOI 10.53347/rID-37902，last revised 15 Jul 2025）：MRI 雙側基底核/視丘/中腦/內側顳葉 T2/FLAIR 高訊號，lentiform fork sign 為其特徵表現（內外囊與 medullary laminae T2/FLAIR 高訊號）；*Acquired hepatocerebral degeneration*（rID 45917, DOI 10.53347/rID-45917，last revised 25 Oct 2024）：蒼白球/視丘下區/黑質 T1 內生性高訊號（推測錳沉積）、MCP sign、肝移植後可逆。Radiopaedia.org（實際查證 accessed 2026-12-06）。
+[^8]: **PubMed 摘要** Chang YA, Tarng DC, Yang CY. *Lentiform fork sign in a uremic patient after inadvertent exposure to metformin*. Clin Toxicol (Phila) 2022;60(3):406-407（DOI [10.1080/15563650.2021.1953519](https://doi.org/10.1080/15563650.2021.1953519)）：洗腎病人誤服 metformin 後出現 lentiform fork sign，密集洗腎後神經缺損完全恢復；Constantinides VC, et al. *Lentiform fork sign in a patient with systemic lupus erythematosus*. Neurol Sci 2021;42(1):349-352（DOI [10.1007/s10072-020-04607-y](https://doi.org/10.1007/s10072-020-04607-y)）：此徵多見於代謝性酸中毒（尿毒症、粒線體疾病、甲醇／乙二醇中毒等），被認為代表血管源性水腫、常可逆。（據 PubMed，accessed 2026-12-06）
+[^9]: **Radiopaedia（全文已讀）** *Hypoglycemic encephalopathy*（rID 37277, DOI 10.53347/rID-37277，last revised 21 Jun 2026，實際查證 accessed 2026-12-06）：雙側內囊後肢、皮質（頂枕葉、島葉）、海馬、基底核；成人通常保留小腦/腦幹/視丘、新生兒可侵犯；胼胝體壓部 boomerang sign；DWI 早期敏感、擴散受限常可逆；鑑別缺氧缺血性腦損傷（可見對稱視丘病灶）。
+[^10]: **PubMed 摘要／PMC** Yong AW, Morris Z, Shuler K, Smith C, Wardlaw J. *Acute symptomatic hypoglycaemia mimicking ischaemic stroke on imaging: a systemic review*. BMC Neurol 2012;12:139（DOI [10.1186/1471-2377-12-139](https://doi.org/10.1186/1471-2377-12-139)，PMC3579722；據 PubMed accessed 2026-12-06）：42 篇＋2 新例共 67 例，13 例（20%）類似皮質或腔隙性中風；急性病灶 MRI 擴散受限或 CT 低密度伴腫脹、舊病灶局部萎縮或消失；與低血糖深度／時間關聯弱。
 
 ## 題目
 > [!question]- Which is most likely finding of Wernicke encephalopathy? (2020-341)
@@ -113,6 +122,12 @@ dateRev: 2026-07-12
 
 > [!question]- About toxic and metabolic brain disorders, which following statement is false? (2021-062)
 > **C**——慢性肝性腦病的雙側對稱蒼白球與黑質 T1 高訊號係「錳（manganese）」沉積，非「鎂（magnesium）」，故 C 錯誤。A（Wernicke 侵犯第三腦室周圍、頂蓋板/導水管周圍灰質、殼核）、B（metronidazole 毒性雙側對稱小腦病灶）、D（蒼白球對缺氧敏感、CO 中毒雙側對稱壞死為標誌）、E（腦橋外 ODS 常對稱侵犯基底核/視丘/半球白質）皆正確。
+
+> [!question]- The lentiform fork sign is attributed to the following pathologic conditions except for _ ? (2024-356)
+> **Acquired hepatocerebral degeneration（A，本題答案）**——其典型影像為錳沉積造成蒼白球等處 T1 高訊號，而非 lentiform fork sign。Lentiform fork sign 是 uremic encephalopathy 的特徵表現，源自代謝性酸中毒，metformin 腦病變亦可出現。[^7][^8]
+
+> [!question]- Which statement about hypoglycemic encephalopathy is correct? (2024-365)
+> **以上皆是（E）**——雙側內囊後肢、頂枕葉與島葉皮質、海馬、基底核 T2/FLAIR 高訊號；成人通常保留小腦/腦幹/視丘但新生兒可侵犯；胼胝體壓部可呈 boomerang sign；DWI 擴散受限使其易與缺血性梗塞混淆（約 20% 類似中風）。[^9][^10]
 
 ## 考題
 ```dataview
