@@ -1,0 +1,22 @@
+{
+  "id": "characteristic-xray-physics",
+  "source_sha256": "ba6688530aae42a89cdf88bafbebed6bded46f34eafdbdede6606d2fd061e353",
+  "draft": "vault/concept-rewrites/characteristic-xray-physics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/全部原脚註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "版本/絕對句/模型與來源範圍已逐節標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "機轉/能量數字→第一節",
+    "kVp/mA/燈絲/W邊→第二節",
+    "產量全部變數/光譜形狀/靶濾片→第三節",
+    "光電效應原題/不單獨存在疑義→第四節"
+  ]
+}

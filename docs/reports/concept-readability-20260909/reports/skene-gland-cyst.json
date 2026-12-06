@@ -1,0 +1,34 @@
+{
+  "id": "skene-gland-cyst",
+  "source_sha256": "4427608cdcc74f08767c133b6b51c26a742bcd7a0c3d187e406f3c33487b9c97",
+  "draft": "vault/concept-rewrites/skene-gland-cyst.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註定義",
+    "原題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床重點依教學路線整併"
+  ],
+  "uncertainties": [
+    "遠端2/3與實讀來源遠端定位範圍不同",
+    "原Gardner改Gartner並保留對照",
+    "T2高訊號不可忽略感染出血例外"
+  ],
+  "new_sources": [
+    {
+      "pmid": "40529019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170129/",
+      "access": "Chrome full article; PMID verified in PMC; direct PubMed challenge",
+      "scope": "Skene distal urethra below perineal membrane; Gartner name/location; content signal exceptions"
+    }
+  ],
+  "coverage_notes": [
+    "會陰囊腫先定位：靠尿道、靠陰道，還是靠陰道口？",
+    "先理解 Skene 腺與導管",
+    "用四個位置建立鑑別",
+    "再看囊液與尿道交通",
+    "症狀與處置訊息保留到什麼程度？",
+    "回顧"
+  ]
+}

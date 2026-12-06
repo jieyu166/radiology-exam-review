@@ -1,0 +1,25 @@
+{
+  "id": "renal-cell-carcinoma-imaging",
+  "source_sha256": "6c05dacd1f9d2330c4f725972bc8c7e3078919f9d2944e29cb5b2097f7365167",
+  "draft": "vault/concept-rewrites/renal-cell-carcinoma-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇來源限制、分類／分期舊稱與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 高回音不等於AML",
+    "2. 腎周stranding提示變化，未必是腫瘤穿出",
+    "3. 靜脈與筋膜分開追蹤",
+    "4. 檢查與治療選項須附條件",
+    "5. 臨床背景協助理解風險",
+    "覆核範圍"
+  ]
+}

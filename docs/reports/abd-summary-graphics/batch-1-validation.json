@@ -1,0 +1,14 @@
+{
+  "assigned": 63,
+  "status_counts": {
+    "hold": 27,
+    "generated": 35,
+    "shared": 1
+  },
+  "selected_images": 35,
+  "exact_initial_prompts": 35,
+  "resolved_wikilinks": 255,
+  "question_links": 153,
+  "original_sha256_unchanged": 63,
+  "errors": 0
+}

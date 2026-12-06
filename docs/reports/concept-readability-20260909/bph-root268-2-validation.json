@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root268-2",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "parasitic-leiomyoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9a114d60e1bff5ac132dd02cdd0e5b81da84ca98479dde726981c6906495f308",
+      "draft_bytes": 9428,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "passive-hepatic-congestion",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c362a1f3d03fc6901d21d31dbe5d66c7eddae8233577be91197a95f91279160e",
+      "draft_bytes": 6376,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "pcos-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6bd1ece5ef309a3025ab22fc77173e2fd32c32bf31648bdff552f1d604114db6",
+      "draft_bytes": 4978,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "pediatric-neck-mass-us-findings",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3c1c96b505fa2d75953f5a0cabd4281c7c5032f1827e22c167edc12a839b92a1",
+      "draft_bytes": 6137,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pelvic-congestion-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8eb34a2040c13a5501dca237bfaeaee390a34e9361c68eb7ee89c21220a43c7a",
+      "draft_bytes": 6505,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "pelvic-extraperitoneal-spaces",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2ad8beab2fd9207cc65befd50251528b48fb400cde73e0862e2cc8ff2dac9bd2",
+      "draft_bytes": 5113,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pelvic-tumor-resectability-vessels",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "93805c2c5de3434360e2b0005ccc22546884d70b920712ea734022d8051b4427",
+      "draft_bytes": 4912,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "penile-fracture",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6f10c10deb556f1aeaa61c53937cbe5f24de38370421efbd085dd7e262752b48",
+      "draft_bytes": 3778,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "percutaneous-ethanol-injection-therapy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "50449f2be4b50c21e7d4d9ee981f5a9326614660b38c3b793bea0290eb4db7a5",
+      "draft_bytes": 3920,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "percutaneous-nephrostomy-access",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ad2d53524c9c8ef4a5afc3b3c0da8d99a5f80badb668ca8ba577249f7f157e52",
+      "draft_bytes": 5923,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "perineal-infection",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "11128d7d90b83b3330dbb288e4a413a38c70ff80ebba696f9da1b6611c4a3e80",
+      "draft_bytes": 3062,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "perineum-anatomy-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "23690e59d11a61030ee7829e1955484f504c0b30c08984a74af81efd2c9809f8",
+      "draft_bytes": 4226,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 1
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

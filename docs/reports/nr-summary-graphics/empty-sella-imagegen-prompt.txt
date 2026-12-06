@@ -1,0 +1,12 @@
+Use case: scientific-educational. Generate ONE high resolution 16:9 landscape radiology educational infographic. Approved style: white background, navy headline, teal accents, thin coral/gold/blue borders on rounded white cards, large readable Traditional Chinese with English medical terms, meaningful ORIGINAL SCHEMATIC anatomical drawings (not fake photographic clinical images). This IS a SINGLE DISEASE summary: one main anatomical schematic and 4-5 concise labeled information cards. Absolutely NO additional DDx table or unrequested disease comparison.
+Title EXACT: Empty sella
+Specific anatomical composition: 蝶鞍冠狀示意：CSF、被壓扁垂體、鞍膈與漏斗。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Medical text EXACT, strip markdown dashes only:
+- 原發型機轉：CSF經不全的鞍膈（diaphragma sellae）疝入蝶鞍。
+- MRI：鞍內訊號與CSF相同，垂體被壓扁。
+- 殘餘垂體：仍可正常強化。
+- 骨性蝶鞍：可擴大或重塑。
+- 提示：常為偶然發現；部分與IIH相關。
+Exact footer: 示意圖・教學摘要・醫師覆核前草稿
+Small footer: 來源與逐項引用見同名 Markdown 圖稿
+No unlisted medical facts, age ranges, statistics, management, classifications or unsupported labels. Every supplied qualifier must be visible. No empty cards or cells. Use diagrams for actual teaching relationships, not generic decorative icons. Avoid unrealistic anatomy and text overlap. Do not duplicate the full text in multiple panels.

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "fatty-liver",
+    "title": "局部脂肪沉積／保留：辨認肝臟假病灶",
+    "type": "focused-disease",
+    "points": [
+      "局部脂肪可呈地圖狀；通常沒有腫塊效應，血管可穿行。",
+      "脂肪沉積區在 opposed-phase 可較 in-phase 掉訊號。",
+      "脂肪保留區：周圍脂肪肝掉訊號，保留區相對不掉。",
+      "多灶型可模仿腫瘤；須合併形態、其他序列及臨床判讀。"
+    ],
+    "refs": [
+      "Décarie PO, et al. Fatty liver deposition and sparing: a pictorial review. Insights Imaging. 2011;2:533–538. [期刊全文索引](https://pmc.ncbi.nlm.nih.gov/articles/PMC3259375/)，DOI 10.1007/s13244-011-0112-5。搜尋索引讀回 Focal／Multifocal fat deposition 段與圖4、5、7；未另行登入或下載 PDF。",
+      "Multifocal Nodular Fatty Sparing Mimicking Hepatic Tumors. [病例與討論](https://pmc.ncbi.nlm.nih.gov/articles/PMC9891182/)。搜尋索引讀回 MRI、血管不移位及脂肪保留區判讀段；病例層級，不外推診斷準確率。"
+    ],
+    "cites": [[1,2],[1],[1,2],[1,2]],
+    "layout": "Three clear vector schematic cards on white: first geographic liver patch with an uninterrupted straight branching vessel passing through it without displacement. Second paired in-phase and opposed-phase liver diagrams where ONLY the focal fatty patch becomes darker on opposed-phase. Third paired in-phase and opposed-phase diffusely fatty liver diagrams where the entire background becomes darker on opposed-phase EXCEPT one unchanged spared patch. Use neutral gray signal intensity swatches, not realistic scans. Fourth caption bottom caution. Do not swap deposition and sparing. All captions verbatim; no added thresholds or treatment.",
+    "scope": "本圖只做局部脂肪沉積／保留與假病灶，不涵蓋完整 MASLD、US 分級、CT HU 或 MRI-PDFF 閾值。原文一方面以『多灶脂肪不可區別轉移』解題，另一方面以 MRI 一招排除腫瘤，兩者均需醫師依題幹及模態釐清；本圖保留 mimic 與 MRI 線索，不把掉訊號單獨當成排除所有腫瘤的證據。"
+  },
+  {
+    "slug": "fnh",
+    "title": "FNH：中央供血與肝膽期線索",
+    "type": "disease",
+    "points": [
+      "可見中央動脈向外放射的 spoke-wheel 血流。",
+      "典型動脈期均勻明顯增強；後續常接近肝實質。",
+      "中央疤痕並非每例都有，缺乏疤痕不能排除。",
+      "肝膽期多為等／高訊號；仍須合併其他特徵鑑別 HCA。"
+    ],
+    "refs": [
+      "Villavicencio Kim J, Wu GY. Focal Nodular Hyperplasia: A Comprehensive Review with a Particular Focus on Pathogenesis and Complications. J Clin Transl Hepatol. 2024;12:182–190. [期刊全文索引](https://pmc.ncbi.nlm.nih.gov/articles/PMC10851072/)，DOI 10.14218/JCTH.2023.00265。搜尋索引讀回 CT/MRI 動態增強、肝膽期及 angiography 中央離心血管段。",
+      "The diagnostic value of Gd-EOB-DTPA-MRI for the diagnosis of focal nodular hyperplasia: a systematic review and meta-analysis. [PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/25537979/)。搜尋讀回完整摘要：10研究、304位患者，疤痕與肝膽期典型表現非全部皆有；本圖不抄單一百分比作普遍門檻。",
+      "Kim TH, et al. Hepatic Adenoma Subtypes on Hepatobiliary Phase of Gadoxetic Acid–Enhanced MRI: Systematic Review and Meta-Analysis. AJR. 2023. [期刊全文索引](https://pmc.ncbi.nlm.nih.gov/articles/PMC11759479/)。本輪先前已讀回摘要，部分 HCA 亞型亦可肝膽期等／高訊號，故不以亮度單獨二分。"
+    ],
+    "cites": [[1],[1,2],[2],[1,2,3]],
+    "layout": "Four teaching cards: first central red artery with spokes and small arrows directed OUTWARD from the CENTER, no circumferential inward arrows. Second a pair of contrast-intensity disks: arterial lesion brighter than surrounding liver, later lesion same brightness as surrounding liver. Third side-by-side optional star-scar and no-scar nodules, with a small question mark to show not obligatory, not different diagnoses. Fourth liver diagram with iso/bright lesion and note to compare HCA. Schematic vector art only, no fake scan or diagnostic equality signs, no added percentages.",
+    "scope": "不將 spoke-wheel 寫成一眼確診，疤痕可見率依模態和族群有差異。原 concept 的 same 欄位連到 hepatic-hemangioma，醫師需確認是否是相關概念而非同義。HCA 的肝膽期例外請交叉看 [[summary-graphics/briefs/abd-hepatocellular-adenoma]]；本圖不處理治療與追蹤。"
+  },
+  {
+    "slug": "hepatic-metastasis-vascularity",
+    "shared": ["hypervascular-liver-metastases"],
+    "title": "肝轉移：乏血管 vs 富血管",
+    "type": "ddx",
+    "points": [
+      "乏血管：常見於胃腸道腺癌等，門脈期病灶常較肝實質低。",
+      "富血管：可見於神經內分泌瘤、RCC、黑色素瘤及甲狀腺癌。",
+      "富血管病灶動脈期較亮，後續可洗出、淡化或持續增強。",
+      "血管性需相對肝實質及時相判讀；不能單靠亮暗認定原發癌。"
+    ],
+    "refs": [
+      "Liver metastases: The role of magnetic resonance imaging. World J Gastroenterol. 2023. [期刊全文索引](https://pmc.ncbi.nlm.nih.gov/articles/PMC10600959/)。搜尋索引實讀 Hypovascular metastases 與 Hypervascular metastases 段及圖4、5，低血管為相對正常肝低或相近增強，富血管可有不同後續時相表現。",
+      "Unsuspected colorectal carcinoma on routine abdominopelvic computed tomography. [期刊全文索引](https://pmc.ncbi.nlm.nih.gov/articles/PMC4447925/)。搜尋索引讀回 multiple hypovascular liver masses 與結腸原發的診斷脈絡。"
+    ],
+    "cites": [[1,2],[1],[1],[1]],
+    "layout": "Two-column comparison with two rows of illustrative liver diagrams: hypovascular column arterial relatively dark lesion and portal phase darker lesion against brighter liver; hypervascular column arterial bright red enhancing nodules and later phase three small distinct possibilities (washout darker, fading similar, persistent brighter), explicitly not a required sequential progression. Small text examples under each column. Do not use black/white to imply absence of all vascularity, no circulation route arrows from primary organs. Fourth caption bottom. White/navy/teal readable infographic, no fake CT/MRI screenshots.",
+    "scope": "只列常見原發例子與相對時相表現，不宣稱所有同名腫瘤相同，也不抄原文『乏血管＝動脈期完全不強化』。hypervascular-liver-metastases 原文把 GIST 歸入神經內分泌腫瘤家族、把肺癌列在消化道內，屬分類疑義，請醫師另行修原 concept；本圖未沿用。原文治療、切除生存與 Y-90 預後不在本圖範圍。"
+  }
+]

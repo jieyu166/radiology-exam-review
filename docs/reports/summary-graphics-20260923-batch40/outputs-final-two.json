@@ -1,0 +1,12 @@
+{
+  "ct-venography": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-668caded-a166-4be1-8724-909f6dc54800.png",
+    "qa": "血栓與對比混合以示意區別；背景已修正為白色，需合看連續切面。 頁尾已再次修正並讀回為待醫師覆核。",
+    "edit_prompt": "Use opaque pure white background everywhere outside illustration panels. Fix any black or transparent background artifacts; navy title and all text must be legible on white. Preserve the text, illustrations and footer exactly.\n\nSecond edit:\nEdit ONLY the small bottom-right footer. Erase its current contents and replace with exactly these Traditional Chinese characters in readable navy text on opaque white: 「教學示意圖｜待醫師覆核」. No invented source attribution. No other change anywhere. Preserve opaque white background, all title/body text and illustrations."
+  },
+  "peritoneal-fluid-watershed-areas": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-dd31ea30-9c63-4dc3-a86a-a13cf6215122.png",
+    "qa": "三種繫膜以抽象摺疊與液流示意；修正透明／黑底，非個別腹腔解剖流向圖。 頁尾已再次修正並讀回為待醫師覆核。",
+    "edit_prompt": "Use opaque solid white background throughout. Remove all transparency or black background artifacts. Preserve all other illustrations, text and footer. Ensure entire navy title legible.\n\nSecond edit:\nEdit ONLY the small bottom-right footer. Erase its current contents and replace with exactly these Traditional Chinese characters in readable navy text on opaque white: 「教學示意圖｜待醫師覆核」. No invented source attribution. No other change anywhere. Preserve opaque white background, all title/body text and illustrations."
+  }
+}

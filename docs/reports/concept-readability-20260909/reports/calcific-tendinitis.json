@@ -1,0 +1,31 @@
+{
+  "id": "calcific-tendinitis",
+  "source_sha256": "f7640de22493ca9ac4faa926d2f968375466f10e2f7fc31888ad277d058b446a",
+  "draft": "vault/concept-rewrites/calcific-tendinitis.md",
+  "status": "needs-physician-review",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "GRE價值與全序列低訊號重複合併"
+  ],
+  "uncertainties": [],
+  "coverage_notes": [
+    "Uhthoff機轉與四期 → 病程",
+    "80%、30–60歲、女性 → 族群",
+    "X光CTMRIUS → 分步判讀",
+    "四DDx與barbotage → 後半",
+    "病因不明與推測語氣保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

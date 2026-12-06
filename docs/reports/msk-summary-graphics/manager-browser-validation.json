@@ -1,0 +1,17 @@
+{
+  "date": "2026-09-08",
+  "url": "http://127.0.0.1:8765/",
+  "tool": "CUA",
+  "catalog_count": 343,
+  "search": "MSK",
+  "filtered_count": 115,
+  "preview": "msk-perilunate-injury-v3.png",
+  "preview_visually_verified": true,
+  "references": [
+    "vault/summary-graphics/MSK Summary 圖庫.md",
+    "vault/summary-graphics/briefs/msk-perilunate-injury.md"
+  ],
+  "reference_query_ui_message": "引用查詢完成，未修改筆記。",
+  "uploads": 0,
+  "saved_edits": 0
+}

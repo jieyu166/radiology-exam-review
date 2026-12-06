@@ -1,0 +1,70 @@
+{
+  "id": "li-rads-ceus",
+  "source_sha256": "570288004a18e4db421cc37a6a0a7208678fc6dab1e6a28a609d1df334db5fec",
+  "draft": "vault/concept-rewrites/li-rads-ceus.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "CEUS 先回答看得到的病灶是什麼",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "CEUS 先回答看得到的病灶是什麼／即時觀察的價值在 washout 時間與程度",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "即時觀察的價值在 washout 時間與程度；效能數字是研究中的分類表現；優勢與限制一起交代；待核對：不要把不完整 LR-5 表變成診斷規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "優勢與限制一起交代；待核對：不要把不完整 LR-5 表變成診斷規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原把慢性 B／C 肝炎都直接列適用高風險族群，應核是否需肝硬化或其他條件。原 LR-5 用「均質 APHE」、晚期 >60 秒與適應症 >10 mm，未處理正好 60 秒／10 mm 及完整分類條件。LR-M 代表非 HCC 特異惡性，不保證全是 non-HCC；「免除切片」與安全性也須依完整準則。現有 meta-analysis 不等於逐項核實官方規則。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "CEUS 先回答看得到的病灶是什麼／即時觀察的價值在 washout 時間與程度",
+      "即時觀察的價值在 washout 時間與程度；效能數字是研究中的分類表現；優勢與限制一起交代；待核對：不要把不完整 LR-5 表變成診斷規則；回顧",
+      "優勢與限制一起交代；待核對：不要把不完整 LR-5 表變成診斷規則；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

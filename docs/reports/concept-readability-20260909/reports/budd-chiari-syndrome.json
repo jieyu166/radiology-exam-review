@@ -1,0 +1,29 @@
+{
+  "id": "budd-chiari-syndrome",
+  "source_sha256": "95f86997f0a87835a3563d64674458ff9fe0a3a811699d8482081b6c8fe37103",
+  "draft": "vault/concept-rewrites/budd-chiari-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要/判讀整併"
+  ],
+  "uncertainties": [
+    "原引用範圍、绝對主張與數值矛盾已逐節保留標示"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32150462/",
+      "scope": "實讀摘要，11研究合併Doppler敏感度89%特異度68%及CI與異質性，非全篇已驗證",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "定義/直接徵象→第一節",
+    "flip-flop→時相表",
+    "舊效能與新meta→第三節",
+    "地區/性別/風險/治療→第四節",
+    "2019答案警告完整推論→第五節"
+  ]
+}

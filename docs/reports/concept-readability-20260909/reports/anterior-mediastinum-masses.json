@@ -1,0 +1,45 @@
+{
+  "id": "anterior-mediastinum-masses",
+  "source_sha256": "531fe937c0ab04420649a383209ade348b5afacf7a7ee8931e06d1d4e2e0a653",
+  "draft": "vault/concept-rewrites/anterior-mediastinum-masses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "anterior-mediastinum-masses",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "重複4T與惡性比例集中一處；心膈角依內容物重寫，並保留與相近另一slug不同的取樣／囊腫細節。"
+  ],
+  "uncertainties": [
+    "原稿「成人約60%惡性」與「小型純囊性通常僅追蹤」來自既有綜述，需核對選樣與診斷／追蹤條件；原稿的「純脂肪→teratoma」也是概括分支，不能以單一成分直接命名。",
+    "原稿寫神經源性腫瘤「不會出現在心膈角／前縱膈」，草稿保留其典型定位與考題非好發語意；絕對不會的原主張需核對例外。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

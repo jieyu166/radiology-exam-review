@@ -1,0 +1,19 @@
+{
+  "id": "bowel-rotational-abnormalities",
+  "source_sha256": "d6e32ebe39d56b5663ac2ff97f9b059c5ef68399383a348817bad65d09f22db8",
+  "draft": "vault/concept-rewrites/bowel-rotational-abnormalities.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "主體重複整併"
+  ],
+  "uncertainties": [
+    "原線索順位、SMV前方及SMA先向左說法待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整保留位置/UGI/血管/扭轉/發育/術式與題目"
+  ]
+}

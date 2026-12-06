@@ -1,0 +1,38 @@
+{
+  "id": "ajcc-8th-head-neck-n-staging",
+  "source_sha256": "d780b4fda4b93d8d104b82f38d9635e27088dd7743b8b9a165b2c5499f964ca8",
+  "draft": "vault/concept-rewrites/ajcc-8th-head-neck-n-staging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "cN3b與≤3cm例子整併，保留條件疑義",
+    "臨床5句與影像分區、DDx、模態依判讀流程重組"
+  ],
+  "uncertainties": [
+    "pN2a≤3cm省略數目/側別條件",
+    "iENE與臨床明顯ENE以及non-HPV/p16適用範圍",
+    "尺寸軸向/PET準確率/DWI禁用等研究範圍",
+    "levelVII/M1與不可切除清單的原發部位限制",
+    "成人頸塊惡性至證明為止絕對措辭"
+  ],
+  "coverage_notes": [
+    "Summary5點與2018起始日期→首兩節",
+    "原判讀每一門檻(15/10/8mm、比值<2、3顆8–9mm、>3cm、270度)完整保留",
+    "iENE3級、分區引流、可切除、模態/DDx/unknown primary四位置全部重寫",
+    "臨床百分比與廓清型別全部保留",
+    "原note/question/Dataview/footnotes逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

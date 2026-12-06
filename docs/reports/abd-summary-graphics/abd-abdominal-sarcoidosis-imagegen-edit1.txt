@@ -1,0 +1,1 @@
+Edit only the text in card 3. It currently incorrectly says 淋巴結：門、. Replace the full card 3 text with exactly: 淋巴結：肝門、腹主動脈旁、celiac axis. Ensure 肝門 both characters appear. Keep all other text, illustrations, layout and footer identical.

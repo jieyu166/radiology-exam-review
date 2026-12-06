@@ -1,0 +1,14 @@
+{
+  "diastematomyelia": ["第一步定義、硬膜囊與中隔比較表", "第二步 MRI/CT／第三步 US、位置與骨異常", "第四步症狀、皮膚與合併異常比例"],
+  "dorsal-dermal-sinus": ["第一層上皮竇道與位置／第二層皮膚", "第二層 MRI 終點／第三層囊腫與脊髓異常／第四層 DDx", "第四層感染風險與忽略病灶的情境"],
+  "esophageal-atresia": ["第一步胃管／第二步 Gross 與腹部氣體／第三步產前", "前3步分模態判讀／第四步合併畸形", "開場症狀／VACTERL-CHARGE／術前與術後問題"],
+  "henoch-schonlein-purpura": ["疾病四聯與來源比例／第一步 skip 分布", "第一步 US-CT／第二步套疊與缺血穿孔", "症狀輕重與全身整合／nonprogressive 原句待核對"],
+  "hepatic-neoplasm-pediatric": ["發生率分母／第一步年齡-AFP／第二步完整候選", "第三步 MRI-CEUS／滯留用語待核對", "第一步無痛腫塊、AFP追蹤與相關背景／末段可切除性"],
+  "malrotation-volvulus": ["第一步旋轉機轉／第二步急性情境／第四步遠端阻塞比例", "第二步 UGI／第三步 US／第四步十二指腸阻塞 DDx", "急性與偶然發現分流／Ladd procedure／過度概括待核對"],
+  "meckel-diverticulum": ["第一層胚胎、真性憩室／第二層核醫與真假陰陽性", "第二層核醫讀片／第三層 CT與血管攝影", "第四層rule of 2s、男性比例／出血機轉／機率分母待核對"],
+  "meconium-ileus": ["第一層未用微結腸／第三層迴腸胎便顆粒", "第二層平片／第三層灌腸／第四層US與DDx", "第五層CF、單純複雜型與預後／Hirschsprung範圍待核對"],
+  "multicystic-dysplastic-kidney": ["第一層病因／第二層囊連通表／第四層對側", "第二層US-Doppler／第三層核醫輸尿管／第五層自然史", "第四層對側風險／第五層預後／追蹤與數值範圍待核對"],
+  "necrotizing-enterocolitis": ["第一站族群與臨床／第二站平片徵象階層", "第二站平片氣體與Duke／第三站US／第四站其他模態／第五站DDx", "病因與處置段／預後數值／研究分母及益生菌待核對"],
+  "neonatal-bowel-atresia-bubble-signs": ["第一步泡泡對腸段／第四步不同機轉", "第二步遠端腸氣與volvulus／第三步減壓與模態／第四步續發徵象", "第五步合併異常、CF、分型與預後／孕週與處置待核對"],
+  "neonatal-intestinal-obstruction": ["開場高低位問題／最後常見病因", "第一步平片／第二步UGI／第三步灌腸表", "膽汁性嘔吐急症警覺／病因與影像角色／環狀胰臟概括待核對"]
+}

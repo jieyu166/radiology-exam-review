@@ -1,0 +1,48 @@
+{
+  "id": "crazy-paving",
+  "source_sha256": "2e63c0e01bd493e39451de665373b33c5af888004f114ba5b1bf0c20dfbb57fc",
+  "draft": "vault/concept-rewrites/crazy-paving.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "crazy-paving",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一至三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "長DDx完整保存但先以病程分組，原比喻只限外觀。"
+  ],
+  "uncertainties": [
+    "原絕大多數PAP、肺水腫最常見及RB-ILD最不會的適用分母需核對；原「瀰漫GGO」不是將所有局灶crazy-paving排除的依據。原2017-xxx題號仍未解析，原樣保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

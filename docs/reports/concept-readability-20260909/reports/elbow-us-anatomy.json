@@ -1,0 +1,35 @@
+{
+  "id": "elbow-us-anatomy",
+  "source_sha256": "f8347b54e8d5bce75ffe6511efb380f202884d1e17bc13b2831726ff27fdac54",
+  "draft": "vault/concept-rewrites/elbow-us-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "lacertus覆蓋神經重複集中"
+  ],
+  "uncertainties": [
+    "屈肌深面層次文字",
+    "bursa只有積液可見與修補决定概括",
+    "平均值非切點",
+    "Dataview this.file.name搬移可能變語意保持原文"
+  ],
+  "coverage_notes": [
+    "全部附著功能與神經 → 開頭",
+    "三構造14–18MHz50/44四量測 → 第一節",
+    "paratenon/bursa → 第二節",
+    "斷裂hook與lacertus症候群 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

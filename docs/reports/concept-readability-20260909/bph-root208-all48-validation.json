@@ -1,0 +1,497 @@
+{
+  "batch": "bph-root208-all48",
+  "count": 48,
+  "errors": [],
+  "questions": 60,
+  "images": 8,
+  "footnotes": 125,
+  "dataview": 48,
+  "status_counts": {
+    "needs-source-verification": 48
+  },
+  "original_sha_unchanged": 48,
+  "clinical_approval": false,
+  "source_reverification": false,
+  "results": [
+    {
+      "id": "ionizing-radiation-type-classification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "56da9acc2fc93829722aefac3b6a332c49d320086d4b65e3096fd4359a79fb2f",
+      "draft_bytes": 5732,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ivc-filter-retrievable",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d09cbb8a4b47e7db63d1cc590b0c3bd8a6a76c1a4f1ebbc7d9d16cca6a69a928",
+      "draft_bytes": 4355,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "ivc-leiomyosarcoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a8466c7f0c46af5757a7719091688fae9eba644fd5035e06af6081e8afac4508",
+      "draft_bytes": 4538,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "juvenile-idiopathic-arthritis-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c97a7664b0c80b113e31d29d1961d509e6d76d389a794697ad3232dcd5d7cc20",
+      "draft_bytes": 6581,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "juvenile-nasopharyngeal-angiofibroma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "099c201ee99c0bc480409e8abe42b96339c5e86a828fe8532cdfe0b14fc9744a",
+      "draft_bytes": 6433,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "klatskin-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3c1832c17dbbafcfc2b8845a0261b2dc6d2395168358fc1eebb09c10769c4873",
+      "draft_bytes": 4156,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "krukenberg-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "65da7df35e4b3a3a271fc30d8e034052a8f46e88755837a817ac5778a63aacbd",
+      "draft_bytes": 6846,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "le-fort-fracture",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c5d7840b4a5ce6e56a089a9212edcc86b7e2d4405eddc5eedc4b53b3405f8a24",
+      "draft_bytes": 5672,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "lead-apron-lead-equivalent",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f168a7a49576506741b006da20d879a5f8e2b0649dd12d8d0f104bd2c4d6f8a1",
+      "draft_bytes": 4110,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "li-rads-ancillary-benignity",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e51c78ea7cfde7f7ffc451dd4902f00cf2361eb8dd4f8aed713d37db60eec0d4",
+      "draft_bytes": 6343,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "li-rads-ceus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "570288004a18e4db421cc37a6a0a7208678fc6dab1e6a28a609d1df334db5fec",
+      "draft_bytes": 4877,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-elastography",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4a5b444a901a220cb892e781f9fefd95a65d53d6a75b8d449fca63d405de97b",
+      "draft_bytes": 9897,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "liver-living-donor-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "96cce6972bef8fa4592f31cfa380740386e7404a21322842e34771847dade6f9",
+      "draft_bytes": 5223,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-peritoneal-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "99ff83d4ac7b306e8798d92a2b6f88cd8d7d76b419350fef3893314eefe14e43",
+      "draft_bytes": 5258,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "liver-transplant-doppler",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "373b35c7e307a3da4a4eb2218beabbf3aef0ea2c29e9ab343bdce54a7d07ade9",
+      "draft_bytes": 5145,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-ultrasound-findings",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "867e7b62826c6bc63dc41f2a425a50df90ec6945cd282bafee3a751d2d07adcc",
+      "draft_bytes": 5505,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "lower-gi-bleeding-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9d5bfbcab2f664f1ce9b6f394700f981d092e9dc4673e9835db1f43ae86fb426",
+      "draft_bytes": 3124,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "male-breast-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "41ef6f6e991955694d664cb76b76d1c85a939614c328eceabc035d5f4fea8fdb",
+      "draft_bytes": 7293,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "male-urethra-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "15fe1d2e3626f90fae9cfcdf43762c38b14331b931fc6cfc4856670797260a54",
+      "draft_bytes": 4391,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mammographic-signs-malignancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "76f3f8a830ad2fccdbcf68251b4b9082488a2d8913b578e4ed8fc8b28cf0853a",
+      "draft_bytes": 5346,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mammography-artifact",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5d557621c7ebc00b01ad0ccbcf00ecf91713fd39b09381dfd5ed67f22a8762c6",
+      "draft_bytes": 3225,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mammography-dose-limits",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ca3d9f159e21b54e0c33cc29bde96dc2cff8b6a38f566a764970f9c26eed481f",
+      "draft_bytes": 2630,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mammography-dose-reduction-techniques",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "31a551f4cb3a71e1937524d40dda45731146619bac12024208c013d5dbbcd6c7",
+      "draft_bytes": 2898,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mammography-medical-audit-ppv",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef58166a42d5a23318f0b3aa3aa3f95da81517de783ab9b88bb608ed87cbe0c2",
+      "draft_bytes": 7331,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 6
+    },
+    {
+      "id": "mammography-physics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3b341649bef7b442492dc74a6d9071488f41f6950b918124984d57ed9bda3bab",
+      "draft_bytes": 6200,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "mammography-positioning",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0fe349f18b1d93b68a715867507a7b98827754ad0bafd1044c7387c918ac1eeb",
+      "draft_bytes": 6067,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "meconium-peritonitis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "82227907b788115a442a6576b912181e6d2e8349af3472ce69ae186bd10d4dcd",
+      "draft_bytes": 3588,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "medical-exposure-quality-assurance",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d674c73a2d208b3f451d233912c18176e8956761f0abb5694ec066d3b4ba6c90",
+      "draft_bytes": 5156,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "medullary-nephrocalcinosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a88443e906ba64a2383fd39d0e16aed0963b8d381be0b8c30f25adb75638fbc9",
+      "draft_bytes": 5157,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "medullary-sponge-kidney",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "346e0edc6cf014db802169984d7d8ec8c0c445e7e65e0ecbb686b9dd80d3c481",
+      "draft_bytes": 4642,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "medulloblastoma-subtypes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e66ab8af19ad24890ef27e21750d5ca59605e4004d27e2423a52b9e941651af5",
+      "draft_bytes": 3288,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "meigs-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fc3be6bf1cfc08d3c13b524f6ed0fc1ea7d5f2eee3db8d2b8ad4231c5f06e14e",
+      "draft_bytes": 6487,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "mesenteric-lymphoma-ultrasound",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "52ee47518361f7068fc3b269f20af64411ff76325befe309bc2e70b0775bb4d7",
+      "draft_bytes": 6015,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "mesenteric-omental-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "90af9484998d3b2f32a78fc472cd090842940f4dc0fbd979dc377649a25dcf35",
+      "draft_bytes": 11885,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "microscopic-fat-tumors",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "682dcfbfaa111c505df323f9d243c19b6bd7b05d1e04ca105da7922857fb4b31",
+      "draft_bytes": 4949,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mirizzi-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "61888dd77b60bbc4cf78ae020fc2770cb765cf96bfdb7368c16bbc07a84828e6",
+      "draft_bytes": 5317,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "mr-contrast-agents-liver",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9320fd26263c937aa8710111cd30d2212caad9879c89e2a9b08466423f3884aa",
+      "draft_bytes": 4084,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mrcp",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7ce70ab1b02099e90ce7e7652bf79f12a5bdbf92acd7019451237fa5e1102877",
+      "draft_bytes": 4253,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-bowel-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef63c78ddcdea462f5ceeef30547b4fd4130faff325f4c3262d0125ccd6f3ff7",
+      "draft_bytes": 4886,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-flow-and-diffusion-artifacts",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bb22ceeac77ab6d111ad8cf6ba37704ac53b22ae0dac54c0c90ae237ebaa9c82",
+      "draft_bytes": 3178,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-larmor-precession",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2b5d40e8a4bb2d32bc0e7eadcf1fa74a2284dc4a42f96e1be3a8a45b448720e6",
+      "draft_bytes": 4894,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-pulse-sequence-identification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ae22d32142fbf29a6f35f42d1e75912cb607e02759eb33e8d3ad18fc3ff9b12b",
+      "draft_bytes": 4961,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-safety-pregnancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a5b50fa8a1de00f724be1ae9f4f5faf3131c54224d9633487a8a76f579d2a3b4",
+      "draft_bytes": 5283,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-scan-time-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "92901a0b811484bf2af83cfb8776d48de521fd424f8b48a0c9882bbdde01a01f",
+      "draft_bytes": 4111,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-snr",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fc031e65b5ec758b502ccef02e6f070b758a900e0bae506184e7458e3d11e2d9",
+      "draft_bytes": 4717,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "mri-tissue-signal-t1-t2-basics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c50e830c71abc5bd16a28b2b2c09110ab1c33a0752346ee7947dcfed53be4d71",
+      "draft_bytes": 4227,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "neck-lymph-nodes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d4768723f9cb61f90fe8867108c593cd4b6a99a95053f7d4f31d78260c69f04",
+      "draft_bytes": 6095,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "neoadjuvant-chemo-breast-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bb55131c330d1e07803c310cf2c8b4dc16dae07162f1803749387ec0babd1608",
+      "draft_bytes": 5068,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    }
+  ]
+}

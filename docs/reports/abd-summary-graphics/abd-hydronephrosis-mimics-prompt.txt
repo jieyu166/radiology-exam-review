@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Hydronephrosis vs Parapelvic cysts
+Print EXACTLY these facts, preserve qualifiers:
+水腎：擴張腎盞與腎盂呈分枝、彼此相通。
+腎盂旁囊腫：較圓，囊腫間不相通。
+囊腫可使集尿系統受壓、拉長或移位。
+排泄期 CT：觀察顯影集尿系統與囊腫是否分離。
+Composition: Two columns simple schematic bean-shaped kidney outline. Left blue branching connected fluid spaces and pelvis down to ureter. Right several SEPARATE blue rounded cysts with thin WHITE contrast-filled calyces/pelvis weaving between them, no connection cysts to collecting system. Four textcards. Label 概念示意. No fakeCT.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

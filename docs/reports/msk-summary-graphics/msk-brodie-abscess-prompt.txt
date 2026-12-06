@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Brodie abscess｜亞急性骨髓炎
+Print these exact fact sentences with their qualifiers:
+局限性骨內膿瘍，常位於長骨幹骺端
+X 光：溶骨腔周圍可見反應性硬化緣
+T1 penumbra sign：肉芽層比膿瘍中心亮
+Penumbra sign 非專屬；需整合臨床與其他影像
+Composition: Four simple educational cards. Metaphyseal cavity location in long bone; small oval cavity with sclerotic white rim; isolated T1 ring diagram with dark center and intermediate brighter granulation ring, label arrows to correct layers; caution icon comparison not exhaustive DDx. Do not add T2 four-layer claims, not pseudo scan.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

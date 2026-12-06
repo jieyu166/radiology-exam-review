@@ -1,0 +1,1692 @@
+{
+  "listed_pairs": 337,
+  "existing_summary": [],
+  "add": [
+    {
+      "concept": "concepts/acaos",
+      "brief": "summary-graphics/briefs/remaining-transfer-acaos",
+      "image": "summary-graphics/images/remaining-transfer-acaos-v1.png"
+    },
+    {
+      "concept": "concepts/accessory-breast-tissue",
+      "brief": "summary-graphics/briefs/remaining-bph-accessory-breast-tissue",
+      "image": "summary-graphics/images/remaining-bph-accessory-breast-tissue-v1.png"
+    },
+    {
+      "concept": "concepts/accessory-cardiac-bronchus",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-bronchus",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png"
+    },
+    {
+      "concept": "concepts/acute-aortic-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-aortic-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-acute-aortic-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/acute-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-interstitial-pneumonia",
+      "image": "summary-graphics/images/remaining-chcv-acute-interstitial-pneumonia-v1.png"
+    },
+    {
+      "concept": "concepts/acute-papillary-muscle-rupture",
+      "brief": "summary-graphics/briefs/remaining-transfer-acute-papillary-muscle-rupture",
+      "image": "summary-graphics/images/remaining-transfer-acute-papillary-muscle-rupture-v2.png"
+    },
+    {
+      "concept": "concepts/acute-pe-ct-severity",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-pe-ct-severity",
+      "image": "summary-graphics/images/remaining-chcv-acute-pe-ct-severity-v1.png"
+    },
+    {
+      "concept": "concepts/air-bronchogram",
+      "brief": "summary-graphics/briefs/remaining-chcv-air-bronchogram",
+      "image": "summary-graphics/images/remaining-chcv-air-bronchogram-v1.png"
+    },
+    {
+      "concept": "concepts/air-trapping",
+      "brief": "summary-graphics/briefs/remaining-chcv-mosaic-attenuation",
+      "image": "summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png"
+    },
+    {
+      "concept": "concepts/alara-principle",
+      "brief": "summary-graphics/briefs/remaining-other-alara-principle",
+      "image": "summary-graphics/images/remaining-other-alara-principle-v1.png"
+    },
+    {
+      "concept": "concepts/alcapa-bland-white-garland",
+      "brief": "summary-graphics/briefs/remaining-transfer-alcapa-bland-white-garland",
+      "image": "summary-graphics/images/remaining-transfer-alcapa-bland-white-garland-v1.png"
+    },
+    {
+      "concept": "concepts/allergic-bronchopulmonary-aspergillosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-allergic-bronchopulmonary-aspergillosis",
+      "image": "summary-graphics/images/remaining-chcv-allergic-bronchopulmonary-aspergillosis-v2.png"
+    },
+    {
+      "concept": "concepts/ameloblastoma",
+      "brief": "summary-graphics/briefs/remaining-bph-ameloblastoma",
+      "image": "summary-graphics/images/remaining-bph-ameloblastoma-v1.png"
+    },
+    {
+      "concept": "concepts/angiography-standing-wave",
+      "brief": "summary-graphics/briefs/remaining-other-angiography-standing-wave",
+      "image": "summary-graphics/images/remaining-other-angiography-standing-wave-v1.png"
+    },
+    {
+      "concept": "concepts/annuloaortic-ectasia",
+      "brief": "summary-graphics/briefs/remaining-transfer-annuloaortic-ectasia",
+      "image": "summary-graphics/images/remaining-transfer-annuloaortic-ectasia-v1.png"
+    },
+    {
+      "concept": "concepts/anomalous-pulmonary-venous-return",
+      "brief": "summary-graphics/briefs/remaining-transfer-anomalous-pulmonary-venous-return",
+      "image": "summary-graphics/images/remaining-transfer-anomalous-pulmonary-venous-return-v1.png"
+    },
+    {
+      "concept": "concepts/anterior-mediastinal-masses",
+      "brief": "summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses",
+      "image": "summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png"
+    },
+    {
+      "concept": "concepts/anterior-mediastinum-masses",
+      "brief": "summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses",
+      "image": "summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-aneurysm-rupture",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-aneurysm-rupture",
+      "image": "summary-graphics/images/remaining-transfer-aortic-aneurysm-rupture-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-coarctation",
+      "brief": "summary-graphics/briefs/remaining-bph-aortic-coarctation",
+      "image": "summary-graphics/images/remaining-bph-aortic-coarctation-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-dissection",
+      "brief": "summary-graphics/briefs/remaining-chcv-aortic-dissection",
+      "image": "summary-graphics/images/remaining-chcv-aortic-dissection-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-intramural-hematoma-ibp",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-intramural-hematoma-ibp",
+      "image": "summary-graphics/images/remaining-transfer-aortic-intramural-hematoma-ibp-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-nipple",
+      "brief": "summary-graphics/briefs/remaining-root2-aortic-nipple",
+      "image": "summary-graphics/images/remaining-root2-aortic-nipple-v1.png"
+    },
+    {
+      "concept": "concepts/aortic-stenosis",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-stenosis",
+      "image": "summary-graphics/images/remaining-transfer-aortic-stenosis-v2.png"
+    },
+    {
+      "concept": "concepts/ards-pulmonary-edema-differential",
+      "brief": "summary-graphics/briefs/remaining-chcv-ards-pulmonary-edema-differential",
+      "image": "summary-graphics/images/remaining-chcv-ards-pulmonary-edema-differential-v1.png"
+    },
+    {
+      "concept": "concepts/arrhythmogenic-rv-dysplasia",
+      "brief": "summary-graphics/briefs/remaining-transfer-arrhythmogenic-rv-dysplasia",
+      "image": "summary-graphics/images/remaining-transfer-arrhythmogenic-rv-dysplasia-v1.png"
+    },
+    {
+      "concept": "concepts/ascending-aortic-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-ascending-aortic-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-ascending-aortic-aneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/axillary-lymph-node-levels",
+      "brief": "summary-graphics/briefs/remaining-bph-axillary-lymph-node-levels",
+      "image": "summary-graphics/images/remaining-bph-axillary-lymph-node-levels-v1.png"
+    },
+    {
+      "concept": "concepts/axillary-web-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-axillary-web-syndrome",
+      "image": "summary-graphics/images/remaining-bph-axillary-web-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/balloon-catheter-compliance",
+      "brief": "summary-graphics/briefs/remaining-other-balloon-catheter-compliance",
+      "image": "summary-graphics/images/remaining-other-balloon-catheter-compliance-v1.png"
+    },
+    {
+      "concept": "concepts/behcet-disease-neuro",
+      "brief": "summary-graphics/briefs/remaining-nma-behcet-disease-neuro",
+      "image": "summary-graphics/images/remaining-nma-behcet-disease-neuro-v1.png"
+    },
+    {
+      "concept": "concepts/biliary-tree-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-biliary-tree-ultrasound",
+      "image": "summary-graphics/images/remaining-other-biliary-tree-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/boerhaave-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-boerhaave-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-boerhaave-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/branchial-cleft-cyst",
+      "brief": "summary-graphics/briefs/remaining-bph-branchial-cleft-cyst",
+      "image": "summary-graphics/images/remaining-bph-branchial-cleft-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/breast-bpe",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-bpe",
+      "image": "summary-graphics/images/remaining-bph-breast-bpe-v1.png"
+    },
+    {
+      "concept": "concepts/breast-cystic-lesions",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-cystic-lesions",
+      "image": "summary-graphics/images/remaining-bph-breast-cystic-lesions-v1.png"
+    },
+    {
+      "concept": "concepts/breast-dcis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-dcis",
+      "image": "summary-graphics/images/remaining-bph-breast-dcis-v1.png"
+    },
+    {
+      "concept": "concepts/breast-fibromatosis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-fibromatosis",
+      "image": "summary-graphics/images/remaining-bph-breast-fibromatosis-v1.png"
+    },
+    {
+      "concept": "concepts/breast-hamartoma",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-hamartoma",
+      "image": "summary-graphics/images/remaining-bph-breast-hamartoma-v1.png"
+    },
+    {
+      "concept": "concepts/breast-implant-rupture",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-implant-rupture",
+      "image": "summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png"
+    },
+    {
+      "concept": "concepts/breast-implant-rupture-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-implant-rupture",
+      "image": "summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png"
+    },
+    {
+      "concept": "concepts/breast-mastitis-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mastitis-abscess",
+      "image": "summary-graphics/images/remaining-bph-breast-mastitis-abscess-v1.png"
+    },
+    {
+      "concept": "concepts/breast-mri-bpe",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-bpe",
+      "image": "summary-graphics/images/remaining-bph-breast-bpe-v1.png"
+    },
+    {
+      "concept": "concepts/breast-mri-kinetics",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mri-kinetics",
+      "image": "summary-graphics/images/remaining-bph-breast-mri-kinetics-v1.png"
+    },
+    {
+      "concept": "concepts/breast-mri-mass-morphology",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mri-mass-morphology",
+      "image": "summary-graphics/images/remaining-bph-breast-mri-mass-morphology-v1.png"
+    },
+    {
+      "concept": "concepts/breast-sarcoidosis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-sarcoidosis",
+      "image": "summary-graphics/images/remaining-bph-breast-sarcoidosis-v1.png"
+    },
+    {
+      "concept": "concepts/breast-spiculated-mass",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-spiculated-mass",
+      "image": "summary-graphics/images/remaining-bph-breast-spiculated-mass-v1.png"
+    },
+    {
+      "concept": "concepts/breast-tissue-echogenicity",
+      "brief": "summary-graphics/briefs/remaining-other-breast-tissue-echogenicity",
+      "image": "summary-graphics/images/remaining-other-breast-tissue-echogenicity-v1.png"
+    },
+    {
+      "concept": "concepts/bronchial-atresia",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchial-atresia",
+      "image": "summary-graphics/images/remaining-chcv-bronchial-atresia-v1.png"
+    },
+    {
+      "concept": "concepts/bronchiectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiectasis",
+      "image": "summary-graphics/images/remaining-chcv-bronchiectasis-v1.png"
+    },
+    {
+      "concept": "concepts/bronchiolitis-classification",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/bronchiolitis-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/buerger-disease",
+      "brief": "summary-graphics/briefs/remaining-transfer-buerger-disease",
+      "image": "summary-graphics/images/remaining-transfer-buerger-disease-v1.png"
+    },
+    {
+      "concept": "concepts/calcified-pulmonary-metastases",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-amyloidosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-amyloidosis",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-amyloidosis-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-mediastinal-contours-cxr",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-mri-delayed-enhancement",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-lge",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-mri-iron-overload",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-iron-overload",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-iron-overload-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-mri-lge",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-lge",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-tamponade",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-tamponade",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-tamponade-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-thrombus",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-thrombus",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-thrombus-v1.png"
+    },
+    {
+      "concept": "concepts/cardiac-tumors",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-tumors",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-tumors-v1.png"
+    },
+    {
+      "concept": "concepts/cavernous-sinus-schwannoma",
+      "brief": "summary-graphics/briefs/remaining-nma-cavernous-sinus-schwannoma",
+      "image": "summary-graphics/images/remaining-nma-cavernous-sinus-schwannoma-v1.png"
+    },
+    {
+      "concept": "concepts/cavitary-lung-lesions",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png"
+    },
+    {
+      "concept": "concepts/cavitary-lung-nodule",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png"
+    },
+    {
+      "concept": "concepts/cavitating-lung-nodule",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png"
+    },
+    {
+      "concept": "concepts/cbct-vs-mdct",
+      "brief": "summary-graphics/briefs/remaining-other-cbct-vs-mdct",
+      "image": "summary-graphics/images/remaining-other-cbct-vs-mdct-v1.png"
+    },
+    {
+      "concept": "concepts/ccam",
+      "brief": "summary-graphics/briefs/remaining-bph-ccam",
+      "image": "summary-graphics/images/remaining-bph-ccam-v1.png"
+    },
+    {
+      "concept": "concepts/cerebral-infarction-evolution",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging",
+      "image": "summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png"
+    },
+    {
+      "concept": "concepts/cerebral-infarction-fogging",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging",
+      "image": "summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png"
+    },
+    {
+      "concept": "concepts/cerebral-pseudoaneurysm",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-pseudoaneurysm",
+      "image": "summary-graphics/images/remaining-nma-cerebral-pseudoaneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/cerebral-venous-thrombosis-mri",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png"
+    },
+    {
+      "concept": "concepts/ceus-microbubble-agents",
+      "brief": "summary-graphics/briefs/remaining-other-ceus-microbubble-agents",
+      "image": "summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png"
+    },
+    {
+      "concept": "concepts/characteristic-xray-physics",
+      "brief": "summary-graphics/briefs/remaining-other-characteristic-xray-physics",
+      "image": "summary-graphics/images/remaining-other-characteristic-xray-physics-v1.png"
+    },
+    {
+      "concept": "concepts/cholelithiasis-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-cholelithiasis-ultrasound",
+      "image": "summary-graphics/images/remaining-other-cholelithiasis-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/chronic-pulmonary-thromboembolism",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png"
+    },
+    {
+      "concept": "concepts/chronic-venous-insufficiency",
+      "brief": "summary-graphics/briefs/remaining-transfer-chronic-venous-insufficiency",
+      "image": "summary-graphics/images/remaining-transfer-chronic-venous-insufficiency-v1.png"
+    },
+    {
+      "concept": "concepts/closed-loop-obstruction",
+      "brief": "summary-graphics/briefs/remaining-nma-closed-loop-obstruction",
+      "image": "summary-graphics/images/remaining-nma-closed-loop-obstruction-v1.png"
+    },
+    {
+      "concept": "concepts/colloid-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-colloid-cyst",
+      "image": "summary-graphics/images/remaining-nma-colloid-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/color-vs-power-doppler",
+      "brief": "summary-graphics/briefs/remaining-other-color-vs-power-doppler",
+      "image": "summary-graphics/images/remaining-other-color-vs-power-doppler-v1.png"
+    },
+    {
+      "concept": "concepts/congenital-aural-atresia",
+      "brief": "summary-graphics/briefs/remaining-nma-congenital-aural-atresia",
+      "image": "summary-graphics/images/remaining-nma-congenital-aural-atresia-v1.png"
+    },
+    {
+      "concept": "concepts/congenital-diaphragmatic-hernia",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-diaphragmatic-hernia",
+      "image": "summary-graphics/images/remaining-bph-congenital-diaphragmatic-hernia-v1.png"
+    },
+    {
+      "concept": "concepts/congenital-syphilis-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-syphilis-skeletal",
+      "image": "summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png"
+    },
+    {
+      "concept": "concepts/congenital-syphilis-skeletal",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-syphilis-skeletal",
+      "image": "summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png"
+    },
+    {
+      "concept": "concepts/consolidation-vs-atelectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-consolidation-vs-atelectasis",
+      "image": "summary-graphics/images/remaining-chcv-consolidation-vs-atelectasis-v1.png"
+    },
+    {
+      "concept": "concepts/cor-triatriatum",
+      "brief": "summary-graphics/briefs/remaining-transfer-cor-triatriatum",
+      "image": "summary-graphics/images/remaining-transfer-cor-triatriatum-v1.png"
+    },
+    {
+      "concept": "concepts/corona-mortis",
+      "brief": "summary-graphics/briefs/remaining-other-corona-mortis",
+      "image": "summary-graphics/images/remaining-other-corona-mortis-v1.png"
+    },
+    {
+      "concept": "concepts/coronary-allograft-vasculopathy",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-allograft-vasculopathy",
+      "image": "summary-graphics/images/remaining-transfer-coronary-allograft-vasculopathy-v1.png"
+    },
+    {
+      "concept": "concepts/coronary-artery-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-artery-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-coronary-artery-aneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/coronary-av-fistula",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-fistula",
+      "image": "summary-graphics/images/remaining-transfer-coronary-fistula-v1.png"
+    },
+    {
+      "concept": "concepts/coronary-fistula",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-fistula",
+      "image": "summary-graphics/images/remaining-transfer-coronary-fistula-v1.png"
+    },
+    {
+      "concept": "concepts/covid19-chest-ct",
+      "brief": "summary-graphics/briefs/remaining-chcv-covid19-chest-ct",
+      "image": "summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png"
+    },
+    {
+      "concept": "concepts/cpam-congenital-pulmonary",
+      "brief": "summary-graphics/briefs/remaining-chcv-cpam-congenital-pulmonary",
+      "image": "summary-graphics/images/remaining-chcv-cpam-congenital-pulmonary-v1.png"
+    },
+    {
+      "concept": "concepts/cpfe-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-cpfe-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-cpfe-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/craniopharyngioma",
+      "brief": "summary-graphics/briefs/remaining-nma-craniopharyngioma",
+      "image": "summary-graphics/images/remaining-nma-craniopharyngioma-v1.png"
+    },
+    {
+      "concept": "concepts/crazy-paving",
+      "brief": "summary-graphics/briefs/remaining-chcv-crazy-paving",
+      "image": "summary-graphics/images/remaining-chcv-crazy-paving-v1.png"
+    },
+    {
+      "concept": "concepts/croup-steeple-sign",
+      "brief": "summary-graphics/briefs/remaining-bph-croup-steeple-sign",
+      "image": "summary-graphics/images/remaining-bph-croup-steeple-sign-v1.png"
+    },
+    {
+      "concept": "concepts/ct-attenuation-hounsfield-units",
+      "brief": "summary-graphics/briefs/remaining-other-ct-attenuation-hounsfield-units",
+      "image": "summary-graphics/images/remaining-other-ct-attenuation-hounsfield-units-v1.png"
+    },
+    {
+      "concept": "concepts/ct-image-quality-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-ct-image-quality-parameters",
+      "image": "summary-graphics/images/remaining-other-ct-image-quality-parameters-v1.png"
+    },
+    {
+      "concept": "concepts/ct-scan-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-ct-scan-parameters",
+      "image": "summary-graphics/images/remaining-other-ct-scan-parameters-v1.png"
+    },
+    {
+      "concept": "concepts/cytotoxic-lesions-corpus-callosum",
+      "brief": "summary-graphics/briefs/remaining-nma-cytotoxic-lesions-corpus-callosum",
+      "image": "summary-graphics/images/remaining-nma-cytotoxic-lesions-corpus-callosum-v1.png"
+    },
+    {
+      "concept": "concepts/d-tga",
+      "brief": "summary-graphics/briefs/remaining-transfer-d-tga",
+      "image": "summary-graphics/images/remaining-transfer-d-tga-v1.png"
+    },
+    {
+      "concept": "concepts/dce-mri-perfusion",
+      "brief": "summary-graphics/briefs/remaining-other-dce-mri-perfusion",
+      "image": "summary-graphics/images/remaining-other-dce-mri-perfusion-v1.png"
+    },
+    {
+      "concept": "concepts/decidualized-endometriotic-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-decidualized-endometriotic-cyst",
+      "image": "summary-graphics/images/remaining-other-decidualized-endometriotic-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/desmoplastic-small-round-cell-tumor",
+      "brief": "summary-graphics/briefs/remaining-bph-desmoplastic-small-round-cell-tumor",
+      "image": "summary-graphics/images/remaining-bph-desmoplastic-small-round-cell-tumor-v1.png"
+    },
+    {
+      "concept": "concepts/diabetic-mastopathy",
+      "brief": "summary-graphics/briefs/remaining-bph-diabetic-mastopathy",
+      "image": "summary-graphics/images/remaining-bph-diabetic-mastopathy-v1.png"
+    },
+    {
+      "concept": "concepts/diastematomyelia",
+      "brief": "summary-graphics/briefs/remaining-bph-diastematomyelia",
+      "image": "summary-graphics/images/remaining-bph-diastematomyelia-v1.png"
+    },
+    {
+      "concept": "concepts/digital-radiography-detectors",
+      "brief": "summary-graphics/briefs/remaining-other-digital-radiography-detectors",
+      "image": "summary-graphics/images/remaining-other-digital-radiography-detectors-v1.png"
+    },
+    {
+      "concept": "concepts/doppler-optimization",
+      "brief": "summary-graphics/briefs/remaining-other-doppler-optimization",
+      "image": "summary-graphics/images/remaining-other-doppler-optimization-v1.png"
+    },
+    {
+      "concept": "concepts/doppler-ultrasound-physics",
+      "brief": "summary-graphics/briefs/remaining-other-doppler-ultrasound-physics",
+      "image": "summary-graphics/images/remaining-other-doppler-ultrasound-physics-v1.png"
+    },
+    {
+      "concept": "concepts/dorsal-dermal-sinus",
+      "brief": "summary-graphics/briefs/remaining-bph-dorsal-dermal-sinus",
+      "image": "summary-graphics/images/remaining-bph-dorsal-dermal-sinus-v1.png"
+    },
+    {
+      "concept": "concepts/dural-venous-sinus-thrombosis",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png"
+    },
+    {
+      "concept": "concepts/dvt-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-dvt-ultrasound",
+      "image": "summary-graphics/images/remaining-other-dvt-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/egpa-churg-strauss",
+      "brief": "summary-graphics/briefs/remaining-rootch-egpa-churg-strauss",
+      "image": "summary-graphics/images/remaining-rootch-egpa-churg-strauss-v1.png"
+    },
+    {
+      "concept": "concepts/embolic-materials",
+      "brief": "summary-graphics/briefs/remaining-other-embolic-materials",
+      "image": "summary-graphics/images/remaining-other-embolic-materials-v1.png"
+    },
+    {
+      "concept": "concepts/empyema-necessitans",
+      "brief": "summary-graphics/briefs/remaining-chcv-empyema-necessitans",
+      "image": "summary-graphics/images/remaining-chcv-empyema-necessitans-v1.png"
+    },
+    {
+      "concept": "concepts/endoleak",
+      "brief": "summary-graphics/briefs/remaining-transfer-endoleak",
+      "image": "summary-graphics/images/remaining-transfer-endoleak-v1.png"
+    },
+    {
+      "concept": "concepts/enlarged-coronary-sinus",
+      "brief": "summary-graphics/briefs/remaining-transfer-enlarged-coronary-sinus",
+      "image": "summary-graphics/images/remaining-transfer-enlarged-coronary-sinus-v1.png"
+    },
+    {
+      "concept": "concepts/esophageal-rings",
+      "brief": "summary-graphics/briefs/remaining-nma-esophageal-rings",
+      "image": "summary-graphics/images/remaining-nma-esophageal-rings-v1.png"
+    },
+    {
+      "concept": "concepts/evali-vaping-lung-injury",
+      "brief": "summary-graphics/briefs/remaining-chcv-evali-vaping-lung-injury",
+      "image": "summary-graphics/images/remaining-chcv-evali-vaping-lung-injury-v1.png"
+    },
+    {
+      "concept": "concepts/extrapulmonary-lesion-signs",
+      "brief": "summary-graphics/briefs/remaining-root2-extrapulmonary-lesion-signs",
+      "image": "summary-graphics/images/remaining-root2-extrapulmonary-lesion-signs-v1.png"
+    },
+    {
+      "concept": "concepts/fabry-disease-pulvinar",
+      "brief": "summary-graphics/briefs/remaining-nma-fabry-disease-pulvinar",
+      "image": "summary-graphics/images/remaining-nma-fabry-disease-pulvinar-v1.png"
+    },
+    {
+      "concept": "concepts/falciform-ligament-artery",
+      "brief": "summary-graphics/briefs/remaining-other-falciform-ligament-artery",
+      "image": "summary-graphics/images/remaining-other-falciform-ligament-artery-v1.png"
+    },
+    {
+      "concept": "concepts/fast-exam",
+      "brief": "summary-graphics/briefs/remaining-other-fast-exam",
+      "image": "summary-graphics/images/remaining-other-fast-exam-v1.png"
+    },
+    {
+      "concept": "concepts/fibromatosis-colli",
+      "brief": "summary-graphics/briefs/remaining-bph-fibromatosis-colli",
+      "image": "summary-graphics/images/remaining-bph-fibromatosis-colli-v1.png"
+    },
+    {
+      "concept": "concepts/fibrosing-mediastinitis",
+      "brief": "summary-graphics/briefs/remaining-rootch-fibrosing-mediastinitis",
+      "image": "summary-graphics/images/remaining-rootch-fibrosing-mediastinitis-v1.png"
+    },
+    {
+      "concept": "concepts/fluoroscopy-radiation-safety",
+      "brief": "summary-graphics/briefs/remaining-other-fluoroscopy-radiation-safety",
+      "image": "summary-graphics/images/remaining-other-fluoroscopy-radiation-safety-v1.png"
+    },
+    {
+      "concept": "concepts/fluoroscopy-spatial-resolution-calculation",
+      "brief": "summary-graphics/briefs/remaining-other-fluoroscopy-spatial-resolution-calculation",
+      "image": "summary-graphics/images/remaining-other-fluoroscopy-spatial-resolution-calculation-v1.png"
+    },
+    {
+      "concept": "concepts/gallbladder-ivc-anatomy",
+      "brief": "summary-graphics/briefs/remaining-other-gallbladder-ivc-anatomy",
+      "image": "summary-graphics/images/remaining-other-gallbladder-ivc-anatomy-v1.png"
+    },
+    {
+      "concept": "concepts/gynecomastia-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-gynecomastia-imaging",
+      "image": "summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/half-value-layer",
+      "brief": "summary-graphics/briefs/remaining-other-half-value-layer",
+      "image": "summary-graphics/images/remaining-other-half-value-layer-v1.png"
+    },
+    {
+      "concept": "concepts/herpes-simplex-encephalitis",
+      "brief": "summary-graphics/briefs/remaining-nma-herpes-simplex-encephalitis",
+      "image": "summary-graphics/images/remaining-nma-herpes-simplex-encephalitis-v1.png"
+    },
+    {
+      "concept": "concepts/hht-liver",
+      "brief": "summary-graphics/briefs/remaining-nma-hht-liver",
+      "image": "summary-graphics/images/remaining-nma-hht-liver-v1.png"
+    },
+    {
+      "concept": "concepts/honeycombing-interstitial-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png"
+    },
+    {
+      "concept": "concepts/honeycombing-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png"
+    },
+    {
+      "concept": "concepts/hypersensitivity-pneumonitis",
+      "brief": "summary-graphics/briefs/remaining-chcv-hypersensitivity-pneumonitis",
+      "image": "summary-graphics/images/remaining-chcv-hypersensitivity-pneumonitis-v1.png"
+    },
+    {
+      "concept": "concepts/hypertrophic-cardiomyopathy",
+      "brief": "summary-graphics/briefs/remaining-chcv-hypertrophic-cardiomyopathy",
+      "image": "summary-graphics/images/remaining-chcv-hypertrophic-cardiomyopathy-v1.png"
+    },
+    {
+      "concept": "concepts/idiopathic-intracranial-hypertension",
+      "brief": "summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension",
+      "image": "summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png"
+    },
+    {
+      "concept": "concepts/ild-distribution-patterns",
+      "brief": "summary-graphics/briefs/remaining-chcv-ild-distribution-patterns",
+      "image": "summary-graphics/images/remaining-chcv-ild-distribution-patterns-v1.png"
+    },
+    {
+      "concept": "concepts/influenza-pneumonia-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-covid19-chest-ct",
+      "image": "summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png"
+    },
+    {
+      "concept": "concepts/innominate-artery-compression",
+      "brief": "summary-graphics/briefs/remaining-chcv-vascular-rings-slings",
+      "image": "summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png"
+    },
+    {
+      "concept": "concepts/interlobular-septal-thickening",
+      "brief": "summary-graphics/briefs/remaining-chcv-interlobular-septal-thickening",
+      "image": "summary-graphics/images/remaining-chcv-interlobular-septal-thickening-v1.png"
+    },
+    {
+      "concept": "concepts/intracranial-lipoma",
+      "brief": "summary-graphics/briefs/remaining-nma-intracranial-lipoma",
+      "image": "summary-graphics/images/remaining-nma-intracranial-lipoma-v1.png"
+    },
+    {
+      "concept": "concepts/invasive-lobular-carcinoma",
+      "brief": "summary-graphics/briefs/remaining-bph-invasive-lobular-carcinoma",
+      "image": "summary-graphics/images/remaining-bph-invasive-lobular-carcinoma-v1.png"
+    },
+    {
+      "concept": "concepts/iodinated-contrast-media",
+      "brief": "summary-graphics/briefs/remaining-other-iodinated-contrast-media",
+      "image": "summary-graphics/images/remaining-other-iodinated-contrast-media-v1.png"
+    },
+    {
+      "concept": "concepts/ionizing-radiation-type-classification",
+      "brief": "summary-graphics/briefs/remaining-other-ionizing-radiation-type-classification",
+      "image": "summary-graphics/images/remaining-other-ionizing-radiation-type-classification-v1.png"
+    },
+    {
+      "concept": "concepts/ipf",
+      "brief": "summary-graphics/briefs/remaining-chcv-ipf",
+      "image": "summary-graphics/images/remaining-chcv-ipf-v1.png"
+    },
+    {
+      "concept": "concepts/joubert-syndrome",
+      "brief": "summary-graphics/briefs/remaining-nma-joubert-syndrome",
+      "image": "summary-graphics/images/remaining-nma-joubert-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/juvenile-nasopharyngeal-angiofibroma",
+      "brief": "summary-graphics/briefs/remaining-bph-juvenile-nasopharyngeal-angiofibroma",
+      "image": "summary-graphics/images/remaining-bph-juvenile-nasopharyngeal-angiofibroma-v1.png"
+    },
+    {
+      "concept": "concepts/kartagener-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-kartagener-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-kartagener-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/kawasaki-disease-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-kawasaki-disease-imaging",
+      "image": "summary-graphics/images/remaining-bph-kawasaki-disease-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/lacunar-infarction",
+      "brief": "summary-graphics/briefs/remaining-nma-lacunar-infarction",
+      "image": "summary-graphics/images/remaining-nma-lacunar-infarction-v1.png"
+    },
+    {
+      "concept": "concepts/lam",
+      "brief": "summary-graphics/briefs/remaining-chcv-lam-plch",
+      "image": "summary-graphics/images/remaining-chcv-lam-plch-v1.png"
+    },
+    {
+      "concept": "concepts/left-ventricular-aneurysm-vs-pseudoaneurysm",
+      "brief": "summary-graphics/briefs/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm",
+      "image": "summary-graphics/images/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/lobar-atelectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-lobar-atelectasis",
+      "image": "summary-graphics/images/remaining-chcv-lobar-atelectasis-v1.png"
+    },
+    {
+      "concept": "concepts/lung-cystic-airspace-malignancy",
+      "brief": "summary-graphics/briefs/remaining-root2-lung-cystic-airspace-malignancy",
+      "image": "summary-graphics/images/remaining-root2-lung-cystic-airspace-malignancy-v1.png"
+    },
+    {
+      "concept": "concepts/lung-nodule-margins",
+      "brief": "summary-graphics/briefs/remaining-root2-lung-nodule-margins",
+      "image": "summary-graphics/images/remaining-root2-lung-nodule-margins-v1.png"
+    },
+    {
+      "concept": "concepts/lv-hypertrophy-ddx",
+      "brief": "summary-graphics/briefs/remaining-chcv-lv-hypertrophy-ddx",
+      "image": "summary-graphics/images/remaining-chcv-lv-hypertrophy-ddx-v1.png"
+    },
+    {
+      "concept": "concepts/lymphangitic-carcinomatosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-lymphangitic-carcinomatosis",
+      "image": "summary-graphics/images/remaining-rootch-lymphangitic-carcinomatosis-v1.png"
+    },
+    {
+      "concept": "concepts/lymphoid-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-rootch-lymphoid-interstitial-pneumonia",
+      "image": "summary-graphics/images/remaining-rootch-lymphoid-interstitial-pneumonia-v1.png"
+    },
+    {
+      "concept": "concepts/male-breast-cancer",
+      "brief": "summary-graphics/briefs/remaining-bph-gynecomastia-imaging",
+      "image": "summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/marfan-syndrome",
+      "brief": "summary-graphics/briefs/remaining-root3-marfan-syndrome",
+      "image": "summary-graphics/images/remaining-root3-marfan-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/may-thurner",
+      "brief": "summary-graphics/briefs/remaining-chcv-may-thurner",
+      "image": "summary-graphics/images/remaining-chcv-may-thurner-v1.png"
+    },
+    {
+      "concept": "concepts/meconium-peritonitis",
+      "brief": "summary-graphics/briefs/remaining-bph-meconium-peritonitis",
+      "image": "summary-graphics/images/remaining-bph-meconium-peritonitis-v1.png"
+    },
+    {
+      "concept": "concepts/mediastinal-mass-teratoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-mediastinal-mass-teratoma",
+      "image": "summary-graphics/images/remaining-rootch-mediastinal-mass-teratoma-v1.png"
+    },
+    {
+      "concept": "concepts/medullary-sponge-kidney",
+      "brief": "summary-graphics/briefs/remaining-nma-medullary-sponge-kidney",
+      "image": "summary-graphics/images/remaining-nma-medullary-sponge-kidney-v1.png"
+    },
+    {
+      "concept": "concepts/mosaic-attenuation",
+      "brief": "summary-graphics/briefs/remaining-chcv-mosaic-attenuation",
+      "image": "summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png"
+    },
+    {
+      "concept": "concepts/mounier-kuhn-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-mounier-kuhn-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-mounier-kuhn-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/mri-bowel-contrast",
+      "brief": "summary-graphics/briefs/remaining-other-mri-bowel-contrast",
+      "image": "summary-graphics/images/remaining-other-mri-bowel-contrast-v1.png"
+    },
+    {
+      "concept": "concepts/mri-larmor-precession",
+      "brief": "summary-graphics/briefs/remaining-other-mri-larmor-precession",
+      "image": "summary-graphics/images/remaining-other-mri-larmor-precession-v1.png"
+    },
+    {
+      "concept": "concepts/mri-pulse-sequence-identification",
+      "brief": "summary-graphics/briefs/remaining-other-mri-pulse-sequence-identification",
+      "image": "summary-graphics/images/remaining-other-mri-pulse-sequence-identification-v1.png"
+    },
+    {
+      "concept": "concepts/mri-scan-time-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-mri-scan-time-parameters",
+      "image": "summary-graphics/images/remaining-other-mri-scan-time-parameters-v1.png"
+    },
+    {
+      "concept": "concepts/mri-snr",
+      "brief": "summary-graphics/briefs/remaining-other-mri-snr",
+      "image": "summary-graphics/images/remaining-other-mri-snr-v1.png"
+    },
+    {
+      "concept": "concepts/mri-tissue-signal-t1-t2-basics",
+      "brief": "summary-graphics/briefs/remaining-other-mri-tissue-signal-t1-t2-basics",
+      "image": "summary-graphics/images/remaining-other-mri-tissue-signal-t1-t2-basics-v1.png"
+    },
+    {
+      "concept": "concepts/multicystic-dysplastic-kidney",
+      "brief": "summary-graphics/briefs/remaining-bph-multicystic-dysplastic-kidney",
+      "image": "summary-graphics/images/remaining-bph-multicystic-dysplastic-kidney-v1.png"
+    },
+    {
+      "concept": "concepts/mycotic-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-mycotic-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-mycotic-aneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/myocardial-infarction-imaging",
+      "brief": "summary-graphics/briefs/remaining-transfer-myocardial-infarction-imaging",
+      "image": "summary-graphics/images/remaining-transfer-myocardial-infarction-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/myocarditis-mri",
+      "brief": "summary-graphics/briefs/remaining-chcv-myocarditis-mri",
+      "image": "summary-graphics/images/remaining-chcv-myocarditis-mri-v1.png"
+    },
+    {
+      "concept": "concepts/neonatal-chest-disease",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-lung-disease",
+      "image": "summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png"
+    },
+    {
+      "concept": "concepts/neonatal-chylothorax",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-chylothorax",
+      "image": "summary-graphics/images/remaining-bph-neonatal-chylothorax-v1.png"
+    },
+    {
+      "concept": "concepts/neonatal-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-lung-disease",
+      "image": "summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png"
+    },
+    {
+      "concept": "concepts/neonatal-small-left-colon-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-small-left-colon-syndrome",
+      "image": "summary-graphics/images/remaining-bph-neonatal-small-left-colon-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/neuroblastoma-mediastinal",
+      "brief": "summary-graphics/briefs/remaining-bph-neuroblastoma-mediastinal",
+      "image": "summary-graphics/images/remaining-bph-neuroblastoma-mediastinal-v1.png"
+    },
+    {
+      "concept": "concepts/neuromyelitis-optica",
+      "brief": "summary-graphics/briefs/remaining-nma-neuromyelitis-optica",
+      "image": "summary-graphics/images/remaining-nma-neuromyelitis-optica-v1.png"
+    },
+    {
+      "concept": "concepts/nonspecific-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-ipf",
+      "image": "summary-graphics/images/remaining-chcv-ipf-v1.png"
+    },
+    {
+      "concept": "concepts/ntm",
+      "brief": "summary-graphics/briefs/remaining-chcv-ntm",
+      "image": "summary-graphics/images/remaining-chcv-ntm-v1.png"
+    },
+    {
+      "concept": "concepts/orbital-cavernous-venous-malformation",
+      "brief": "summary-graphics/briefs/remaining-bph-orbital-cavernous-venous-malformation",
+      "image": "summary-graphics/images/remaining-bph-orbital-cavernous-venous-malformation-v1.png"
+    },
+    {
+      "concept": "concepts/orbital-subperiosteal-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-orbital-subperiosteal-abscess",
+      "image": "summary-graphics/images/remaining-bph-orbital-subperiosteal-abscess-v1.png"
+    },
+    {
+      "concept": "concepts/organizing-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-organizing-pneumonia",
+      "image": "summary-graphics/images/remaining-chcv-organizing-pneumonia-v1.png"
+    },
+    {
+      "concept": "concepts/ovarian-fibrothecoma",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-fibrothecoma",
+      "image": "summary-graphics/images/remaining-nma-ovarian-fibrothecoma-v1.png"
+    },
+    {
+      "concept": "concepts/ovarian-lesion-t2-signal",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-lesion-t2-signal",
+      "image": "summary-graphics/images/remaining-nma-ovarian-lesion-t2-signal-v1.png"
+    },
+    {
+      "concept": "concepts/ovarian-mature-cystic-teratoma",
+      "brief": "summary-graphics/briefs/remaining-other-ovarian-mature-cystic-teratoma",
+      "image": "summary-graphics/images/remaining-other-ovarian-mature-cystic-teratoma-v1.png"
+    },
+    {
+      "concept": "concepts/ovarian-mucinous-cystadenoma",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-mucinous-cystadenoma",
+      "image": "summary-graphics/images/remaining-nma-ovarian-mucinous-cystadenoma-v1.png"
+    },
+    {
+      "concept": "concepts/paget-disease-nipple",
+      "brief": "summary-graphics/briefs/remaining-bph-paget-disease-nipple",
+      "image": "summary-graphics/images/remaining-bph-paget-disease-nipple-v1.png"
+    },
+    {
+      "concept": "concepts/papillary-fibroelastoma",
+      "brief": "summary-graphics/briefs/remaining-transfer-papillary-fibroelastoma",
+      "image": "summary-graphics/images/remaining-transfer-papillary-fibroelastoma-v1.png"
+    },
+    {
+      "concept": "concepts/pectus-excavatum",
+      "brief": "summary-graphics/briefs/remaining-transfer-pectus-excavatum",
+      "image": "summary-graphics/images/remaining-transfer-pectus-excavatum-v1.png"
+    },
+    {
+      "concept": "concepts/pediatric-lateral-condyle-fracture",
+      "brief": "summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture",
+      "image": "summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png"
+    },
+    {
+      "concept": "concepts/pediatric-supracondylar-fracture",
+      "brief": "summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture",
+      "image": "summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png"
+    },
+    {
+      "concept": "concepts/penile-fracture",
+      "brief": "summary-graphics/briefs/remaining-nma-penile-fracture",
+      "image": "summary-graphics/images/remaining-nma-penile-fracture-v1.png"
+    },
+    {
+      "concept": "concepts/pericardial-calcification",
+      "brief": "summary-graphics/briefs/remaining-transfer-pericardial-calcification",
+      "image": "summary-graphics/images/remaining-transfer-pericardial-calcification-v1.png"
+    },
+    {
+      "concept": "concepts/pericardial-germ-cell-tumor",
+      "brief": "summary-graphics/briefs/remaining-transfer-pericardial-germ-cell-tumor",
+      "image": "summary-graphics/images/remaining-transfer-pericardial-germ-cell-tumor-v1.png"
+    },
+    {
+      "concept": "concepts/perilymphatic-nodules-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule",
+      "image": "summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png"
+    },
+    {
+      "concept": "concepts/perineal-infection",
+      "brief": "summary-graphics/briefs/remaining-nma-perineal-infection",
+      "image": "summary-graphics/images/remaining-nma-perineal-infection-v1.png"
+    },
+    {
+      "concept": "concepts/persistent-lsvc",
+      "brief": "summary-graphics/briefs/remaining-chcv-persistent-lsvc",
+      "image": "summary-graphics/images/remaining-chcv-persistent-lsvc-v1.png"
+    },
+    {
+      "concept": "concepts/photoelectric-effect-conditions",
+      "brief": "summary-graphics/briefs/remaining-other-photoelectric-effect-conditions",
+      "image": "summary-graphics/images/remaining-other-photoelectric-effect-conditions-v1.png"
+    },
+    {
+      "concept": "concepts/phyllodes-tumor",
+      "brief": "summary-graphics/briefs/remaining-bph-phyllodes-tumor",
+      "image": "summary-graphics/images/remaining-bph-phyllodes-tumor-v1.png"
+    },
+    {
+      "concept": "concepts/pid-mimics-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-pid-mimics-imaging",
+      "image": "summary-graphics/images/remaining-nma-pid-mimics-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/pinch-off-syndrome",
+      "brief": "summary-graphics/briefs/remaining-other-pinch-off-syndrome",
+      "image": "summary-graphics/images/remaining-other-pinch-off-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/pituitary-macroadenoma",
+      "brief": "summary-graphics/briefs/remaining-nma-pituitary-macroadenoma",
+      "image": "summary-graphics/images/remaining-nma-pituitary-macroadenoma-v1.png"
+    },
+    {
+      "concept": "concepts/plch",
+      "brief": "summary-graphics/briefs/remaining-chcv-lam-plch",
+      "image": "summary-graphics/images/remaining-chcv-lam-plch-v1.png"
+    },
+    {
+      "concept": "concepts/pleural-calcification",
+      "brief": "summary-graphics/briefs/remaining-root2-pleural-calcification",
+      "image": "summary-graphics/images/remaining-root2-pleural-calcification-v2.png"
+    },
+    {
+      "concept": "concepts/pleural-metastases",
+      "brief": "summary-graphics/briefs/remaining-rootch-pleural-metastases",
+      "image": "summary-graphics/images/remaining-rootch-pleural-metastases-v1.png"
+    },
+    {
+      "concept": "concepts/pneumopericardium-signs",
+      "brief": "summary-graphics/briefs/remaining-chcv-pneumopericardium-signs",
+      "image": "summary-graphics/images/remaining-chcv-pneumopericardium-signs-v1.png"
+    },
+    {
+      "concept": "concepts/pneumoperitoneum-signs",
+      "brief": "summary-graphics/briefs/remaining-nma-pneumoperitoneum-signs",
+      "image": "summary-graphics/images/remaining-nma-pneumoperitoneum-signs-v1.png"
+    },
+    {
+      "concept": "concepts/pneumothorax-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pneumothorax-imaging",
+      "image": "summary-graphics/images/remaining-chcv-pneumothorax-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/portal-vein-doppler",
+      "brief": "summary-graphics/briefs/remaining-other-portal-vein-doppler",
+      "image": "summary-graphics/images/remaining-other-portal-vein-doppler-v1.png"
+    },
+    {
+      "concept": "concepts/portal-venous-gas",
+      "brief": "summary-graphics/briefs/remaining-nma-portal-venous-gas",
+      "image": "summary-graphics/images/remaining-nma-portal-venous-gas-v1.png"
+    },
+    {
+      "concept": "concepts/posterior-mediastinum-nerves",
+      "brief": "summary-graphics/briefs/remaining-chcv-posterior-mediastinum-nerves",
+      "image": "summary-graphics/images/remaining-chcv-posterior-mediastinum-nerves-v1.png"
+    },
+    {
+      "concept": "concepts/primary-pericardial-malignancy",
+      "brief": "summary-graphics/briefs/remaining-transfer-primary-pericardial-malignancy",
+      "image": "summary-graphics/images/remaining-transfer-primary-pericardial-malignancy-v1.png"
+    },
+    {
+      "concept": "concepts/progressive-massive-fibrosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-progressive-massive-fibrosis",
+      "image": "summary-graphics/images/remaining-rootch-progressive-massive-fibrosis-v1.png"
+    },
+    {
+      "concept": "concepts/proton-density-mri",
+      "brief": "summary-graphics/briefs/remaining-other-proton-density-mri",
+      "image": "summary-graphics/images/remaining-other-proton-density-mri-v1.png"
+    },
+    {
+      "concept": "concepts/pseudoangiomatous-stromal-hyperplasia",
+      "brief": "summary-graphics/briefs/remaining-bph-pseudoangiomatous-stromal-hyperplasia",
+      "image": "summary-graphics/images/remaining-bph-pseudoangiomatous-stromal-hyperplasia-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-alveolar-microlithiasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-alveolar-microlithiasis",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-alveolar-microlithiasis-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-amyloidosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-amyloidosis",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-amyloidosis-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-artery-enlargement",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-artery-enlargement",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-artery-enlargement-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-artery-sarcoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-artery-sarcoma",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-artery-sarcoma-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-avm",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-avm",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-avm-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-bulla-cyst-definitions",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-bulla-cyst-definitions",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-bulla-cyst-definitions-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-calcification",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-embolism-acute-vs-chronic",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-fibrosis-signs",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-hamartoma",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-hamartoma",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-hamartoma-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-interstitial-emphysema",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-interstitial-emphysema",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-interstitial-emphysema-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-kaposi-sarcoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-kaposi-sarcoma",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-kaposi-sarcoma-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-ossification",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-sarcoidosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-sarcoidosis",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-sarcoidosis-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-sequestration",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-sequestration",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-sequestration-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-stenosis",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-stenosis",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-stenosis-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-tb",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-tb-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-tuberculosis-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png"
+    },
+    {
+      "concept": "concepts/pulmonary-vein-anatomy",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-vein-anatomy",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-vein-anatomy-v2.png"
+    },
+    {
+      "concept": "concepts/pulmonary-venous-hypertension",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-venous-hypertension",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-venous-hypertension-v1.png"
+    },
+    {
+      "concept": "concepts/pyogenic-liver-abscess-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-pyogenic-liver-abscess-ultrasound",
+      "image": "summary-graphics/images/remaining-other-pyogenic-liver-abscess-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/radiation-induced-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-rootch-radiation-induced-lung-disease",
+      "image": "summary-graphics/images/remaining-rootch-radiation-induced-lung-disease-v1.png"
+    },
+    {
+      "concept": "concepts/rasmussen-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-rootch-rasmussen-aneurysm",
+      "image": "summary-graphics/images/remaining-rootch-rasmussen-aneurysm-v1.png"
+    },
+    {
+      "concept": "concepts/renal-artery-stenosis",
+      "brief": "summary-graphics/briefs/remaining-other-renal-artery-stenosis",
+      "image": "summary-graphics/images/remaining-other-renal-artery-stenosis-v1.png"
+    },
+    {
+      "concept": "concepts/renal-av-shunt-classification",
+      "brief": "summary-graphics/briefs/remaining-other-renal-av-shunt-classification",
+      "image": "summary-graphics/images/remaining-other-renal-av-shunt-classification-v1.png"
+    },
+    {
+      "concept": "concepts/renal-tuberculosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-tuberculosis",
+      "image": "summary-graphics/images/remaining-nma-renal-tuberculosis-v1.png"
+    },
+    {
+      "concept": "concepts/renal-ultrasound-normal-anatomy",
+      "brief": "summary-graphics/briefs/remaining-other-renal-ultrasound-normal-anatomy",
+      "image": "summary-graphics/images/remaining-other-renal-ultrasound-normal-anatomy-v1.png"
+    },
+    {
+      "concept": "concepts/renal-venous-thrombosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-venous-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-renal-venous-thrombosis-v1.png"
+    },
+    {
+      "concept": "concepts/retropharyngeal-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-retropharyngeal-abscess",
+      "image": "summary-graphics/images/remaining-bph-retropharyngeal-abscess-v1.png"
+    },
+    {
+      "concept": "concepts/rfa-ultrasound-monitoring",
+      "brief": "summary-graphics/briefs/remaining-other-rfa-ultrasound-monitoring",
+      "image": "summary-graphics/images/remaining-other-rfa-ultrasound-monitoring-v1.png"
+    },
+    {
+      "concept": "concepts/ring-sling-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-ring-sling-syndrome",
+      "image": "summary-graphics/images/remaining-bph-ring-sling-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/scimitar-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-scimitar-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-scimitar-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/sciwora",
+      "brief": "summary-graphics/briefs/remaining-nma-sciwora",
+      "image": "summary-graphics/images/remaining-nma-sciwora-v1.png"
+    },
+    {
+      "concept": "concepts/sclerosing-pneumocytoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-sclerosing-pneumocytoma",
+      "image": "summary-graphics/images/remaining-rootch-sclerosing-pneumocytoma-v1.png"
+    },
+    {
+      "concept": "concepts/scrotal-emergencies",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-emergencies",
+      "image": "summary-graphics/images/remaining-nma-scrotal-emergencies-v1.png"
+    },
+    {
+      "concept": "concepts/scrotal-trauma",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging",
+      "image": "summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/scrotal-trauma-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging",
+      "image": "summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/secondary-pulmonary-lobule",
+      "brief": "summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule",
+      "image": "summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png"
+    },
+    {
+      "concept": "concepts/septic-pulmonary-emboli",
+      "brief": "summary-graphics/briefs/remaining-chcv-septic-pulmonary-emboli",
+      "image": "summary-graphics/images/remaining-chcv-septic-pulmonary-emboli-v1.png"
+    },
+    {
+      "concept": "concepts/silhouette-sign",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png"
+    },
+    {
+      "concept": "concepts/sinus-venosus-atrial-septal-defect",
+      "brief": "summary-graphics/briefs/remaining-transfer-sinus-venosus-atrial-septal-defect",
+      "image": "summary-graphics/images/remaining-transfer-sinus-venosus-atrial-septal-defect-v1.png"
+    },
+    {
+      "concept": "concepts/sinusoidal-obstruction-syndrome",
+      "brief": "summary-graphics/briefs/remaining-nma-sinusoidal-obstruction-syndrome",
+      "image": "summary-graphics/images/remaining-nma-sinusoidal-obstruction-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/sjogren-syndrome-salivary-gland",
+      "brief": "summary-graphics/briefs/remaining-bph-sjogren-syndrome-salivary-gland",
+      "image": "summary-graphics/images/remaining-bph-sjogren-syndrome-salivary-gland-v1.png"
+    },
+    {
+      "concept": "concepts/skene-gland-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-urethral-diverticulum",
+      "image": "summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png"
+    },
+    {
+      "concept": "concepts/small-airway-disease-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/small-bowel-hemangioma",
+      "brief": "summary-graphics/briefs/remaining-nma-small-bowel-hemangioma",
+      "image": "summary-graphics/images/remaining-nma-small-bowel-hemangioma-v1.png"
+    },
+    {
+      "concept": "concepts/smoke-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-smoke-lung",
+      "image": "summary-graphics/images/remaining-chcv-smoke-lung-v1.png"
+    },
+    {
+      "concept": "concepts/soft-tissue-lipoma-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-soft-tissue-lipoma-ultrasound",
+      "image": "summary-graphics/images/remaining-other-soft-tissue-lipoma-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/solitary-fibrous-tumor-pleura",
+      "brief": "summary-graphics/briefs/remaining-rootch-solitary-fibrous-tumor-pleura",
+      "image": "summary-graphics/images/remaining-rootch-solitary-fibrous-tumor-pleura-v1.png"
+    },
+    {
+      "concept": "concepts/spinal-meningocele",
+      "brief": "summary-graphics/briefs/remaining-bph-spinal-meningocele",
+      "image": "summary-graphics/images/remaining-bph-spinal-meningocele-v1.png"
+    },
+    {
+      "concept": "concepts/spontaneous-coronary-artery-dissection",
+      "brief": "summary-graphics/briefs/remaining-transfer-spontaneous-coronary-artery-dissection",
+      "image": "summary-graphics/images/remaining-transfer-spontaneous-coronary-artery-dissection-v1.png"
+    },
+    {
+      "concept": "concepts/spontaneous-intracranial-hypotension",
+      "brief": "summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension",
+      "image": "summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png"
+    },
+    {
+      "concept": "concepts/sternalis-muscle",
+      "brief": "summary-graphics/briefs/remaining-bph-sternalis-muscle",
+      "image": "summary-graphics/images/remaining-bph-sternalis-muscle-v1.png"
+    },
+    {
+      "concept": "concepts/subependymoma",
+      "brief": "summary-graphics/briefs/remaining-nma-subependymoma",
+      "image": "summary-graphics/images/remaining-nma-subependymoma-v1.png"
+    },
+    {
+      "concept": "concepts/superficial-thrombophlebitis",
+      "brief": "summary-graphics/briefs/remaining-other-superficial-thrombophlebitis",
+      "image": "summary-graphics/images/remaining-other-superficial-thrombophlebitis-v1.png"
+    },
+    {
+      "concept": "concepts/svc-syndrome",
+      "brief": "summary-graphics/briefs/remaining-transfer-svc-syndrome",
+      "image": "summary-graphics/images/remaining-transfer-svc-syndrome-v1.png"
+    },
+    {
+      "concept": "concepts/tace-extrahepatic-collateral",
+      "brief": "summary-graphics/briefs/remaining-other-tace-extrahepatic-collateral",
+      "image": "summary-graphics/images/remaining-other-tace-extrahepatic-collateral-v1.png"
+    },
+    {
+      "concept": "concepts/testicular-epidermoid-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-epidermoid-cyst",
+      "image": "summary-graphics/images/remaining-other-testicular-epidermoid-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/testicular-lymphoma",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-lymphoma",
+      "image": "summary-graphics/images/remaining-other-testicular-lymphoma-v1.png"
+    },
+    {
+      "concept": "concepts/testicular-microlithiasis",
+      "brief": "summary-graphics/briefs/remaining-nma-testicular-microlithiasis",
+      "image": "summary-graphics/images/remaining-nma-testicular-microlithiasis-v1.png"
+    },
+    {
+      "concept": "concepts/testicular-seminoma",
+      "brief": "summary-graphics/briefs/remaining-bph-testicular-seminoma",
+      "image": "summary-graphics/images/remaining-bph-testicular-seminoma-v1.png"
+    },
+    {
+      "concept": "concepts/testicular-torsion",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-torsion",
+      "image": "summary-graphics/images/remaining-other-testicular-torsion-v1.png"
+    },
+    {
+      "concept": "concepts/tetralogy-of-fallot",
+      "brief": "summary-graphics/briefs/remaining-root3-tetralogy-of-fallot",
+      "image": "summary-graphics/images/remaining-root3-tetralogy-of-fallot-v1.png"
+    },
+    {
+      "concept": "concepts/tevar-bird-beak-configuration",
+      "brief": "summary-graphics/briefs/remaining-root3-tevar-bird-beak-configuration",
+      "image": "summary-graphics/images/remaining-root3-tevar-bird-beak-configuration-v1.png"
+    },
+    {
+      "concept": "concepts/theca-lutein-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-theca-lutein-cyst",
+      "image": "summary-graphics/images/remaining-nma-theca-lutein-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/thoracic-inlet-anatomy",
+      "brief": "summary-graphics/briefs/remaining-chcv-thoracic-inlet-anatomy",
+      "image": "summary-graphics/images/remaining-chcv-thoracic-inlet-anatomy-v1.png"
+    },
+    {
+      "concept": "concepts/thoracic-lymphoma-hd-nhl",
+      "brief": "summary-graphics/briefs/remaining-chcv-thoracic-lymphoma-hd-nhl",
+      "image": "summary-graphics/images/remaining-chcv-thoracic-lymphoma-hd-nhl-v1.png"
+    },
+    {
+      "concept": "concepts/thymic-hyperplasia",
+      "brief": "summary-graphics/briefs/remaining-chcv-thymic-hyperplasia",
+      "image": "summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png"
+    },
+    {
+      "concept": "concepts/thymoma",
+      "brief": "summary-graphics/briefs/remaining-chcv-thymic-hyperplasia",
+      "image": "summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png"
+    },
+    {
+      "concept": "concepts/thyroglossal-duct-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-thyroglossal-duct-cyst",
+      "image": "summary-graphics/images/remaining-other-thyroglossal-duct-cyst-v1.png"
+    },
+    {
+      "concept": "concepts/thyroid-nodule-us",
+      "brief": "summary-graphics/briefs/remaining-other-thyroid-nodule-us",
+      "image": "summary-graphics/images/remaining-other-thyroid-nodule-us-v1.png"
+    },
+    {
+      "concept": "concepts/tracheal-bronchus",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-bronchus",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png"
+    },
+    {
+      "concept": "concepts/tracheal-tumors",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-tumors",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-tumors-v1.png"
+    },
+    {
+      "concept": "concepts/tracheoesophageal-fistula",
+      "brief": "summary-graphics/briefs/remaining-bph-tracheoesophageal-fistula",
+      "image": "summary-graphics/images/remaining-bph-tracheoesophageal-fistula-v1.png"
+    },
+    {
+      "concept": "concepts/traumatic-aortic-injury",
+      "brief": "summary-graphics/briefs/remaining-root3-traumatic-aortic-injury",
+      "image": "summary-graphics/images/remaining-root3-traumatic-aortic-injury-v1.png"
+    },
+    {
+      "concept": "concepts/tree-in-bud",
+      "brief": "summary-graphics/briefs/remaining-chcv-tree-in-bud",
+      "image": "summary-graphics/images/remaining-chcv-tree-in-bud-v1.png"
+    },
+    {
+      "concept": "concepts/trigeminal-neuralgia-neurovascular-compression",
+      "brief": "summary-graphics/briefs/remaining-nma-trigeminal-neuralgia-neurovascular-compression",
+      "image": "summary-graphics/images/remaining-nma-trigeminal-neuralgia-neurovascular-compression-v1.png"
+    },
+    {
+      "concept": "concepts/truncus-arteriosus",
+      "brief": "summary-graphics/briefs/remaining-root3-truncus-arteriosus",
+      "image": "summary-graphics/images/remaining-root3-truncus-arteriosus-v1.png"
+    },
+    {
+      "concept": "concepts/tumor-ablation",
+      "brief": "summary-graphics/briefs/remaining-other-tumor-ablation",
+      "image": "summary-graphics/images/remaining-other-tumor-ablation-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-artifacts",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-artifacts",
+      "image": "summary-graphics/images/remaining-other-ultrasound-artifacts-v2.png"
+    },
+    {
+      "concept": "concepts/ultrasound-attenuation",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-attenuation",
+      "image": "summary-graphics/images/remaining-other-ultrasound-attenuation-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-display-modes",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-display-modes",
+      "image": "summary-graphics/images/remaining-other-ultrasound-display-modes-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-fresnel-fraunhofer-zone",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-fresnel-fraunhofer-zone",
+      "image": "summary-graphics/images/remaining-other-ultrasound-fresnel-fraunhofer-zone-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-fusion-imaging",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-fusion-imaging",
+      "image": "summary-graphics/images/remaining-other-ultrasound-fusion-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-harmonics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-harmonics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-image-orientation",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-image-orientation",
+      "image": "summary-graphics/images/remaining-other-ultrasound-image-orientation-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-physics-basics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-physics-basics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-physics-basics-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-prf-depth",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-prf-depth",
+      "image": "summary-graphics/images/remaining-other-ultrasound-prf-depth-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-reflection-scatter",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-reflection-scatter",
+      "image": "summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-speed-artifact",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-speed-artifact",
+      "image": "summary-graphics/images/remaining-other-ultrasound-speed-artifact-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-transducer-physics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-transducer-physics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-transducer-physics-v1.png"
+    },
+    {
+      "concept": "concepts/ureteritis-cystica",
+      "brief": "summary-graphics/briefs/remaining-nma-ureteritis-cystica",
+      "image": "summary-graphics/images/remaining-nma-ureteritis-cystica-v1.png"
+    },
+    {
+      "concept": "concepts/ureteroenteric-anastomotic-stricture",
+      "brief": "summary-graphics/briefs/remaining-nma-ureteroenteric-anastomotic-stricture",
+      "image": "summary-graphics/images/remaining-nma-ureteroenteric-anastomotic-stricture-v1.png"
+    },
+    {
+      "concept": "concepts/urethral-diverticulum",
+      "brief": "summary-graphics/briefs/remaining-nma-urethral-diverticulum",
+      "image": "summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png"
+    },
+    {
+      "concept": "concepts/urolithiasis-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-urolithiasis-ultrasound",
+      "image": "summary-graphics/images/remaining-other-urolithiasis-ultrasound-v1.png"
+    },
+    {
+      "concept": "concepts/us-contrast-agents-sonazoid",
+      "brief": "summary-graphics/briefs/remaining-other-us-contrast-agents-sonazoid",
+      "image": "summary-graphics/images/remaining-other-us-contrast-agents-sonazoid-v1.png"
+    },
+    {
+      "concept": "concepts/vascular-calcification-breast",
+      "brief": "summary-graphics/briefs/remaining-bph-vascular-calcification-breast",
+      "image": "summary-graphics/images/remaining-bph-vascular-calcification-breast-v1.png"
+    },
+    {
+      "concept": "concepts/vascular-rings-slings",
+      "brief": "summary-graphics/briefs/remaining-chcv-vascular-rings-slings",
+      "image": "summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png"
+    },
+    {
+      "concept": "concepts/ventricular-septal-defect",
+      "brief": "summary-graphics/briefs/remaining-root3-vsd-types",
+      "image": "summary-graphics/images/remaining-root3-vsd-types-v1.png"
+    },
+    {
+      "concept": "concepts/vsd-types",
+      "brief": "summary-graphics/briefs/remaining-root3-vsd-types",
+      "image": "summary-graphics/images/remaining-root3-vsd-types-v1.png"
+    },
+    {
+      "concept": "concepts/xray-tissue-interactions",
+      "brief": "summary-graphics/briefs/remaining-other-xray-tissue-interactions",
+      "image": "summary-graphics/images/remaining-other-xray-tissue-interactions-v1.png"
+    },
+    {
+      "concept": "concepts/xray-tube-output",
+      "brief": "summary-graphics/briefs/remaining-other-xray-tube-output",
+      "image": "summary-graphics/images/remaining-other-xray-tube-output-v1.png"
+    },
+    {
+      "concept": "concepts/cirrhosis-ultrasound",
+      "brief": "summary-graphics/briefs/abd-cirrhosis-morphology-imaging",
+      "image": "summary-graphics/images/abd-cirrhosis-morphology-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/contrast-enhanced-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-contrast-enhanced-ultrasound",
+      "image": "summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png"
+    },
+    {
+      "concept": "concepts/dural-av-fistula",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-av-fistula",
+      "image": "summary-graphics/images/dural-avf-v1.png"
+    },
+    {
+      "concept": "concepts/moyamoya",
+      "brief": "summary-graphics/briefs/remaining-nma-moyamoya",
+      "image": "summary-graphics/images/moyamoya-disease-v2.png"
+    },
+    {
+      "concept": "concepts/neuropsychiatric-sle",
+      "brief": "summary-graphics/briefs/remaining-nma-neuropsychiatric-sle",
+      "image": "summary-graphics/images/npsle-imaging-v1.png"
+    },
+    {
+      "concept": "concepts/optic-nerve-meningioma",
+      "brief": "summary-graphics/briefs/remaining-nma-optic-nerve-meningioma",
+      "image": "summary-graphics/images/optic-nerve-sheath-meningioma-v1.png"
+    },
+    {
+      "concept": "concepts/renal-aml-tuberous-sclerosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-aml-tuberous-sclerosis",
+      "image": "summary-graphics/images/abd-renal-angiomyolipoma-v1.png"
+    },
+    {
+      "concept": "concepts/renal-lymphoma-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-lymphoma-imaging",
+      "image": "summary-graphics/images/abd-renal-lymphoma-v1.png"
+    },
+    {
+      "concept": "concepts/standing-arterial-wave",
+      "brief": "summary-graphics/briefs/remaining-other-standing-arterial-wave",
+      "image": "summary-graphics/images/remaining-other-angiography-standing-wave-v1.png"
+    },
+    {
+      "concept": "concepts/temporomandibular-joint-disorder-mri",
+      "brief": "summary-graphics/briefs/remaining-nma-temporomandibular-joint-disorder-mri",
+      "image": "summary-graphics/images/msk-tmj-internal-derangement-v3.png"
+    },
+    {
+      "concept": "concepts/tissue-harmonic-imaging",
+      "brief": "summary-graphics/briefs/remaining-other-tissue-harmonic-imaging",
+      "image": "summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png"
+    },
+    {
+      "concept": "concepts/ultrasound-tissue-interaction",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-tissue-interaction",
+      "image": "summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Pseudomyxoma peritonei：Scalloping
+Layout: Large stylized axial abdomen with liver and spleen compressed by pale mucin outside the organs, clear scalloped indentation of external liver contour; draw mucin locules and a small omental nodule. Inset smooth ascites versus scalloped mucin pressure. No mass inside liver representing scalloping.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 腹膜腔黏液堆積，常與闌尾黏液性腫瘤相關。
+2. CT：低衰減、可分隔的黏液性腹水。
+3. 肝、脾表面 scalloping：黏液由外側造成壓痕。
+4. 可見腹膜／網膜結節，亦可伴鈣化。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

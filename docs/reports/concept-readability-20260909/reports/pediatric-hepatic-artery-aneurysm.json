@@ -1,0 +1,89 @@
+{
+  "id": "pediatric-hepatic-artery-aneurysm",
+  "source_sha256": "1460edae5f61c28db45e3fe6f5eab84b0fca1f8add985e29d857abede6552e67",
+  "draft": "vault/concept-rewrites/pediatric-hepatic-artery-aneurysm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分血管壁異常，還是血管壁受到破壞",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "真性/假性病因、HHT與非病因",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像診斷",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "CT angiography（首選）",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波／都卜勒",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "MRI / MRA",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "血管攝影（DSA）",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "CTA-US-MRA-DSA及報告關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿稱「**真性大者破裂 >80%**」，需核對研究分母、尺寸與時代，不能套成所有兒童個案風險。[^1]\n- 原稿稱 CTA「已大致取代診斷性血管攝影」、DSA 保留治療，以及「**栓塞為肝內動脈瘤第一線、不影響肝功能**」。最後的肝功能保證缺少血流與治療條件，且 DSA 段未附獨立來源，須查證後才能形成建議。\n- NF1 與 FMD／fibrodysplasia 的命名及血管壁簡化需核對，不把原稿斜線寫法當完全同義。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "真性/假性病因、HHT與非病因",
+      "CTA-US-MRA-DSA及報告關係",
+      "不同來源比例與破裂/栓塞主張待核對"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "arterial-dissection-mri",
+  "source_sha256": "ea8d7aa805494f66d787f9eab55d5e755d2fc2020637e3d3e25a04f2bc7031a9",
+  "draft": "vault/concept-rewrites/arterial-dissection-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "急/亞急訊號與T1FS整併",
+    "影像追蹤及臨床預後數字整併"
+  ],
+  "uncertainties": [
+    "血腫演變未分序列",
+    "CT高與CTA低衰減及單向縮窄",
+    "抗凝因果/治療階梯與頸段研究範圍",
+    "VAD考題三主張引用頸動脈章節"
+  ],
+  "coverage_notes": [
+    "Summary5項全部入導讀/前兩步",
+    "影像8項所有解剖/數字/US細節完整保留",
+    "來源3獨有DSA6徵與FMD/外傷假瘤DDx入正文",
+    "臨床5句全部數字/誘因/處置保留且標原版本",
+    "原兩question/note/圖/Dataview/footnotes逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

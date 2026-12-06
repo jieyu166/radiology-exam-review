@@ -1,0 +1,43 @@
+{
+  "id": "mycobacterial-infection-imaging",
+  "source_sha256": "a6973498b43b3b2509cebb95259832ea9c176ca6b106143d8cfe5595b4e572c6",
+  "draft": "vault/concept-rewrites/mycobacterial-infection-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "mycobacterial-infection-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "分布與三背景"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "播散、淋巴結與CNS"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "活性檢驗與限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "2019-329原解釋把早期primary hematogenous spread判錯，與正文稱重要及後半淋巴播散描述衝突；需回查官方題本，不自行定答案。",
+    "6個月穩定即區分活動性、cavitation直接改療程均欠完整條件；CNS與鈣化延伸需核對原引用。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

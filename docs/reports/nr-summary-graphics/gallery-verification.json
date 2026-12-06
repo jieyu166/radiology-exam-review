@@ -1,0 +1,666 @@
+{
+  "date": "2026-09-06",
+  "selected_image_count": 82,
+  "selected": [
+    {
+      "image": "summary-graphics/images/adrenoleukodystrophy-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/adrenoleukodystrophy"
+      ],
+      "title": "X-linked ALD：兒童腦型",
+      "sha256": "db1f08190b6dc9174abd20419ab4a7133866225fd5614d3e0a3a9ca2dee2cc13"
+    },
+    {
+      "image": "summary-graphics/images/aicardi-syndrome-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/aicardi-syndrome"
+      ],
+      "title": "Aicardi syndrome",
+      "sha256": "ed63a5abfc562fb98707bb0f8ba2ec174977e6d73d0a862ceb0eb630bf2c2935"
+    },
+    {
+      "image": "summary-graphics/images/als-imaging-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/als-imaging"
+      ],
+      "title": "ALS：MRI提示徵象",
+      "sha256": "e918a170370ac31b2fea21efdd221d151d928ddb8b2ffcba8c1f0c574149843b"
+    },
+    {
+      "image": "summary-graphics/images/angioinvasive-aspergillosis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/angioinvasive-aspergillosis"
+      ],
+      "title": "Angioinvasive aspergillosis",
+      "sha256": "d883794e394860ef564da1b7dc23c312a32588c40887a5203bd1e23bece19956"
+    },
+    {
+      "image": "summary-graphics/images/anti-nmda-encephalitis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/anti-nmda-encephalitis"
+      ],
+      "title": "Anti-NMDAR encephalitis",
+      "sha256": "fee88b1ed00b7c7b0daf55b55b7561b3305e21a0fb1a9feaa5c2ef3ff49a39b4"
+    },
+    {
+      "image": "summary-graphics/images/arterial-dissection-mri-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/arterial-dissection-mri"
+      ],
+      "title": "Arterial dissection：MRI重點",
+      "sha256": "502e8e76ba60ab889cb05577b14f65a6a5f4e6bcc5fc76d461f504605639533b"
+    },
+    {
+      "image": "summary-graphics/images/atypical-teratoid-rhabdoid-tumor-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/atypical-teratoid-rhabdoid-tumor"
+      ],
+      "title": "AT/RT",
+      "sha256": "0f82164d9277d1a6c8270e7bb341e592a99890f3c8545e4d65f9ef92082a36c8"
+    },
+    {
+      "image": "summary-graphics/images/brain-abscess-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/brain-abscess"
+      ],
+      "title": "化膿性腦膿瘍 — Summary 圖稿",
+      "sha256": "af615012a6c7666892ebd85c04c3557e1ed91251f0262719d0d523cf90de9582"
+    },
+    {
+      "image": "summary-graphics/images/capillary-telangiectasia-vs-ccm-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/capillary-telangiectasia-vs-ccm",
+        "summary-graphics/briefs/capillary-telangiectasia",
+        "summary-graphics/briefs/cerebral-cavernous-malformation"
+      ],
+      "title": "Capillary telangiectasia vs cavernous malformation",
+      "sha256": "01c1956c4a74c5aa7cd0a7a05652dcd7d892386ea2139eb40fb003e325c0ec69"
+    },
+    {
+      "image": "summary-graphics/images/carotid-cavernous-fistula-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/carotid-cavernous-fistula"
+      ],
+      "title": "Carotid–cavernous fistula",
+      "sha256": "4ea3b9b99e4e26a6cc43433a6dc72d0991d02a8433f5947a1daec1d012d45f32"
+    },
+    {
+      "image": "summary-graphics/images/central-neurocytoma-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/central-neurocytoma"
+      ],
+      "title": "Central neurocytoma",
+      "sha256": "284ac0f080f01b430336d46a7a098f02d7ffddcd111111f9a138d743a4d047f8"
+    },
+    {
+      "image": "summary-graphics/images/cerebral-amyloid-angiopathy-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/cerebral-amyloid-angiopathy"
+      ],
+      "title": "CAA：出血分布",
+      "sha256": "83bc149cbcf832423c51f099b968556b4cd0c3527e50cd1b42fae27d8a7786e6"
+    },
+    {
+      "image": "summary-graphics/images/cerebral-microbleeds-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/cerebral-microbleeds"
+      ],
+      "title": "Cerebral microbleeds：分布導向DDx",
+      "sha256": "bbfdb11a0b8965b253ca9090659d471d12f747d2f8f8aab4aa8447513aa1da85"
+    },
+    {
+      "image": "summary-graphics/images/cerebral-proliferative-angiopathy-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/cerebral-proliferative-angiopathy"
+      ],
+      "title": "CPA vs AVM",
+      "sha256": "63633d0982c430eaaec85505eaf75cfcd9a1b57c03853efb35cd6701388dd97c"
+    },
+    {
+      "image": "summary-graphics/images/cholesterol-granuloma-petrous-apex-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/cholesterol-granuloma-petrous-apex"
+      ],
+      "title": "Petrous apex cholesterol granuloma",
+      "sha256": "5a4c2ecd3a34953f1a74a66f5f3c341d6f05aabc2065fd6b343f61268f5a0173"
+    },
+    {
+      "image": "summary-graphics/images/clippers-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/clippers"
+      ],
+      "title": "CLIPPERS",
+      "sha256": "3ac015e43ad554927494b6c2c476bc6b9e2b13de7d52d5615aa2a93c8ca9ac27"
+    },
+    {
+      "image": "summary-graphics/images/cns-germinoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/cns-germinoma"
+      ],
+      "title": "CNS germinoma：位置與 MRI",
+      "sha256": "1ce24dad84dde358390c0aefd882834ece1f4971b7cae829bb4eca07837e1522"
+    },
+    {
+      "image": "summary-graphics/images/corpus-callosum-agenesis-signs-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/corpus-callosum-agenesis-signs"
+      ],
+      "title": "Corpus callosum agenesis：三個影像徵象",
+      "sha256": "9cf8dc62ffb40378a9ff7ab569bbb5e18a92764f15ec64ab0b500044d0c5c575"
+    },
+    {
+      "image": "summary-graphics/images/corpus-callosum-dysgenesis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/corpus-callosum-dysgenesis"
+      ],
+      "title": "Corpus callosum dysgenesis",
+      "sha256": "af263f155935ef872b3771c5c9dc185bedb273aa08e1ebc98b18b779b3da41a6"
+    },
+    {
+      "image": "summary-graphics/images/cpa-masses-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/cpa-masses"
+      ],
+      "title": "CPA masses：常見三者",
+      "sha256": "f8c0ba1050d05393e9abb06c19f3e3a8c37beacf656ed073353899f0216957b0"
+    },
+    {
+      "image": "summary-graphics/images/dural-avf-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/dural-avf"
+      ],
+      "title": "Dural arteriovenous fistula",
+      "sha256": "bf87d94257769d47dfe41114428c050d48dbbdd1abb1bb13afeb653df1ae1374"
+    },
+    {
+      "image": "summary-graphics/images/eac-exostoses-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/eac-exostoses"
+      ],
+      "title": "外耳道骨性病灶：Exostoses vs osteoma",
+      "sha256": "ecaf123fda68e68798638e74240460e17c20c2c120f4f559fb68e57cf80d1c45"
+    },
+    {
+      "image": "summary-graphics/images/empty-sella-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/empty-sella"
+      ],
+      "title": "Empty sella",
+      "sha256": "d629036d1bad89d3cab416e50eb5760c7f1789a2c144d86606b75c67a10b18ad"
+    },
+    {
+      "image": "summary-graphics/images/ependymoma-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/ependymoma"
+      ],
+      "title": "第四腦室 ependymoma",
+      "sha256": "2054ea37094e3125bbca1e97d9e1cae74db9157a99fce8924dfd46443dcd87cf"
+    },
+    {
+      "image": "summary-graphics/images/ev71-cns-complications-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/ev71-cns-complications"
+      ],
+      "title": "EV71：Polio-like radiculomyelitis",
+      "sha256": "d28b747cd6a3750a21fb08c717fbfe208c9513caa520b4576ef172fa8835d860"
+    },
+    {
+      "image": "summary-graphics/images/facial-fracture-complications-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/facial-fracture-complications"
+      ],
+      "title": "眼眶外傷：SOFS vs orbital apex syndrome",
+      "sha256": "3763a74d8903d5c66e62aec625744dc0b9c71dfdefcbf5075d6b60eabf203e45"
+    },
+    {
+      "image": "summary-graphics/images/facial-nerve-schwannoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/facial-nerve-schwannoma"
+      ],
+      "title": "Facial nerve schwannoma",
+      "sha256": "b21511fb14ee2d7ffd80b0ac98bf1a2a0b629ab60e9ecc13f16d08d5da742b68"
+    },
+    {
+      "image": "summary-graphics/images/fahr-disease-v3.png",
+      "briefs": [
+        "summary-graphics/briefs/fahr-disease"
+      ],
+      "title": "Primary familial brain calcification（舊稱Fahr disease）",
+      "sha256": "8c12b767cf5b315f1a38bce2abf3cbb39225bb081588af0b391c54bfc3e334d2"
+    },
+    {
+      "image": "summary-graphics/images/gbm-vs-pcnsl-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/gbm-vs-pcnsl"
+      ],
+      "title": "GBM vs PCNSL",
+      "sha256": "16c634b783d97a03fcb478ac6cbb45cf9e1c8ab08c6d7ae707f9d0b65e3f02ec"
+    },
+    {
+      "image": "summary-graphics/images/gbm-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/gbm"
+      ],
+      "title": "Glioblastoma：典型 MRI",
+      "sha256": "c292f3b4f8321ef84ce60251b60a272c1c844039bedd44b773f747a4ad13c53d"
+    },
+    {
+      "image": "summary-graphics/images/glomus-jugulare-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/glomus-jugulare"
+      ],
+      "title": "Jugular paraganglioma",
+      "sha256": "790149e0bc7a858742ae72de7278fd6df0d501a7e5a7d4e4a7804de593eaa11e"
+    },
+    {
+      "image": "summary-graphics/images/glutaric-aciduria-type1-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/glutaric-aciduria-type1"
+      ],
+      "title": "Glutaric aciduria type 1",
+      "sha256": "6eb53d14020f89d79d5f671f24a3eb3a1394fe0c75617d39e21e60a872d504a5"
+    },
+    {
+      "image": "summary-graphics/images/head-melanoma-mri-signal-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/head-melanoma-mri-signal"
+      ],
+      "title": "Melanoma：Melanotic vs amelanotic",
+      "sha256": "e3acdf2b3750318cdc957c41442b92e380e33fa8e7303335a2a63dc10a93c2a9"
+    },
+    {
+      "image": "summary-graphics/images/hemangioblastoma-v3.png",
+      "briefs": [
+        "summary-graphics/briefs/hemangioblastoma"
+      ],
+      "title": "Hemangioblastoma：囊與壁結節",
+      "sha256": "b8965ef06ecd96e5a55607093489fe412ff808a7525f6744c815404fabb3a91b"
+    },
+    {
+      "image": "summary-graphics/images/hemichorea-hemiballism-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/hemichorea-hemiballism"
+      ],
+      "title": "Diabetic striatopathy",
+      "sha256": "cf78566d7547a0e8abe7fcae03592f5362942207c53e45f97dbba41dfec3c3e6"
+    },
+    {
+      "image": "summary-graphics/images/hemimegalencephaly-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/hemimegalencephaly"
+      ],
+      "title": "Hemimegalencephaly",
+      "sha256": "55e2bfe28ca30afec05f721e54d8b40976d503bac58725ab72ac8791d8b30907"
+    },
+    {
+      "image": "summary-graphics/images/hepatic-encephalopathy-manganese-deposition-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/hepatic-encephalopathy-manganese-deposition"
+      ],
+      "title": "基底核T1高訊號：Manganese vs gadolinium",
+      "sha256": "85f32aa1b9bfebd0acbb7b1af5390fad2f7216a7b648dd7679129d2d6535078c"
+    },
+    {
+      "image": "summary-graphics/images/hypothalamic-hamartoma-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/hypothalamic-hamartoma"
+      ],
+      "title": "Hypothalamic hamartoma",
+      "sha256": "1ea7a98d87ebd7f7aed0a11b908fddb0ea2aae9c9b357c4d321a41d836d5c8d1"
+    },
+    {
+      "image": "summary-graphics/images/hypoxic-ischemic-encephalopathy-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/hypoxic-ischemic-encephalopathy"
+      ],
+      "title": "HIE：分布與嚴重度",
+      "sha256": "eb044104217a9bb7a32a749c97e33cd2fa27c7705065828f6986c10daf11d607"
+    },
+    {
+      "image": "summary-graphics/images/intraventricular-tumors-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/intraventricular-tumors"
+      ],
+      "title": "腦室內腫瘤：年齡與位置 DDx",
+      "sha256": "32d1a3be2a4e2051f2793a62ab92f65c997ab46ad2884fb26635f0dfe4901b73"
+    },
+    {
+      "image": "summary-graphics/images/large-vestibular-aqueduct-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/large-vestibular-aqueduct"
+      ],
+      "title": "Large vestibular aqueduct",
+      "sha256": "4536a3aae5ee8d38d9e2c70b37b111ea1b3c28accccd7f319b33319ca621ac86"
+    },
+    {
+      "image": "summary-graphics/images/lemierre-syndrome-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/lemierre-syndrome"
+      ],
+      "title": "Lemierre syndrome",
+      "sha256": "dd8f5241b0d7884f3ffe26d08c3e4e6e3a3464dc35e2af06870ebea2a7c6321a"
+    },
+    {
+      "image": "summary-graphics/images/lipomyelomeningocele-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/lipomyelomeningocele"
+      ],
+      "title": "Lipomyelomeningocele vs lipomyelocele",
+      "sha256": "a5ca95953f8703d1329e8bbad1641af6d0dbd0f832afe7827f20d7b8eb56df84"
+    },
+    {
+      "image": "summary-graphics/images/metachromatic-leukodystrophy-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/metachromatic-leukodystrophy"
+      ],
+      "title": "Metachromatic leukodystrophy",
+      "sha256": "ae65deb3470ac1d77d948c3eda9d46a9bd800cfe196d994cd1439d18128cbc20"
+    },
+    {
+      "image": "summary-graphics/images/methanol-toxicity-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/methanol-toxicity"
+      ],
+      "title": "Methanol toxicity",
+      "sha256": "f6642c47cb3028c4fdf979121766edaa48ad0846e35f452eb890ec606efd552b"
+    },
+    {
+      "image": "summary-graphics/images/moyamoya-disease-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/moyamoya-disease"
+      ],
+      "title": "Moyamoya disease",
+      "sha256": "9269ea6d6e4f5ea14228700085f8e0d84a9074e67a11787209aa5cde3327218a"
+    },
+    {
+      "image": "summary-graphics/images/mucopolysaccharidosis-imaging-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/mucopolysaccharidosis-imaging"
+      ],
+      "title": "MPS：神經影像與脊椎",
+      "sha256": "f062dc32c48bb4a6bd64e0a0389f3ea00412b9fd3e37cdaf5308660c3bb8ee1b"
+    },
+    {
+      "image": "summary-graphics/images/mucormycosis-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/mucormycosis"
+      ],
+      "title": "Rhino-orbito-cerebral mucormycosis",
+      "sha256": "1b3bf3360f4b29c9498f3a033a0f552be3ee1a82693f1ccc8cc2a2b26440b3ad"
+    },
+    {
+      "image": "summary-graphics/images/multinodular-vacuolating-neuronal-tumor-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/multinodular-vacuolating-neuronal-tumor"
+      ],
+      "title": "MVNT：皮質下泡泡群",
+      "sha256": "6f58f562ffd4c2645f332b1999392957d60184775cf49ebaccb273cddb032d3b"
+    },
+    {
+      "image": "summary-graphics/images/multiple-sclerosis-imaging-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/multiple-sclerosis-imaging"
+      ],
+      "title": "Multiple sclerosis：影像辨識",
+      "sha256": "0aa6132b8563009b4c44ec45b1c5c33049d86b1ecabdfda58a8e3ea0f6086cbf"
+    },
+    {
+      "image": "summary-graphics/images/neurocutaneous-melanosis-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/neurocutaneous-melanosis"
+      ],
+      "title": "Neurocutaneous melanosis",
+      "sha256": "ccaeb31c45ead703950d61b03cf482b51312fe1b6045d498b2598826a2290678"
+    },
+    {
+      "image": "summary-graphics/images/neurofibromatosis-type-1-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/neurofibromatosis-type-1"
+      ],
+      "title": "NF1：典型影像關聯",
+      "sha256": "3490bd900e33ad5085599b4fc1b566ce86c935983254beb1c3457d020d16c5e1"
+    },
+    {
+      "image": "summary-graphics/images/normal-pressure-hydrocephalus-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/normal-pressure-hydrocephalus"
+      ],
+      "title": "NPH：DESH 影像組合",
+      "sha256": "44a45640c187978921d79b9aeff48a12be94df3966b115c469a018df670dccc3"
+    },
+    {
+      "image": "summary-graphics/images/npsle-imaging-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/npsle-imaging"
+      ],
+      "title": "NPSLE：影像表現",
+      "sha256": "b65df07389d1f730f1a7afdd86026ef5d7ee2874d2a3d33905d1b788814de939"
+    },
+    {
+      "image": "summary-graphics/images/optic-nerve-sheath-meningioma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/optic-nerve-sheath-meningioma"
+      ],
+      "title": "Optic nerve sheath meningioma",
+      "sha256": "b16821bba2aecb35bed7803b100e9692cc54c9f60efd7da5f0e07ed8bc9b6fb6"
+    },
+    {
+      "image": "summary-graphics/images/otosclerosis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/otosclerosis"
+      ],
+      "title": "Otosclerosis：Fenestral vs retrofenestral",
+      "sha256": "338c687eb68c4431776e110c7ac9b59fbb9ec795b13409f1e7802f750f5ef2fd"
+    },
+    {
+      "image": "summary-graphics/images/parathyroid-adenoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/parathyroid-adenoma"
+      ],
+      "title": "Parathyroid adenoma：US",
+      "sha256": "7b0827914ea37e44a6f210e93e8ac7e3d6df319f4051f1b1cd9b6fab10bc2269"
+    },
+    {
+      "image": "summary-graphics/images/pelizaeus-merzbacher-disease-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/pelizaeus-merzbacher-disease"
+      ],
+      "title": "Pelizaeus–Merzbacher disease",
+      "sha256": "6b26aa89919f166e773818c356abe8873c11e890e7843639f6adda370a22912d"
+    },
+    {
+      "image": "summary-graphics/images/perimesencephalic-sah-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/perimesencephalic-sah"
+      ],
+      "title": "Perimesencephalic SAH pattern",
+      "sha256": "9730d9be08e52eb27a6ca68d307410e91208ac22af8c4c297bf2aa4e444f4fc7"
+    },
+    {
+      "image": "summary-graphics/images/pilocytic-astrocytoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/pilocytic-astrocytoma"
+      ],
+      "title": "Pilocytic astrocytoma",
+      "sha256": "c796ce9aa9d9b6f96e8040fbc3e635b4bd407ee474d36bfd8be880cd91c7a198"
+    },
+    {
+      "image": "summary-graphics/images/pituicytoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/pituicytoma"
+      ],
+      "title": "Pituicytoma",
+      "sha256": "9050599ab60d4af8979f101d2e08f7062c7a855e000eb1489854fb821e15c0e2"
+    },
+    {
+      "image": "summary-graphics/images/pres-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/pres"
+      ],
+      "title": "PRES：典型影像與背景",
+      "sha256": "4b979c6ab03b540520163c3d191dcf539ca56cc56f0c527e3020cab1a8b6e464"
+    },
+    {
+      "image": "summary-graphics/images/psp-imaging-signs-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/psp-imaging-signs"
+      ],
+      "title": "PSP：中腦萎縮徵象",
+      "sha256": "1373a53257e33c1e5726dca7e701c8ea72a7fa2ddd4a9f1e669f9f60949995dd"
+    },
+    {
+      "image": "summary-graphics/images/remote-cerebellar-hemorrhage-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/remote-cerebellar-hemorrhage"
+      ],
+      "title": "Remote cerebellar hemorrhage",
+      "sha256": "02f8befc3c92df8ee2882de0b04cf73f8403d88c5a7eb5decd8ca203f0ba34ec"
+    },
+    {
+      "image": "summary-graphics/images/retinoblastoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/retinoblastoma"
+      ],
+      "title": "Retinoblastoma",
+      "sha256": "01ea1d7e3378a6bd1c3349398ba1158b8c39210cacd90e7ea16cda1096f7c95b"
+    },
+    {
+      "image": "summary-graphics/images/rhombencephalosynapsis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/rhombencephalosynapsis"
+      ],
+      "title": "Rhombencephalosynapsis",
+      "sha256": "6b7d8927b3fd088cb064eb53f9a3b9d20837ad78fc8017d1617174d8a35f890d"
+    },
+    {
+      "image": "summary-graphics/images/ring-enhancing-ddx-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/ring-enhancing-ddx"
+      ],
+      "title": "Ring-enhancing lesion — 常見 DDx",
+      "sha256": "2ffb7b162b5d68c5d5e7efd005da57cad75fb9134e324d8a4f2e6ac034388bd0"
+    },
+    {
+      "image": "summary-graphics/images/second-impact-syndrome-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/second-impact-syndrome"
+      ],
+      "title": "Second-impact syndrome",
+      "sha256": "88bd79b8b7792c885889c0f5f2b7b3dd77a60e6181f23d83fb61dea5c7d7e327"
+    },
+    {
+      "image": "summary-graphics/images/skull-base-osteomyelitis-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/skull-base-osteomyelitis"
+      ],
+      "title": "Skull base osteomyelitis",
+      "sha256": "6928033b15c37b448e9813970c458f12327b670bd8a5fdb2751034de38810be2"
+    },
+    {
+      "image": "summary-graphics/images/solitary-fibrous-tumor-hemangiopericytoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/solitary-fibrous-tumor-hemangiopericytoma"
+      ],
+      "title": "Dural mass：SFT vs meningioma",
+      "sha256": "93418a4d84d552c2d849fa0f162f64fa4ce9614ff470c2af2b07cdea0f86bbf2"
+    },
+    {
+      "image": "summary-graphics/images/spinal-avm-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/spinal-avm"
+      ],
+      "title": "Spinal dural AVF：MRI 線索",
+      "sha256": "0b93a56cb64349c33f8012b07d5a6c272b4e5b23c85081252d0ad0c5896b2975"
+    },
+    {
+      "image": "summary-graphics/images/spinal-cord-astrocytoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/spinal-cord-astrocytoma"
+      ],
+      "title": "髓內腫瘤：Astrocytoma vs ependymoma",
+      "sha256": "af19f023e5298fd0c4bfe8a7e944945c3745650eb41174c1ee1508a10f3d8105"
+    },
+    {
+      "image": "summary-graphics/images/spinal-ewing-sarcoma-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/spinal-ewing-sarcoma"
+      ],
+      "title": "Spinal Ewing sarcoma",
+      "sha256": "4466fa480f8b87381927d94da26a5db62685b9a9eb174b7dfcfd056a8945479f"
+    },
+    {
+      "image": "summary-graphics/images/spontaneous-skull-base-cephalocele-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/spontaneous-skull-base-cephalocele"
+      ],
+      "title": "Spontaneous skull-base cephalocele",
+      "sha256": "cad2e1f62f2d761a7f16a652835c845912cf1e9fe059636036d7af8dc0b3d110"
+    },
+    {
+      "image": "summary-graphics/images/sturge-weber-syndrome-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/sturge-weber-syndrome"
+      ],
+      "title": "Sturge–Weber：顱內表現",
+      "sha256": "56ab08ca042da7b0ea559e9b9813db2813bf39f2c3829bfd1930cac3e5fc7abb"
+    },
+    {
+      "image": "summary-graphics/images/subacute-combined-degeneration-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/subacute-combined-degeneration"
+      ],
+      "title": "Subacute combined degeneration",
+      "sha256": "49ab4f4a0377d269e5673530794c9afe68c10bc5f76bc0f977444c75762f6225"
+    },
+    {
+      "image": "summary-graphics/images/subdural-empyema-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/subdural-empyema"
+      ],
+      "title": "Subdural empyema",
+      "sha256": "c7704a942db6ea16a4e9f019666ba46253f05ecae670d75fe43a6650c5865b78"
+    },
+    {
+      "image": "summary-graphics/images/superficial-siderosis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/superficial-siderosis"
+      ],
+      "title": "Superficial siderosis",
+      "sha256": "e920446b2434a43ff533acd949c8e375d05eef9185a6cadaed20707e72f5b83f"
+    },
+    {
+      "image": "summary-graphics/images/takayasu-arteritis-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/takayasu-arteritis"
+      ],
+      "title": "Takayasu arteritis",
+      "sha256": "748faef5f6d2832a35cf98a7439c5fe7d10a9e00d1586a2e3416f25da3b8e45e"
+    },
+    {
+      "image": "summary-graphics/images/temporal-bone-inflammatory-v2.png",
+      "briefs": [
+        "summary-graphics/briefs/temporal-bone-inflammatory"
+      ],
+      "title": "外耳道病灶：常見 DDx",
+      "sha256": "b6abca48a7ec2249f64a110f8175650d265ca737b744964ccac335b517f573de"
+    },
+    {
+      "image": "summary-graphics/images/tuberous-sclerosis-v3.png",
+      "briefs": [
+        "summary-graphics/briefs/tuberous-sclerosis"
+      ],
+      "title": "TSC：中樞神經影像",
+      "sha256": "ff6db260e11886126bdeba8db46d234b6acf4142a2421cab55ca2284da4f8acd"
+    },
+    {
+      "image": "summary-graphics/images/vertebrobasilar-dolichoectasia-v1.png",
+      "briefs": [
+        "summary-graphics/briefs/vertebrobasilar-dolichoectasia"
+      ],
+      "title": "Vertebrobasilar dolichoectasia",
+      "sha256": "a498fb34f4d5acb61bb153dc6955adb2ba232db5955817328bcf232d0726043f"
+    }
+  ],
+  "missing_images": [],
+  "physician_review_complete": false
+}

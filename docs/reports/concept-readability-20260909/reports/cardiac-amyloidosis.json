@@ -1,0 +1,50 @@
+{
+  "id": "cardiac-amyloidosis",
+  "source_sha256": "63491f84219e726644a1574c2dda95c50439cfa5c9563443aa0fc5a824db0a9b",
+  "draft": "vault/concept-rewrites/cardiac-amyloidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-amyloidosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "形態/功能與LGE/技術分開，PYP分型條件缺漏不以流暢措辭掩蓋。"
+  ],
+  "uncertainties": [
+    "原稿PYP高攝取即可區分ATTR／AL並免切片未列完整非侵入診斷條件，且[^2]為snippet/403；不能憑此摘要作確診或免切片決策。",
+    "原dark blood pool以「心肌血池同時大量攝取、同步歸零」解釋，機轉和時序需核對；低電壓、HCM電壓高／高血壓無瀰漫LGE也不宜當絕對排除。",
+    "2021題解HFpEF隱藏amyloid、多數未診斷及預後等未掛直接引文，原樣保留；原治療段未本輪更新。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

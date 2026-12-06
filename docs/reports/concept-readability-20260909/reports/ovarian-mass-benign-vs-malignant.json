@@ -1,0 +1,24 @@
+{
+  "id": "ovarian-mass-benign-vs-malignant",
+  "source_sha256": "e698afb1fa35980d7d3ca9347258a7947a338a0b3ce0013eea82392c912c6ab7",
+  "draft": "vault/concept-rewrites/ovarian-mass-benign-vs-malignant.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 原稿的對照表是線索，不是二分診斷門檻",
+    "2. 「單純」與「良性」不能互換",
+    "3. US先辨形態，MR再特徵化",
+    "4. 出血性囊腫：先辨血塊，再找破裂",
+    "覆核範圍"
+  ]
+}

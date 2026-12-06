@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "fracture-terminology",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3421,
+      "draft_characters": 3445,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "gamekeeper-thumb",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6131,
+      "draft_characters": 6285,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "gbm-vs-pcnsl",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2034,
+      "draft_characters": 2858,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "gbm",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6688,
+      "draft_characters": 6573,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "giant-cell-tumor-tendon-sheath",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4483,
+      "draft_characters": 4546,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "giant-cell-tumor",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5319,
+      "draft_characters": 5447,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "glenoid-labral-lesions",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3378,
+      "draft_characters": 3192,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "glomus-jugulare",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5570,
+      "draft_characters": 5089,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "glutaric-aciduria-type1",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2700,
+      "draft_characters": 2751,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "gout-imaging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3297,
+      "draft_characters": 3224,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "gre-hemorrhage-detection",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3462,
+      "draft_characters": 3620,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "guillain-mollaret-triangle",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4842,
+      "draft_characters": 4419,
+      "footnote_definitions": 6
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

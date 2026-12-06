@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Rhombencephalosynapsis
+Print ONLY these facts verbatim:
+- 小腦蚓部缺失或發育不全。
+- 兩側小腦半球在中線連續融合。
+- 可伴齒狀核與上小腦腳融合。
+- 可伴導水管狹窄及腦室擴大。
+- 臨床可有共濟失調、異常眼動或頭部搖擺。
+Composition: Central posterior-view cerebellum schematic with continuous horizontal folia across midline and NO central vermis, illustrating fused hemispheres. Caption 小腦融合示意（非解剖比例）. NO normal vermis drawn. Dentate nuclei/SCP/aqueduct mentioned only in text cards, no inaccurate leader anatomy.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

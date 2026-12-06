@@ -1,0 +1,12 @@
+{
+  "image": "vault/summary-graphics/images/nr-sphenoparietal-sinus-v2.png",
+  "sha256": "59efcda33a76fc0a159868e8568bb3363f972899eb3660fd575d901e251b8350",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "current": "local-59efcda33a76",
+  "old_version_preserved": true,
+  "concept_body_preserved": true,
+  "published": false
+}

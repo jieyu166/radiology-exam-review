@@ -1,0 +1,9 @@
+{
+  "id": "salivary-gland-ultrasound",
+  "title": "唾液腺腫瘤 US：特徵會重疊",
+  "file": "exec-e74b06ef-b39e-428d-97c2-1d4c2cca5de1.png",
+  "specialty": "H&N",
+  "source": "依原概念筆記腫瘤 US 特徵段；本輪已讀 [Bialek et al., RadioGraphics 2006，PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/16702452/)，DOI 10.1148/rg.263055024，查閱 2026-09-14。摘要支持 PA、Warthin、惡性腫瘤的比較及外觀重疊；未聲稱取得全文。",
+  "qa": "三欄文字清楚、示意標籤與待覆核標示均存在。生成器使用接近超音波的紋理，但不是實際病例；只做腫瘤比較，不涵蓋 Sjögren、感染或結石。惡性亦可呈良性外觀的限制已保留。",
+  "prompt": "Create a Traditional Chinese radiology educational summary infographic, landscape 16:9, white background navy headings teal accents, large legible text. Title「唾液腺腫瘤 US：特徵會重疊」. Three equal columns with simple gray schematic lesion drawings explicitly labeled「示意」, not patient scans. Left heading「Pleomorphic adenoma」, text「低回音、界清、可分葉」「可見後方聲增強」, draw oval mildly lobulated dark lesion with brighter region behind. Middle heading「Warthin tumor」, text「卵圓、界清、低回音」「可含無回音區；常富血流」, draw oval gray lesion with black cystic spaces plus small inset showing colored flow dots. Right heading「惡性警訊」, text「不規則、邊界模糊」「回音不均；也可能貌似良性」, draw irregular gray heterogeneous lesion without definite metastatic findings. Bottom strip exactly「良性外觀不能排除惡性；需整合臨床與必要的組織診斷。」 Footer exactly「教學示意圖｜待醫師覆核」. No extra claims or numbers or sources, no real patient identifiers. This diagram covers tumor comparison only, not all salivary disease."
+}

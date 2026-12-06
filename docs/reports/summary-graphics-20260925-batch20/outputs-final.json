@@ -1,0 +1,102 @@
+{
+  "accessory-cardiac-bronchus": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-eabe55b2-396c-40c3-81d2-6b595bb139a7.png",
+    "qa": "已讀回起源位置、短支氣管及四個文字重點；已移除擬真 CT 並簡化標示。末端小圓點與封閉盲端外觀仍請醫師優先確認。",
+    "edit_prompt": "Revise this infographic into a simpler accurate teaching diagram. Keep title 副心支氣管, colors, 16:9 and footer 教學示意｜待醫師覆核. REMOVE ALL simulated CT images, entire right comparison column, all extraneous bronchial labels. Draw one clear anterior schematic bronchialtree with patient R on viewerleft: trachea bifurcates; right main gives off right upper lobe bronchus then continues as bronchus intermedius, which subsequently divides middle and lowerbronchi. ONE short smoothly CLOSED blind-ending accessory pouch arises from medialwall of bronchusintermedius pointingmediallytowardheart. It must NOT fork, must NOT end in open cut tubes. Label only: 氣管, Bronchus intermedius, 副心支氣管 (leader to blind pouch). Adjacent textcards verbatim: 常見起源：bronchus intermedius 內側壁; 多為短小、盲端支氣管; CT：MPR／minIP 協助追蹤走向; 多為偶然發現；可伴反覆感染或咳血. No other labels. No scans.\nMake exactly ONE tiny local change: close the coral accessory cardiac bronchus endpoint around center x=35%, y=62%. Replace its currently visibly open cut circular lumen with a smooth convex rounded solid cap matching the coral tissue, so it is a CLOSED blind-ending pouch. No hole, no cut end. Keep origin, leader, all anatomy, all text and layout unchanged."
+  },
+  "acute-pyelonephritis-imaging": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-7e66383d-fdbc-4438-b2c3-b7ed4fd125a4.png",
+    "qa": "已讀回楔形低強化、條紋示意與三項併發症；已取消右欄流程箭頭、移除大型擬真 CT。",
+    "edit_prompt": "Edit supplied infographic preserving title, large kidneycutaway, anatomylabels, complicationicons and footer. Remove the photorealistic CT panel completely, replace it with simple schematic kidney containing alternating darker/lighter radial stripes labelled striated nephrogram（示意）. Remove ALL arrows connecting the right column cards: those are independent facts, NOT an automatic clinical sequence. Reorder right cards: top 單純病例以臨床與尿液檢查為主; second 高風險或治療反應不佳：評估併發症; third CECT：楔形低強化、striated nephrogram; fourth 可見腎臟腫大、腎周脂肪浸潤; fifth 主動找：膿瘍、氣體、阻塞. Keep three complication illustrations. No fake medical scans anywhere."
+  },
+  "adnexal-torsion": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-572c4d9d-344e-4eea-9985-2f29c8ec655e.png",
+    "qa": "已讀回扭轉血管蒂、周邊濾泡及保留血流不能排除之提醒；機轉順序為簡化示意。",
+    "edit_prompt": ""
+  },
+  "air-trapping": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-9945fa7c-9bbe-402d-86ea-793a7a0b4867.png",
+    "qa": "已讀回正常呼氣密度增加與滯留區持續低密度對比；保留少量氣體滯留非特定診斷。",
+    "edit_prompt": ""
+  },
+  "anterior-mediastinum-masses": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-0efa7cdc-14cc-4567-ad2b-4a2552083a33.png",
+    "qa": "已讀回 4T 與前血管腔定位；器官比例與軸位層面是概念性示意，非定位用病例。",
+    "edit_prompt": ""
+  },
+  "autoimmune-encephalitis": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-d15d12be-5921-45d7-8f41-08469a0d0a81.png",
+    "qa": "已讀回 limbic 分布、臨床與 MRI 正常不能排除；海馬等細部解剖請醫師覆核。",
+    "edit_prompt": ""
+  },
+  "basal-ganglia-t1-shortening": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-92967180-aa5e-4bc8-9dab-7c8105646604.png",
+    "qa": "已讀回錳、血液產物、鈣化與高血糖四組；globus pallidus 標示位置請醫師優先覆核，圖非真實 MRI。",
+    "edit_prompt": ""
+  },
+  "dandy-walker-malformation": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-2c9d6752-e943-47f8-b0e5-34c2c93f85ac.png",
+    "qa": "已移除初稿多餘的小腦組織；保留單一發育不全蚓部與後顱窩 CSF 示意，蚓部旋轉角度與第四腦室連通需醫師確認。",
+    "edit_prompt": "\nMake only this focused anatomical correction: in the abnormal RIGHT sagittal brain image remove the isolated extra triangular piece of cerebellar tissue floating high at the back of the posterior fossa (near x66%,y53%). Replace that extra isolated tissue with the same contiguous blue CSF space. Keep the single small vermian remnant beside the brainstem, with upwardrotation, fourthventricle enlarged and opening into posteriorCSF space. Preserve normal LEFT image, all text, footer, layout."
+  },
+  "renal-aml-tuberous-sclerosis": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-3df4f111-7af8-4569-8632-440398fe678e.png",
+    "qa": "已讀回多發雙側 AML、組織成分與乏脂肪型限制；未納入處置數值。",
+    "edit_prompt": ""
+  },
+  "renal-lymphoma-imaging": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-5703c990-4081-4cfa-9482-a8351681681d.png",
+    "qa": "已讀回低強化、多發／單發、腎周包裹、瀰漫浸潤；右下病理小圖為繪製圖示，不是實際切片。",
+    "edit_prompt": ""
+  },
+  "peritoneal-lymphoma": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-2be97fcf-1d32-4544-b7b4-b03c4e6ae22e.png",
+    "qa": "已讀回積液型與腹膜浸潤型兩欄；沒有將兩病名等同，分類差異列入來源覆核提醒。",
+    "edit_prompt": ""
+  },
+  "thymoma": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-043be6bc-22e3-4f32-8353-c2d3d8f29137.png",
+    "qa": "已讀回前血管腔、胸膜種植與 MG 關聯；橫斷與胸廓組合圖為簡化空間示意。",
+    "edit_prompt": ""
+  },
+  "pulmonary-ossification": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-68e0907a-b424-407d-bcb5-c658a60276c6.png",
+    "qa": "已讀回結節型與樹枝型、骨窗／MIP 提醒；右下影像式小圖亦為 AI 示意，非病例影像。",
+    "edit_prompt": ""
+  },
+  "silhouette-sign": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-8e5070b3-ea8d-4d40-9ed1-3b309787b2cc.png",
+    "qa": "已將擬真胸片改為平面示意；四個文字定位關係已讀回。灰階界面消失效果仍較示意化，請醫師优先確認是否須加強。",
+    "edit_prompt": "Keep four columns, exactalltext, R markers and footer. Replace ALL four upper realistic CXR panels with simple flat gray-and-white chest silhouettes (no ribtexture, no xrayphotoappearance). Demonstrate loss of interface correctly: panel1 white opacity in viewerleft medialmidlung merges seamlessly with SAMEwhite heart so RIGHT cardiac border truly disappears in that segment; panel2 corresponding LEFTheartborder onviewerright mergeswithlingulaopacity; panel3 white rightlowerlungopacity continuouswithwhiterighthemidiaphragm so rightdiaphragmaticline disappears; panel4 leftlowerlungopacity continuouswithwhitelefthemidiaphragm. NO outline at the erased interface. Show preservedotherborders with finegraylines. Keep lowercoloranatomyminiatures, alltext. These are simple teaching graphics, no syntheticradiographs."
+  },
+  "pyloric-stenosis": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-3b090120-a3ae-4cc9-ba83-7f545a3cf6b6.png",
+    "qa": "已讀回肌層、狹長管腔、target sign 與動態判讀；已移除方向錯誤／不清楚箭頭，不採單一量測切點。",
+    "edit_prompt": "\nRemove all large flow arrows INSIDE stomach/pylorus illustrations because their directions are misleading. Specifically remove pink arrow in large main image pointing back toward stomach, and the blue arrow in pylorospasm small illustration. Preserve all anatomical label leaderlines, narrowedpylorus, all text, all layout and footer. Keep red X obstruction marker. Do not add arrows or any new text."
+  },
+  "perilymphatic-nodules-lung": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-030b5e01-8658-4576-9063-dd809c65a5e3.png",
+    "qa": "已讀回胸膜、間隔、支氣管血管束與隨機分布對照；結節大小及數量均為示意。",
+    "edit_prompt": ""
+  },
+  "rib-congenital-anomalies": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-9c9a5420-5a07-4396-a0d9-0f2bdab36102.png",
+    "qa": "已讀回四種肋骨形態，未加入發生率；骨融合與骨橋差別請醫師確認。",
+    "edit_prompt": ""
+  },
+  "brain-herniation-syndromes": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-28fa7041-cf86-4e11-a14e-6f57bd75596c.png",
+    "qa": "已讀回鉤回下移、中腦與 CN III 受壓重點；本圖僅示 uncal herniation，不涵蓋全部疝脫型態。",
+    "edit_prompt": ""
+  },
+  "temporal-bone-fracture": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-89c3afa2-0b92-48c6-af7d-f6d7b2c2a988.png",
+    "qa": "已讀回平行／垂直岩部長軸及三個重點結構；下方螢幕影像為圖示，非真實病例。",
+    "edit_prompt": ""
+  },
+  "spontaneous-abdominal-hemorrhage": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-0f9cba49-1242-49c5-8431-b763ffc74a40.png",
+    "qa": "已將擬真 CT 改為血塊與外滲示意；已讀回腹膜腔內／腹膜後來源區分。",
+    "edit_prompt": "Keep title, upper three anatomical drawings and labels and bottom-right compartmentillustration unchanged. Replace only entire two lower-left fake CT photo panels with clean drawn educational cartoons: left panel a rupturedvessel nexttoorgan with darkredcompactclot immediatelyadjacent and palerredfluid furtheraway, label only Sentinel clot; middle panel redarterialtube with smallwallgap leaking bright white/yellow contrast into surrounding redblood, label only 活動性顯影劑外滲. Preserve existing Chinese headings overthese panels. Absolutely remove ALL grayscale CT-like medicalimages. Keep footer 教學示意｜待醫師覆核."
+  }
+}

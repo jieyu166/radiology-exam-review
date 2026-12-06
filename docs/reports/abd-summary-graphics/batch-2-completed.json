@@ -1,0 +1,272 @@
+{
+  "duplex-collecting-system": {
+    "slug": "duplex-collecting-system",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-duplex-collecting-system.md",
+    "image": "vault/summary-graphics/images/abd-duplex-collecting-system-v4.png",
+    "image_sha256": "062d59456841684ab5acb1cd45324d28b925b5b30d0f87559ea89355ca21d546",
+    "qa": "v1雙側解剖錯置，v2/v3下極連線錯，改抽象雙欄v4；五點文字與方向正確"
+  },
+  "endometrioma": {
+    "slug": "endometrioma",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-endometrioma.md",
+    "image": "vault/summary-graphics/images/abd-endometrioma-v1.png",
+    "image_sha256": "b8a650a78c038b91e1ac328cc7e5b68bcd20d108c8adfcfe5f8820bd0bfa620f",
+    "qa": "T1與抑脂後亮、T2暗，血塊及強化結節分開，孕期例外保留"
+  },
+  "ectopic-pregnancy": {
+    "slug": "ectopic-pregnancy",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-ectopic-pregnancy.md",
+    "image": "vault/summary-graphics/images/abd-ectopic-pregnancy-v1.png",
+    "image_sha256": "8c8a8726ffcd99cd82d5560b19dbd4da9bcab7e4d42cb8649ef5ee1ec05b6268",
+    "qa": "囊位於輸卵管且卵巢分離，五條文字正確"
+  },
+  "ectopic-ureter": {
+    "slug": "ectopic-ureter",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-ectopic-ureter.md",
+    "image": "vault/summary-graphics/images/abd-ectopic-ureter-v1.png",
+    "image_sha256": "78d49413be0825342540352f9c6e20017df82b13705dc6266a9b47ff45f28ce7",
+    "qa": "異位終點抽象概念示意、非假解剖，五條文字正確"
+  },
+  "endometrial-cancer-mri": {
+    "slug": "endometrial-cancer-mri",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-endometrial-cancer-mri.md",
+    "image": "vault/summary-graphics/images/abd-endometrial-cancer-mri-v2.png",
+    "image_sha256": "05a1f5cdfdb282c9e5ec8f3a352cb701b2cfab99845a14a032a5544916e05ee5",
+    "qa": "v1多餘圖例與T2對比不正確；v2改灰階T2腫瘤亮與增強後暗，DWI亮ADC暗，無分期閾值"
+  },
+  "epiploic-appendagitis": {
+    "slug": "epiploic-appendagitis",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-epiploic-appendagitis.md",
+    "image": "vault/summary-graphics/images/abd-epiploic-appendagitis-v1.png",
+    "image_sha256": "b9deb373344a6d65aa828f58e20028b0cc92a8c908e73951d1dc77a1d27e1a23",
+    "qa": "腸外脂肪垂與高密度環/中心點正確；缺如不能排除保留"
+  },
+  "fibromuscular-dysplasia": {
+    "slug": "fibromuscular-dysplasia",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-fibromuscular-dysplasia.md",
+    "image": "vault/summary-graphics/images/abd-fibromuscular-dysplasia-v1.png",
+    "image_sha256": "794012467757ea0145ab70293d65ebbebea21e50e12ef691d21d912bf8d43f58",
+    "qa": "交替狹窄擴張與三類常見血管正確；無侵襲處置或盛行率"
+  },
+  "fitz-hugh-curtis-syndrome": {
+    "slug": "fitz-hugh-curtis-syndrome",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-fitz-hugh-curtis-syndrome.md",
+    "image": "vault/summary-graphics/images/abd-fitz-hugh-curtis-syndrome-v1.png",
+    "image_sha256": "af47c7fbfc822d16b2b1ae62dd4df7641d1568f34da6455056be3216fb52cbff",
+    "qa": "四點文字正確，包膜線位於右肝表面，骨盆獨立示意，未加入實質絕對排除句"
+  },
+  "gallbladder-adenomyomatosis": {
+    "slug": "gallbladder-adenomyomatosis",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gallbladder-adenomyomatosis.md",
+    "image": "vault/summary-graphics/images/abd-gallbladder-adenomyomatosis-v2.png",
+    "image_sha256": "1d7682a10a489911aaeb9ae7fb70659cc0d1ff299ff51bad915e71021f51aef2",
+    "qa": "v1組織分層括號錯，v2已刪；壁內小囊與五點文字正確，未混入腔內結石"
+  },
+  "esophageal-atresia": {
+    "slug": "esophageal-atresia",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-esophageal-atresia.md",
+    "image": "vault/summary-graphics/images/abd-esophageal-atresia-v1.png",
+    "image_sha256": "b649cbe24e903752075307737f89ef80efa876ab483bf31710c5865ac0d401c2",
+    "qa": "盲端捲管與獨立胃氣示意；文字保留遠端TEF限定，無捏造瘻管路徑"
+  },
+  "esophageal-diverticula": {
+    "slug": "esophageal-diverticula",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-esophageal-diverticula.md",
+    "image": "vault/summary-graphics/images/abd-esophageal-diverticula-v2.png",
+    "image_sha256": "4e079bd1a5d2e3ae12dd0ee54d22ae6b5037890e9838464f3404efec9f2b8798",
+    "qa": "v1後方向與traction斷接錯誤；v2去除人體側影並接回三角囊袋，四欄文字正確"
+  },
+  "groin-hernia": {
+    "slug": "groin-hernia",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-groin-hernia.md",
+    "image": "vault/summary-graphics/images/abd-groin-hernia-v1.png",
+    "image_sha256": "52072d907f681e502f386f34ba4931dd5b1df15add80315c501851c5ad8faf65",
+    "qa": "三型相對血管與韌帶定位正確；保留風險與缺血限定，無未查證數值"
+  },
+  "fournier-gangrene": {
+    "slug": "fournier-gangrene",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-fournier-gangrene.md",
+    "image": "vault/summary-graphics/images/abd-fournier-gangrene-v2.png",
+    "image_sha256": "46bcc72b46518bd2a18b3b6de651a521440b2e342c268730e23373e932075619",
+    "qa": "v1多加深筋膜限定，v2已改概念筋膜平面；四點保留無氣不能排除與CT感染來源角色"
+  },
+  "extraadrenal-paraganglioma": {
+    "slug": "extraadrenal-paraganglioma",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-extraadrenal-paraganglioma.md",
+    "image": "vault/summary-graphics/images/abd-extraadrenal-paraganglioma-v1.png",
+    "image_sha256": "7c59b8c4a8f2a472ef44b23a4881ee075741a2219e970e1724a3bfb5de307aa9",
+    "qa": "主動脈旁示意，T2與強化標為概念，四點文字無多加症候群"
+  },
+  "heterotopic-pancreas": {
+    "slug": "heterotopic-pancreas",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-heterotopic-pancreas.md",
+    "image": "vault/summary-graphics/images/abd-heterotopic-pancreas-v2.png",
+    "image_sha256": "d56d06b2c82b3cbd41eef6897ac6fb7e48254594a4c1cff47865d4c0193d6d08",
+    "qa": "v1組織括號範圍不準，v2已刪；黏膜下病灶中央導管開口與四點正確"
+  },
+  "henoch-schonlein-purpura": {
+    "slug": "henoch-schonlein-purpura",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-henoch-schonlein-purpura.md",
+    "image": "vault/summary-graphics/images/abd-henoch-schonlein-purpura-v1.png",
+    "image_sha256": "82d153b7b6c708480e3bdbee8d452e78f12ed4fd057fb1c6fa4c5fd176f376d7",
+    "qa": "環周水腫示意與四點正確；未宣稱影像專一或診斷性"
+  },
+  "hydronephrosis-mimics": {
+    "slug": "hydronephrosis-mimics",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-hydronephrosis-mimics.md",
+    "image": "vault/summary-graphics/images/abd-hydronephrosis-mimics-v1.png",
+    "image_sha256": "31a428c8f018ba6eaabaf4556c04ed65f543bd1ad03072e8c4485371b65358a1",
+    "qa": "左側分枝相通、右側囊腫與白色集尿系統分離，四點正確"
+  },
+  "gastrocolic-fistula": {
+    "slug": "gastrocolic-fistula",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gastrocolic-fistula.md",
+    "image": "vault/summary-graphics/images/abd-gastrocolic-fistula-v1.png",
+    "image_sha256": "28cef4b8631b148083a3b0770ce2e76cc5ed6f664656f67c2c2c2789772615e3",
+    "qa": "胃大彎至橫結腸上緣交通正確；四點未外推1993年NSAID病因順位"
+  },
+  "gestational-trophoblastic-disease": {
+    "slug": "gestational-trophoblastic-disease",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gestational-trophoblastic-disease.md",
+    "image": "vault/summary-graphics/images/abd-gestational-trophoblastic-disease-v1.png",
+    "image_sha256": "9aac3acb91c8dd7e53970046ed1322e54a1d24e6c0906b80f08b73be88ee5416",
+    "qa": "完全與部分葡萄胎示意及五點正確；胎兒例外保留，無加入染色體或侵襲分期"
+  },
+  "esophageal-stricture-etiology": {
+    "slug": "esophageal-stricture-etiology",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-esophageal-stricture-etiology.md",
+    "image": "vault/summary-graphics/images/abd-esophageal-stricture-etiology-v1.png",
+    "image_sha256": "d69f1b6444c0b6702ad123c855d9765a73a62cb687264b11fbcc33bbbf749b42",
+    "qa": "三型形態比較正確，EoE攝影正常例外保留，無最少病因宣稱"
+  },
+  "female-pelvis-cystic-lesions-location": {
+    "slug": "female-pelvis-cystic-lesions-location",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-female-pelvis-cystic-lesions-location.md",
+    "image": "vault/summary-graphics/images/abd-female-pelvis-cystic-lesions-location-v1.png",
+    "image_sha256": "ab7b5ff134baa54d8001f0233e88d1f43a294a2d739b25300533fac6b78679f7",
+    "qa": "上下三位置與四條文字正確；非完整骨盆解剖圖，Gartner通常限定保留"
+  },
+  "gastric-target-lesions": {
+    "slug": "gastric-target-lesions",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gastric-target-lesions.md",
+    "image": "vault/summary-graphics/images/abd-gastric-target-lesions-v1.png",
+    "image_sha256": "2aabeb211e9668276915f96b330dd6a284c782e2380b235a4d3dc8c3baab7156",
+    "qa": "中央潰瘍隆起與三個DDx正確；非專一限定保留，無把GIST列良性"
+  },
+  "gi-villous-lesions": {
+    "slug": "gi-villous-lesions",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gi-villous-lesions.md",
+    "image": "vault/summary-graphics/images/abd-gi-villous-lesions-v2.png",
+    "image_sha256": "760e3919cc94d64bc91aa709136257ae19e5ee3dbff7ace475da1cd0ed147c4f",
+    "qa": "v1印出英文製圖指示而淘汰；v2已移除，四點文字完整且絨毛腫塊血管柄為示意"
+  },
+  "gastric-adenocarcinoma": {
+    "slug": "gastric-adenocarcinoma",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gastric-adenocarcinoma.md",
+    "image": "vault/summary-graphics/images/abd-gastric-adenocarcinoma-v1.png",
+    "image_sha256": "3ff285005dde721dc3a109c9664dcc2c1fe5ed5ac17ac42e98c59cd1638d342e",
+    "qa": "四點已讀回，局部增厚腫塊潰瘍與革囊胃示意對應；轉移癌例外保留"
+  },
+  "gist-imaging": {
+    "slug": "gist-imaging",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-gist-imaging.md",
+    "image": "vault/summary-graphics/images/abd-gist-imaging-v1.png",
+    "image_sha256": "41a359da83d814c56846aa02be7941f6bb5a6aa3167956717369ba09eabc3100",
+    "qa": "四點已讀回；主示意腔外腫塊連續胃壁且中央壞死，兒童型結節轉移例外保留"
+  },
+  "giant-gastric-folds": {
+    "slug": "giant-gastric-folds",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-giant-gastric-folds.md",
+    "image": "vault/summary-graphics/images/abd-giant-gastric-folds-v2.png",
+    "image_sha256": "c07aae5204b4642e94c0e1ee32a96018ad265bc970233212c77a0662715f252c",
+    "qa": "v1粗皺襞延伸胃竇而淘汰；v2整個遠端水平胃竇平滑細皺襞，上方胃底體保留粗皺襞，三欄與非排他警語讀回通過"
+  },
+  "extratesticular-scrotal-mass-ddx": {
+    "slug": "extratesticular-scrotal-mass-ddx",
+    "status": "generated",
+    "reason": "已逐點讀回來源與圖面；醫師待覆核",
+    "brief": "vault/summary-graphics/briefs/abd-extratesticular-scrotal-mass-ddx.md",
+    "image": "vault/summary-graphics/images/abd-extratesticular-scrotal-mass-ddx-v1.png",
+    "image_sha256": "d6a3e5a8a40833e3bf2afd00dcac75be08a45a78353a8cc948abed678493da5f",
+    "qa": "三欄示意連續脂肪、獨立脂肪瘤與異質血流腫塊；術語陷阱保留且未宣稱動態可單獨排除惡性"
+  },
+  "endometriosis-malignant-transformation": {
+    "slug": "endometriosis-malignant-transformation",
+    "status": "shared",
+    "reason": "只共用 endometrioma 的 MRI 指紋、強化壁結節警訊及孕期蛻膜化陷阱；不涵蓋原概念組織型比例、腫瘤標記或完整惡變評估。",
+    "brief": "vault/summary-graphics/briefs/abd-endometriosis-malignant-transformation.md",
+    "image": "vault/summary-graphics/images/abd-endometrioma-v1.png",
+    "image_sha256": "b8a650a78c038b91e1ac328cc7e5b68bcd20d108c8adfcfe5f8820bd0bfa620f",
+    "qa": "已讀回共用圖與限定範圍；保留原概念及本概念題目連結"
+  },
+  "hepatoblastoma-imaging": {
+    "slug": "hepatoblastoma-imaging",
+    "status": "shared",
+    "reason": "共用幼兒、AFP 與異質性實質腫塊（鈣化／壞死／出血）重點及小兒 HCC 比較；不涵蓋 PRETEXT、治療或原概念精確比例。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatoblastoma-imaging.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-neoplasm-pediatric-v1.png",
+    "image_sha256": "e67f0a0ddbdcab14eed9fd2fa3b37b7de028b39e8b66e663748e1ba02afe621d",
+    "qa": "已讀回共用圖與限定範圍；保留原概念及本概念題目連結"
+  },
+  "hernia-incarceration-risk": {
+    "slug": "hernia-incarceration-risk",
+    "status": "shared",
+    "reason": "共用三類腹股溝疝的定位與相對嵌頓／絞扼風險；不涵蓋 lateral crescent sign 或治療決策。",
+    "brief": "vault/summary-graphics/briefs/abd-hernia-incarceration-risk.md",
+    "image": "vault/summary-graphics/images/abd-groin-hernia-v1.png",
+    "image_sha256": "52072d907f681e502f386f34ba4931dd5b1df15add80315c501851c5ad8faf65",
+    "qa": "已讀回共用圖與限定範圍；保留原概念及本概念題目連結"
+  }
+}

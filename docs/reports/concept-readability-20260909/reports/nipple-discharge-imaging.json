@@ -1,0 +1,24 @@
+{
+  "id": "nipple-discharge-imaging",
+  "source_sha256": "c27affbc27970f4835be744caf5f0b823928bb98f71ed40383368d995bf4f9b6",
+  "draft": "vault/concept-rewrites/nipple-discharge-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. US 沿乳管走，MG 同時找鈣化與腫塊",
+    "2. 初步陰性後，MRI 與 galactography 的問題不同",
+    "3. 乳管攝影仍能提供什麼？",
+    "4. 影像全陰性，仍要回到臨床是否持續可疑",
+    "覆核範圍"
+  ]
+}

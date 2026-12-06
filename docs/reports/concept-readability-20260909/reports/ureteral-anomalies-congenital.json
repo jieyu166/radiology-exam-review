@@ -1,0 +1,67 @@
+{
+  "id": "ureteral-anomalies-congenital",
+  "source_sha256": "daae4b26cfe9e6735a99e915e8558a253c7093dbdf6cb830091a5da4710fae81",
+  "draft": "vault/concept-rewrites/ureteral-anomalies-congenital.md",
+  "status": "needs-physician-review",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先把三個問題拆開：有沒有逆流、排出是否受阻、開口在哪裡？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先把三個問題拆開：有沒有逆流、排出是否受阻、開口在哪裡？／第一步：逆流的關鍵是壁內通道，而不是越長越容易逆流",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：逆流的關鍵是壁內通道，而不是越長越容易逆流；第二步：看到 megaureter，還要繼續分類；第三步：異位開口通常往尾側找；回顧：影像分類要服務於腎臟風險評估",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第二步：看到 megaureter，還要繼續分類；第三步：異位開口通常往尾側找；回顧：影像分類要服務於腎臟風險評估",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先把三個問題拆開：有沒有逆流、排出是否受阻、開口在哪裡？／第一步：逆流的關鍵是壁內通道，而不是越長越容易逆流",
+      "第一步：逆流的關鍵是壁內通道，而不是越長越容易逆流；第二步：看到 megaureter，還要繼續分類；第三步：異位開口通常往尾側找；回顧：影像分類要服務於腎臟風險評估",
+      "第二步：看到 megaureter，還要繼續分類；第三步：異位開口通常往尾側找；回顧：影像分類要服務於腎臟風險評估"
+    ],
+    "clinical_approval": false
+  }
+}

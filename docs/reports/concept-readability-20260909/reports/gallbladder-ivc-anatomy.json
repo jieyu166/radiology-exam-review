@@ -1,0 +1,70 @@
+{
+  "id": "gallbladder-ivc-anatomy",
+  "source_sha256": "6fc1addc9e131d97676e377d90227a38bd05f957468ce993ffc1ca4d8fcb1065",
+  "draft": "vault/concept-rewrites/gallbladder-ivc-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用膽囊與 IVC 建立左右肝的平面",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先用膽囊與 IVC 建立左右肝的平面／立體分界與 US 標誌是同一區域的不同描述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "立體分界與 US 標誌是同一區域的不同描述；找到無回音構造後，確認它是否為膽囊；待核對：別把平面、線與內容物移動混在一起；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "找到無回音構造後，確認它是否為膽囊；待核對：別把平面、線與內容物移動混在一起；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿將 main lobar fissure、Cantlie line 與「內含 MHV」並列，須分清解剖平面及超音波可見高回音線的尺度。原文「膽囊隨體位移動可與血管區分」需核對是膽囊位置、形變還是腔內內容物移動，不能單項作鑑別。原題特殊切面的肝後／IVC 前敘述不應外推一般解剖；本次未取得原題影像，答案僅原樣保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先用膽囊與 IVC 建立左右肝的平面／立體分界與 US 標誌是同一區域的不同描述",
+      "立體分界與 US 標誌是同一區域的不同描述；找到無回音構造後，確認它是否為膽囊；待核對：別把平面、線與內容物移動混在一起；回顧",
+      "找到無回音構造後，確認它是否為膽囊；待核對：別把平面、線與內容物移動混在一起；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

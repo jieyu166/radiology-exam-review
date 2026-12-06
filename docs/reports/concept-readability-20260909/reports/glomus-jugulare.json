@@ -1,0 +1,36 @@
+{
+  "id": "glomus-jugulare",
+  "source_sha256": "13edea4bc00a95247dc03580674f786886e844da018c986b2a1929bbb08d68fb",
+  "draft": "vault/concept-rewrites/glomus-jugulare.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "salt-and-pepper、骨破壞與惡性考點重複敘述整併。"
+  ],
+  "uncertainties": [
+    "Fisch與Glasscock-Jackson字母數字疑混用，B骨破壞定義正文/footnote不同，D分型待逐項查證。",
+    "惡性轉化2–13%用語與族群、meningioma骨增生5%、metastasis通常無T2高訊號待核對。"
+  ],
+  "coverage_notes": [
+    "本質/最常見/症狀/CTjugular spine鼓室底與顳下窩→導讀與第一步。",
+    "MRI大小1–2cm/flow void/增強/管腔→第二步。",
+    "ICA/ECA升咽/粗短blush與栓塞→第三步。",
+    "家族四型、CNIX/X來源→定位表。",
+    "所有DDx與假病灶、5%原題→鑑別。",
+    "分型每條含2cm/不可切除與2–13%均保留於疑義段。",
+    "原3題、note、圖、refs、Dataview保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

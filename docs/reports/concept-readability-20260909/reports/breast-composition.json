@@ -1,0 +1,25 @@
+{
+  "id": "breast-composition",
+  "source_sha256": "5a1a709a76fbd1b8dd450b0ad82729ba57be0f7d1b08d2a6665641b02ea1e2ed",
+  "draft": "vault/concept-rewrites/breast-composition.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "原ACR占位DOI新增正式書目；原法規與DENSE效果未全重讀"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40409891/",
+      "scope": "ACR正式DOI與風險密度分層摘要",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "四分級、百分比變更/局部例、風險、BPE、所有補充模態与原題保留"
+  ]
+}

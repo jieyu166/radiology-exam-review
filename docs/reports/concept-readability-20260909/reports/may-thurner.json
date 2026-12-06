@@ -1,0 +1,60 @@
+{
+  "id": "may-thurner",
+  "source_sha256": "a00f6bb6a83a0cc884d3ff45956e69561c2312615aac2d33277ae1ed9b5c5b6c",
+  "draft": "vault/concept-rewrites/may-thurner.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "may-thurner",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "解剖與臨床開頭"
+    },
+    {
+      "original_section": "影像判讀",
+      "draft_destination": "直接間接與模態流程"
+    },
+    {
+      "original_section": "共通徵象",
+      "draft_destination": "壓迫、側枝、spur段"
+    },
+    {
+      "original_section": "各模態",
+      "draft_destination": "模態表"
+    },
+    {
+      "original_section": "鑑別診斷（左髂靜脈阻塞其他成因）[^5]",
+      "draft_destination": "模態後鑑別"
+    },
+    {
+      "original_section": "治療相關影像",
+      "draft_destination": "適應症限制與支架"
+    },
+    {
+      "original_section": "定義題另一種問法（2018-149）",
+      "draft_destination": "末段壓迫症候群對照"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    ">50%管徑、正常≤65%、CTV>95%、IVUS>98%均為原稿引述；量測基準、族群與分母未重查。",
+    "原稿MRV孕期可用未區分非顯影與含gadolinium方案；IVUS「唯一」及MR結構更佳的絕對比較須核對。",
+    "「血栓先導管溶栓再支架」未列症狀、時程、出血風險與禁忌；暫作待核對治療概括，不作個案指令。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

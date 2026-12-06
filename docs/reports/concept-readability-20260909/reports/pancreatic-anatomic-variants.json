@@ -1,0 +1,60 @@
+{
+  "id": "pancreatic-anatomic-variants",
+  "source_sha256": "6610c207c192136749a479915b532ac7f7708790048dcf51655b503d695eb5db",
+  "draft": "vault/concept-rewrites/pancreatic-anatomic-variants.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先把胰管走向與胰臟形狀分開看",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先把胰管走向與胰臟形狀分開看／Pancreas divisum：先追蹤主要引流路徑",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架",
+      "destination": "Pancreas divisum：先追蹤主要引流路徑；Annular pancreas：繞住多少，不等於阻塞多少；待核對：排名與研究來源；回到閱片順序",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿前言另稱 annular pancreas 是第二常見或第二知名變異，與「最常見」的 divisum 應分開；排名的母群、定義與來源尚不足。Annular 的來源僅列 AJR 2009;193(2)，缺文章題名、作者及研究族群，33%、40%、p = 0.75 與約 1/3 的數字皆保留為原稿引用，待補文章級核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先把胰管走向與胰臟形狀分開看／Pancreas divisum：先追蹤主要引流路徑",
+      "Pancreas divisum：先追蹤主要引流路徑；Annular pancreas：繞住多少，不等於阻塞多少；待核對：排名與研究來源；回到閱片順序",
+      "Annular pancreas：繞住多少，不等於阻塞多少；待核對：排名與研究來源；回到閱片順序"
+    ],
+    "clinical_approval": false
+  }
+}

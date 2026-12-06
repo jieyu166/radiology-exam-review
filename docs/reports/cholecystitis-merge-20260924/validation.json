@@ -1,0 +1,20 @@
+{
+  "canonical": "acute-cholecystitis",
+  "old_concept_archived": true,
+  "references": 5,
+  "question_callouts": 2,
+  "summary_image_unchanged": true,
+  "stale_wikilinks": 0,
+  "updated_links_in": [
+    "vault/Summary圖網站發布確認清單-2026-09-08.md",
+    "vault/醫師覆核-concept教學式改寫-2026-09-09.md",
+    "vault/concept-rewrites/acalculous-cholecystitis.md",
+    "vault/summary-graphics/ABD文案索引.md",
+    "vault/summary-graphics/ABD覆蓋清單.md",
+    "vault/questions/2017/2017-288.md",
+    "vault/summary-graphics/briefs/abd-acalculous-cholecystitis.md",
+    "vault/summary-graphics/briefs/abd-acute-cholecystitis.md"
+  ],
+  "published": false,
+  "errors": 0
+}

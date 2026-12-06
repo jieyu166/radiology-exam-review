@@ -1,0 +1,10 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Esophageal atresia：盲端與腹部氣體
+Print EXACTLY these facts, preserve qualifiers:
+鼻胃管於上段食道盲端捲曲。
+腹部有氣，支持合併遠端 TEF。
+腹部無氣，提示缺乏遠端氣道交通。
+產前可見羊水過多與胃泡縮小或消失。
+留意 VACTERL／CHARGE 相關畸形。
+Composition: Single disease. Left conceptual pair of blind-ended esophageal pouches with orange tube coiling in upper pouch, gap between upper and lower. Label 食道盲端. Do NOT draw full tracheal fistula anatomy; below use two separate small stomach icons one with gas bubbles versus none, labels 有氣／無氣. Five clear cards. No numerical frequencies.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

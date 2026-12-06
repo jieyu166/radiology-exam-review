@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Sacroiliitis｜影像與臨床一起判讀
+Layout: Simple frontal sacrum in center with ilium on either side. Highlight marrow regions immediately on both sides of SI joints in coral. Keep joint gaps visible. Four concise cards and one magnified SI joint patch. No quantitative diagnostic thresholds or score.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. MRI 液體敏感序列可顯示關節旁骨髓水腫。
+2. 同時評估侵蝕、脂肪化與強直等結構變化。
+3. 骨髓水腫並非 SpA 專屬；機械應力等也可出現。
+4. MRI 是診斷的一部分，不能單靠一個亮點確診。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

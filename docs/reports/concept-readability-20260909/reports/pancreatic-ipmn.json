@@ -1,0 +1,72 @@
+{
+  "id": "pancreatic-ipmn",
+  "source_sha256": "28e8f96cb47daccc6396a4f729bc80b9ecec3f575408b164ca12ad9b710942d1",
+  "draft": "vault/concept-rewrites/pancreatic-ipmn.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看胰管，再談惡性風險",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看胰管，再談惡性風險／第一步：確認哪一段胰管系統被牽涉",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：確認哪一段胰管系統被牽涉；第二步：把壁結節、管徑與症狀一起讀；第三步：排除把管擴張一概當成胰臟炎；考題門檻要留在原題脈絡；待核對：相通性、分層版本與原題；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "考題門檻要留在原題脈絡；待核對：相通性、分層版本與原題；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿將 pseudocyst 與 SCN、MCN 一起列為通常不與胰管相通，這個概括需核對，不能據此單一徵象排除 pseudocyst。原文 >5–10 mm「高風險」混合 worrisome 與 high-risk；不同表格、題目與 Kyoto/Fukuoka 版本需逐項核對。正常 CBD 不能直接推出無黃疸；胰管內鈣化內容物也不能未核實便升格正式 high-risk 指標。2017 題問錯誤卻以以上皆是為 D 的邏輯保留待查。來源 Kyoto 年份標示與卷期、研究年代及約 60%／5% 的族群未本次重驗，既有 Radiopaedia 摘要有存取限制記錄，不能聲稱已讀全文。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 4,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "pancreatic-cystic-lesions"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看胰管，再談惡性風險／第一步：確認哪一段胰管系統被牽涉",
+      "第一步：確認哪一段胰管系統被牽涉；第二步：把壁結節、管徑與症狀一起讀；第三步：排除把管擴張一概當成胰臟炎；考題門檻要留在原題脈絡；待核對：相通性、分層版本與原題；回顧",
+      "考題門檻要留在原題脈絡；待核對：相通性、分層版本與原題；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

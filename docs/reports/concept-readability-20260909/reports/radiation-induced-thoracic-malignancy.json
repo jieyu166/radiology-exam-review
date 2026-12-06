@@ -1,0 +1,56 @@
+{
+  "id": "radiation-induced-thoracic-malignancy",
+  "source_sha256": "ffbd244176bb780e775b35f738da3f9cbb74dc8dfaec1ef90d4186c12241f6c8",
+  "draft": "vault/concept-rewrites/radiation-induced-thoracic-malignancy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "radiation-induced-thoracic-malignancy",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "遲發第二惡性清單與限制"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "CT、時序及代謝"
+    },
+    {
+      "original_section": "CT（首選）",
+      "draft_destination": "新mass、破壞與野界"
+    },
+    {
+      "original_section": "其他",
+      "draft_destination": "FDG用途與不能證明因果"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "既往放療史與進一步評估"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原SV40列公認mesothelioma致病因子過度肯定，需primary來源核實；未本輪添加相反結論。",
+    "原位置＋潛伏期／PET不足以確認radiation-induced病因；需與復發及第二原發病理整合。原proton降二癌風險需區分設計目的與臨床證據。",
+    "原官方PDF p354圖片未匯入屬原缺漏，保留提醒不下載。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

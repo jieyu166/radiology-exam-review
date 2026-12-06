@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：月骨周損傷｜先看側位對位
+圖中文字逐字：
+典型 dorsal perilunate：頭狀骨背移，橈月對位保留
+Lunate dislocation：月骨掌側脫位
+Lesser arc：韌帶路徑
+Greater arc：伴經骨骨折
+檢查 Gilula arcs 與伴隨骨折
+構圖：上排2欄比較側位，只畫3個抽象形狀且逐一標 Radius/Lunate/Capitate，不畫其餘腕骨。Dorsal在右、Volar在左：perilunate橈骨月骨垂直對位，頭狀骨往右離開；lunate月骨往左離開，頭狀骨與橈骨垂直對位。下排3簡潔文字卡，不畫Gilula實際弧線。
+頁腳逐字：示意圖｜內容待醫師覆核

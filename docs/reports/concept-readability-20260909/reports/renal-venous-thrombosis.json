@@ -1,0 +1,24 @@
+{
+  "id": "renal-venous-thrombosis",
+  "source_sha256": "b9a31d63619f0918a453a0f37ffe00c113db76390c49e17fd26e46908132c6e7",
+  "draft": "vault/concept-rewrites/renal-venous-thrombosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原來源警示"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文過度概括、分母／物件及治療條件待核已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 年齡與病況提供病因線索",
+    "2. 直接看管腔，間接看患腎",
+    "3. 移植腎波形需要放回術後情境",
+    "4. 侵犯、良惡性及後果分開",
+    "覆核範圍"
+  ]
+}

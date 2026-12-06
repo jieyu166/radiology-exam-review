@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Synovial chondromatosis｜滑膜軟骨瘤病
+Layout: Central simple coronal knee joint schematic with many same-sized round loose bodies in widened SYNOVIAL RECESSES outside articular cartilage, some attached to inner synovial lining, most free within capsule. Ring and arc mineralization zoom of one nodule. Never embed loose bodies inside bone marrow.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 滑膜來源的軟骨結節，可脫落為關節內游離體。
+2. 常見多個大小相近的結節，可有 ring-and-arc 鈣化。
+3. CT 看鈣化與侵蝕；MRI 顯示未鈣化結節與病灶範圍。
+4. 定位「滑膜／關節內」有助影像與病理對照。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

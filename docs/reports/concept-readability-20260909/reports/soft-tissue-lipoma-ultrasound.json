@@ -1,0 +1,28 @@
+{
+  "id": "soft-tissue-lipoma-ultrasound",
+  "source_sha256": "e569418d3fd41c17b99be3a471214bce7cc4ad716a8294517e2e21b1ff19123d",
+  "draft": "vault/concept-rewrites/soft-tissue-lipoma-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "49–64%accuracy非敏感度或所有US效能",
+    "兩判讀者及Fornage比例保留不合併",
+    "官方307頁原圖缺失不可虛構"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "脂肪瘤有脂肪，為什麼不一定呈高回音？",
+    "第一層：回音來自界面，不是組織名稱本身",
+    "第二層：把形態、線條與動態一起看",
+    "第三層：原研究的比例，保留判讀者差異",
+    "第四層：何時不能停在「像脂肪瘤」？",
+    "原題答案保留，缺圖限制也保留",
+    "回顧"
+  ]
+}

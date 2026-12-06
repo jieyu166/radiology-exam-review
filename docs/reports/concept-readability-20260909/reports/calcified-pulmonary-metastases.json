@@ -1,0 +1,65 @@
+{
+  "id": "calcified-pulmonary-metastases",
+  "source_sha256": "3fd40cd057b4cf21ac2263ffc8c06d2c121273cd514a2ff12c7950011d2421c1",
+  "draft": "vault/concept-rewrites/calcified-pulmonary-metastases.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "calcified-pulmonary-metastases",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "一、會鈣化／骨化的肺轉移：原發腫瘤清單與機轉",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "二、鈣化型態（pattern of calcification）：良性 vs 不確定／惡性",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "三、鈣化肺結節／結節群的鑑別診斷",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "四、關鍵鑑別陷阱：鈣化「轉移瘤」≠ metastatic pulmonary calcification（MPC）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "五、考點",
+      "draft_destination": "第二步HCC"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第二、四、五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "鈣化型態與轉移機轉各集中一次，保留原全DDx、治療後變化與快慢生長例子。"
+  ],
+  "uncertainties": [
+    "原稿central／laminated／diffuse／popcorn近乎良性的措辭需連原發腫瘤史；≥200HU、各腫瘤比例和肉瘤25–35天來自不同族群，不能互換個人診斷率。",
+    "原導讀synovial sarcoma放含軟骨，正文／來源放dystrophic；MPC鈣磷持續高與DPC正常的絕對對照亦需核對。所有原主張保留，未自行補新的機轉。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

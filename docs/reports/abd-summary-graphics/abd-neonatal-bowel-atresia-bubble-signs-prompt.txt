@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Neonatal obstruction：bubble signs
+圖中文字逐字：
+Single bubble：胃擴張；考慮幽門閉鎖。
+Double bubble：胃＋近端十二指腸；考慮十二指腸閉鎖。
+Triple bubble：再加近端空腸；考慮近端空腸閉鎖。
+完全閉鎖典型無遠端氣體；仍須結合臨床判讀。
+構圖：三欄只用1、2、3個藍色圓泡符號，每個圓泡明確文字胃、十二指腸、空腸。這是分類圖非X光或解剖定位圖。第四句底部清楚。
+頁腳逐字：示意圖｜內容待醫師覆核

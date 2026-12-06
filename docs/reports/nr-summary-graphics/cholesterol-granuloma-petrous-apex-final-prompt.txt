@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished 16:9 landscape medical teaching infographic for a SINGLE DISEASE. White background, navy title, teal accents, large Traditional Chinese typography and English terms, ample whitespace. Original simplified schematics, not real patient scans. Title exactly: Petrous apex cholesterol granuloma
+Print ONLY these facts, verbatim without duplicating:
+- 膽固醇結晶引發異物巨細胞反應。
+- 岩尖病灶：T1、T2 皆高訊號。
+- FLAIR 高訊號；脂肪抑制後仍高訊號。
+- 典型無中央強化。
+- 典型不擴散受限。
+Composition: Use a conceptual rounded cyst within a small bone block explicitly titled 岩尖病灶示意（非解剖比例）, surrounded by 5 facts. Do not create whole skull anatomy or exact skull-base localization. Show two small equal bright signal circles labelled T1 and T2.
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+STRICT: This is NOT a DDx chart. No additional disease labels, comparisons, diagnosis rows, facts, sequences, percentages, treatments, sources or citations. No invented leader labels. No empty cards. Do not add medical claims beyond supplied text. No realistic imitation patient image. All five/four facts must remain complete including qualifiers.

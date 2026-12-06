@@ -1,0 +1,10 @@
+Use case: scientific-educational. Create one polished high resolution 16:9 landscape radiology summary infographic for Taiwan radiology residents. White background, navy title, teal accent, thin coral/gold/blue borders on rounded white cards. Use original clear vector-like anatomical teaching schematics, no photorealistic fake MRI. Large Traditional Chinese and English medical terms. One meaningful anatomical diagram taking 40% of image, information hierarchy taking 60%; for DDx use two comparable anatomy drawings above two comparison columns. Focus on the key discriminators, never decorative generic body icon. Layout specifics: 兩欄同一外耳道剖面，比較寬基底多發與有蒂單發。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Exact title: 外耳道骨性病灶：Exostoses vs osteoma
+Render only these medical points (strip leading markdown list dashes but keep all wording/qualifiers):
+- Exostoses：又稱surfer’s ear，與反覆冷水暴露相關。
+- Exostoses：多發、常兩側、寬基底／環繞性骨增生。
+- Exostoses：可造成不同程度外耳道狹窄。
+- Osteoma：典型單側、單發、局部有蒂（pedunculated）。
+Footer exact: 示意圖・教學摘要・醫師覆核前草稿
+Footer small: 來源與逐項引用見同名 Markdown 圖稿
+Do not invent medical facts, statistics, age ranges, therapeutic advice, anatomical labels beyond necessary diagram labels. Do not repeat title words as empty decoration. No text truncation or misleading arrows.

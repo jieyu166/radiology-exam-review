@@ -1,0 +1,37 @@
+{
+  "id": "fabry-disease-pulvinar",
+  "source_sha256": "e230f3e0dc83376a471b693e44a3b6da0997ea190fe373e6734f68dc395911ff",
+  "draft": "vault/concept-rewrites/fabry-disease-pulvinar.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "pulvinar特徵與病理集中",
+    "罕見率與常見WMH並列"
+  ],
+  "uncertainties": [
+    "pulvinar pathognomonic重大疑義",
+    "女性健康帶因與嬰兒皮疹時序",
+    "中風/LVH不同分母",
+    "內分泌無梗塞與CTMR時序概括"
+  ],
+  "coverage_notes": [
+    "全部基因機轉 → 開頭",
+    "3%80%所有核團CTMR → 第一節",
+    "15–30%MRS血管 → 第二節",
+    "完整DDx → 第三節",
+    "全部年齡比例臨床zebra治療 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

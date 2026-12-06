@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：傳統型骨肉瘤 Conventional osteosarcoma
+圖中文字逐字：
+髓內起源；常見長骨 Metaphysis
+侵襲性骨破壞與 osteoid 基質
+可見 sunburst／Codman triangle
+檢查皮質破壞與軟組織延伸
+MRI 涵蓋全骨，尋找 skip lesion
+構圖：五簡潔卡；長骨簡圖標 Metaphysis、不翻中文。病灶髓內並向骨外穿出。骨膜反應只用兩個局部形態小剖面，sunburst細放射骨針、Codman為骨表面抬起的三角骨膜。全骨MRI用抽象長骨主病灶與分開小skip點。
+頁腳逐字：示意圖｜內容待醫師覆核

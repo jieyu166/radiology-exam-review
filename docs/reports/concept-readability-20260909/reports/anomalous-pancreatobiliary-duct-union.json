@@ -1,0 +1,20 @@
+{
+  "id": "anomalous-pancreatobiliary-duct-union",
+  "source_sha256": "5c27d27ffa717fadb714bd692abc7605ff1cdb4cbcafe5817abd47267a9b9b0c",
+  "draft": "vault/concept-rewrites/anomalous-pancreatobiliary-duct-union.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原研究門檻與族群、題目及管理版本詳列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整保留原獨特資料，變更閱讀順序",
+    "未新增處置或研究數值"
+  ]
+}

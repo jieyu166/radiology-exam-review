@@ -1,0 +1,49 @@
+{
+  "id": "acute-interstitial-pneumonia",
+  "source_sha256": "c93eeafd5930c0678598ccd5179a10bf64553dc43bf97b39bc6455435165a0e9",
+  "draft": "vault/concept-rewrites/acute-interstitial-pneumonia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "第二步病程表"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "開頭、第一與第三步"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "第二步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "Summary、分期判讀、陷阱的同一組三期徵象集中在表格；DAD 與排除性診斷串成流程。"
+  ],
+  "uncertainties": [
+    "原稿稱「最終纖維化期」並直接列蜂窩肺，可能讓讀者誤認所有患者必然進展；同稿來源只寫存活者常進展纖維化。保留原分期與徵象，但是否必然出現蜂窩變化待核對。",
+    "「實變少於 GGO 且侷限依賴側」「architectural distortion 非滲出期」在原陷阱段寫得較絕對；正文保留其典型／通常語氣，分期重疊及例外需醫師核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

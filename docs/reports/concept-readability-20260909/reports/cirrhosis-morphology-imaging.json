@@ -1,0 +1,22 @@
+{
+  "id": "cirrhosis-morphology-imaging",
+  "source_sha256": "4bb1f605f212139a4b991642c281459a76e1c66517a2340db624705466c5a0da",
+  "draft": "vault/concept-rewrites/cirrhosis-morphology-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部肝段體積→第一節",
+    "膽囊窩與切跡→第二節",
+    "病因及病程差異→第三節",
+    "原題方向→第四節"
+  ]
+}

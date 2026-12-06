@@ -1,0 +1,589 @@
+[
+  {
+    "slug": "duplex-collecting-system",
+    "title": "Duplex collecting system",
+    "facts": [
+      "一側腎臟有兩套集尿系統。",
+      "完全重複：兩條輸尿管分別開口。",
+      "上極通常開口內下方，較易阻塞。",
+      "下極通常開口外上方，較易逆流。",
+      "Weigert–Meyer 法則有例外，不適用部分重複。"
+    ],
+    "sources": [
+      [
+        "Massively Dilated Lower Pole Ectopic Megaureter…An Exception to the Meyer-Weigert Rule",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7205359/",
+        "搜尋索引摘要／Introduction；直接頁面 CAPTCHA"
+      ]
+    ],
+    "composition": "Conceptual two colored parallel drainage paths from upper and lower renal moieties to bladder. Clearly color upper orange and lower teal; upper ureter opening inferomedial, lower superolateral. No invented extra branches. Caption 解剖關係示意."
+  },
+  {
+    "slug": "ectopic-ureter",
+    "title": "Ectopic ureter：沿輸尿管找開口",
+    "facts": [
+      "輸尿管開口位於正常膀胱三角區之外。",
+      "可伴重複集尿系統或同側腎發育異常。",
+      "女性陰道異位開口可造成持續滴尿。",
+      "男性常以感染或疼痛表現。",
+      "MR urography 可協助定位異位開口。"
+    ],
+    "sources": [
+      [
+        "Ectopic Ureter: Spectrum of Magnetic Resonance Imaging Findings",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127240/",
+        "搜尋索引全文；六病例系列與討論"
+      ]
+    ],
+    "composition": "Simplified kidney-to-ureter route and magnifying endpoint icon. Avoid genital anatomy; use labeled endpoint boxes 陰道 and 正常膀胱三角區 with dashed conceptual pathway, clearly not an anatomical map."
+  },
+  {
+    "slug": "ectopic-pregnancy",
+    "title": "Tubal ectopic pregnancy：影像線索",
+    "facts": [
+      "輸卵管是最常見的子宮外孕位置。",
+      "附件腫塊與卵巢分離，是重要線索。",
+      "Tubal ring：附件區環狀高回音病灶。",
+      "囊內卵黃囊或胚胎可直接支持異位妊娠。",
+      "腹腔積血須提高破裂警覺。"
+    ],
+    "sources": [
+      [
+        "Lin EP et al. Diagnostic Clues to Ectopic Pregnancy. RadioGraphics 2008;28:1661–1671. DOI 10.1148/rg.286085506",
+        "https://pubs.rsna.org/doi/10.1148/rg.286085506",
+        "期刊索引摘要／Figure 2"
+      ],
+      [
+        "Ectopic Pregnancy. Radiology 2007. DOI 10.1148/radiol.2452061031",
+        "https://pubs.rsna.org/doi/10.1148/radiol.2452061031",
+        "期刊索引圖說 Figure 1：破裂之腹腔積血"
+      ]
+    ],
+    "composition": "Simple uterus and fallopian tube diagram, small ectopic sac IN TUBE and separate normal ovary; a separate ring icon with tiny yolk sac. No fetus image or numbers. Do not show sac in ovary."
+  },
+  {
+    "slug": "endometrial-cancer-mri",
+    "title": "Endometrial carcinoma：MRI 辨識",
+    "facts": [
+      "T1：通常與肌層等訊號。",
+      "T2：通常中等訊號，較肌層亮。",
+      "增強後：腫瘤通常較肌層低強化。",
+      "DWI 高、ADC 低：支持擴散受限。",
+      "結合 T2、DWI 與增強影像評估肌層侵犯。"
+    ],
+    "sources": [
+      [
+        "Radiology–pathology correlation of endometrial carcinoma assessment on magnetic resonance imaging",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038982/",
+        "搜尋索引全文 Table 2 與影像病理段落"
+      ]
+    ],
+    "composition": "Four simple abstract uterine wall concentric cross-sections for T1 T2 contrast DWI/ADC. Tumor centered in endometrium not myometrium; simplified relative-brightness patches not fake MRI. No FIGO labels, thresholds or stages."
+  },
+  {
+    "slug": "endometrioma",
+    "title": "Endometrioma：MRI 指紋",
+    "facts": [
+      "T1 高訊號：反覆出血的內容物。",
+      "T1 抑脂後仍高訊號，與脂肪區分。",
+      "T2 shading：囊內訊號下降。",
+      "血塊可形成不強化的壁結節。",
+      "新出現強化壁結節須評估惡性轉化。",
+      "孕期蛻膜化亦可有強化結節，勿直接等同癌。"
+    ],
+    "sources": [
+      [
+        "Benign and Suspicious Ovarian Masses—MR Imaging Criteria for Characterization",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3321462/",
+        "搜尋索引全文／Figure 1"
+      ],
+      [
+        "Magnetic resonance imaging of endometriosis: a common but often hidden, missed, and misdiagnosed entity",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9453474/",
+        "搜尋索引全文 endometrioma、malignant transformation、decidualization；直接頁面 CAPTCHA"
+      ]
+    ],
+    "composition": "Three cyst schematic circles: T1 bright, T1 FS stillbright, T2 dark shaded; two small clotted vs enhancing nodule inset schematics with blood clot dark/nonenhancing, mural nodule orange. All labels from facts only."
+  },
+  {
+    "slug": "epiploic-appendagitis",
+    "title": "Epiploic appendagitis：發炎中心在腸外脂肪",
+    "facts": [
+      "緊貼結腸的卵圓形脂肪密度病灶。",
+      "Hyperattenuating ring：周邊薄高密度環。",
+      "Central dot 可反映中央靜脈血栓。",
+      "鄰近脂肪發炎常較腸壁增厚明顯。",
+      "Central dot 缺如不能排除。"
+    ],
+    "sources": [
+      [
+        "CT imaging findings of epiploic appendagitis: an unusual cause of abdominal pain. Insights Imaging 2019. DOI 10.1186/s13244-019-0715-9",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6386757/",
+        "搜尋索引全文／圖說與 PubMed 摘要 PMID30796645"
+      ]
+    ],
+    "composition": "Single colon segment and small oval fatty appendage attached outside wall. Magnified abstract circular icon fat darkgray, bright thin ring, bright centraldot. Fatstranding representedfineorange outside. No whole abdominal anatomy."
+  },
+  {
+    "slug": "fitz-hugh-curtis-syndrome",
+    "title": "Fitz–Hugh–Curtis syndrome",
+    "facts": [
+      "骨盆腔發炎相關的肝周炎。",
+      "急性期 CT 可見肝包膜動脈期強化。",
+      "常在右肝前表面呈線狀強化。",
+      "須同時檢視骨盆感染與其他腹部病因。"
+    ],
+    "sources": [
+      [
+        "Clinical Features of Fitz-Hugh-Curtis Syndrome in the Emergency Department. Yonsei Med J 2012. DOI 10.3349/ymj.2012.53.4.753",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381477/",
+        "搜尋索引全文"
+      ],
+      [
+        "Fitz-Hugh-Curtis syndrome: clinical diagnostic value of dynamic enhanced MSCT",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4499951/",
+        "搜尋索引摘要19病例，骨盆病灶及鄰近實質可有灌流變化"
+      ]
+    ],
+    "composition": "Simple liver onleft with thinorange line along superficialcapsule notintraparenchymalmass. Separate small generic pelvisicon without false connecting tract. Four factcards. No violinstringlabel unlessalreadyfact."
+  },
+  {
+    "slug": "fibromuscular-dysplasia",
+    "title": "Fibromuscular dysplasia：血管形態",
+    "facts": [
+      "非動脈粥樣硬化、非發炎性動脈疾病。",
+      "常侵犯腎、頸動脈與椎動脈。",
+      "多灶型可呈 string-of-beads 外觀。",
+      "也可伴動脈剝離、動脈瘤或血管擴張。"
+    ],
+    "sources": [
+      [
+        "Fibromuscular dysplasia: what the radiologist should know: a pictorial review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4444794/",
+        "搜尋索引摘要與圖說"
+      ]
+    ],
+    "composition": "Large single artery with alternating narrowings and bulges, explicit string-of-beads conceptual. Three organicons kidney neck posteriorcirculationabstract no falseprecisebranchmaps. Fourfactcards."
+  },
+  {
+    "slug": "gallbladder-adenomyomatosis",
+    "title": "Gallbladder adenomyomatosis：找壁內小囊",
+    "facts": [
+      "膽囊壁增厚，含 Rokitansky–Aschoff sinuses。",
+      "US：壁內小囊與高回音灶。",
+      "Comet-tail 或 twinkling artifact 提供線索。",
+      "T2／MRCP：pearl necklace sign。",
+      "關鍵是小囊位於膽囊壁內。"
+    ],
+    "sources": [
+      [
+        "Gallbladder adenomyomatosis: imaging findings, tricks and pitfalls. Insights Imaging 2017. DOI 10.1007/s13244-017-0544-7",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5359147/",
+        "搜尋索引全文／圖說"
+      ],
+      [
+        "A literature review of radiological findings to guide the diagnosis of gallbladder adenomyomatosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4814619/",
+        "搜尋索引全文／PubMed摘要PMID26902131"
+      ]
+    ],
+    "composition": "Pear-shaped gallbladdercrosssection thickwall with smallfluid cysts clearlyINSIDEwall notfloatinginlumen. Magnifiedwallpanel smallbrightdots insidewall for MR necklace. Separate comet-tail icon startsatwallpoint and fadesinward; do not fakeultrasound."
+  },
+  {
+    "slug": "esophageal-atresia",
+    "title": "Esophageal atresia：盲端與腹部氣體",
+    "facts": [
+      "鼻胃管於上段食道盲端捲曲。",
+      "腹部有氣，支持合併遠端 TEF。",
+      "腹部無氣，提示缺乏遠端氣道交通。",
+      "產前可見羊水過多與胃泡縮小或消失。",
+      "留意 VACTERL／CHARGE 相關畸形。"
+    ],
+    "sources": [
+      [
+        "Congenital anomalies of the tubular gastrointestinal tract",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9040549/",
+        "搜尋索引全文食道閉鎖段及 Gross 分型圖說"
+      ]
+    ],
+    "composition": "Single disease. Left conceptual pair of blind-ended esophageal pouches with orange tube coiling in upper pouch, gap between upper and lower. Label 食道盲端. Do NOT draw full tracheal fistula anatomy; below use two separate small stomach icons one with gas bubbles versus none, labels 有氣／無氣. Five clear cards. No numerical frequencies."
+  },
+  {
+    "slug": "esophageal-diverticula",
+    "title": "Esophageal diverticula：依位置區分",
+    "facts": [
+      "Zenker：頸段後方囊袋，側位較清楚。",
+      "Killian–Jamieson：頸段前外側囊袋，正位較清楚。",
+      "中段 traction：常與縱膈發炎牽拉相關。",
+      "Epiphrenic：遠端食道，常伴動力障礙。"
+    ],
+    "sources": [
+      [
+        "Imaging of the oesophagus: beyond cancer",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5438315/",
+        "搜尋索引全文憩室段及圖 12–14 圖說"
+      ],
+      [
+        "Esophageal diverticula: from diagnosis to therapeutic management—narrative review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9992562/",
+        "搜尋索引全文定位與病因段"
+      ]
+    ],
+    "composition": "FOUR columns compare four entities, each one simple abstract esophageal tube and appropriately located pouch. Zenker sagittal schematic with 後方 directional label, KJ frontal schematic lateralpouch explicitly 前外側. Mid traction angular tent. Distal epiphrenic rounded pouch near lowerend. Diagrams explicitly 位置概念示意. No cricopharyngeal lines needed. Print only four supplied facts."
+  },
+  {
+    "slug": "groin-hernia",
+    "title": "Groin hernia：定位與絞扼風險",
+    "facts": [
+      "Indirect：疝頸在下腹壁血管外側。",
+      "Direct：疝頸在下腹壁血管內側。",
+      "Femoral：腹股溝韌帶下方、股靜脈內側。",
+      "股疝較易嵌頓／絞扼；直接疝風險低於間接疝。",
+      "腸壁強化減弱與周圍積液，須警覺缺血。"
+    ],
+    "sources": [
+      [
+        "Ultrasound imaging for inguinal hernia: a pictorial review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9262670/",
+        "搜尋索引全文定位與直接疝風險段"
+      ],
+      [
+        "Abdominal hernias: Radiological features",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3158902/",
+        "搜尋索引全文股疝定位與風險段"
+      ],
+      [
+        "Value of CT findings to predict surgical ischemia in small bowel obstruction: A systematic review and meta-analysis",
+        "https://pubmed.ncbi.nlm.nih.gov/25850889/",
+        "PubMed 摘要全文"
+      ]
+    ],
+    "composition": "THREE COLUMN abstract landmark comparison. For indirect and direct show same vertical red inferior epigastric vessel, with medial explicitly to LEFT and lateral RIGHT on both diagrams. Indirect orange circular hernia neck right of vessel; direct neck left. Third femoral diagram: horizontal inguinal ligament at top, orange hernia below it on LEFT (medial) of blue vertical femoral vein onRIGHT. No full pelvis, bowel or 3D anatomy. Fourth fifth facts inbottom strips. Print 較 not 较."
+  },
+  {
+    "slug": "fournier-gangrene",
+    "title": "Fournier gangrene：筋膜感染範圍",
+    "facts": [
+      "會陰／外生殖器的壞死性筋膜感染。",
+      "CT 可見筋膜增厚、脂肪浸潤與積液。",
+      "軟組織氣體是線索；沒有氣體仍不能排除。",
+      "CT 協助追蹤擴散範圍及可能感染來源。"
+    ],
+    "sources": [
+      [
+        "Fournier Gangrene in Men and Women: Appearance on CT, Ultrasound, and MRI and What the Surgeon Wants to Know",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047600/",
+        "搜尋索引全文影像及無氣體診斷段"
+      ],
+      [
+        "Fournier gangrene: pictorial review",
+        "https://pubmed.ncbi.nlm.nih.gov/32342151/",
+        "PubMed 摘要"
+      ]
+    ],
+    "composition": "Single educational schematic enlarged generic soft tissue layer with thick fascia orange, gas dark circular bubbles and small blue fluid pockets along plane. Explicit 筋膜概念示意. Do not draw genitals/fullbody. Four factcards. No treatment instruction."
+  },
+  {
+    "slug": "extraadrenal-paraganglioma",
+    "title": "Extra-adrenal paraganglioma",
+    "facts": [
+      "腹部病灶可位於主動脈旁或 Zuckerkandl 器官。",
+      "通常有明顯強化，反映豐富血管。",
+      "T2 可呈高訊號，但表現並非完全一致。",
+      "可伴出血、囊性變或壞死，造成異質性。"
+    ],
+    "sources": [
+      [
+        "Pheochromocytoma and paraganglioma: imaging characteristics",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3362869/",
+        "搜尋索引全文 CT/MRI 與位置段"
+      ],
+      [
+        "Imaging of Pheochromocytoma and Paraganglioma",
+        "https://www.ncbi.nlm.nih.gov/books/NBK543223/",
+        "章節搜尋索引影像段"
+      ]
+    ],
+    "composition": "Single central orange well circumscribed lobulated nodule beside a simple vertical red aorta. No renal/mesenteric branching anatomy. Separate conceptual circles showing bright T2 and heterogeneous enhancement, precisely labels 訊號概念示意. Four concise factcards. Do notaddCarney/syndromes/saltpepperorclinicalclaims."
+  },
+  {
+    "slug": "gestational-trophoblastic-disease",
+    "title": "Hydatidiform mole：Complete vs Partial",
+    "facts": [
+      "Complete mole：宮腔內回音性組織伴多發小囊。",
+      "Complete mole：通常不見胎兒；合併雙胞胎有例外。",
+      "Partial mole：可見異常胎兒與囊性增厚胎盤。",
+      "T2 可見高訊號小囊聚集，呈葡萄串外觀。",
+      "影像須結合 β-hCG 與病理判讀。"
+    ],
+    "sources": [
+      [
+        "Gestational Trophoblastic Disease: A Multimodality Imaging Approach with Impact on Diagnosis and Management",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4122023/",
+        "搜尋索引全文葡萄胎段與圖1"
+      ],
+      [
+        "Clinical and radiological correlations in patients with gestational trophoblastic disease",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5073391/",
+        "搜尋索引全文超音波及MRI段"
+      ]
+    ],
+    "composition": "Two columns conceptual uterine cavities. Complete filled with clustered tiny vesicles nofetus. Partial with thick vesicular placenta and simple small embryonic silhouette labelled 可見胎兒. Five facts. No chromosomecounts/no staging/no fullbody, no realistic fetal defects. Preserve通常exception."
+  },
+  {
+    "slug": "heterotopic-pancreas",
+    "title": "Heterotopic pancreas：胃竇黏膜下病灶",
+    "facts": [
+      "常見於胃、十二指腸與近端小腸。",
+      "胃竇／十二指腸病灶多朝腔內生長。",
+      "病灶可呈微分葉或邊界不清。",
+      "中央臍凹與導管樣結構可提供線索。"
+    ],
+    "sources": [
+      [
+        "Insight into gastrointestinal heterotopic pancreas: imaging evaluation and differential diagnosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8531187/",
+        "搜尋索引全文胃、十二指腸及空腸段"
+      ]
+    ],
+    "composition": "One enlarged generic gastricwall cutaway raised submucosal nodule with central small dimple and tiny duct enteringit, caption 胃壁概念示意. Four facts. No whole stomach anatomy, no separate original pancreas, no enhancement numbers."
+  },
+  {
+    "slug": "henoch-schonlein-purpura",
+    "title": "IgA vasculitis：腸道影像",
+    "facts": [
+      "腸道可出現節段性水腫與環周壁增厚。",
+      "結合可觸性紫斑、腹痛、關節或腎臟線索。",
+      "須留意缺血、穿孔、阻塞或腸套疊。",
+      "腸壁增厚並非專一，須與臨床資料整合。"
+    ],
+    "sources": [
+      [
+        "Imaging of intestinal vasculitis focusing on MR and CT enterography: a two-way street between radiologic findings and clinical data",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9440973/",
+        "搜尋索引全文IgA段與影像／臨床比較表"
+      ]
+    ],
+    "composition": "One smallbowel tubular segment with clearly thickened edematous wall, one circular cutsection besideit. Four factcards with generic clinicalicons, no full abdomen. No claim diagnostic nor inevitableischemia."
+  },
+  {
+    "slug": "hydronephrosis-mimics",
+    "title": "Hydronephrosis vs Parapelvic cysts",
+    "facts": [
+      "水腎：擴張腎盞與腎盂呈分枝、彼此相通。",
+      "腎盂旁囊腫：較圓，囊腫間不相通。",
+      "囊腫可使集尿系統受壓、拉長或移位。",
+      "排泄期 CT：觀察顯影集尿系統與囊腫是否分離。"
+    ],
+    "sources": [
+      [
+        "Parapelvic cysts mimicking hydronephrosis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889270/",
+        "搜尋索引全文與圖1"
+      ],
+      [
+        "Ultrasonography of acute flank pain: a focus on renal stones and acute pyelonephritis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6177687/",
+        "搜尋索引全文parapelvic cyst段與圖12"
+      ]
+    ],
+    "composition": "Two columns simple schematic bean-shaped kidney outline. Left blue branching connected fluid spaces and pelvis down to ureter. Right several SEPARATE blue rounded cysts with thin WHITE contrast-filled calyces/pelvis weaving between them, no connection cysts to collecting system. Four textcards. Label 概念示意. No fakeCT."
+  },
+  {
+    "slug": "gastrocolic-fistula",
+    "title": "Gastrocolic fistula：異常胃結腸交通",
+    "facts": [
+      "常連接胃大彎與橫結腸。",
+      "對比劑跨越廔管進入另一腸腔，可顯示交通。",
+      "CT 協助評估廔管走向、病因及疾病範圍。",
+      "病因包括惡性腫瘤與潰瘍；仍須排除胃／結腸癌。"
+    ],
+    "sources": [
+      [
+        "Gastrocolic Fistula: An Extraordinary Gastrointestinal Fistula",
+        "https://www.gastrores.org/index.php/Gastrores/article/view/1576/1546",
+        "出版者搜尋索引全文摘要／Diagnosis／圖1"
+      ],
+      [
+        "Gastrocolic fistulas: the increasing role of aspirin",
+        "https://pubmed.ncbi.nlm.nih.gov/8475272/",
+        "PubMed摘要；1993年8例系列，不外推現今病因順位"
+      ]
+    ],
+    "composition": "Very simple separated stomach atupperleft and short horizontal haustrated transverse colon below, short orange fistula directlyconnecting stomach greatercurvature bottom edge to colon upperwall. Contrastblueflowarrow throughfistula ONLY. No smallbowel branches no fullbody. Fourfactcards."
+  },
+  {
+    "slug": "esophageal-stricture-etiology",
+    "title": "Esophageal stricture：型態比較",
+    "facts": [
+      "Peptic：常在遠端，平滑、同心漸細。",
+      "Caustic：可形成長段狹窄，須結合腐蝕劑病史。",
+      "EoE：可見多發同心環或小口徑食道。",
+      "EoE 食道攝影也可能正常。"
+    ],
+    "sources": [
+      [
+        "Barium esophagogram in various esophageal diseases: A pictorial essay",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6639862/",
+        "搜尋索引全文peptic/caustic段與圖7"
+      ],
+      [
+        "How does esophagus look on barium esophagram in pediatric eosinophilic esophagitis?",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4972850/",
+        "搜尋索引全文結果、正常/異常比較及環狀段"
+      ]
+    ],
+    "composition": "Three column schematic pink tubes onwhite Peptic smooth shortdistaltaper, Caustic long narrowing, EoE thinmultipleconcentric rings with innerlumen preserved. Four textcards, lastnormalEoE caveat bottom. No faceline no extra anatomical labels, no falsefrequencyranking."
+  },
+  {
+    "slug": "female-pelvis-cystic-lesions-location",
+    "title": "骨盆囊腫：依位置辨識",
+    "facts": [
+      "Nabothian cyst：子宮頸。",
+      "Gartner duct cyst：通常在陰道上段前外側壁。",
+      "Bartholin cyst：下段陰道口旁。",
+      "MRI 以病灶位置與鄰近器官關係協助鑑別。"
+    ],
+    "sources": [
+      [
+        "Preoperative diagnosis of cervical cystic lesions using magnetic resonance imaging: a retrospective study",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331599/",
+        "搜尋索引全文Nabothian位置段"
+      ],
+      [
+        "Magnetic resonance imaging of paraurethral and paravaginal lesion: relevant diagnoses, key findings and surgical correlation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170129/",
+        "搜尋索引全文Gartner/Bartholin定位段"
+      ]
+    ],
+    "composition": "Abstract vertical threelevel location comparison not fullanatomy. Three clear rows top 子宮頸 / middle 陰道上段 / bottom 陰道口 with simple localwallbluecysticon ineach. Keep axes 上至下 explicitly. No bladder/urethra/pelvisbones and no unrequested anatomy. Exactlyfourfacts."
+  },
+  {
+    "slug": "gastric-target-lesions",
+    "title": "Gastric bull’s-eye：中央潰瘍型病灶",
+    "facts": [
+      "黏膜下樣隆起合併中央潰瘍，可呈牛眼外觀。",
+      "Melanoma 胃轉移是典型鑑別之一。",
+      "淋巴瘤、Kaposi sarcoma 也可有類似外觀。",
+      "牛眼徵象並非專一，需結合病史與組織診斷。"
+    ],
+    "sources": [
+      [
+        "Endoscopic diagnosis of gastric metastases from malignant melanoma: systematic review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9329634/",
+        "搜尋索引全文內視鏡與bulls-eye分類段"
+      ]
+    ],
+    "composition": "One original schematic pink mucosal mound with central crater, beside topdown concentric bullseye illustration. Underneath THREE DDx labels Melanoma metastasis, Lymphoma, Kaposi sarcoma, without invented distinctions. Fourfacts. No benignGISTclaims nor percentages, no histologylabels."
+  },
+  {
+    "slug": "gi-villous-lesions",
+    "title": "Villous GI lesion：絨毛狀腫瘤",
+    "facts": [
+      "最常見於大腸；小腸病灶以十二指腸常見。",
+      "可呈向腔內突出的分葉腫塊。",
+      "MRI 可見 frond-like／菜花狀形態與血管柄。",
+      "影像無法可靠排除病灶內異型增生或癌。"
+    ],
+    "sources": [
+      [
+        "Villous Gastrointestinal Tumors: Multimodality Imaging with Histopathologic Correlation",
+        "https://pubmed.ncbi.nlm.nih.gov/30059275/",
+        "PubMed摘要全文；DOI10.1148/rg.2018170159"
+      ],
+      [
+        "What is hiding in the hindgut sac? Looking beyond rectal carcinoma",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141340/",
+        "搜尋索引全文villous段與CT/T2/增強圖說"
+      ]
+    ],
+    "composition": "Onefrondlike cauliflowerpolyp withbroadsurface and thinredvascularstalk projectingintogenericbowellumen, explicitly 形態概念示意. No histologylayerlabels or brackets. Fourfactcards. No advancedadenoma numericthresholds or specificT2signalclaims."
+  },
+  {
+    "slug": "gastric-adenocarcinoma",
+    "title": "Gastric adenocarcinoma：胃腺癌",
+    "facts": [
+      "胃最常見的惡性腫瘤。",
+      "CT 可見局部胃壁增厚、息肉狀腫塊或潰瘍。",
+      "Linitis plastica：瀰漫浸潤、胃壁僵硬且擴張度下降。",
+      "Linitis plastica 也可見於轉移癌，不能單憑外觀定原發。"
+    ],
+    "sources": [
+      [
+        "Neoplastic stomach lesions and their mimickers: spectrum of imaging manifestations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458788/",
+        "搜尋索引全文 Gastric adenocarcinoma／Metastases 段落；未重新取得全文頁"
+      ]
+    ],
+    "composition": "Four cards with simple conceptual stomach outlines: focal wall thickening, polypoid intraluminal mass, ulcer crater, and thick rigid narrow stomach. This is a single disease overview. Do not add staging or extra diagnostic labels. Do not print this composition instruction."
+  },
+  {
+    "slug": "gist-imaging",
+    "title": "GIST：胃腸道基質瘤",
+    "facts": [
+      "最常發生於胃，其次為小腸。",
+      "常見腔外生長；尋找腫塊與胃腸壁的連續性。",
+      "大型病灶較易異質，可有壞死、潰瘍或瘻管。",
+      "轉移以肝與腹膜為主；淋巴結轉移通常較少，兒童型例外。"
+    ],
+    "sources": [
+      [
+        "Gastrointestinal stromal tumors: a comprehensive radiological review",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9616766/",
+        "搜尋索引全文 Location／Growth pattern／Metastasis 段落"
+      ]
+    ],
+    "composition": "One generic cutaway stomach with an exophytic rounded mass CONTINUOUS WITH gastric wall, central degeneration, plus four large fact cards. No organ-spread arrows or unnecessary whole body anatomy. Do not print this composition instruction."
+  },
+  {
+    "slug": "giant-gastric-folds",
+    "title": "Giant gastric folds：重點鑑別",
+    "facts": [
+      "Scirrhous carcinoma：瀰漫浸潤，胃壁僵硬、擴張度下降。",
+      "Lymphoma：胃壁可明顯增厚，但通常仍可擴張。",
+      "Ménétrier disease：胃體與胃底巨大皺襞，胃竇相對保留。",
+      "外觀可重疊；需結合內視鏡、病理與臨床。"
+    ],
+    "sources": [
+      [
+        "Neoplastic stomach lesions and their mimickers: spectrum of imaging manifestations",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458788/",
+        "搜尋索引全文 Gastric adenocarcinoma／Gastric lymphoma 段落"
+      ],
+      [
+        "Ménétrier’s Disease: Its Mimickers and Pathogenesis",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4734964/",
+        "搜尋索引全文 Clinical presentation／Differential diagnosis 表"
+      ]
+    ],
+    "composition": "Three comparison columns, each simple abstract gastric cross-section. First thick rigid narrow stomach, second thick wall with capacious lumen, third enlarged folds in upper body/fundus and relatively spared distal antrum. Labels are the exact fact sentences only. Bottom fourth fact. No extra DDx. Do not print this composition instruction."
+  },
+  {
+    "slug": "extratesticular-scrotal-mass-ddx",
+    "title": "腹股溝／陰囊含脂肪腫塊 DDx",
+    "facts": [
+      "Inguinal hernia：追蹤是否經腹股溝管連續，搭配動態掃描。",
+      "True lipoma：脂肪性腫塊，與腹膜前脂肪無連續。",
+      "Liposarcoma：含脂肪腫塊若大、異質或富血流，須提高警覺。",
+      "Spermatic cord lipoma 一詞也常指延伸入管內的腹膜前脂肪。"
+    ],
+    "sources": [
+      [
+        "Spermatic Cord Lipoma—A Review of the Literature",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393947/",
+        "搜尋索引全文 Ultrasound／Computed Tomography 段落"
+      ],
+      [
+        "Gamut of Extratesticular Scrotal Masses: Anatomic Approach to Sonographic Differential Diagnosis",
+        "https://pubs.rsna.org/doi/full/10.1148/rg.220113",
+        "出版社搜尋索引全文及測驗答案"
+      ],
+      [
+        "Liposarcoma of the spermatic cord—diagnostic and therapeutic issue",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305359/",
+        "搜尋索引全文 Discussion 段落"
+      ]
+    ],
+    "composition": "Three abstract comparison cards with small conceptual yellow fat illustrations: continuous column of fat through generic canal, separate encapsulated yellow fat oval, heterogeneous yellow solid mass with red vessels. Clearly conceptual, no external genitalia needed. Fourth terminology caveat along bottom. Do not print this composition instruction."
+  }
+]

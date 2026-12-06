@@ -1,0 +1,11 @@
+Use case: scientific-educational. Generate ONE high resolution 16:9 landscape radiology educational infographic. Approved style: white background, navy headline, teal accents, thin coral/gold/blue borders on rounded white cards, large readable Traditional Chinese with English medical terms, meaningful ORIGINAL SCHEMATIC anatomical drawings (not fake photographic clinical images). This IS a SINGLE DISEASE summary: one main anatomical schematic and 4-5 concise labeled information cards. Absolutely NO additional DDx table or unrequested disease comparison.
+Title EXACT: Pelizaeus–Merzbacher disease
+Specific anatomical composition: 四格病因臨床MRI與時間軸；不增加數值。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Medical text EXACT, strip markdown dashes only:
+- 遺傳：X-linked，與PLP1異常相關。
+- 臨床：嬰兒期眼球震顫、肌張力低下，之後可見共濟失調。
+- MRI：髓鞘生成不足（hypomyelination），T2高訊號，缺乏正常髓鞘化的T1增高。
+- 觀念：連續影像呈髓鞘化持續延遲／停滯；與已成熟髓鞘脫失不同。
+Exact footer: 示意圖・教學摘要・醫師覆核前草稿
+Small footer: 來源與逐項引用見同名 Markdown 圖稿
+No unlisted medical facts, age ranges, statistics, management, classifications or unsupported labels. Every supplied qualifier must be visible. No empty cards or cells. Use diagrams for actual teaching relationships, not generic decorative icons. Avoid unrealistic anatomy and text overlap. Do not duplicate the full text in multiple panels.

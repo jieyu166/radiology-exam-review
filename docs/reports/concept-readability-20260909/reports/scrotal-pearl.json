@@ -1,0 +1,30 @@
+{
+  "id": "scrotal-pearl",
+  "source_sha256": "de70edeb1e1ba728b7f0347db76fa9384aa0a3d0eaebdafa23ce6438b8182c9f",
+  "draft": "vault/concept-rewrites/scrotal-pearl.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "epididymis與epididymal appendage名詞可能混用",
+    "tunica albuginea cyst排名比較範圍不明",
+    "filariasis與鈣化血腫一律壁或皮下定位過度概括",
+    "次級個案來源及未讀全文不可當已驗證"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "看到陰囊鈣化，先問它在哪裡、會不會移動",
+    "先把兩種膜分清楚",
+    "再看 US：亮、可能有聲影，而且可以移動",
+    "把鑑別放回解剖位置",
+    "成因與盛行率：哪些是觀察，哪些只是推測？",
+    "醫師覆核時，請特別對照三處原主張",
+    "回顧與臨床意義"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "doppler-ultrasound-physics",
+  "source_sha256": "78eb7d681040a4e471dfa678264bbf4e1300df722ff9737980aef5ec2fbdbbf5",
+  "draft": "vault/concept-rewrites/doppler-ultrasound-physics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "操作頻率變高，為何同一血流的頻移也變大？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "操作頻率變高，為何同一血流的頻移也變大？／第一步：公式同時告訴你方向與角度限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：公式同時告訴你方向與角度限制；第二步：提高頻率不是毫無代價；第三步：真血流、運動與假影需一起考慮；待核對與回顧：顯示改善不一定改變 Nyquist 限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第二步：提高頻率不是毫無代價；第三步：真血流、運動與假影需一起考慮；待核對與回顧：顯示改善不一定改變 Nyquist 限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿列提高 PRF、降低 f₀、移 baseline 緩解 aliasing；移 baseline 與改變實際取樣頻率不同，需核對雙向顯示範圍，不能聲稱它提高真實 Nyquist 上限。提高 f₀ 增頻移也不等於在所有深度都提高可偵測性，仍有穿透與雜訊取捨。[^1][^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "操作頻率變高，為何同一血流的頻移也變大？／第一步：公式同時告訴你方向與角度限制",
+      "第一步：公式同時告訴你方向與角度限制；第二步：提高頻率不是毫無代價；第三步：真血流、運動與假影需一起考慮；待核對與回顧：顯示改善不一定改變 Nyquist 限制",
+      "第二步：提高頻率不是毫無代價；第三步：真血流、運動與假影需一起考慮；待核對與回顧：顯示改善不一定改變 Nyquist 限制"
+    ],
+    "clinical_approval": false
+  }
+}

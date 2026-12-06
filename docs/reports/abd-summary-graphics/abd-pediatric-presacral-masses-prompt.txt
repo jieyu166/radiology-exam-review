@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Presacral cystic masses：DDx 線索
+圖中文字逐字：
+Teratoma：注意脂肪、鈣化與囊實成分。
+Anterior meningocele：尋找硬膜囊交通，訊號隨 CSF。
+Tailgut cyst：常多房，內容可含黏液。
+MRI 同時評估薦骨缺損與鄰近結構。
+構圖：三欄局部符號，混合囊內黃色脂肪白鈣點；藍液囊細頸連藍硬膜囊線；多房液囊。第四句底部，不畫完整薦骨解剖或真MRI。
+頁腳逐字：示意圖｜內容待醫師覆核

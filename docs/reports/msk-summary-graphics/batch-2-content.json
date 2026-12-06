@@ -1,0 +1,541 @@
+{
+  "do-not-touch-bone-lesions": {
+    "title": "do-not-touch-bone-lesions｜圖稿暫緩",
+    "hold": "涵蓋多種骨病灶與處置條件，不能把 do-not-touch 標籤直接套用全部表現；保留分疾病筆記覆核。"
+  },
+  "elbow-ossification-centers": {
+    "title": "elbow-ossification-centers｜圖稿暫緩",
+    "hold": "骨化中心時序與年齡變異的解剖教材，非單一疾病／常見 DDx；需多年齡正常圖譜。"
+  },
+  "elbow-us-anatomy": {
+    "title": "elbow-us-anatomy｜圖稿暫緩",
+    "hold": "多區域超音波定位與探頭切面，需真實標準切面對照，不適合單張疾病圖。"
+  },
+  "fracture-terminology": {
+    "title": "fracture-terminology｜圖稿暫緩",
+    "hold": "跨形態、機轉、開放性等不同分類軸的名詞總論，單張易混淆分類層級。"
+  },
+  "knee-bone-contusion-patterns": {
+    "title": "knee-bone-contusion-patterns｜圖稿暫緩",
+    "hold": "原稿外翻／內翻、過伸與內外側挫傷分布對應有疑義，須先逐題核對受力方向後再製圖。"
+  },
+  "lateral-ankle-ligaments": {
+    "title": "lateral-ankle-ligaments｜圖稿暫緩",
+    "hold": "多韌帶三維走行與損傷順位的解剖筆記，需與實際切面核對；本輪暫緩。"
+  },
+  "marfan-syndrome": {
+    "title": "marfan-syndrome｜圖稿暫緩",
+    "hold": "原稿混用 1996 major/minor 與 2010 revised Ghent、手術門檻亦需更新；須先釐清診斷版本與跨器官範圍。"
+  },
+  "medial-meniscus-attachment": {
+    "title": "medial-meniscus-attachment｜圖稿暫緩",
+    "hold": "深淺層 MCL、root、meniscotibial 與三聯徵混合；需分切面解剖教材，且原稿簡化活動度／受傷關係待覆核。"
+  },
+  "discoid-meniscus": {
+    "title": "Discoid meniscus｜盤狀半月板",
+    "points": [
+      "形態：半月板較寬、較厚",
+      "分布：外側較常見",
+      "MRI：連續切面 bow-tie 持續",
+      "同時評估：撕裂與周邊不穩定"
+    ],
+    "source": "[Discoid meniscus: current concepts](https://pmc.ncbi.nlm.nih.gov/articles/PMC7407869/)；[Discoid lateral meniscus: importance, diagnosis, and treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC7550551/)",
+    "qualifier": "MRI 切片厚度影響 bow-tie 數量；不放單一寬度或切片數當普遍診斷門檻。不完整型可能不符合典型形態。",
+    "layout": "Four cards. Top-down conceptual normal crescent versus broader discoid meniscus. Do not draw a solid disc as every discoid type; label examples schematic. No full knee anatomy or measurements.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-8cff313d-cdb3-447c-82da-12d7442679ab.png",
+    "qa": "已逐字讀回四欄：較寬較厚、外側、持續 bow-tie、撕裂與周邊不穩定。形態採不完整型概念示意；bow-tie 為概念圖，非真實 MRI 訊號圖。未含量測門檻。AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "dish": {
+    "title": "DISH｜瀰漫性特發性骨肥厚",
+    "points": [
+      "前外側：流動狀骨化橋接",
+      "典型標準：跨至少 4 個連續椎體",
+      "椎間盤高度相對保留",
+      "周邊 enthesopathy；SIJ 也可骨橋"
+    ],
+    "source": "[Eshed. Imaging Characteristics of DISH: More Than Just Spinal Bony Bridges. Diagnostics 2023;13:563](https://pmc.ncbi.nlm.nih.gov/articles/PMC9914876/)",
+    "qualifier": "傳統 Resnick 診斷條件與現代 CT 可見 SIJ 橋接有差異；不能把 SIJ 必正常寫成絕對。避免將 DISH 與 SpA 僅靠單一徵象區分。",
+    "layout": "Exactly four cards. A simplified side view of four vertebral bodies with preserved blue disc gaps and flowing ossification along ANTERIOR outside only. Label anterior 前側, place thick bridge outside bodies. Other cards simple icons, not precision pelvis anatomy.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-c6a23a68-343d-488f-8c3b-3d30e66c96e3.png",
+    "qa": "四欄文字讀回正確；前側標示與椎體前緣流動骨化相符，至少四椎體、椎間高度保留。周邊附著點及 SIJ 使用概念示意，未宣稱 SIJ 正常。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "enchondromatosis": {
+    "title": "Enchondromatosis｜Ollier 與 Maffucci",
+    "points": [
+      "共同：多發髓內 enchondromas",
+      "Ollier：分布常不對稱",
+      "Maffucci：合併軟組織血管病灶",
+      "Phleboliths：Maffucci 的線索"
+    ],
+    "source": "[Pansuriya et al. Enchondromatosis: insights on the different subtypes](https://pmc.ncbi.nlm.nih.gov/articles/PMC2907117/)",
+    "qualifier": "新生疼痛、成長或侵襲性表現須醫師評估，未放固定惡變率；原稿 cartilage cap 厚度不宜套用髓內 enchondroma。",
+    "layout": "Exactly four cards; schematic longitudinal bones with multiple pale lobulated lesions INSIDE marrow, soft tissue blue vascular nodules outside bone only in Maffucci example, small white calcified dots within these nodules. No extra bone projections.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-543804c4-90b2-4859-aed8-edb797f979ff.png",
+    "qa": "四欄讀回正確；軟骨病灶位於骨髓內，Maffucci 藍色血管病灶在骨外軟組織，phleboliths 在血管病灶內。Ollier 示意病灶數不對稱；為概念骨形非解剖側別比較。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "erosive-osteoarthritis": {
+    "title": "Erosive OA｜侵蝕性骨關節炎",
+    "points": [
+      "分布：DIP、PIP 為主",
+      "中央侵蝕：gull-wing 外觀",
+      "合併：骨贅與關節間隙變窄",
+      "MCP 通常相對保留"
+    ],
+    "source": "[Radiographic Findings of Inflammatory Arthritis and Mimics in the Hands. Diagnostics 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9498090/)",
+    "qualifier": "Gull-wing 並非絕對專一；需與 PsA 等臨床及分布合併評估。",
+    "layout": "Four cards. One enlarged conceptual interphalangeal joint with CENTRAL joint-surface erosions and small marginal osteophytes. No full hand or arrows to unverified joint names. Do not use marginal-only erosions to illustrate gull-wing.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-039db47b-6720-4624-9611-90f5765e0534.png",
+    "qa": "第一版中央侵蝕表達不佳，未收錄；第二版已移除中央軟骨覆蓋與紅色關節內組織，改中央關節骨面缺損、周邊骨贅。四欄文字正確，為放大概念示意。採第二次生成版存為 selected v1；exact edit prompt 另存。AI 視覺 QA 通過，待醫師覆核。",
+    "image": "vault/summary-graphics/images/msk-erosive-osteoarthritis-v2.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-9f3b2761-0c3b-4995-9371-c12293577448.png"
+  },
+  "ewing-sarcoma-family": {
+    "title": "Ewing sarcoma｜骨病灶重點",
+    "points": [
+      "骨破壞：permeative 溶骨",
+      "骨膜反應：可見 onion-skin",
+      "常伴明顯骨外軟組織腫塊",
+      "MRI：評估骨髓與骨外範圍"
+    ],
+    "source": "[Diagnosis and treatment of Ewing sarcoma of the bone: a review article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366541/)",
+    "qualifier": "限骨 Ewing 影像，不涵蓋完整 ESFT／分子分類；onion-skin 不專一也非每例具備。原稿 neural crest 起源之絕對描述未採用。",
+    "layout": "Use a clean 2 by 2 grid, one exact text card per point. Simple conceptual diagrams only, avoid precise pointers.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-5427dc06-4181-4b4e-9084-c12f6800769b.png",
+    "qa": "四欄文字讀回相符；骨破壞、分層骨膜反應、骨外腫塊位置清楚。MRI 欄為繪製概念圖與掃描器圖示，非病例。未加入 ESFT 分類或診斷絕對值。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "facet-joint-osteoarthritis": {
+    "title": "Facet joint OA｜小面關節退化",
+    "points": [
+      "關節間隙變窄",
+      "骨贅、硬化與關節突肥厚",
+      "CT：骨性變化較清楚",
+      "MRI：積液與關節旁囊腫"
+    ],
+    "source": "[Osteoarthritis of the spine: the facet joints](https://pmc.ncbi.nlm.nih.gov/articles/PMC4012322/)；[Facet joint syndrome: from diagnosis to interventional management](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206372/)",
+    "qualifier": "影像退化程度不能直接證實疼痛來源；囊腫／積液並非每例皆有。",
+    "layout": "Four clean cards with a generic two-surface synovial joint schematic explicitly as enlarged detail, no full vertebral anatomy. CT/MRI conceptual icons no fake scans.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-3ca12d94-21f9-4978-9f76-7338eff89272.png",
+    "qa": "四項文字讀回正確；狹窄、骨贅、骨性 CT 與軟組織 MRI 分工相符。關節圖為通用滑膜關節放大概念，不可當成脊椎切面定位教材。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "fibrous-dysplasia": {
+    "title": "Fibrous dysplasia｜纖維異常增生",
+    "points": [
+      "髓內膨脹：ground-glass 基質",
+      "病灶邊界：可見硬化 rind",
+      "近端股骨：可呈 shepherd’s crook",
+      "MRI 訊號多變，回看 X 光／CT"
+    ],
+    "source": "[FD/MAS international consortium consensus. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6567644/)；[Fibrous dysplasia for radiologists: beyond ground glass bone matrix](https://pmc.ncbi.nlm.nih.gov/articles/PMC6269335/)；[Benign incidental do-not-touch bone lesions. BJR](https://academic.oup.com/bjr/article/96/1142/20211334/7468191)",
+    "qualifier": "基質可呈透亮、硬化或混合；並非所有病灶皆 ground-glass 或有 rind。軟組織腫塊須進一步評估，不能以典型名稱直接判良性。",
+    "layout": "Four cards. First simple bone longitudinal cut with intramedullary hazy matrix and expanded smooth contour. Third stylized proximal femur with varus neck bowing, no angles.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-fb7c3c0a-c6c7-460d-9646-a2bced68e0bd.png",
+    "qa": "四欄文字相符；髓內 ground-glass、邊緣硬化與股骨內翻彎曲採概念圖。rind 箭頭指向外緣帶區，非量測點；右欄為繪製訊號對照，非病例。保留可見／多變限定。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "epiphyseal-bone-tumors": {
+    "title": "Epiphyseal lesions｜三個代表 DDx",
+    "points": [
+      "Chondroblastoma：較年輕；常有硬化緣",
+      "GCT：骨骼成熟；偏心延至關節下",
+      "Clear cell chondrosarcoma：較年長；可貌似良性",
+      "年齡＋位置＋邊緣；影像有重疊"
+    ],
+    "source": "[Chondroblastoma and clear cell chondrosarcoma: radiological and MRI characteristics](https://pubmed.ncbi.nlm.nih.gov/11828329/)；[Imaging of giant cell tumor of bone](https://pmc.ncbi.nlm.nih.gov/articles/PMC2989147/)；[Chondroblastoma follow-up series](https://pmc.ncbi.nlm.nih.gov/articles/PMC4799312/)；[Clear-cell chondrosarcomas](https://pmc.ncbi.nlm.nih.gov/articles/PMC7754112/)",
+    "qualifier": "選三個代表，不是完整骨骺病灶清單；年齡與硬化緣非排除條件。CCCS 可與 chondroblastoma 重疊，仍須組織診斷。",
+    "layout": "Three side-by-side disease cards and bottom fourth caution strip. Schematic bone ends: chondroblastoma small epiphyseal lesion with rim; GCT larger eccentric lytic lesion abutting subchondral bone without thick rim; CCCS subtle epiphyseal lesion with rim allowed. No open growth plate in adult examples; no age numbers.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-d027e887-3441-4d86-b9c1-0bfe6fc51984.png",
+    "qa": "三個代表 DDx 與底部限制讀回相符；GCT 偏心延至關節下、另兩例較小且邊緣清楚。無硬性年齡門檻或排除規則。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "forearm-fracture-dislocation-eponyms": {
+    "title": "Forearm injury｜三種骨折脫位",
+    "points": [
+      "Monteggia：尺骨骨折＋橈骨頭脫位",
+      "Galeazzi：橈骨幹骨折＋DRUJ 脫位",
+      "Essex-Lopresti：橈骨頭骨折＋IOM＋DRUJ 損傷",
+      "前臂骨折：連帶檢查肘與腕"
+    ],
+    "source": "[What’s in a name? Upper extremity fracture eponyms (Part 1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4519440/)；[A Historical Perspective on the Essex-Lopresti Injury](https://pmc.ncbi.nlm.nih.gov/articles/PMC4157731/)",
+    "qualifier": "IOM＝骨間膜；DRUJ＝遠端橈尺關節。選經典三種，未涵蓋所有 variants。另一 2020 locker review 文字曾把 Galeazzi 遠端脫位寫為 radial head，故本稿採獨立交叉來源。",
+    "layout": "Three comparison columns and bottom fourth check strip. Each column schematic parallel ulna and radius, elbow at top wrist bottom, clearly label 尺骨 and 橈骨. Radius has small round proximal head and broad distal end; ulna has broad hooked proximal olecranon and small distal head. Monteggia break ULNA upper shaft and radial HEAD misalignment, not radial shaft break. Galeazzi break RADIUS lower shaft and widened distal radioulnar joint only. Essex radial HEAD broken, dotted torn interosseous membrane, distal radioulnar widening. No extra labels except bone names and 肘／腕; no invented severity scales.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-3311b2d7-e82d-485a-a712-96b67b9584ad.png",
+    "qa": "逐欄確認尺／橈骨標籤、近端橈骨頭與遠端橈骨增寬相符；Monteggia 尺骨折＋橈骨頭脫位、Galeazzi 橈骨幹折＋DRUJ、Essex 橈骨頭折＋IOM＋DRUJ 正確。共用於兩篇，未見側別錯位。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "forearm-fracture-dislocation": {
+    "title": "Forearm fracture-dislocation｜共用比較圖",
+    "shared": "forearm-fracture-dislocation-eponyms",
+    "reason": "與 eponyms 原稿重複的 Monteggia／Galeazzi／Essex-Lopresti 核心比較；共用成品，各保留題目連結。"
+  },
+  "gamekeeper-thumb": {
+    "title": "Thumb UCL injury｜Gamekeeper／Skier thumb",
+    "points": [
+      "部位：拇指 MCP 尺側副韌帶",
+      "US／MRI：評估連續性與移位",
+      "X 光：檢查近端指骨基底撕脫",
+      "Stener：斷端移至 adductor aponeurosis 淺側"
+    ],
+    "source": "[Ultrasound versus MRI in evaluation of thumb MCP joint](https://pmc.ncbi.nlm.nih.gov/articles/PMC10668926/)；[Thumb ultrasound: Technique and pathologies](https://pmc.ncbi.nlm.nih.gov/articles/PMC5036340/)",
+    "qualifier": "Gamekeeper 原指慢性、skier 常指急性；本圖聚焦共同 UCL 評估。避免原稿外尺方向誤詞、不放絕對治療門檻。此為拇指，與肘 UCL 不共用。",
+    "layout": "Four cards. Generic thumb MCP ulnar-side close-up only, no whole hand. Fourth Stener card use a clean layered schematic: beige metacarpal head left, proximal phalangeal base right, navy ligament attached to left bone and torn off right bone, retracted torn stump ABOVE thin teal adductor aponeurosis layer. Label 淺側 above and 深側 below, so aponeurosis is interposed between stump and distal attachment. Do not add medial/lateral force arrows. Other cards use simple icons, no treatment symbols.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-c658aa1e-9a40-490e-95a6-2c85d290e75a.png",
+    "qa": "首版誤畫類肘三骨關節已拒用；第二版改手部定位及單一近端指骨基底撕脫示意。Stener 斷端繞 aponeurosis 邊緣至淺側，未穿透完整層，深淺標示相符。 AI 視覺 QA 通過，待醫師覆核。",
+    "image": "vault/summary-graphics/images/msk-gamekeeper-thumb-v2.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-6801a828-a679-4d7c-8c37-12c80ff41422.png"
+  },
+  "giant-cell-tumor-tendon-sheath": {
+    "title": "Localized TGCT｜腱鞘巨細胞瘤",
+    "points": [
+      "位置：腱鞘旁實質腫塊",
+      "MRI：常含 T1／T2 低訊號",
+      "Hemosiderin：可見 blooming",
+      "對比增強：實質部分可強化"
+    ],
+    "source": "[Soft Tissue Masses of the Hand: A Review of Clinical Presentation and Imaging Features](https://pmc.ncbi.nlm.nih.gov/articles/PMC9955517/)",
+    "qualifier": "限 localized TGCT；T2 可不均，blooming 並非必見，尤其局限型。未採原稿惡變百分比。",
+    "layout": "Four cards. Tendon as parallel white fibers with adjacent brown lobulated solid mass. MRI signs abstract dark shapes labeled only provided heading, blooming dark focus appears larger/fuzzy on GRE schematic. No fake scan.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-6e05acb4-26d9-4f50-b235-306f1250cca9.png",
+    "qa": "腱鞘旁實質結節、T1/T2低訊號、GRE blooming及強化四欄相符，繪製截面非真實影像。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "giant-cell-tumor": {
+    "title": "GCT of bone｜骨巨細胞瘤",
+    "points": [
+      "多見於骨骼成熟者",
+      "偏心溶骨：骨骺／幹骺端",
+      "可延至關節下；常缺硬化緣",
+      "局部可侵襲；MRI 評估範圍"
+    ],
+    "source": "[Purohit and Pardiwala. Imaging of giant cell tumor of bone](https://pmc.ncbi.nlm.nih.gov/articles/PMC2989147/)",
+    "qualifier": "部分病灶可中心性／有硬化緣；侵襲影像不等於惡性 GCT。未將 fluid-fluid level 當惡性指標。",
+    "layout": "Four cards. Simple adult long bone end with large eccentric lytic lesion abutting subchondral plate, no open physis. Outline articular cartilage preserved, no cartilage matrix dots. MRI extent a conceptual overlay, not fake clinical scan.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-96c2a6b1-c447-41ba-9efb-bf63c0eaeddf.png",
+    "qa": "第一版多畫骨內藍色關節面且箭頭向上，已拒用；第二版移除假關節面，箭頭改向真正遠端關節下。四欄文字正確、骨骼成熟無開放生長板。採第二次生成版為 selected v1。AI 視覺 QA 通過，待醫師覆核。",
+    "image": "vault/summary-graphics/images/msk-giant-cell-tumor-v2.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-71fcd2e6-5d4f-4cf6-85f4-c88d465959a7.png"
+  },
+  "foot-ankle-soft-tissue-masses": {
+    "title": "Foot／ankle masses｜三個常見線索",
+    "points": [
+      "Ganglion：液體訊號；中央不強化",
+      "Lipoma：跟隨脂肪訊號並受抑制",
+      "Plantar fibromatosis：沿足底筋膜；低訊號帶",
+      "定位＋訊號＋強化；非單徵象定論"
+    ],
+    "source": "[MRI imaging of soft tissue tumours of foot and ankle](https://pmc.ncbi.nlm.nih.gov/articles/PMC6546775/)；[Review of Soft Tissue Masses of Foot and Ankle: MRI Features](https://pmc.ncbi.nlm.nih.gov/articles/PMC10211414/)",
+    "qualifier": "三個代表良性外觀，不是全部足踝 DDx。Ganglion 出血可改變訊號；纖維瘤 T2 可變。非典型、成長或侵襲性表現須另外評估。",
+    "layout": "Three columns with one illustrative icon each: simple blue fluid cyst, yellow fat nodule plus dark suppressed icon, flat sole silhouette with fibrous nodule on plantar fascia. Fourth caution strip. No fake MRI, no quantitative chart.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-72e5163e-c112-4b97-b432-b1fb7f308a65.png",
+    "qa": "三代表囊腫／脂肪／足底筋膜腫塊位置、訊號文字相符；圖為定位概念，不指定精確筋膜束。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "hand-bone-tumors": {
+    "title": "Hand bone lesion｜髓內或骨表面",
+    "points": [
+      "Enchondroma：髓內軟骨病灶",
+      "可呈膨脹、皮質變薄",
+      "BPOP／Nora：骨表面骨化腫塊",
+      "通常不與髓腔相通；仍有例外"
+    ],
+    "source": "[Benign Hand Tumors (Part I): Cartilaginous and Bone Tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC8984707/)；[Hand tumors](https://pmc.ncbi.nlm.nih.gov/articles/PMC11164264/)；[BPOP of the Hand: A Report of an Atypical Case and Current Concepts](https://pmc.ncbi.nlm.nih.gov/articles/PMC10946818/)",
+    "qualifier": "縮限 enchondroma 與 BPOP 定位比較，不涵蓋全部手部腫瘤。少數 BPOP 外觀非典型，影像不能取代組織診斷。",
+    "layout": "Two columns, two supplied points each. Left cutaway simple phalanx with expanded INTRAMEDULLARY lobulated cartilage lesion thin cortex. Right phalanx with external ossified surface lump sitting on intact continuous native cortex separating it from marrow. Not a marrow-connected osteochondroma; no extra labels.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-b238cade-ef2a-4a7b-91ea-0ee5bff18fbe.png",
+    "qa": "左髓內病灶膨脹、右骨表面腫塊與完整底部皮質隔開，符合兩病灶定位比較，保留通常與例外。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "gout-imaging": {
+    "title": "Gout｜痛風影像重點",
+    "points": [
+      "X 光：punched-out erosion＋overhanging edge",
+      "晚期可見 tophi；關節間隙較晚受損",
+      "US：軟骨表面 double-contour sign",
+      "DECT：尿酸鹽沉積；留意偽影"
+    ],
+    "source": "[Radiographic Findings of Inflammatory Arthritis and Mimics in Hands](https://pmc.ncbi.nlm.nih.gov/articles/PMC9498090/)；[2015 ACR/EULAR Gout classification criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4602275/)；[Dual-energy CT in gout review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5355369/)",
+    "qualifier": "急性或早期 X 光與 DECT 可陰性；double contour 有 mimics，色碼也不是單獨確診。無高尿酸一定痛風等推論。",
+    "layout": "Four cards, first enlarged bone cortex with punched-out juxta-articular defect and overhanging lip. Third simple cross-section: beige bone at bottom, BLUE HYALINE CARTILAGE layer above, white urate deposit strip ON TOP surface of blue cartilage, not within cartilage. Fourth abstract DECT colored deposits, no real-looking scan.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-c836faaf-6cc0-459b-9c7e-5f83a34a0ca9.png",
+    "qa": "侵蝕與overhanging edge、tophi、軟骨表面尿酸鹽沉積位置正確；DECT為色彩概念並註偽影，非診斷保證。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "femoroacetabular-impingement": {
+    "title": "femoroacetabular-impingement",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "femoroacetabular-impingement",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-femoroacetabular-impingement.md",
+      "image": "vault/summary-graphics/images/msk-femoroacetabular-impingement-v1.png",
+      "qa": "股骨頭頸凸起與髖臼過度覆蓋分別畫於股骨側／髖臼側；4段形態與syndrome限制已讀回。"
+    }
+  },
+  "glenoid-labral-lesions": {
+    "title": "glenoid-labral-lesions",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "glenoid-labral-lesions",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-glenoid-labral-lesions.md",
+      "image": "vault/summary-graphics/images/msk-glenoid-labral-lesions-v2.png",
+      "qa": "v1 en-face混入內外側標籤，v2移除並補Perthes裂隙示意；骨膜破裂／完整與ALPSA內移、Buford前上缺如及MGHL已讀回。"
+    }
+  },
+  "hand-wrist-soft-tissue-masses": {
+    "title": "hand-wrist-soft-tissue-masses",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "hand-wrist-soft-tissue-masses",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-hand-wrist-soft-tissue-masses.md",
+      "image": "vault/summary-graphics/images/msk-hand-wrist-soft-tissue-masses-v1.png",
+      "qa": "囊性／腱鞘旁實質／皮下角質／脂肪四種局部示意與5段限定文字已讀回；未畫成MRI真實病例。"
+    }
+  },
+  "hcc-bone-metastasis": {
+    "title": "HCC bone metastasis｜肝癌骨轉移",
+    "points": [
+      "常呈溶骨性病灶",
+      "可伴膨脹性軟組織腫塊",
+      "可富含血管並明顯強化",
+      "骨掃描可能低估純溶骨病灶"
+    ],
+    "source": "[Radiographic characteristics of bone metastases from HCC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3687457/)；[Bone metastases in HCC: an emerging issue](https://pubmed.ncbi.nlm.nih.gov/24357055/)",
+    "qualifier": "原概念所含本機病例細節不納入圖文或研究查詢。富血管溶骨病灶非 HCC 專一；骨掃描陰性不能排除，亦非全病例皆陰性。",
+    "layout": "Four cards with generic bone lytic defect, external mass, red fine vascular branches inside mass, simple scintigraphy icon with small low-signal lesion. No specific patient or organ case data; no fake scan.",
+    "image": "vault/summary-graphics/images/msk-hcc-bone-metastasis-v2.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-67ca98ca-66ee-466e-bf15-2c273c649ed8.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-a6b0d653-5f60-4143-84b5-150333165dab.png",
+    "qa": "修訂版移除全身骨骼與錯位放大連線；四欄溶骨、膨脹軟組織、富血管及骨掃描低估限制正確。掃描器為概念圖，無偽造 uptake。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "hemophilic-arthropathy": {
+    "title": "Hemophilic arthropathy｜血友病關節病變",
+    "points": [
+      "反覆 hemarthrosis → 滑膜增生",
+      "Hemosiderin：GRE／SWI blooming",
+      "軟骨損傷、侵蝕與軟骨下囊腫",
+      "膝部可見骨骺增大、髁間窩變寬"
+    ],
+    "source": "[The Progression of Hemophilic Arthropathy: The Role of Biomarkers](https://pmc.ncbi.nlm.nih.gov/articles/PMC7583947/)；[MRI predicts 5-year joint bleeding and development of arthropathy](https://pmc.ncbi.nlm.nih.gov/articles/PMC6960460/)",
+    "qualifier": "未採原稿「不會骨贅」與固定可逆分期；晚期可合併退化骨贅。各徵象不代表每位病人依同速進展。",
+    "layout": "Four cards. First generic joint with blood in synovial space; second hemosiderin small dark foci with blooming conceptual circles. Third damaged joint cartilage and subchondral cysts inside bone. Fourth simplified distal femur with wider intercondylar notch between two condyles, no arrows to tibial plateau or quantified dimensions.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-7d8c7d58-3090-49a4-b367-d0fea9a96843.png",
+    "qa": "四欄文字正確；關節血液、滑膜增生含鐵、軟骨及軟骨下破壞、股骨髁間窩圖相符。未加入可逆分期或不會骨贅。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "hemorrhagic-mass-vs-hematoma": {
+    "title": "Hemorrhagic mass｜血腫還是腫瘤？",
+    "points": [
+      "血液訊號隨時間改變",
+      "Fluid-fluid level 不能單獨定良惡",
+      "結節狀強化：須警覺潛藏腫瘤",
+      "對照病史與變化；持續腫塊需評估"
+    ],
+    "source": "[Imaging Features of Soft Tissue Tumor Mimickers: A Pictorial Essay](https://pmc.ncbi.nlm.nih.gov/articles/PMC9514899/)；[Pitfalls in soft tissue sarcoma imaging: chronic expanding hematomas](https://pubmed.ncbi.nlm.nih.gov/28887645/)",
+    "qualifier": "外傷史不能直接排除腫瘤；慢性擴張血腫也可能模擬腫瘤，結節強化需評估而不是單憑影像確診。",
+    "layout": "Four cards; schematic oval collections with horizontal blood-fluid level, third shows definite small enhancing solid nodule along collection wall in orange, no label malignancy as certain. Fourth clock magnifying icon, no deadline.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-7fd3bac0-642b-430f-a1d1-99fb93c52b63.png",
+    "qa": "四欄文字與圖相符；fluid-fluid level 水平分層、壁上強化結節清楚，標示須警覺而非必惡性。 AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "hereditary-multiple-exostoses": {
+    "title": "HME｜遺傳性多發骨軟骨瘤",
+    "points": [
+      "多發骨表面 osteochondromas",
+      "皮質與髓腔連續相通",
+      "可伴肢體變形或長短不一",
+      "MRI：評估軟骨帽與周邊壓迫"
+    ],
+    "source": "[Hereditary Multiple Osteochondromas. GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1235/)；[Imaging of solitary and multiple osteochondromas: From head to toe](https://pubmed.ncbi.nlm.nih.gov/37778187/)",
+    "qualifier": "未放原稿偏高惡變率或單一軟骨帽厚度＝癌症；成熟後新成長、疼痛或可疑軟骨帽需醫師整體評估。",
+    "layout": "Four cards. Long bone metaphyseal EXOPHYTIC projections directed away from nearest joint, cartilage caps pale blue. Close-up must show marrow continuous into stalk and cortex continuous along external surface, no cortical barrier at stalk base. Limb lengths abstract two bars rather than full skeleton.",
+    "image": "vault/summary-graphics/images/msk-hereditary-multiple-exostoses-v2.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-06b34e73-1c28-4b5c-a2e2-2e27d829641d.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-67e6fcdd-40b4-4cc6-9f79-130ae09fa34e.png",
+    "qa": "修訂版改局部骨段，避免第一版突起朝向鄰近關節的誤導。軟骨帽、皮質與髓腔連續標線指向正確，長短不一示意清楚。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "hip-labral-tear": {
+    "title": "Hip labral tear｜髖臼唇撕裂",
+    "points": [
+      "常見位置：前上方 acetabular labrum",
+      "MRI：異常液體訊號通至表面",
+      "可伴 labrum 分離或形態異常",
+      "Paralabral cyst 是相關線索"
+    ],
+    "source": "[Magnetic resonance imaging of the hip: anatomy and pathology](https://pmc.ncbi.nlm.nih.gov/articles/PMC7571513/)；[Magnetic resonance imaging of hip joint cartilage and labrum](https://pmc.ncbi.nlm.nih.gov/articles/PMC3206516/)",
+    "qualifier": "原稿 MRA／常規 MRI 準確率來自特定舊研究，未泛化。唇內訊號與正常 sulcus 可重疊；影像撕裂不一定症狀來源。",
+    "layout": "Four cards using enlarged acetabular rim cartilage triangular labrum cross section; show bright tear reaching articular surface and blue small adjacent cyst. Avoid full pelvic landmarks or clock-face numbers; labrum at socket rim not femoral head.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-0c535aff-fd9e-4695-8372-8cbf105078d7.png",
+    "qa": "四欄讀回正確；盂唇附著於髖臼緣，裂隙達表面、移位片與外側 paralabral cyst 示意對應。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "hypertrophic-osteoarthropathy": {
+    "title": "HOA｜肥厚性骨關節病變",
+    "points": [
+      "Digital clubbing：杵狀指",
+      "長骨骨膜增生：常呈對稱",
+      "可伴關節痛與滑膜積液",
+      "次發型：注意胸腔等潛在病因"
+    ],
+    "source": "[Hypertrophic Osteoarthropathy: Clinical and Imaging Features. RadioGraphics](https://pubmed.ncbi.nlm.nih.gov/27935768/)；[Early Imaging Findings of HOA Mimicking Bone Metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9431980/)",
+    "qualifier": "原稿甲狀腺 acropachy、維生素 A 過多與靜脈功能不全應與 HOA 鑑別原因區分，不直接全部列成 HOA 病因。",
+    "layout": "Four cards. Side-view bulbous fingertip nail with no angle measurements. Two mirrored long bones with smooth periosteal layering along shafts. Joint effusion icon, chest/lung icon only not universal lung cancer declaration.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-cc4f6355-6b27-417f-8525-d4ff76790dc4.png",
+    "qa": "四欄讀回正確；杵狀指、雙側長骨骨膜新骨、關節症狀與胸腔病灶提示一致。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "infectious-myositis": {
+    "title": "Pyomyositis｜感染性肌炎重點",
+    "points": [
+      "早期：肌肉腫大與水腫",
+      "MRI：液體敏感序列高訊號",
+      "膿瘍形成：中央液體＋周邊強化",
+      "尚無膿瘍不能排除早期感染"
+    ],
+    "source": "[MRI of myositis and other urgent muscle-related disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652376/)；[MRI of musculoskeletal infections](https://pmc.ncbi.nlm.nih.gov/articles/PMC9047866/)",
+    "qualifier": "聚焦細菌性 pyomyositis，不把病毒性／寄生蟲全納單圖。水腫和周邊強化均有非感染 mimics，需臨床與必要病原評估。",
+    "layout": "Four cards; muscle fibers red, edema pale blue around fibers, intramuscular fluid oval with orange enhancing rim in third. No gas or bone infection added; no fake imaging or treatment recommendations.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-c794a623-e9c8-4995-bb10-8f026cf5c576.png",
+    "qa": "肌肉腫脹與液體敏感序列高訊號、膿瘍液體中心及周邊強化正確；未把無膿瘍當排除感染。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "intramuscular-myxoma": {
+    "title": "Intramuscular myxoma｜肌內黏液瘤",
+    "points": [
+      "肌肉內邊界清楚腫塊",
+      "MRI：T1 低、T2 高訊號",
+      "可見 fat cap／rim 與周圍水腫",
+      "可有內部或周邊強化"
+    ],
+    "source": "[Intramuscular myxoma: characteristic MR imaging features](https://pubmed.ncbi.nlm.nih.gov/11959742/)；[Surrounding muscle edema detected by MRI](https://pubmed.ncbi.nlm.nih.gov/14654917/)；[Myxomas and myxoid liposarcomas of extremities](https://pmc.ncbi.nlm.nih.gov/articles/PMC9549112/)",
+    "qualifier": "fat rim 與水腫可見於其他 myxoid 腫瘤，不能保證良性；未採原稿富血管敘述。Mazabraud 與 FD 關聯留原概念，不新增未核來源圖文。",
+    "layout": "Four cards. Pale blue oval inside red muscle fibers. Small yellow fat cap OUTSIDE upper and lower ends of oval, surrounding muscle pale edema. Signal low/high abstract icons; enhancement not zero and not solid vascular tree.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-e2d6c446-ea3c-42a8-807a-5c3e061f1964.png",
+    "qa": "肌內邊界清楚病灶、T1低/T2高、fat cap/rim與水腫、可變強化四欄正確；序列圖為示意。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "kienbock-disease": {
+    "title": "Kienböck disease｜月狀骨缺血性壞死",
+    "points": [
+      "病灶中心：lunate 月狀骨",
+      "早期 X 光可能正常",
+      "MRI：T1 低；T2 可變",
+      "進展可見硬化、塌陷與腕退化"
+    ],
+    "source": "[Recent Advances in Assessment and Treatment in Kienböck’s Disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC8836398/)；[Classification and Radiographic Characterization of Kienböck Disease](https://pubmed.ncbi.nlm.nih.gov/36244708/)",
+    "qualifier": "不將 negative ulnar variance 當必要條件；MRI 月狀骨低訊號有其他鑑別。分期／手術未納此概念圖。",
+    "layout": "Four cards. Use standalone crescent lunate-shaped bone icon without full wrist anatomy to avoid wrong carpal labeling. Normal outline then sclerotic/dark then flattened fragmented icon in last card. No radial/ulnar deviation or variance measurement.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-1ca2f9b9-8a6c-45f1-a6b0-24f5debb8f10.png",
+    "qa": "月狀骨採獨立形狀示意，未錯標相鄰腕骨；早期X光正常、T1低/T2可變及塌陷退化均讀回正確。顏色非定量硬化分級。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "kummell-disease": {
+    "title": "Kümmell disease｜延遲椎體塌陷",
+    "points": [
+      "外傷後延遲性椎體塌陷",
+      "椎體內 cleft：可含氣體或液體",
+      "CT：辨識 intravertebral vacuum",
+      "Cleft 是線索，不是單獨確診"
+    ],
+    "source": "[Kümmell’s Disease: Clarifying Mechanisms and Inclusion Criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4168653/)；[Pathogenesis of intravertebral vacuum of Kümmell disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC4950591/)",
+    "qualifier": "術語／納入標準文獻有分歧；椎體內 cleft 並非完全專一，亦不憑有氣體排除感染／腫瘤。未放固定創傷至發病時間。",
+    "layout": "Four cards. Side view of wedge-collapsed vertebral BODY. A thin horizontal dark gas cleft must be INSIDE the vertebral body with beige bone above and below, NOT in the adjacent intervertebral disc. Fluid alternate small blue cleft inset. CT conceptual grayscale icon no scan.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-689c4059-7489-443d-af56-37caf016afc6.png",
+    "qa": "延遲塌陷、椎體內氣液裂隙、CT vacuum及非單獨確診限制均讀回；裂隙位在椎體內而非椎間盤。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "langerhans-cell-histiocytosis": {
+    "title": "Skeletal LCH｜骨骼影像線索",
+    "points": [
+      "顱骨：溶骨缺損與 beveled edge",
+      "脊椎：可呈 vertebra plana",
+      "齒槽骨破壞：floating teeth",
+      "長骨溶骨：可伴骨膜反應"
+    ],
+    "source": "[Skeletal involvement in Langerhans cell histiocytosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC3781243/)；[LCH pathology imaging and treatment of skeletal involvement](https://pubmed.ncbi.nlm.nih.gov/15289942/)",
+    "qualifier": "僅骨骼 LCH 概念，不涵蓋肺／腦下垂體與全身分期；各徵象並非病理確診或所有病人都具備。",
+    "layout": "Four cards. Skull cross-section with inner/outer tables defects unequal width causing BEVELED edge, not a raised tumor. Vertebral stack with ONE flattened vertebral body and discs visible above/below. Tooth roots exposed by alveolar bone loss while teeth remain upright. Long bone lytic area with simple periosteal elevation. No mandatory full-body simultaneous disease.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-989a4b79-23f2-4376-abff-355921795be2.png",
+    "qa": "顱骨斜削邊緣、椎體扁平、齒槽骨缺損與長骨骨膜反應均在正確組織；浮牙為支持骨破壞示意。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "leukemia-skeletal-manifestations": {
+    "title": "Leukemia｜兒童骨骼影像線索",
+    "points": [
+      "X 光：骨質減少",
+      "幹骺端：透亮橫帶",
+      "可見溶骨病灶與骨膜反應",
+      "MRI：骨髓置換可呈 T1 低訊號"
+    ],
+    "source": "[Bony Lesions in Pediatric Acute Leukemia: Pictorial Essay](https://pmc.ncbi.nlm.nih.gov/articles/PMC3522339/)；[Bone marrow edema in children: chronic nonbacterial osteomyelitis and mimickers](https://pmc.ncbi.nlm.nih.gov/articles/PMC11418244/)",
+    "qualifier": "原稿 2021-156 選項有未解矛盾，仍需醫師回看題目；本圖僅可獨立佐證影像，非替題目判答案。兒童年齡／正常紅骨髓影響 T1，影像非專一。",
+    "layout": "Four cards. First generic bone with sparse trabeculae; second long bone end with transverse lucent band in METAPHYSIS above the growth plate, keep separate from normal thin physeal line. Third destructive focus and periosteal line optional examples. Fourth simple low T1 marrow rectangle contrast, no fake whole limb scan.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-41843bb7-4f67-400e-8475-3f13fda2192f.png",
+    "qa": "四欄文字讀回正確；透亮帶位於生長板幹骺側；骨髓置換T1暗於對照。MRI圖僅訊號示意，並非真實切面。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "lisfranc-injury": {
+    "title": "Lisfranc injury｜中足損傷",
+    "points": [
+      "Lisfranc ligament：C1 連至 M2 基底",
+      "Fleck sign：小撕脫骨片",
+      "檢查 M2 與 C2 對位",
+      "CT 看骨折；MRI 看韌帶"
+    ],
+    "source": "[Updates on Lisfranc Complex Injuries](https://pmc.ncbi.nlm.nih.gov/articles/PMC8702936/)；[Lisfranc fracture-dislocations: current management](https://pmc.ncbi.nlm.nih.gov/articles/PMC6667981/)；[Imaging in Lisfranc injury: systematic review](https://pubmed.ncbi.nlm.nih.gov/31368007/)",
+    "qualifier": "C1＝medial cuneiform、C2＝intermediate cuneiform、M2＝second metatarsal。X 光陰性仍不能排除；未將距離門檻直接變手術指徵。",
+    "layout": "Four cards. Use simple NONANATOMICAL labeled block diagram rather than full foot: C1 block left lower, C2 block right lower, M1 block above C1, M2 above C2. Short oblique ligament C1 lateral edge to M2 medial BASE. Fleck small detached chip in C1–M2 gap. For alignment show vertical medial edge of M2 aligned to medial edge of C2, NOT M1. Explicit tiny label 位置示意 beneath block diagram; no foot skeleton, no distances.",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-822e8dd1-5bbd-4b31-a95b-633308c773c7.png",
+    "qa": "C1至M2基底連接、fleck片位置、M2與C2同側邊緣對位皆核對正確。採位置方塊圖而非足部寫實解剖，未放無依據間距門檻。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "maisonneuve-fracture": {
+    "title": "maisonneuve-fracture",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "maisonneuve-fracture",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-maisonneuve-fracture.md",
+      "image": "vault/summary-graphics/images/msk-maisonneuve-fracture-v1.png",
+      "qa": "粗脛骨在內側、細腓骨在外側；骨折確在近端腓骨，遠端聯合與內側三角韌帶及全長片提醒讀回。"
+    }
+  },
+  "mccune-albright": {
+    "title": "McCune–Albright｜骨、皮、內分泌",
+    "points": [
+      "骨：fibrous dysplasia",
+      "皮：café-au-lait 不規則邊緣",
+      "內分泌過度功能：如性早熟",
+      "GNAS 合子後鑲嵌突變"
+    ],
+    "source": "[FD/MAS international consortium consensus. Orphanet J Rare Dis 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6567644/)",
+    "qualifier": "典型組合非要求每人完整三聯。未簡化整體疾病成女性專屬，也不把皮斑形狀獨立當成診斷；原稿診斷門檻仍需完整臨床覆核。",
+    "layout": "Four cards. Generic long bone intramedullary ground-glass expansion; isolated flat skin patch with jagged irregular border on neutral skin swatch, not child body; generic endocrine gland icon with small clock, no sexualized child or genital anatomy; mosaic cell icons with only few highlighted GNAS mutation cells, not inheritance family tree.",
+    "image": "vault/summary-graphics/images/msk-mccune-albright-v2.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-37c9379d-d360-4a4b-8548-811e528a871d.png",
+    "original_generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-2fa9f15c-a80e-4371-b079-b7919f66ca66.png",
+    "qa": "修訂第三欄為抽象內分泌圖示，去除腦下垂體及蒂，避免將典型周邊性性早熟暗示為中樞原因。FD、咖啡斑不規則邊緣、內分泌過度功能與GNAS合子後鑲嵌四點正確。AI 視覺 QA 通過，待醫師覆核。"
+  },
+  "medial-epicondyle-avulsion": {
+    "title": "medial-epicondyle-avulsion",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "medial-epicondyle-avulsion",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-medial-epicondyle-avulsion.md",
+      "image": "vault/summary-graphics/images/msk-medial-epicondyle-avulsion-v2.png",
+      "qa": "v1漏外側capitellum，v2補其與橈骨頭對位，滑車移至尺骨側；內上髁原位空缺與肱尺間碎片、4段文字讀回。"
+    }
+  },
+  "meniscal-tear-mri-signs": {
+    "title": "meniscal-tear-mri-signs",
+    "pending": true,
+    "reason": "原稿已讀；本輪精簡來源文案／製圖仍進行中，非 hold 判定。",
+    "delegated": true,
+    "manifest_override": {
+      "slug": "meniscal-tear-mri-signs",
+      "status": "generated",
+      "reason": "已讀回来源文案與圖面；待醫師覆核。",
+      "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-mri-signs.md",
+      "image": "vault/summary-graphics/images/msk-meniscal-tear-mri-signs-v1.png",
+      "qa": "桶柄中央移位與兩端連續示意、矢狀面碎片在PCL前下方，方向前左後右及ACL限制已讀回。"
+    }
+  }
+}

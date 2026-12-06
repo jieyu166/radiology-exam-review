@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: NPSLE：影像表現
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 可見新發梗塞。
+- 可見局部T2／FLAIR高訊號病灶。
+- 可見廣泛、可能可逆的白質變化。
+- 陷阱：SLE病人的腦膿瘍應考慮感染等其他病因，不直接歸為NPSLE本身。
+Layout guidance: 三格非特異表現＋免疫抑制感染鑑別底欄。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

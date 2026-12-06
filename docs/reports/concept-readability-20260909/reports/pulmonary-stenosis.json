@@ -1,0 +1,60 @@
+{
+  "id": "pulmonary-stenosis",
+  "source_sha256": "36ba177dd3907d7bcdaa37468d9948921078ed8de82dac4ea092e615509709ca",
+  "draft": "vault/concept-rewrites/pulmonary-stenosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-stenosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "阻力與噴流的兩個後果"
+    },
+    {
+      "original_section": "狹窄層次（判讀第一步：定位）",
+      "draft_destination": "valvar兩型、sub／supravalvar與分支"
+    },
+    {
+      "original_section": "續發變化與血流",
+      "draft_destination": "偏左PA、RV及MR"
+    },
+    {
+      "original_section": "關聯（症候群定位）",
+      "draft_destination": "症候群按層次排列"
+    },
+    {
+      "original_section": "判讀重點 / DDx",
+      "draft_destination": "其他PA擴大原因"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "定位到後果與例外"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "症狀及原介入情境"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原PS後jet→RV afterload因果容易誤讀，這裡分別描述狹窄造成上游負荷及下游jet；phase-contrast算壓差為估測，方法需核對。",
+    "原ASD「雙側心腔大」與前段右房室大不一致；原三要素／右PA正常皆典型而非必要條件。",
+    "原參考後有控制字元U+0001，屬原文保留未自行清除；原比例、Chen sign及治療閾值未本輪實讀更新。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

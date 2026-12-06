@@ -1,0 +1,69 @@
+{
+  "id": "torch-infection-neuroimaging",
+  "source_sha256": "7b6f15cb4daea8b942e73dd65ae7cd4b165c462b30a900f271afb699d4ecbb5d",
+  "draft": "vault/concept-rewrites/torch-infection-neuroimaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先畫鈣化分布，再看皮質與白質如何受損",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先畫鈣化分布，再看皮質與白質如何受損／待核對：比較語句與族群限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "待核對：比較語句與族群限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "先畫鈣化分布，再看皮質與白質如何受損；待核對：比較語句與族群限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "「**Toxo 鈣化通常較 CMV 少**」、「多數 TORCH 都腦室周圍鈣化」、「SWI/GRE 對鈣化最敏感」、「HSV/rubella 與非出血CMV/Toxo區分」均需核對分布及模態限制；「neurocysticercosis 為 **<30歲最常見腦鈣化原因**」尤其缺地區分母。上述原主張保留，不能當全球或每個個案的定律。[^1]\n\n先天／周產期HSV的用詞、CMV與傳播預後比例、HIV預防時點及藥物清單，需回病原專屬來源再更新。[^1]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先畫鈣化分布，再看皮質與白質如何受損／待核對：比較語句與族群限制",
+      "待核對：比較語句與族群限制；回顧",
+      "先畫鈣化分布，再看皮質與白質如何受損；待核對：比較語句與族群限制；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

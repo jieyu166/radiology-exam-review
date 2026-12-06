@@ -1,0 +1,10 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Groin hernia：定位與絞扼風險
+Print EXACTLY these facts, preserve qualifiers:
+Indirect：疝頸在下腹壁血管外側。
+Direct：疝頸在下腹壁血管內側。
+Femoral：腹股溝韌帶下方、股靜脈內側。
+股疝較易嵌頓／絞扼；直接疝風險低於間接疝。
+腸壁強化減弱與周圍積液，須警覺缺血。
+Composition: THREE COLUMN abstract landmark comparison. For indirect and direct show same vertical red inferior epigastric vessel, with medial explicitly to LEFT and lateral RIGHT on both diagrams. Indirect orange circular hernia neck right of vessel; direct neck left. Third femoral diagram: horizontal inguinal ligament at top, orange hernia below it on LEFT (medial) of blue vertical femoral vein onRIGHT. No full pelvis, bowel or 3D anatomy. Fourth fifth facts inbottom strips. Print 較 not 较.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

@@ -1,0 +1,49 @@
+{
+  "id": "cardiomyopathy-mri",
+  "source_sha256": "3c1aaf31f1c0a3daa800f4b347aff3e772428f3eda873158c07edeea55d63090",
+  "draft": "vault/concept-rewrites/cardiomyopathy-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiomyopathy-mri",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀、第一至三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "將形態、LGE與心包重複摘要整合成四步，保留題目獨有CT徵象。"
+  ],
+  "uncertainties": [
+    "原稿以心包>4 mm／鈣化直接區分constriction與restriction，未列正常厚度或其他例外；不能把厚度當充分或必要條件。",
+    "DCM全室變薄、HCM心室不擴大、GRE blooming皆鐵及各LGE一對一病因是概括；Fabry的心外膜下分布與其他原概念mid-wall描述需核對，室間隔myocarditis典型／可見變異也要分清。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

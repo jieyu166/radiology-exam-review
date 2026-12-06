@@ -1,0 +1,25 @@
+{
+  "id": "small-bowel-disease-distribution",
+  "source_sha256": "a7c8b6f82c345ed031ddab68c10288fd04f11f72c861f65b56732af6be002a20",
+  "draft": "vault/concept-rewrites/small-bowel-disease-distribution.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註定義",
+    "原題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床重點依教學路線整併"
+  ],
+  "uncertainties": [
+    "Giardia與sprue皆近端而單選題疑義",
+    "動態小腸攝影不可直接等同單次CT徵象"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "分布先縮小範圍，影像型態再區分疾病",
+    "先畫出原稿的節段表",
+    "再把近端的兩個候選分開讀",
+    "題目有兩個近端候選，不能為了答案改變疾病分布",
+    "回顧"
+  ]
+}

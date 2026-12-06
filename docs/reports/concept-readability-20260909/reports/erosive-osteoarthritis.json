@@ -1,0 +1,35 @@
+{
+  "id": "erosive-osteoarthritis",
+  "source_sha256": "b07892096e8bbdb7f2b4641772813d5d78c73d95c3d4ff0cddc38b48858e54ca",
+  "draft": "vault/concept-rewrites/erosive-osteoarthritis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "中央侵蝕及性別對照集中"
+  ],
+  "uncertainties": [
+    "至少兩關節定義範圍",
+    "1stCMC與指間erosive角色",
+    "無腫脹/侵蝕/骨鬆絕對化",
+    "人口比例分母"
+  ],
+  "coverage_notes": [
+    "全部臨床血清病理 → 第一節",
+    "全部影像MRI與兩處條件 → 第一節",
+    "六DDx及全部年齡性別 → 表",
+    "1966原始Heberden等 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

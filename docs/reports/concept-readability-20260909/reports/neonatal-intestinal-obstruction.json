@@ -1,0 +1,64 @@
+{
+  "id": "neonatal-intestinal-obstruction",
+  "source_sha256": "3b6ce7cb1b1da60b3b17b367b073b0bceec1cb93eff4f426ccdbd125f3c53bdd",
+  "draft": "vault/concept-rewrites/neonatal-intestinal-obstruction.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用平片分高位、低位，再選能回答問題的檢查",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "開場高低位問題／最後常見病因",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步平片／第二步UGI／第三步灌腸表",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "膽汁性嘔吐急症警覺／病因與影像角色／環狀胰臟概括待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿把「**十二指腸閉鎖／環狀胰臟＝double bubble、遠端無氣**」寫在同一句，未區分完全與部分阻塞。這裡保留原描述，但不將所有環狀胰臟都視為完全無遠端氣；需依實際通暢程度核對。[^2]\n\n原稿「膽汁性嘔吐須 UGI」及高／低位演算法是概括檢查路線，仍需與個案病況整合，不取代緊急評估。[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "開場高低位問題／最後常見病因",
+      "第一步平片／第二步UGI／第三步灌腸表",
+      "膽汁性嘔吐急症警覺／病因與影像角色／環狀胰臟概括待核對"
+    ],
+    "clinical_approval": false
+  }
+}

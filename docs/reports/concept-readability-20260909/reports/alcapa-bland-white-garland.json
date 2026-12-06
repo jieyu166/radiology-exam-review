@@ -1,0 +1,53 @@
+{
+  "id": "alcapa-bland-white-garland",
+  "source_sha256": "7e3c16f990529c30ddb3ba8b61ba4f94f101878e32653c0f8ccf7038dd71e2c0",
+  "draft": "vault/concept-rewrites/alcapa-bland-white-garland.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "alcapa-bland-white-garland",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第二至四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第二、五步"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "第一至三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "Summary、陷阱與臨床句依命名／側支／分流／心肌後果整併；保留嬰兒與成人全部原表現。"
+  ],
+  "uncertainties": [
+    "原稿概括以 RCA→側支→左冠→低壓 PA 描述竊血，同時寫嬰兒型側支不足；需核對不同出生後時期、肺動脈壓與側支發育下的血流條件，不能將此路徑無條件套給所有年齡。",
+    "原稿「肺動脈幹左後竇」開口位置、「肺動脈早期對比劑進入」及心內膜下鈣化等細節均僅掛同一綜述轉引 [^1]，本輪未重新讀取原文／影像；時相、模態及典型程度需覆核。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

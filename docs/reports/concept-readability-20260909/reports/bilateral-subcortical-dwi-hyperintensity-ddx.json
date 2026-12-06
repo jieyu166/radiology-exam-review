@@ -1,0 +1,35 @@
+{
+  "id": "bilateral-subcortical-dwi-hyperintensity-ddx",
+  "source_sha256": "4e79788399ec0ee1b6f6e04c0d22dbf2da96b72675e64ae5b3a8d7260e5d6b04",
+  "draft": "vault/concept-rewrites/bilateral-subcortical-dwi-hyperintensity-ddx.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "NIID招牌/臨床5句整併",
+    "典型與例外分表避免相似性直接等同"
+  ],
+  "uncertainties": [
+    "FXTAS的NIID-like DWI原稿已明示來源不支持",
+    "Alexander經典排除有late-onset例外",
+    "NIID晚期不擴及深白質的絕對序列/階段限制"
+  ],
+  "coverage_notes": [
+    "Summary4病與判讀5點完整保留",
+    "CanavanU纖維/NAA/方向與早期內囊保留、FXTAS部位、Alexander例外全部保留",
+    "來源NIID內臟/周邊/小腦旁蚓補正文",
+    "兩題原樣含自連結保留，Dataview/全部footnotes不改"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "colorectal-cancer-obstruction",
+  "source_sha256": "5b43ca29b8519ab62f02bc8f7912449b791b592918d1e12cae747e2f5211ced6",
+  "draft": "vault/concept-rewrites/colorectal-cancer-obstruction.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認分母：阻塞病人中有多少癌，與癌病人中有多少阻塞不同",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認分母：阻塞病人中有多少癌，與癌病人中有多少阻塞不同／第一步：從阻塞近端往回找短節段病灶",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：從阻塞近端往回找短節段病灶；第二步：同樣是大腸癌，左右側常見表現不同；第三步：鑑別要比較病段長度及周圍反應；第四步：阻塞嚴重度與併發症決定急迫性；待核對：醫師答案與正文比例、CTC 使用情境",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：鑑別要比較病段長度及周圍反應；第四步：阻塞嚴重度與併發症決定急迫性；待核對：醫師答案與正文比例、CTC 使用情境",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "2022-478 原題明載醫師於 2026-07-10 確認 **A. 5%**，先前改成 B. 20% 已撤回。正文仍有 10–20%／8–29%，引用也明言族群、stage IV 與「初診表現／後續併發」定義不同；本輪保留差異，不自行改答案，也不把估計稱終生風險。[^3]\n\n原稿稱 CTC 可評估阻塞近端結腸，但沒有交代急性高度阻塞、缺血或疑穿孔時的限制；此處需核對使用情境，不能當急性阻塞一律適用的檢查建議。[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認分母：阻塞病人中有多少癌，與癌病人中有多少阻塞不同／第一步：從阻塞近端往回找短節段病灶",
+      "第一步：從阻塞近端往回找短節段病灶；第二步：同樣是大腸癌，左右側常見表現不同；第三步：鑑別要比較病段長度及周圍反應；第四步：阻塞嚴重度與併發症決定急迫性；待核對：醫師答案與正文比例、CTC 使用情境",
+      "第三步：鑑別要比較病段長度及周圍反應；第四步：阻塞嚴重度與併發症決定急迫性；待核對：醫師答案與正文比例、CTC 使用情境"
+    ],
+    "clinical_approval": false
+  }
+}

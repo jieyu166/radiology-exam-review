@@ -1,0 +1,65 @@
+{
+  "id": "hepatic-tumor-blood-supply-embolization",
+  "source_sha256": "eba517d7c1565849cb449ef83817f9f878a48d505023ba5ba34987b8427f106a",
+  "draft": "vault/concept-rewrites/hepatic-tumor-blood-supply-embolization.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分血液來源與實際到達腫瘤的路線",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分血液來源與實際到達腫瘤的路線／四種原述交通",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "四種原述交通；動物研究真正描述的方向；閱片與原題的連結；待核對：動物觀察不能直接證明人類栓塞應做到哪裡；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原資料是動物肝轉移模型，不能無條件推成所有人類 HCC／轉移的唯一血流路線，更不能由「門脈重要」單獨推論 D 必錯或主動栓門脈安全。原 transhepatic arterial treatment 用語、四種交通與人類影像對應亦須核實。原官方 D、原警示與肝梗塞／膿瘍風險完整保留；需要原題與臨床證據再次核對，未新增任何栓塞指令。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分血液來源與實際到達腫瘤的路線／四種原述交通",
+      "四種原述交通；動物研究真正描述的方向；閱片與原題的連結；待核對：動物觀察不能直接證明人類栓塞應做到哪裡；回顧",
+      "閱片與原題的連結；待核對：動物觀察不能直接證明人類栓塞應做到哪裡；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

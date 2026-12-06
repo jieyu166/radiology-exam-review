@@ -1,0 +1,36 @@
+{
+  "id": "ewing-sarcoma-family",
+  "source_sha256": "28f6e84aa6e7abb32df617a599613c3dd50a3ffee94dfa60efd7ed2e6ef7f232",
+  "draft": "vault/concept-rewrites/ewing-sarcoma-family.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "家族與淋巴瘤差別集中"
+  ],
+  "uncertainties": [
+    "神經脊起源已證實與舊分類",
+    "EES不跨中線範圍",
+    "肺與FDGPET效能混合",
+    "存活/部位比例分母"
+  ],
+  "coverage_notes": [
+    "所有家族歷史及基因 → 開頭",
+    "全骨分布兩套數字及形態 → 第一節",
+    "25%成人EES → 第二節",
+    "全部模態DDx → 第三節",
+    "全部治療80%預後 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

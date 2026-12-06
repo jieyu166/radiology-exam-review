@@ -1,0 +1,322 @@
+[
+  {
+    "id": "appendix-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-appendix-anatomy-v1.png",
+    "sha256": "a13d7e548f8b5e1c3b807971d44b400f91971297e8d04d7897cc078b382eea69",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-appendix-anatomy-v1.md",
+    "asset": "asset-ac550dacd85c7b9d",
+    "source_sha256": "4cc1be458b435314217e0ae1ef1eba03901bc48bd7c2ec7e01e51a8e28b72a0a"
+  },
+  {
+    "id": "enteric-nervous-system-plexuses",
+    "image": "vault/summary-graphics/images/batch40-20260924-enteric-nervous-system-plexuses-v1.png",
+    "sha256": "94514fc991cd181473e4d9cd77977699eb824aaeab161ed457c417c5418895c7",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-enteric-nervous-system-plexuses-v1.md",
+    "asset": "asset-809e29bb0728aac5",
+    "source_sha256": "740789438345118980bcb6193dac668b64035416f849d556ba815e66b91074d8"
+  },
+  {
+    "id": "hepatic-lymphatic-drainage",
+    "image": "vault/summary-graphics/images/batch40-20260924-hepatic-lymphatic-drainage-v1.png",
+    "sha256": "14e8c9dbdea1fe64f0122649177764efc22786a0821b29fcf571ff96ae5806ba",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-hepatic-lymphatic-drainage-v1.md",
+    "asset": "asset-27672d092a098615",
+    "source_sha256": "b8a71f5f1a7a07caf9bf2d6232dfff765e4c575bd0926571a09ecbdaffec3e4e"
+  },
+  {
+    "id": "hepatic-hilum-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-hepatic-hilum-anatomy-v1.png",
+    "sha256": "0303569e421b55e86cf0467be2243fdf080158ed076bde6e78574033389cc102",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-hepatic-hilum-anatomy-v1.md",
+    "asset": "asset-a0679baf56bb138e",
+    "source_sha256": "398dbd1f6bbc575684c7a2569017573054abb376e56a66d98448dd228b4a0a12"
+  },
+  {
+    "id": "male-urethra-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-male-urethra-anatomy-v1.png",
+    "sha256": "10391a8ec0913f3665974ab95daefd3a239dac50e4cf008efb3b5545f2119f56",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-male-urethra-anatomy-v1.md",
+    "asset": "asset-c12912fe7f6ec25d",
+    "source_sha256": "15fe1d2e3626f90fae9cfcdf43762c38b14331b931fc6cfc4856670797260a54"
+  },
+  {
+    "id": "meninges-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-meninges-anatomy-v1.png",
+    "sha256": "8cadb4e330923d15bc4c5e068d7b92c596e59b7b95a597858969afe4e2901fd0",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-meninges-anatomy-v1.md",
+    "asset": "asset-99005c571ee80ae5",
+    "source_sha256": "087fe8802b80c0e3f06d79f3547860596acb5377fb93b8f572e935d9c2a02ecf"
+  },
+  {
+    "id": "lenticulostriate-arteries",
+    "image": "vault/summary-graphics/images/batch40-20260924-lenticulostriate-arteries-v1.png",
+    "sha256": "c73b2fa7a825c3ca5dd62cd8428945467d828ea1af45f86f0f2be5ae7321e94f",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-lenticulostriate-arteries-v1.md",
+    "asset": "asset-3ddfaaf99b8e481e",
+    "source_sha256": "21e3dc877c985f37e1146a75d543a3162da63b29b42e911d86dec0c9329aa5ce"
+  },
+  {
+    "id": "guillain-mollaret-triangle",
+    "image": "vault/summary-graphics/images/batch40-20260924-guillain-mollaret-triangle-v1.png",
+    "sha256": "ea706bd38ef4e4cf7eda1f899cf5c69112d96e200116f6d102f7a5e8e7873040",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-guillain-mollaret-triangle-v1.md",
+    "asset": "asset-d1846b57aadf2451",
+    "source_sha256": "a09de031e325cb07146280fba1bf2909c8b835628efb52c4ccbf14a459539253"
+  },
+  {
+    "id": "artery-of-adamkiewicz",
+    "image": "vault/summary-graphics/images/batch40-20260924-artery-of-adamkiewicz-v1.png",
+    "sha256": "8d0ea3ab0776b370568ae0bcd754a8e31a89a05fce3a94473c190379f903103d",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-artery-of-adamkiewicz-v1.md",
+    "asset": "asset-ea6d726e05e5d9b3",
+    "source_sha256": "34d37af11812bffe2cf8c3cab60eaa4b3236bfbf80378c5c88028c9f078fa173"
+  },
+  {
+    "id": "pterygopalatine-fossa",
+    "image": "vault/summary-graphics/images/batch40-20260924-pterygopalatine-fossa-v1.png",
+    "sha256": "0562f595a0b85a3db0f8403d775bc2c4a4a8421feef144adc35547d0974b9e92",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-pterygopalatine-fossa-v1.md",
+    "asset": "asset-48f9b08bce7c85c7",
+    "source_sha256": "df2d8f502a86c9a9037395c9e0578a783364dcac354be7ac0f5f458b152b0bc4"
+  },
+  {
+    "id": "superior-orbital-fissure",
+    "image": "vault/summary-graphics/images/batch40-20260924-superior-orbital-fissure-v1.png",
+    "sha256": "ccf06a752ec5141d50cd6bcb39475f8e40f7c647d540908236e61f401ed0a32c",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-superior-orbital-fissure-v1.md",
+    "asset": "asset-bb58abe8e88875e0",
+    "source_sha256": "d9ce4f82827a95fd106ba97945532345812179c6de1a25bd743f5cd3e74f87e5"
+  },
+  {
+    "id": "retropharyngeal-space",
+    "image": "vault/summary-graphics/images/batch40-20260924-retropharyngeal-space-v1.png",
+    "sha256": "318e607a7b9da85cbce6b1d9522ce97578e898a82124bc3d5702ea77d06c67d2",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-retropharyngeal-space-v1.md",
+    "asset": "asset-132b6b945c307e5a",
+    "source_sha256": "e46cb9d73cddf71efc908ef4df9c79f77bc61bd0a3766707545a426399a59024"
+  },
+  {
+    "id": "masticator-space",
+    "image": "vault/summary-graphics/images/batch40-20260924-masticator-space-v1.png",
+    "sha256": "2407b7ec3be2fed9a8338c4e00a3544c512159bcdc49160feb2e652d66dce17d",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-masticator-space-v1.md",
+    "asset": "asset-51f8cc3da008e0e7",
+    "source_sha256": "5fa59aa40d48f6f762617be7ad2d241d1fefc8203649e5eda09dbe94d3686758"
+  },
+  {
+    "id": "coracoid-process",
+    "image": "vault/summary-graphics/images/batch40-20260924-coracoid-process-v1.png",
+    "sha256": "00b6df098da1d94576f9600c7b46a6e8cdd030555107be162cac6a2767406589",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-coracoid-process-v1.md",
+    "asset": "asset-295547965bbd408b",
+    "source_sha256": "5c0b5b37e60367733f697f151e1d8ebe5893c0c5986e3836ba21162de192b816"
+  },
+  {
+    "id": "rotator-cuff-interval",
+    "image": "vault/summary-graphics/images/batch40-20260924-rotator-cuff-interval-v1.png",
+    "sha256": "910c2fb9eff9a5774f9a5d84ea7c6dfd76e3de3fd94030a7956b06675e5680bb",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-rotator-cuff-interval-v1.md",
+    "asset": "asset-0aa297ab5cf7ca83",
+    "source_sha256": "2d0b821f53abda3513dc3bd2469d2a052af5a28057a6fdc3fd0a8b4642fc6e8b"
+  },
+  {
+    "id": "talus-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-talus-anatomy-v1.png",
+    "sha256": "2a14dda9f4aa29720f51a11714c49c935f0c17726a2739e65e0b38191c947e59",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-talus-anatomy-v1.md",
+    "asset": "asset-ba586734038fa2e0",
+    "source_sha256": "aa138f7802b97c7fe38e32ab9a1d30782308ec478637918e7d838b4295c9c3f3"
+  },
+  {
+    "id": "synovial-bursa-communication",
+    "image": "vault/summary-graphics/images/batch40-20260924-synovial-bursa-communication-v1.png",
+    "sha256": "22aae7c5ab52b3298ff4d9e972e2858e9c48e8910ba0696099b4356f0f75f179",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-synovial-bursa-communication-v1.md",
+    "asset": "asset-e0656957a11ce52c",
+    "source_sha256": "fcc5d98abe391388d59267f6cc5bde013156c5eff557b337e87b080817add8d7"
+  },
+  {
+    "id": "subtle-fracture-radiographic-signs",
+    "image": "vault/summary-graphics/images/batch40-20260924-subtle-fracture-radiographic-signs-v1.png",
+    "sha256": "75f0dfae6a5fb88460d9f833cb78311b0072fb7c13681aed4b380b2c2241b9cf",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-subtle-fracture-radiographic-signs-v1.md",
+    "asset": "asset-3f64413fd6c46346",
+    "source_sha256": "fe66604ce5d0c145db9669d442d15483d26f4d5ffbc761362526a5cf3ec238c6"
+  },
+  {
+    "id": "bone-age-assessment",
+    "image": "vault/summary-graphics/images/batch40-20260924-bone-age-assessment-v1.png",
+    "sha256": "ac7bcebc21053cae9286096115fe6aefb19d6c4c7a46639d5c7493af384b37e1",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-bone-age-assessment-v1.md",
+    "asset": "asset-5547919b6a8269a7",
+    "source_sha256": "7b6c4bbd34ce8c564465ad74c6cb911367558a47f610f5ba3fea82938f50c5d9"
+  },
+  {
+    "id": "carpal-instability",
+    "image": "vault/summary-graphics/images/batch40-20260924-carpal-instability-v1.png",
+    "sha256": "3b62f4cbcdd3109022bcdc8ffb4f732d4555b75042cb4ee6e17b6864f3f67ff6",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-carpal-instability-v1.md",
+    "asset": "asset-828c2b669f4d8213",
+    "source_sha256": "17c9862853a214cdc380c4ac19ce29fe98114ee2ee01f0abe6c4df86604cdadd"
+  },
+  {
+    "id": "dbt-artifact",
+    "image": "vault/summary-graphics/images/batch40-20260924-dbt-artifact-v1.png",
+    "sha256": "80ed4f2981dec3844b9da0b4c18130f923a720f53d2b5a6f3626f081a89afd3d",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-dbt-artifact-v1.md",
+    "asset": "asset-9bda5c502770e19e",
+    "source_sha256": "a01a6f0afab14884b2d78e42e89732dcfba1dc209b7045f9c27c46082a522e6e"
+  },
+  {
+    "id": "mammography-artifact",
+    "image": "vault/summary-graphics/images/batch40-20260924-mammography-artifact-v1.png",
+    "sha256": "95af5cfbe82a8144f2beca553027a02c494c94c7ac20f5ad7ef60b1d4b3f0565",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-mammography-artifact-v1.md",
+    "asset": "asset-0e47efb089fe7f4a",
+    "source_sha256": "5d557621c7ebc00b01ad0ccbcf00ecf91713fd39b09381dfd5ed67f22a8762c6"
+  },
+  {
+    "id": "breast-normal-anatomy",
+    "image": "vault/summary-graphics/images/batch40-20260924-breast-normal-anatomy-v1.png",
+    "sha256": "676dfe069c4cc6bf6732d0e0b455ddfa2ac162404c28f631be7a8ffefbc02bed",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-breast-normal-anatomy-v1.md",
+    "asset": "asset-78b1733cf3c80077",
+    "source_sha256": "229ee19ee805428a01ab939535ee95ad657398b06e07a8e4eab417acfe8ac807"
+  },
+  {
+    "id": "breast-cancer-molecular-subtypes",
+    "image": "vault/summary-graphics/images/batch40-20260924-breast-cancer-molecular-subtypes-v1.png",
+    "sha256": "52472fb209b8e5c1623addacc1d635c23c13ab7b05e77225d78080841104b8be",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-breast-cancer-molecular-subtypes-v1.md",
+    "asset": "asset-5d2909b419fc5470",
+    "source_sha256": "a3f060ffe271d95b4d14497423a33ff963b4ceb33253d3b409f366d277b71296"
+  },
+  {
+    "id": "breast-cancer-genetics",
+    "image": "vault/summary-graphics/images/batch40-20260924-breast-cancer-genetics-v1.png",
+    "sha256": "3a67b1cc653824945e99092baadf2112e800ecd115fa961ae8e80f8d47d719c9",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-breast-cancer-genetics-v1.md",
+    "asset": "asset-d4fac2b265575484",
+    "source_sha256": "cc0ab3d8ba2a80ce6af450a3fede3eae9d987439cadc437760767ebbdf7c4d16"
+  },
+  {
+    "id": "breast-premalignant-lesions",
+    "image": "vault/summary-graphics/images/batch40-20260924-breast-premalignant-lesions-v1.png",
+    "sha256": "d38da7d5481bcea9aadc99b4b58c720e3bd53996f37bd04e179d0a5f0a6e52c8",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-breast-premalignant-lesions-v1.md",
+    "asset": "asset-e20f3419d3771b3a",
+    "source_sha256": "6fc05a2c24427b261b989abd1c753b444dc8c509edd3722e394bc1710271bc9e"
+  },
+  {
+    "id": "vacuum-assisted-breast-biopsy",
+    "image": "vault/summary-graphics/images/batch40-20260924-vacuum-assisted-breast-biopsy-v1.png",
+    "sha256": "9884eee0b02578812e9ada4e58077dd210c878500e515392efe36653823cc7ce",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-vacuum-assisted-breast-biopsy-v1.md",
+    "asset": "asset-0c1e95ffc8e9301d",
+    "source_sha256": "359ce5889428d79d1f7189239e1cc9d6f466df64ae4c78ff01e6672723f96909"
+  },
+  {
+    "id": "radiology-diagnostic-error-types",
+    "image": "vault/summary-graphics/images/batch40-20260924-radiology-diagnostic-error-types-v1.png",
+    "sha256": "b206c19e67f4e07db9d800d3fd9dd3012f2257d0498a10782bf930a864ee18eb",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-radiology-diagnostic-error-types-v1.md",
+    "asset": "asset-4fbf9a80b8396784",
+    "source_sha256": "6f7ff3fd31214236674781463f4a903c5b4172b6f5eccadb2966a4957b9e646c"
+  },
+  {
+    "id": "hrct-lung-technique",
+    "image": "vault/summary-graphics/images/batch40-20260924-hrct-lung-technique-v1.png",
+    "sha256": "65ecbcc22449b71b7e716b4b2d529d8842446cb47fc6a304b453c6ee9e05f695",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-hrct-lung-technique-v1.md",
+    "asset": "asset-baceb0751795ab45",
+    "source_sha256": "d0af201971292a4f64bd0a962fcd5f420957c1ccdfec31adb4a58230acdbc390"
+  },
+  {
+    "id": "lung-disease-distribution",
+    "image": "vault/summary-graphics/images/batch40-20260924-lung-disease-distribution-v1.png",
+    "sha256": "171eb00ea7dfd4dee2dbc6792ea96f8a6fdf9cde232a5ea0fa9441e177d9f467",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-lung-disease-distribution-v1.md",
+    "asset": "asset-7738573a6d737a5e",
+    "source_sha256": "8b96f65d012278cf4b3589c71b855d215614493d2a5193110c3c1446da032ffe"
+  },
+  {
+    "id": "pulmonary-nodule-classification",
+    "image": "vault/summary-graphics/images/batch40-20260924-pulmonary-nodule-classification-v1.png",
+    "sha256": "f3911527aa52170ca430a9ecb1b73f60027d6f76bccccf3907e39e3ce6c12aec",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-pulmonary-nodule-classification-v1.md",
+    "asset": "asset-3e917a6881be1907",
+    "source_sha256": "12e975606e00ffccdfb768020e4e28f117f75c6fd29b5101d657bd1cf676fe33"
+  },
+  {
+    "id": "chest-radiographic-signs",
+    "image": "vault/summary-graphics/images/batch40-20260924-chest-radiographic-signs-v1.png",
+    "sha256": "2ef1be0106af2b04c591c3bc425ab1b08c03e1a94859475fe2df5198ab65a9c5",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-chest-radiographic-signs-v1.md",
+    "asset": "asset-b591dd5429e64990",
+    "source_sha256": "3eb18c45cd1ae8ce2a92035c016b537a896b7f7655a7f828f1cb8eb4e514f0a0"
+  },
+  {
+    "id": "pe-cta-pitfalls",
+    "image": "vault/summary-graphics/images/batch40-20260924-pe-cta-pitfalls-v1.png",
+    "sha256": "ff20631ac407ac4e110f8648a2dc8aa3d782fe864388033bd9a7fc687465ad11",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-pe-cta-pitfalls-v1.md",
+    "asset": "asset-2d9de258abbe5251",
+    "source_sha256": "8776e4a62faff200ae2f5c28d99c95892bbd8d186adce73fbaa544aac97bd37c"
+  },
+  {
+    "id": "cardiac-ct-contrast-injection",
+    "image": "vault/summary-graphics/images/batch40-20260924-cardiac-ct-contrast-injection-v1.png",
+    "sha256": "87a25aebb147e7c4d43589d071ef888347622252d89484dbc1b0caf5cb80ac1f",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-cardiac-ct-contrast-injection-v1.md",
+    "asset": "asset-54bd6fb5a91311b0",
+    "source_sha256": "8bcbb4af7c41bf478857bf6b9c9e17c1b1da29947d5afb58440a03e21f72ded1"
+  },
+  {
+    "id": "contrast-enhanced-mra",
+    "image": "vault/summary-graphics/images/batch40-20260924-contrast-enhanced-mra-v1.png",
+    "sha256": "72c92d0017bd4820da4404fc702d36af00cd95fba125648550dac8b3b49ed88e",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-contrast-enhanced-mra-v1.md",
+    "asset": "asset-436b2226a64d7198",
+    "source_sha256": "a6d7eca671106cb97258730c1adfec485aa6222181503677ce479df97e57d479"
+  },
+  {
+    "id": "xenon-ct-perfusion",
+    "image": "vault/summary-graphics/images/batch40-20260924-xenon-ct-perfusion-v1.png",
+    "sha256": "c828db814a4fbc5debde5ea21efd0c9ebc87f85c15150edfd05b8a17ad75fdce",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-xenon-ct-perfusion-v1.md",
+    "asset": "asset-d6d11232fb693464",
+    "source_sha256": "b6db5104d0127d9c16558bf444c2d877b34b7b6aa7e247306076f3ce971d21ec"
+  },
+  {
+    "id": "mri-vessel-wall-imaging",
+    "image": "vault/summary-graphics/images/batch40-20260924-mri-vessel-wall-imaging-v1.png",
+    "sha256": "d7064c1b9dfecd9218026e8046732699c5e6ab97719a9fadde6c2c4eca8313eb",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-mri-vessel-wall-imaging-v1.md",
+    "asset": "asset-b88ab2dfe89b4f34",
+    "source_sha256": "bfaadb1c0eb0dd99f8c94b0ad94f03065687763f87e7497f497781d98e6c2209"
+  },
+  {
+    "id": "cranial-nerve-muscle-atrophy",
+    "image": "vault/summary-graphics/images/batch40-20260924-cranial-nerve-muscle-atrophy-v1.png",
+    "sha256": "6a2ef94f0d94eb1dfc3a85061ba05d923e2ce45566655579eea9caa6223e01ed",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-cranial-nerve-muscle-atrophy-v1.md",
+    "asset": "asset-6c8f5c79745a2409",
+    "source_sha256": "171e03f5d952478c272ba718744336ba38d586fcb2b0635f7ef8e2639136823e"
+  },
+  {
+    "id": "spinal-metastasis-pathways",
+    "image": "vault/summary-graphics/images/batch40-20260924-spinal-metastasis-pathways-v1.png",
+    "sha256": "1ebc6e71e58e60f7b257bbc10d793689cc50b17f6d9b4ae2e683b325e2390ca2",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-spinal-metastasis-pathways-v1.md",
+    "asset": "asset-6a3b83bd5633b62a",
+    "source_sha256": "a3e7300a637052721de6093d0de635f261968470f7d5f39893995e98a39a62e6"
+  },
+  {
+    "id": "renal-donor-vascular-evaluation",
+    "image": "vault/summary-graphics/images/batch40-20260924-renal-donor-vascular-evaluation-v1.png",
+    "sha256": "6bf6c269b532b4e9f6be5ab92e44ba9d57e5d00d31f578b6204f7fca5592af0f",
+    "brief": "vault/summary-graphics/briefs/batch40-20260924-renal-donor-vascular-evaluation-v1.md",
+    "asset": "asset-3f2172ec29e6f8e9",
+    "source_sha256": "0bf35a75099d32e4aca199bf5f53fbe2c8cbd5d2a3278bbab8a0e3a1bce7aa7d"
+  }
+]

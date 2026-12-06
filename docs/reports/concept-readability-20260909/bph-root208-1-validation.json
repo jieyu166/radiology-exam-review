@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root208-1",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "ionizing-radiation-type-classification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "56da9acc2fc93829722aefac3b6a332c49d320086d4b65e3096fd4359a79fb2f",
+      "draft_bytes": 5732,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ivc-filter-retrievable",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d09cbb8a4b47e7db63d1cc590b0c3bd8a6a76c1a4f1ebbc7d9d16cca6a69a928",
+      "draft_bytes": 4355,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "ivc-leiomyosarcoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a8466c7f0c46af5757a7719091688fae9eba644fd5035e06af6081e8afac4508",
+      "draft_bytes": 4538,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "juvenile-idiopathic-arthritis-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c97a7664b0c80b113e31d29d1961d509e6d76d389a794697ad3232dcd5d7cc20",
+      "draft_bytes": 6581,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "juvenile-nasopharyngeal-angiofibroma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "099c201ee99c0bc480409e8abe42b96339c5e86a828fe8532cdfe0b14fc9744a",
+      "draft_bytes": 6433,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "klatskin-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3c1832c17dbbafcfc2b8845a0261b2dc6d2395168358fc1eebb09c10769c4873",
+      "draft_bytes": 4156,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "krukenberg-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "65da7df35e4b3a3a271fc30d8e034052a8f46e88755837a817ac5778a63aacbd",
+      "draft_bytes": 6846,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "le-fort-fracture",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c5d7840b4a5ce6e56a089a9212edcc86b7e2d4405eddc5eedc4b53b3405f8a24",
+      "draft_bytes": 5672,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "lead-apron-lead-equivalent",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f168a7a49576506741b006da20d879a5f8e2b0649dd12d8d0f104bd2c4d6f8a1",
+      "draft_bytes": 4110,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "li-rads-ancillary-benignity",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e51c78ea7cfde7f7ffc451dd4902f00cf2361eb8dd4f8aed713d37db60eec0d4",
+      "draft_bytes": 6343,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "li-rads-ceus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "570288004a18e4db421cc37a6a0a7208678fc6dab1e6a28a609d1df334db5fec",
+      "draft_bytes": 4877,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-elastography",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4a5b444a901a220cb892e781f9fefd95a65d53d6a75b8d449fca63d405de97b",
+      "draft_bytes": 9897,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 7
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

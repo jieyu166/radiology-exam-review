@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Pelvic avulsion｜常見附著點
+Print these exact fact sentences with their qualifiers:
+ASIS：sartorius／tensor fascia lata 附著
+AIIS：rectus femoris 直頭起點
+Ischial tuberosity：hamstrings 附著
+X 光尋骨片；MRI 評估水腫與附著軟組織
+Composition: Three isolated lateral hemipelvis closeups with clearly labeled anatomical landmarks: ASIS superior anterior iliac projection, AIIS separate inferior anterior projection just above acetabulum, ischial tuberosity posteroinferior under acetabulum. One SMALL avulsed bone chip next to each correct landmark with short tendon strip; no whole body muscles or invented trajectories. Label anterior left and posterior right. Fourth bottom strip exact modality sentence with equipment icons, not fake scans.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

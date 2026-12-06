@@ -1,0 +1,37 @@
+{
+  "id": "empty-sella",
+  "source_sha256": "97d08c0e01a2e98ece6c6794e0b13e67cbaf0fa37be6a04e2f67cf6dc41f716b",
+  "draft": "vault/concept-rewrites/empty-sella.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "兩套判讀骨架/IIH清單集中"
+  ],
+  "uncertainties": [
+    "20%分母",
+    "optic sheath5mm量測對象歧義",
+    "arachnoid cyst/arachnoidocele混用",
+    "PESSES增強及只症狀才評估概括",
+    "50%邊界"
+  ],
+  "coverage_notes": [
+    "全部機轉20與骨重塑 → 開頭",
+    "50%2mm漏斗連通 → 第一節",
+    "5:1 70–94所有病因 → 第二節",
+    "全部IIH徵象兩5mm → 第三節",
+    "所有囊性DDx → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

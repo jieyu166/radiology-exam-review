@@ -1,0 +1,65 @@
+{
+  "id": "tavi",
+  "source_sha256": "7050c1b342de77cc5d99b46a11326c21cea2ea89e160198d003df9cf5dd92c42",
+  "draft": "vault/concept-rewrites/tavi.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "tavi",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "三個術前決策問題與歷史適應症"
+    },
+    {
+      "original_section": "術前 CT 量測：annulus",
+      "draft_destination": "virtual plane、phase與三種直徑"
+    },
+    {
+      "original_section": "術前 CT 量測：冠脈高度、sinus／STJ、angulation",
+      "draft_destination": "root空間、VTC與angulation"
+    },
+    {
+      "original_section": "術前 CT 量測：bicuspid 變異",
+      "draft_destination": "Sievers、suprannular、raphe與sizing"
+    },
+    {
+      "original_section": "術前 CT 量測：access（髂股途徑）",
+      "draft_destination": "CIA／EIA／CFA、SFAR／SIFAR、鈣化與彎曲"
+    },
+    {
+      "original_section": "併發症影像",
+      "draft_destination": "PVL、rupture、coronary obstruction與stroke"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "量測路線、phase限制與最後檢查"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原不使用beta-blocker／nitrate的表述與「減慢心率會失去動態資訊／縮小量測」因果需查原全文；本文保留原主張但不提供用藥指令。原retrospective full-cycle也不應擴為所有個案唯一protocol。",
+    "原raphe calcification >4 mm同時寫成「較長」，須核對究竟厚度、長度或其他量測，未擅自選一解釋。",
+    "Coronary height、VTC、root angulation、SFAR／SIFAR、implant depth與calcium門檻來自不同器材／族群；VTC主要ViV，不能無條件外推native。",
+    "原2017適應症與研究併發症比例、AUC均屬既有時點，非本輪更新指南；早期題目有合併選項／題號內容疑義，照原保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

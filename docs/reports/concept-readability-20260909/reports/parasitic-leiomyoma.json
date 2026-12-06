@@ -1,0 +1,93 @@
+{
+  "id": "parasitic-leiomyoma",
+  "source_sha256": "9a114d60e1bff5ac132dd02cdd0e5b81da84ca98479dde726981c6906495f308",
+  "draft": "vault/concept-rewrites/parasitic-leiomyoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找到腫塊與子宮的關係，再解釋特殊外觀",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找到腫塊與子宮的關係，再解釋特殊外觀／Parasitic 的關鍵是分離與重新取得血供",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Leiomyoma 分型總覽",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "位置分型（FIGO）[^2]",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "子宮外/特殊變異[^2][^4]",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "典型與退化型 MRI 訊號[^3]",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "vs Leiomyosarcoma（鑑別）[^2][^3]",
+      "destination": "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文 BML SUV <2.5、SUV 高提示惡性轉化及子宮肉瘤常 >2.5 的切點缺完整研究條件，不作通用良惡性門檻。Parasitic 與 broad-ligament 型不宜完全等同，供血「非子宮動脈」、典型均勻增強及「非急症」也不能無條件延伸。FIGO 合併列項、IVL 心臟侵犯比例、lipoleiomyoma／退化比例、red 型整體不增強、chemical shift 與出血鑑別及水腫對照皆待原文核對。原來源記錄先前 PDF 已讀，並非本次重新閱讀。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "1999 RG Unusual appearances of uterine leiomyomas.pdf",
+    "2008 RG Leiomyomas beyond Uterus.pdf"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找到腫塊與子宮的關係，再解釋特殊外觀／Parasitic 的關鍵是分離與重新取得血供",
+      "Parasitic 的關鍵是分離與重新取得血供；先把一般位置分型放好；子宮外平滑肌病灶：用分布方式分類；退化 MRI：先看水、脂肪、出血，再看增強；鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧",
+      "鑑別與惡性警訊，不能只由低 T2 決定；待核對：不能用 SUV 或單一表徵直接定良惡性；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "renal-infarction",
+  "source_sha256": "77326e250e49ea9e7aea0dec9865d4ca251b38db8ad259a808acd1d5c9a78370",
+  "draft": "vault/concept-rewrites/renal-infarction.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇來源限制、分類／分期舊稱與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 楔形的方向代表分節灌流範圍",
+    "2. 包膜側支能留下薄薄強化環",
+    "3. 各模態看的是灌流、組織與血管背景",
+    "4. 梗塞與腎盂腎炎可有相似楔形外觀",
+    "5. 預後與處置不能只按影像大小決定",
+    "覆核範圍"
+  ]
+}

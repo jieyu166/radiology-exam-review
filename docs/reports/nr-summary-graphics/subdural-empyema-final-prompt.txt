@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished 16:9 landscape medical teaching infographic for a SINGLE DISEASE. White background, navy title, teal accents, large Traditional Chinese typography and English terms, ample whitespace. Original simplified schematics, not real patient scans. Title exactly: Subdural empyema
+Print ONLY these facts, verbatim without duplicating:
+- 位置：硬膜下積膿。
+- 膿液典型 DWI 高訊號、ADC 低訊號。
+- 可見邊緣強化；需結合 DWI 與臨床感染背景。
+- 嬰兒常與化膿性腦膜炎相關。
+- 大兒童常由副鼻竇炎或中耳炎延伸。
+Composition: Use a simple axial head schematic with a thin crescent collection between dura and brain surface. DWI small inset shows bright crescent; ADC inset same crescent dark. Keep pus outside brain, inside skull. No middle ear detailed anatomy.
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+STRICT: This is NOT a DDx chart. No additional disease labels, comparisons, diagnosis rows, facts, sequences, percentages, treatments, sources or citations. No invented leader labels. No empty cards. Do not add medical claims beyond supplied text. No realistic imitation patient image. All five/four facts must remain complete including qualifiers.

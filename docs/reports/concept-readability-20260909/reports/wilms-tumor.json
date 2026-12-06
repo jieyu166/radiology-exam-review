@@ -1,0 +1,89 @@
+{
+  "id": "wilms-tumor",
+  "source_sha256": "01903dabb9ec7402b85fd3635d7ec6669ea942e96a34d058b5d64d049a9c9acb",
+  "draft": "vault/concept-rewrites/wilms-tumor.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "兒童腹部大腫塊，先問它是不是從腎臟長出來",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "兒童腹部大腫塊，先問它是不是從腎臟長出來／第一步：用 claw sign 確認腎來源，再讀內部組成",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像判讀骨架",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "起源與基本型態（US／CT／MRI）",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Wilms vs Neuroblastoma 關鍵影像鑑別",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "分期與術前判讀重點",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "相關症候群與 nephroblastomatosis 影像",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx（兒童腎腫塊）",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿以「<1 歲想 mesoblastic、1–8 歲想 Wilms」作考試分流；這不能解讀成一歲以下排除 Wilms。ADC 閾值、破裂影像假陽性 48%、化療體積下降 68%／增加 >10%，及雙側／轉移／鈣化比例，都需回到個別研究定義再作臨床使用。[^1][^5][^6][^7][^9]\n\n原稿對 nephrogenic rests 主要列包膜下外觀，不能據此假設所有 rests 都只在包膜下；WAGR 的 retardation 是原文歷史用語。這次保留來源範圍與疑義，未重新查證，也未把影像徵象升格為病理證實。[^1][^8]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 10,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "兒童腹部大腫塊，先問它是不是從腎臟長出來／第一步：用 claw sign 確認腎來源，再讀內部組成",
+      "第一步：用 claw sign 確認腎來源，再讀內部組成；第二步：最常考的比較，是 Wilms 與 neuroblastoma 如何對待腎與血管；第三步：確認來源之後，報告要往外追三件事；第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線",
+      "第四步：治療前後影像不能只量大小；第五步：不符合典型年齡或外觀時，重新比較其他腎腫瘤；待核對：年齡口訣與研究數值的使用界線"
+    ],
+    "clinical_approval": false
+  }
+}

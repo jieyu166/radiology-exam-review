@@ -1,0 +1,11 @@
+Use case: scientific-educational. Generate ONE high resolution 16:9 landscape radiology educational infographic. Approved style: white background, navy headline, teal accents, thin coral/gold/blue borders on rounded white cards, large readable Traditional Chinese with English medical terms, meaningful ORIGINAL SCHEMATIC anatomical drawings (not fake photographic clinical images). This IS a DDx comparison: use two comparably sized illustrations and a comparison layout, only compare entities explicitly named in the provided text. Unequal amount of text is fine: never add blank cells/placeholders to make columns equal.
+Title EXACT: 基底核T1高訊號：Manganese vs gadolinium
+Specific anatomical composition: 兩欄核團位置示意，蒼白球共通、齒狀核於釓欄突出。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Medical text EXACT, strip markdown dashes only:
+- Manganese：慢性肝病、門體分流或TPN情境。
+- Manganese：雙側蒼白球為主，可及黑質／中腦；T1高訊號。
+- Gadolinium：多次線性Gd對比劑後，可見齒狀核＋蒼白球的未增強T1高訊號。
+- 陷阱：氨是肝性腦病變神經毒素，但不是造成此T1高訊號的沉積物。
+Exact footer: 示意圖・教學摘要・醫師覆核前草稿
+Small footer: 來源與逐項引用見同名 Markdown 圖稿
+No unlisted medical facts, age ranges, statistics, management, classifications or unsupported labels. Every supplied qualifier must be visible. No empty cards or cells. Use diagrams for actual teaching relationships, not generic decorative icons. Avoid unrealistic anatomy and text overlap. Do not duplicate the full text in multiple panels.

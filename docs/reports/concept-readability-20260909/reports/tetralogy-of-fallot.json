@@ -1,0 +1,53 @@
+{
+  "id": "tetralogy-of-fallot",
+  "source_sha256": "7355ffbd1b833a252e842c34a362ee4b772f6f5bf02175bfbc9f488bed1c4e1e",
+  "draft": "vault/concept-rewrites/tetralogy-of-fallot.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "tetralogy-of-fallot",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "出口隔偏位、血流與手術前後路線"
+    },
+    {
+      "original_section": "判讀骨架（影像）",
+      "draft_destination": "CXR、RVOTO／VSD、PA指標、冠脈／MAPCA、CMR／CT與5T"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原absent pulmonary bay與PA segment凹陷的文字、pentalogy是否把PDA也列入，存在定義疑義；未悄悄刪掉原主張。",
+    "MAPCA以>3 mm定義與跨RVOT冠脈「一律不可切／必須conduit」的絕對用語待核實；各冠脈與right arch比例來源不同。",
+    "原RVEDVi160／RVESVi80不可當普遍不可逆界線；RF分級、Qp/Qs介入條件與arrhythmia預測均需結合臨床與來源適用情境。",
+    "原ICD／pacemaker／metal列為MR禁忌過於概括；5T胸片與肺血流比較亦不能涵蓋所有obstruction變異。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

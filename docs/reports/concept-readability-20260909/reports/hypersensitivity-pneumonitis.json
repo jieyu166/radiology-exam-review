@@ -1,0 +1,44 @@
+{
+  "id": "hypersensitivity-pneumonitis",
+  "source_sha256": "03e5fe2e387e07be5ba5d23100ea5af1bd6b593ae30b86a27cfe1ae591ecbf0f",
+  "draft": "vault/concept-rewrites/hypersensitivity-pneumonitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "hypersensitivity-pneumonitis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步及回顧"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "兩表型、三密度與所有診斷流程均保留，影像不代替暴露診斷。"
+  ],
+  "uncertainties": [
+    "原validated questionnaire是否已有推薦工具、兩表型BAL推薦強度及切片順序需查2020完整條文。Three-density低密度肺與hyperperfusion解釋不一致；fibrotic不等同所有chronic、UIP不是絕無mosaic。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

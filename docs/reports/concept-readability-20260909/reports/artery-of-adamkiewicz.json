@@ -1,0 +1,36 @@
+{
+  "id": "artery-of-adamkiewicz",
+  "source_sha256": "34d37af11812bffe2cf8c3cab60eaa4b3236bfbf80378c5c88028c9f078fa173",
+  "draft": "vault/concept-rewrites/artery-of-adamkiewicz.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary/臨床5句/第二完整影像段重複整併",
+    "全部起源數值依來源保留不平均化"
+  ],
+  "uncertainties": [
+    "hairpin投影方向與血流不可混用",
+    "出現率/連續性/偵測率分母與模態比較",
+    "分水嶺因果/5–15%術式時效/感覺與供血比例差異"
+  ],
+  "coverage_notes": [
+    "原所有解剖/分支/起源範圍與分布、1.09/0.8–1.3/duplication完整保留",
+    "footnote獨有84.6/71.3/40.1±13.5/左77–91.5/右17亦入正文",
+    "CTA/MRA/DSA偵測及所有DDx/手術/AVshunt/脊髓保護完整重寫",
+    "原2016題A/B/C/D判定全保留",
+    "Dataview與footnotes逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

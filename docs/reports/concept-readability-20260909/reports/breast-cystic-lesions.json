@@ -1,0 +1,19 @@
+{
+  "id": "breast-cystic-lesions",
+  "source_sha256": "fbec52a14303ab473a1de16682e5ee560f7cb271816879c6db46ab76a1094ab0",
+  "draft": "vault/concept-rewrites/breast-cystic-lesions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "0.5mm與50%交界、complicated自動3、ML/MLO水平射束及後壁/後方回音混用待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "四類/四次型、全部數據/DDx/抽吸/病理分組/題目保留"
+  ]
+}

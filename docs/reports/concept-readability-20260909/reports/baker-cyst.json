@@ -1,0 +1,33 @@
+{
+  "id": "baker-cyst",
+  "source_sha256": "b64df866378769b644d80aef5ff8a6c12ec3ee53bcf0995e0ad5da9d94bff62e",
+  "draft": "vault/concept-rewrites/baker-cyst.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "位置/頸部/內回音/盛行率整併",
+    "破裂與臨床自然史整併"
+  ],
+  "uncertainties": [
+    "TKR形成因素的研究族群與因果",
+    "頸部未顯示的排除限制"
+  ],
+  "coverage_notes": [
+    "Summary6點及影像4點全重寫",
+    "臨床5句與全部DDx、形成因素及治療保留",
+    "原note選項A/B/D與question、圖、Dataview、footnotes保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

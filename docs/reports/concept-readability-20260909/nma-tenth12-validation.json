@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "dural-avf",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5429,
+      "draft_characters": 5246,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "dural-based-masses-aids",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2564,
+      "draft_characters": 2423,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "dural-venous-sinus-thrombosis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5549,
+      "draft_characters": 4242,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "eac-exostoses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2073,
+      "draft_characters": 2261,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "elbow-ossification-centers",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2000,
+      "draft_characters": 1846,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "elbow-us-anatomy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2416,
+      "draft_characters": 2311,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "empty-sella",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5375,
+      "draft_characters": 3639,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "enchondromatosis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6529,
+      "draft_characters": 5720,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "ependymoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3219,
+      "draft_characters": 2861,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "epiphyseal-bone-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4114,
+      "draft_characters": 3746,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "erosive-osteoarthritis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3514,
+      "draft_characters": 3223,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "ev71-cns-complications",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2252,
+      "draft_characters": 2209,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

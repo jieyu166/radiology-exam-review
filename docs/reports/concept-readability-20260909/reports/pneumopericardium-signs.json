@@ -1,0 +1,68 @@
+{
+  "id": "pneumopericardium-signs",
+  "source_sha256": "3c1f04763f4c04601d9168bbe4ddbfeb5c0b2341de22a4c5713c253c04512b17",
+  "draft": "vault/concept-rewrites/pneumopericardium-signs.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pneumopericardium-signs",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "氣體位置與壓迫路線"
+    },
+    {
+      "original_section": "Pneumopericardium 影像徵象（定義）",
+      "draft_destination": "halo與continuous diaphragm"
+    },
+    {
+      "original_section": "與 pneumomediastinum 鑑別關鍵",
+      "draft_destination": "上限、姿勢及CT"
+    },
+    {
+      "original_section": "Tension pneumopericardium 徵象",
+      "draft_destination": "small-heart與緊急評估"
+    },
+    {
+      "original_section": "病因（臨床情境）",
+      "draft_destination": "原氣漏機轉與病史"
+    },
+    {
+      "original_section": "DDx 與判讀陷阱",
+      "draft_destination": "medial PTX、Mach band"
+    },
+    {
+      "original_section": "其他相關空氣徵象（速記對照）",
+      "draft_destination": "deep sulcus、bulging fissure、Luftsichel"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "位置到張力的整合"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿以姿勢移動作決定性區分，需核對混合氣體或loculated情境的限制。",
+    "原稿稱small-heart sign需立即pericardiocentesis；保留tension／tamponade的急迫性，但影像徵象與臨床處置適應症須由醫師核實。",
+    "原[^1]文字稱RadioGraphics病例、連結為PMC1767382，書目對應尚未實讀確認；其餘來源亦沿用原稿日期。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chiari-malformation",
+  "source_sha256": "aab4775e96f6b6b03b13a0c1cd4b08224c09a905898f372530a0a15a3900efe5",
+  "draft": "vault/concept-rewrites/chiari-malformation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "量測/徵象/陷阱集中",
+    "II各項與I對照合併"
+  ],
+  "uncertainties": [
+    "Chamberlain硬顎到basion端點重大疑義",
+    "年齡表與deformity後天翻譯待核對",
+    "兒童偶見研究的手術預測不可全體化",
+    "PC臨床範圍及合併症非線性嚴重度"
+  ],
+  "coverage_notes": [
+    "全部毫米年齡±2/1–4% → 量測",
+    "0/0.5/1/1.5/II/III及全部II特徵 → 表",
+    "60%syrinx/四腦室研究與手術條件 → CSF",
+    "PC三影像與全報告項目 → 生理",
+    "全部pseudo/SIH/craniosynostosis → DDx",
+    "原Chamberlain4.5數值保留但警示勿用疑端點"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

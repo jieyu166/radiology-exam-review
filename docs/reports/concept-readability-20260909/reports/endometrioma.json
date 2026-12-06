@@ -1,0 +1,70 @@
+{
+  "id": "endometrioma",
+  "source_sha256": "2cb759ce3aec943835b53827a4c3dcdd819d1b7af45f47d001113b2a13a94436",
+  "draft": "vault/concept-rewrites/endometrioma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認出血性囊腫，再問有沒有真正的實性增強",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認出血性囊腫，再問有沒有真正的實性增強／第一步：US 的毛玻璃是內容物外觀，不是病理證實",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：US 的毛玻璃是內容物外觀，不是病理證實；第二步：MRI 把 T1、T2 與增強分別解讀；第三步：壁結節變化須把孕期列入背景；第四步：影像範圍和臨床選擇要分清；待核對：影像指紋不等於安全保證",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：壁結節變化須把孕期列入背景；第四步：影像範圍和臨床選擇要分清；待核對：影像指紋不等於安全保證",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿「三徵近乎確診」、「無增強才安全」過度絕對，且本文自身列無 shading 與孕期增強例外；需以完整病程及形態解讀。腹腔鏡作診斷標準的定位亦需保留 2001 年來源，未於本輪更新臨床流程。[^1][^2][^4]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 5,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認出血性囊腫，再問有沒有真正的實性增強／第一步：US 的毛玻璃是內容物外觀，不是病理證實",
+      "第一步：US 的毛玻璃是內容物外觀，不是病理證實；第二步：MRI 把 T1、T2 與增強分別解讀；第三步：壁結節變化須把孕期列入背景；第四步：影像範圍和臨床選擇要分清；待核對：影像指紋不等於安全保證",
+      "第三步：壁結節變化須把孕期列入背景；第四步：影像範圍和臨床選擇要分清；待核對：影像指紋不等於安全保證"
+    ],
+    "clinical_approval": false
+  }
+}

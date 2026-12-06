@@ -1,0 +1,12 @@
+Use case: scientific-educational
+Asset type: NR concept Summary infographic, landscape 16:9.
+風格：繁體中文醫師教學圖，白底、深藍標題、青綠重點、清楚圓角卡片，字大可讀，留白。需要具體示意，不只是全頁文字。所有解剖以簡化醫學示意呈現，不能假裝真實病人MRI。
+圖面：嚴格兩欄局部橫斷概念圖。每欄下方前側為椎體，上方為背側皮下脂肪且完整皮膚覆蓋；用同一水平虛線標脊椎管背側界線。左Lipomyelomeningocele藍色CSF囊向上膨出超過虛線，頂部神經placode與黃色脂肪交界完全在虛線上方管外；右Lipomyelocele神經placode與脂肪界面在虛線下方管內。脂肪連到背側皮下。明確說明局部概念示意，不畫神經開放暴露或破皮。四點文字逐字印出。
+文字逐字使用，不新增其他醫學主張：
+標題：Lipomyelomeningocele vs lipomyelocele
+脂肪瘤附著於 neural placode 背側。
+Lipomyelomeningocele：placode–lipoma 交界在脊椎管外。
+蛛網膜下腔擴大，將交界面推出管外。
+Lipomyelocele：交界面位於脊椎管內。
+頁腳：示意圖｜內容待醫師覆核
+禁止：簡體字、額外診斷閾值/比例/治療、錯誤標線、任意新病灶、把所有型態說成必要條件。不要把引用網址或腳註印入圖片。

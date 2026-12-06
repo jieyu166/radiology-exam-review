@@ -1,0 +1,50 @@
+{
+  "id": "aortic-coarctation",
+  "source_sha256": "77436044445b92f828680a2b989a1dd48e4247dca51a30925caeb08633fbb46f",
+  "draft": "vault/concept-rewrites/aortic-coarctation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "aortic-coarctation",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、二、四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一、四、五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "時序與PDA依賴集中第一步；全部側支路徑、胸片徵象與數字一次呈現；原五句分入功能及長期照護。"
+  ],
+  "uncertainties": [
+    "原稿 preductal／infantile、postductal／adult 的典型對照不宜當成所有患者的絕對年齡規則；原題目仍逐字保留。",
+    "MR indexed 截面積 <0.33 cm²/m²、心率校正 deceleration time ≥0.30 s⁻⁰·⁵ 的方法、單位及研究適用性需核對；原文並未完整交代。",
+    "原稿將兒童／成人 native 或 recoarctation 首選 balloon angioplasty、recoarctation 多用 stent 作通則，需依病人與病灶條件查證；原始未修補35–42歲死亡年齡與各合併率也需確認歷史族群。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ctd-ild",
+  "source_sha256": "aedd990387a44b50a63249faf5b41652cd637ac602cd3823d9de3b742f467fb7",
+  "draft": "vault/concept-rewrites/ctd-ild.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ctd-ild",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "判讀骨架",
+      "draft_destination": "四步判讀"
+    },
+    {
+      "original_section": "HRCT 型態譜",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "各 CTD 對應型態",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "提示 CTD 的附加徵象（vs IPF）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "DDx（vs IPF）與陷阱",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "總體比例、各病型及四種pattern保留；附加徵象集中，IPAF研究分類另述。"
+  ],
+  "uncertainties": [
+    "原RA「唯一UIP主導」、IPAF中間過渡態及IPF確定型UIP的全稱需核對；IPAF三domain不能只憑有任何一項即套分類。",
+    "原三徵象敏感度中等／低不一致，18.5mm食道研究來源、SjS-LIP囊近100%及免疫抑制反應需限定族群；囊不能排淋巴瘤，fibrosing OP與NSIP-OP overlap是否全同義亦待核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

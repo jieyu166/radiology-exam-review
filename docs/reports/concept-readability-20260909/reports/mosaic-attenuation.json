@@ -1,0 +1,39 @@
+{
+  "id": "mosaic-attenuation",
+  "source_sha256": "41c603d4d26d7044ddd62dfca4b162d04a3ebf59a7ba1b1699d6ad3c9116de5c",
+  "draft": "vault/concept-rewrites/mosaic-attenuation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "mosaic-attenuation",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "三機轉與分流"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "呼氣、血管、PH與氣道整合"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿非氣道全肺均勻升密、CTEPH與PAH／PVOD／MS截然不同的措辭過度；混合病型與呼氣技術限制需保留。",
+    "實質一半／小氣道三分之一、PH比值門檻及膜部內凹作為呼氣充分指標的完整條件未重查，不能當單項確診。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

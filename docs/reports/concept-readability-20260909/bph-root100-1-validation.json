@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root100-1",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "cirrhotic-liver-nodules",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4ea6103bc8a6665783583df539ddb4a2fc7fa7a093dd83ea3303bfc7d0e17b09",
+      "draft_bytes": 7615,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "closed-loop-obstruction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d5752480e5c01220827fa746ed12caca73f422246275b111586148d62ac5056f",
+      "draft_bytes": 3003,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "colon-volvulus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "497cbdce821411dc3e7f569eca00c052b7f663987a46b2a9c810cec5b0edc9db",
+      "draft_bytes": 6066,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "color-vs-power-doppler",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cf6a5dcd7e1c4c10ee35d22b228b0671daf890ff25dd3ee729b9efe1edbeab3c",
+      "draft_bytes": 7733,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "colorectal-cancer-obstruction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5b43ca29b8519ab62f02bc8f7912449b791b592918d1e12cae747e2f5211ced6",
+      "draft_bytes": 5381,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "colorectal-cancer-screening",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b1cd412ec9df7f80e17e0a6ce15c6d533366322fee4495f08f268ac58b501ca1",
+      "draft_bytes": 5757,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "column-of-bertin",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "406b11f3d8140a4350481348d125da48c4d8b93ce06e1537abb3bd125b536d77",
+      "draft_bytes": 6020,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "congenital-syphilis-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "044a9ce439850d38e9b208424e2816b42e2b31b0ae991defd4059fcca11be6ad",
+      "draft_bytes": 4683,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "contrast-adverse-reactions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3c87cbb63151233ce0511d0dfe9aff7f6410cc7e8f3fc737b0c6f5c12679b4bd",
+      "draft_bytes": 13511,
+      "questions": 6,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "contrast-enhanced-ultrasound",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "07d93225c161e1f856ca19c311edaaa25a3e87c9aa7ceceb3201cca20a8578db",
+      "draft_bytes": 4209,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "contrast-induced-aki",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "38b27267ab10c5b7928d6b2e82567b7606991797c6fd54ffb476138dc34b7213",
+      "draft_bytes": 8759,
+      "questions": 4,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "contrast-induced-nephropathy-prevention",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8b32ddb70c90349a8c8e5bc764a2df33e9d71ed9cdceb590be6a89c48a6659f1",
+      "draft_bytes": 6392,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 3
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

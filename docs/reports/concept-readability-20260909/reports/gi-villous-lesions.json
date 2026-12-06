@@ -1,0 +1,65 @@
+{
+  "id": "gi-villous-lesions",
+  "source_sha256": "cf6dce2f8d25bfe5d2a669b8417903ce6df98dec6ba5486fa514fb18ef2f366e",
+  "draft": "vault/concept-rewrites/gi-villous-lesions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分組織成分、進階風險與表面形態",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分組織成分、進階風險與表面形態／將原比例與風險留在同一張表",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "將原比例與風險留在同一張表；鋇劑外觀從絨毛間隙理解；CT 與 MRI 將表面結構接到內容物；十二指腸病灶與鑑別；待核對：分母、惡變率與題幹範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    ">80%、10–25%、5–15% 來自概括資料，與另一來源 villous <5% 的分母不同，不可要求同一表相加或當現今固定比例。惡變數字可能是既有癌比例或風險，須回原文區分；CTC 近似大腸鏡與 61% 增強亦需研究條件。2021-246 題幹寫 sporadic，選項卻用 FAP 情境，須核官方完整用字。本次保留所有數字與答案，未重新認證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 5,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分組織成分、進階風險與表面形態／將原比例與風險留在同一張表",
+      "將原比例與風險留在同一張表；鋇劑外觀從絨毛間隙理解；CT 與 MRI 將表面結構接到內容物；十二指腸病灶與鑑別；待核對：分母、惡變率與題幹範圍；回顧",
+      "十二指腸病灶與鑑別；待核對：分母、惡變率與題幹範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

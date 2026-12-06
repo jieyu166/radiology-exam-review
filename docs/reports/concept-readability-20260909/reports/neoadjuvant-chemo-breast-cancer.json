@@ -1,0 +1,70 @@
+{
+  "id": "neoadjuvant-chemo-breast-cancer",
+  "source_sha256": "bb55131c330d1e07803c310cf2c8b4dc16dae07162f1803749387ec0babd1608",
+  "draft": "vault/concept-rewrites/neoadjuvant-chemo-breast-cancer.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "療效影像先分「反應如何」與「還要切多大」",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "療效影像先分「反應如何」與「還要切多大」／MRI看殘餘增強，也要看退縮形狀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "MRI看殘餘增強，也要看退縮形狀；腋窩降期不等於只靠臨床陰性就免處理；待核對：ALND省略條件與時效；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "腋窩降期不等於只靠臨床陰性就免處理；待核對：ALND省略條件與時效；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原ALND省略主張缺完整條件，2017來源僅頁碼，應核原文章及當前外科流程後才談個案。MRI「最敏感／優於其他」依亞型、殘餘形式與研究而異；pCR預後關聯與MRI手術無存活證據均未本次更新。原題不應當現在完整治療建議。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "療效影像先分「反應如何」與「還要切多大」／MRI看殘餘增強，也要看退縮形狀",
+      "MRI看殘餘增強，也要看退縮形狀；腋窩降期不等於只靠臨床陰性就免處理；待核對：ALND省略條件與時效；回顧",
+      "腋窩降期不等於只靠臨床陰性就免處理；待核對：ALND省略條件與時效；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

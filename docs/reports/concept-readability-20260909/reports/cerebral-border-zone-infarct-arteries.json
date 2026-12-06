@@ -1,0 +1,38 @@
+{
+  "id": "cerebral-border-zone-infarct-arteries",
+  "source_sha256": "700edd7fd809da87a4866653d60fc2d69ce6fd2a98d9e4c978d0c3a1c79d2e8f",
+  "draft": "vault/concept-rewrites/cerebral-border-zone-infarct-arteries.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "internal/external的Summary臨床五點整合",
+    "superiorhypophyseal考點集中"
+  ],
+  "uncertainties": [
+    "MCA為所有列出穿通動脈來源有解剖疑義",
+    "WS5–10與HCI0.7–3.2範圍不同",
+    "PRES不受限及各機轉特異性不可絕對",
+    "深核/皮質預後及處置範圍待核對"
+  ],
+  "coverage_notes": [
+    "位置形態機轉 → 對照表",
+    "≥3每處≥3mm、35–40% → stringofpearls",
+    "全部動脈及來源疑義 → 供血段",
+    "DWI/MRA/CTA/DSA/MRS/CBF → 檢查",
+    "HII全部徵象、3/5/6層與來源病因預後數字 → HII",
+    "全部DDx → 後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

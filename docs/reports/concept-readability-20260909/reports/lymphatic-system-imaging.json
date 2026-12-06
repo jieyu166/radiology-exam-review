@@ -1,0 +1,48 @@
+{
+  "id": "lymphatic-system-imaging",
+  "source_sha256": "094b5875ad29701b55fb721a9ae558d3bacc89e917da53a274d406da885b41f6",
+  "draft": "vault/concept-rewrites/lymphatic-system-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lymphatic-system-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "肺內分布、胸管、技術整合"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "三步回流與追漏"
+    },
+    {
+      "original_section": "影像判讀重點",
+      "draft_destination": "末端擴張與分布辨識"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿一概排除perihilar／稱centrilobular與淋巴無關，用語可能過度；需按次級小葉與中央支氣管血管束解剖核對。",
+    "原稿胸管「單一主幹」及全身例外範圍為簡化，來源另列肝凸面；cisterna chyli位置範圍有兩套描述，待確認。",
+    "MR與conventional按中央／周邊硬分，以及核醫→MR→攝影→栓塞固定流程、標準治療措辭，皆需依病型及技術條件限定。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

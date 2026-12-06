@@ -1,0 +1,557 @@
+[
+  {
+    "id": "2-hydroxyglutarate-idh-mutant-glioma",
+    "title": "2-HG：IDH 突變的代謝線索",
+    "order": 1,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「2-HG：IDH 突變的代謝線索」. Three step molecular icons「突變型 IDH」→「2-HG 累積」→「MRS 偵測線索」. Small overlapping schematic peaks no numerical axes, label「訊號重疊可能干擾」. Bottom「MRS 是線索；避免把疑似峰直接當成分子診斷。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/2-hydroxyglutarate-idh-mutant-glioma.md",
+    "source_sha256": "1605807617b215656831c2c84756710f28a89cedf4e92015694a5b13d230060f",
+    "references": [
+      "[^1]: *MR spectroscopy* 與 *2-hydroxyglutarate*. Radiopaedia.org（實際查證 accessed 2026-07-05）：MR spectroscopy 條目明列「2-hydroxyglutarate peak: resonates at 2.25 ppm」，並列於腦部 MRS 代謝物峰（NAA 2.0、Cr 3.0、Cho 3.2、lactate/lipids 1.3、myoinositol 3.5 ppm 等）之中；2-HG 為 IDH 突變之產物。",
+      "[^2]: **Tier 1** Brat D, Reuss D, et al.（WHO Classification of Tumours Editorial Board 5th ed.）；相關文獻見 *Astrocytoma, IDH-mutant*. Radiopaedia.org（rID 之引用清單，實際查證 accessed 2026-07-05）：IDH-mutant astrocytoma 為瀰漫性膠質瘤，突變型 IDH 產生 2-HG 可經 MRS 偵測；2021 WHO 將 astrocytoma IDH-mutant 分 grade 2–4；IDH-wild-type glioblastoma 不產生 2-HG。原題出處 Osborn's Brain 2nd ed. P.529。",
+      "[^3]: **Tier 1** Suh CH, Kim HS, et al. *False-Positive Measurement at 2-HG MR Spectroscopy in Patients With IDH Wild-Type Glioblastoma.* Radiology. 2019;291(3):752-762（DOI [10.1148/radiol.2019182200](https://doi.org/10.1148/radiol.2019182200)；PMID 30990380；摘要 accessed 2026-07-12）：IDH-wildtype GBM 之 2-HG 偽陽率約 21%，壞死 > 20% 時升至約 50%；建議體素取實質腫瘤、避開壞死以降低偽陽。",
+      "[^4]: **Tier 1** Iv M, Bisdas S. *Neuroimaging in the Era of the Evolving WHO Classification of Brain Tumors.* AJR Am J Roentgenol. 2021;217(1):3-15（DOI [10.2214/AJR.20.25246](https://doi.org/10.2214/AJR.20.25246)；摘要 accessed 2026-07-12）：分子資訊（含 IDH 狀態）已整合入 WHO 腦腫瘤分類。"
+    ]
+  },
+  {
+    "id": "adc-msk-imaging",
+    "title": "MSK ADC：先看組織背景",
+    "order": 2,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「MSK ADC：先看組織背景」. Three abstract tissue boxes: fluid dots spread out「液體成分：ADC 常較高」; loose gel「Myxoid 基質：ADC 可升高」; clot clustered dots「血腫：也可能低 ADC」. Bottom「ADC 不能單獨決定良惡性；骨髓與軟組織不可套同一標準。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/adc-msk-imaging.md",
+    "source_sha256": "b197e613f0168b358d49f451bc7318daf30a1cabfe0f8ff074577e01e4f19f83",
+    "references": [
+      "[^1]: **Tier 1** Subhawong TK, Jacobs MA, Fayad LM. *Diffusion-weighted MR imaging for characterizing musculoskeletal lesions*. RadioGraphics 2014;34(5):1163-1177（據 PubMed，DOI [10.1148/rg.345140190](https://doi.org/10.1148/rg.345140190)；實際查證 accessed 2026-07-04）——RadioGraphics 回顧：ADC 反映細胞密度（低 ADC＝高細胞），軟組織液性病灶 ADC 高、myxoid 升 ADC、血腫低 ADC；正常脂肪骨髓 ADC 極低，故骨內惡性/高細胞病灶 ADC 反高於脂肪骨髓；判讀須排除技術性偽影。原「官方 2017 詳解」弱來源已由本次 DOI Tier 1 查核升級。",
+      "[^2]: **Tier 1** Del Grande F, Subhawong T, Weber K, Aro M, Mugera C, Fayad LM. *Detection of soft-tissue sarcoma recurrence: added value of functional MR imaging techniques at 3.0 T*. Radiology 2014;271(2):499-511（據 PubMed，DOI [10.1148/radiol.13130844](https://doi.org/10.1148/radiol.13130844)；實際查證 accessed 2026-07-04）——Radiology 研究：加入功能性序列（DCE、DW/ADC）可提升術後偵測軟組織肉瘤復發之特異度（DCE >95%）；復發呈早期動脈期強化＋較低 ADC，術後瘢痕 ADC 低且可呈結節樣但無早期強化，手術床無液訊號為排除復發之徵象。原「官方 2017 詳解」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "bone-marrow",
+    "title": "紅骨髓：也含脂肪，也會像腫塊",
+    "order": 3,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「紅骨髓：也含脂肪，也會像腫塊」. One marrow magnification with red hematopoietic cells mixed yellowfatcells「紅髓不是純造血組織」. Three cards「可呈局灶」「T1 與肌肉比較」「合看化學位移與分布」. Bottom「紅髓與腫瘤可能重疊，不能單憑外形判斷。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/bone-marrow.md",
+    "source_sha256": "0db56c8ef52ef7645f3e6c2cab05efd2d33638c4352f2c05c7ae140f138dc7df",
+    "references": [
+      "[^1]: 骨髓 MRI（Radiopaedia *bone marrow*／MSK MRI 文獻）：紅髓可局灶/島狀似腫塊、含脂肪細胞;conversion 末梢→中軸、reconversion 逆向但型態不固定;成人紅髓存中軸與近端長骨;與腫瘤鑑別需 T1/化學位移。",
+      "[^2]: Tier 2／教學文獻彙整：紅髓約 40% 脂肪、40% 水、20% 蛋白，黃髓約 80% 脂肪、15% 水、5% 蛋白；黃髓 T1 與皮下脂肪相當；chemical shift opposed-phase 紅髓掉訊號、腫瘤取代後不掉，>20–25% 訊號下降提示含微觀脂肪（非取代性）。ECR EPOS poster *Bone marrow: normal and pathologic aspects in MRI* / *Imaging spectrum of normal bone marrow on MRI*（epos.myesr.org, ECR 2012/2018）。",
+      "[^3]: Tier 2（PMC 全文）Nouh MR, Eid AF. *Magnetic resonance imaging of the spinal marrow: basic understanding of the normal marrow pattern and its variant.* World J Radiol. 2015;7(12):448-458. PMC4697119. 紅髓 T1 須高於椎間盤與肌肉、低於脂肪；conversion 周邊→中央、約 25–30 歲完成、腰椎殘留紅髓；reconversion 斑塊不對稱；chemical shift 20% 訊號下降門檻；gadolinium 增強 35 歲後 <35%。",
+      "[^4]: Tier 2（教學參考）Radsource MRI Web Clinic *Evaluating the Varied Appearances of Normal and Abnormal Marrow*（radsource.us）：成人正常骨髓 T1 應高於鄰近椎間盤／肌肉，低於即疑取代性病變；T2 FSE 對瀰漫病變不可靠；浸潤型態分瀰漫（白血病/瀰漫型骨髓瘤）、variegated、局灶（轉移/局灶骨髓瘤）。",
+      "[^5]: Tier 2（全文）Akman B, Ata Korkmaz HA, Sarı A. *Efficacy of chemical shift MRI for differentiating diffuse red bone marrow reconversion and hematological malignancies.* Turk J Med Sci. 2019;49(2):644-652. PMC7018244. SIR（opposed/in-phase）cut-off 0.82 區分紅髓 reconversion 與血液惡性腫瘤，敏感度 83.3%、特異度 87%；各組數值文獻間分歧，僅供參考。",
+      "[^6]: Tier 2（教學／全文彙整）DWI／ADC：惡性浸潤高 b 值 DWI 高訊號、ADC 偏低；良性 reconversion／水腫 ADC 較高；造血肥厚與發炎亦可 DWI 高訊號，視覺判讀不具特異性，須量化 ADC。Bull's-eye sign（T1 病灶中央保有脂肪點）對良性敏感度 ~95%、特異度 ~99.5%。來源：Egyptian J Radiol Nucl Med 2019;50:17（DWI 紅髓 vs 浸潤，ejrnm.springeropen.com）；Radsource MRI Web Clinic（bull's-eye sign）。",
+      "[^7]: **Tier 1（全文已讀，via 個人訂閱 pubs.rsna.org，accessed 2026-07-01）** *How I Do It: MRI of the Bone with Marrow-specific Sequences*. Radiology 2024. DOI 10.1148/radiol.242371。重點：**T1 FSE 為骨髓評估首選序列**（對比解析度與訊噪比最佳），Dixon 序列為替代方案（脂水分離精確、可定量脂肪分率）；取代性病灶於 T1 呈**邊界清楚**低訊號（正常紅髓多邊界不清）；chemical shift 場強別門檻：**訊號下降 >20%（1.5T）／>25%（3.0T）**提示正常紅髓（非取代）；極小取代性病灶可於 opposed-phase 周邊見 **etching（勾邊）偽影**作為輔助線索。"
+    ]
+  },
+  {
+    "id": "chest-radiography-technique",
+    "title": "胸片幾何：距離與散射分開想",
+    "order": 4,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「胸片幾何：距離與散射分開想」. Two abstract geometry panels:「較長 SID：減少幾何放大」 show distant source narrowprojection;「Grid：抑制散射」 show parallel primaryrays pass grid and angled scatter blocked. Bottom「增加距離不等於消除散射。」 No body or dosingnumbers.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/chest-radiography-technique.md",
+    "source_sha256": "4631ad2642d54374a409ce9bd9094efb36621eea66e9b654f9dc352c1340d387",
+    "references": [
+      "[^1]: *Chest radiograph*. Radiopaedia.org（實際查證 accessed 2026-06-18）：「low kV (60-70 kV) is **less effective in demonstrating the lungs behind the heart, diaphragm, and ribs** than high kV (120-140 kV)」;高 kV 並降有效劑量。",
+      "[^2]: Thoracic Radiology: The Requisites, 2nd ed., p.1（題目所引）——呼氣片偵測 air trapping/小氣胸、前凸位改善 RML 塌陷、6 呎 SID 降放大率、胸片用 grid 降散射。",
+      "[^3]: **Tier 1** Cardinale L, Volpicelli G, Lamorte A, Martino J, et al. *Revisiting signs, strengths and weaknesses of Standard Chest Radiography in patients of Acute Dyspnea in the Emergency Department*. J Thorac Dis 2012;4(4):398-407（據 PubMed，DOI [10.3978/j.issn.2072-1439.2012.05.05](https://doi.org/10.3978/j.issn.2072-1439.2012.05.05)；PMC3426742；Review；實際查證 accessed 2026-07-04）——回顧急診急性呼吸困難之標準 CXR 角色、徵象與限制：**CXR 快速、便宜、於 COPD 急性惡化/急性肺水腫/肺栓塞/氣胸/肋膜積液之診斷流程關鍵**；然**床邊攜帶式 CXR 敏感度明顯下降（尤 PE/氣胸/肺水腫），觀察者間變異大**。佐證心因性/非心因性肺水腫以心臟大小/血管分布/肋膜積液區分、CXR 對 PE 非敏感亦非特異、lateral view 較 AP/PA 敏感、氣胸呼氣片較明顯。原「官方/Radiopaedia/教科書」弱來源已由本次 J Thorac Dis DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "cardiac-ct-artifacts",
+    "title": "心臟 CT 假影：三種不同成因",
+    "order": 5,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「心臟 CT 假影：三種不同成因」. Three conceptual square scan patches notpatients.「Beam hardening」 densewhiteobjects darkbandbetween;「Noise」 granularpatch;「Slab／banding」 steps in gray between stackedslabs. Below each「高密度物旁暗帶」「光子不足的雜訊」「分段間強化差異」. Bottom「先辨假影型態，再檢查取像條件。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/cardiac-ct-artifacts.md",
+    "source_sha256": "9e0c5d1dda5c87d8a234a7a40b6088bbebe8f11bbd0cf2d250cec72570982e6e",
+    "references": [
+      "[^1]: 官方 2017 詳解；RadioGraphics 2016;36:2064-2083：beam-hardening 用高 kVp/濾片/虛擬單能量;noise 用 iterative reconstruction;slab/banding 因掃描期間對比變化。",
+      "[^2]: *Artifacts at Cardiac CT: Physics and Solutions.* RadioGraphics 2016;36:page 2066（2018 交換考題詳解 p.72 引用；Tier 1）。Beam hardening、metal/streak artifact、quantum mottle 皆可由增加 tube potential 改善；slab/banding 成因為掃描期間對比劑強化變化，改善靠增加每心週期 z 覆蓋範圍/減少心週期數/維持均勻對比強化，與 tube potential 無關。",
+      "[^3]: 官方2020詳解；Ref: Bushberg JT et al., The Essential Physics of Medical Imaging, 3rd Ed., 2011, p.367-368（題目所引）；RadioGraphics 2004——後顱窩岩骨間黑色帶狀假影為beam hardening artifact，可用calibration correction + iterative beam hardening correction降低。"
+    ]
+  },
+  {
+    "id": "cardiac-mri-function",
+    "title": "Cine CMR：從容積到射出分率",
+    "order": 6,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「Cine CMR：從容積到射出分率」. Workflow stylized stackedrings in ED and ES then calculator. Text「短軸堆疊」「舒張末容積 EDV」「收縮末容積 ESV」「EF = (EDV − ESV) / EDV × 100%」. Bottom「左右心室皆需完整涵蓋；分割邊界會影響結果。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/cardiac-mri-function.md",
+    "source_sha256": "3d5911c0fc44b0e8f05de0eb0b025c06c8ae2c2db586245bfd6a80442fd51762",
+    "references": [
+      "[^1]: 心臟 MR 功能評估（Radiopaedia *cardiac MRI*／心臟影像教科書）：cine SSFP 短軸堆疊以 Simpson 法量化,**為 RV/LV 容積與 EF 的參考標準**,優於 echo（幾何假設）、CT（輻射/時間解析）、導管攝影（侵入）。",
+      "[^2]: Tier 2 教學文獻整合（PMC 開放全文）：*Cardiac MRI: An Alternative Method to Determine the Left Ventricular Function*（Diagnostics 2023, PMC10137814, doi:10.3390/diagnostics13081437）＋ MRIquestions *Ventricular function*：LV/RV 功能研究以 bSSFP/TrueFISP cine、2/3/4-chamber 定位後取 8–12 層短軸堆疊（自二尖瓣至心尖、整個心動週期）為核心;局部室壁運動於 cine 分節評估;LGE 看疤痕、T1/T2 mapping 看瀰漫病變屬組織特徵化分工。",
+      "[^3]: Tier 1/2 指引層級（SCMR 2025 reference values, *J Cardiovasc Magn Reson* 2025, PMC12159681, doi:10.1016/j.jocmr.2025.101868）：成人 LVEF 男 66±7%（53–79）、女 67±6%（55–80）;RVEF 男 60±9%（44–77）、女 63±7%（49–77）;所有容積/質量以 BSA 標準化並男女分列;乳頭肌/肌小樑須一致歸入心肌質量「或」血池容積、不可重複計入。",
+      "[^4]: Tier 2 開放文獻（Circ Cardiovasc Imaging 2024 meta-analysis, doi:10.1161/CIRCIMAGING.123.016090,及對應 Simpson 法乳頭肌討論 PMC4044521）：乳頭肌計入血池會高估 EDV/ESV 並略低估 EF;將乳頭肌排除於血池量得之 EF 平均約高出數個百分點（文獻引約 6%）,故乳頭肌/肌小樑處理慣例顯著影響 LV 參數,前後須一致。",
+      "[^5]: Tier 1/2 文獻（*Role of CMR in Native Valvular Regurgitation*, Front Cardiovasc Med 2022, doi:10.3389/fcvm.2022.881141;JACC: Cardiovascular Imaging 2021, doi:10.1016/j.jcmg.2020.09.029）：瓣膜逆流以 2D PC velocity mapping 於瓣上垂直切面直接量逆流量/逆流分率,或用 cine SV 減前向流之間接法,VENC 須避免 aliasing,4D flow 為進階全方向流速;心肌應變以 tagging/feature-tracking 量化。",
+      "[^6]: Tier 1 主流影像期刊（*Artifacts at Cardiac MRI: Imaging Appearances and Solutions*, RadioGraphics 2024, doi:10.1148/rg.230200, PMID 39745866;dark-rim 補充 MRIquestions）：心律不整/屏氣不佳致 ghosting 與 blurring,可改 real-time free-breathing cine;dark-rim artifact 為 Gibbs 疊加運動之心內膜下一過性低訊號,勿誤判灌注缺損;bSSFP 場不均勻造成 off-resonance banding,3T 尤甚,以 shimming／短 TR／frequency scout 緩解。"
+    ]
+  },
+  {
+    "id": "cardiomyopathy-mri",
+    "title": "心肌病影像：擴大、肥厚與組織特徵",
+    "order": 7,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「心肌病影像：擴大、肥厚與組織特徵」. Two schematic ventricularringcrosssections: largecavitythinnerwall「DCM：心室擴大」, smaller cavity thickerwall「HCM：心肌肥厚」. Third icon magnetic map「LGE／T2*：補充組織特徵」. Bottom「形態只是起點；需整合功能、組織訊號與臨床。」 No specific LGEpatterns.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/cardiomyopathy-mri.md",
+    "source_sha256": "3c1aaf31f1c0a3daa800f4b347aff3e772428f3eda873158c07edeea55d63090",
+    "references": [
+      "[^1]: 心肌病 MRI（Radiopaedia *cardiomyopathy*／心臟 MR 教科書）：DCM 心室擴大室壁薄、HCM 室壁肥厚心室不擴大;**constrictive pericarditis 心包增厚 >4 mm,MRI 可與 restrictive CM 區分**;GRE T2* blooming＝鐵沉積。",
+      "[^2]: 官方2016詳解；Clinical Cardiac MRI, Springer-Verlag Berlin Heidelberg 2012, p.279-333（題目所引；輔助來源）——myocarditis典型LGE分布於subepicardial myocardium（分布可變，mid-interventricular與focal transmural亦可見）；LGE分布依病因分層：subendocardial/transmural＝梗塞、mid-wall＝HCM/右室壓力負荷/idiopathic DCM、epicardial/subepicardial＝sarcoidosis/myocarditis/Anderson-Fabry/Chagas。",
+      "[^3]: **Tier 1** Cummings KW, Bhalla S, Javidan-Nejad C, et al. *A pattern-based approach to assessment of delayed enhancement in nonischemic cardiomyopathy at MR imaging*. RadioGraphics 2009;29(1):89-103（據 PubMed，DOI [10.1148/rg.291085052](https://doi.org/10.1148/rg.291085052)；實際查證 accessed 2026-07-04）——**延遲增強 CMR 由缺血/存活擴展至非缺血性心肌病**；**梗塞＝subendocardial/transmural 循血管；非缺血＝不循血管**；**依 location（subendocardial/transmural/subepicardial/mesocardial）+ pattern（patchy/diffuse）分辨缺血 vs 非缺血並縮小 DDx**（mid-wall＝idiopathic DCM/HCM/RV 壓力、subepicardial＝myocarditis/sarcoid/Fabry/Chagas、global subendocardial＝amyloid）；結構化途徑有助早期偵測與治療。原「官方/教科書」弱來源已由本次 RadioGraphics DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "ct-urography",
+    "title": "CTU：不同時相回答不同問題",
+    "order": 8,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「CTU：不同時相回答不同問題」. Three cards with simple kidney collectingpipe icons「未顯影：找結石」「腎實質期：看腎實質」「排泄期：看集尿系統與輸尿管」. Bottom「協定可依問題調整；不是所有 CTU 都固定三次掃描。」 No timingsdose.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/ct-urography.md",
+    "source_sha256": "a8b14da625f55eeb71cef8ecc0adca72efb181c6796b5c43677c7a21957397ab",
+    "references": [
+      "[^1]: *CT urography (protocol)*. Radiopaedia.org（實際查證 accessed 2026-06-18）：「Example of 3-phase protocol: **Non-contrast KUB** to assess for renal calculi;**Nephrogram** ... at 100 seconds;**Excretory phase** to assess for renal collecting systems」;split-bolus 變化型。",
+      "[^2]: Potenta SE, D'Agostino R, Sternberg KM, Tatsumi K, Perusse K. *CT Urography for Evaluation of the Ureter*. RadioGraphics. 2015;35(3):709-726. https://doi.org/10.1148/rg.2015140209 （**全文已讀，醫師提供 PDF，accessed 2026-06-28**;Tier 1）：完整 CTU 含 nonenhanced＋contrast-enhanced＋excretory 三期（Table 2）;triple-phase nephrographic 於 bolus 後 100 秒、excretory 於 5–15 分;split-bolus 第一/第二 bolus 間延遲 5–15 分、合併期於第二 bolus 後 100 秒;single-phase dual-energy 以 virtual nonenhanced 取代真實未顯影期但對小結石敏感度較低。判讀以 excretory 期 axial source images＋寬窗為佳;輸尿管全程充盈、利尿/俯臥輔助、外壓與蠕動所致假性缺損之辨識。",
+      "[^3]: Vikram R, et al.（依文中對應）。*CT Urography Findings of Upper Urinary Tract Carcinoma and Its Mimickers: A Pictorial Review*. Medicina (Kaunas). 2020;56(12):705. https://doi.org/10.3390/medicina56120705 （Tier 2，PMC 全文 accessed 2026-06-29，https://pmc.ncbi.nlm.nih.gov/articles/PMC7766367/ ）：UTUC 三型態（papillary 充盈缺損／oncocalyx／phantom calyx;flat 同心或偏心壁增厚;infiltrative 腎竇脂肪條紋化而保留 reniform shape）;UTUC 早期強化以與不強化血塊區分;鑑別含結石（對照未顯影期、腫瘤鈣化）、血塊（不強化、可移動）、肥大乳突、papillary necrosis（teardrop／signet ring）、fibroepithelial polyp（長條有蒂被對比劑包繞）、suburothelial 出血（未顯影期壁高密度）、pyeloureteritis cystica（多發毫米級均質缺損）、結核、發炎（對稱環狀、可消退）、RCC（膨脹性）、淋巴瘤（弱強化、可塑性）。",
+      "[^4]: AJR 文獻針對「CTU 偵測上尿路 urothelial carcinoma 是否需 nephrographic 與 excretory 雙期」之探討（*CT Urography for Diagnosis of Upper Urinary Tract Urothelial Carcinoma: Are Both Nephrographic and Excretory Phases Necessary?* AJR Am J Roentgenol. https://doi.org/10.2214/AJR.14.14075 ;Tier 1 全文付費，僅取得摘要層級，accessed 2026-06-29）：探討單一期相是否足夠;臨床實務多保留雙期以兼顧充盈缺損型與壁增厚/浸潤型病灶之偵測（摘要層級，未取全文細節）。",
+      "[^5]: *Positive Predictive Value of CT Urography in the Evaluation of Upper Tract Urothelial Cancer*. AJR Am J Roentgenol. https://doi.org/10.2214/AJR.09.4147 （Tier 1 全文付費，僅摘要層級，accessed 2026-06-29）：76 例可疑 CTU 中 40 例病理證實 UTUC，整體 PPV 約 53%;歸類為「大腫塊」者 PPV 約 83%。",
+      "[^6]: *Pitfalls in MDCT urography*. Applied Radiology. https://appliedradiology.com/articles/pitfalls-in-mdct-urography （Tier 2，accessed 2026-06-29）：MDCT 尿路攝影常見技術陷阱——充盈不全／輸尿管蠕動造成假性壁增厚或假性缺損、tortuous 輸尿管部分容積偽影、外在壓迫之辨識，以及利尿/水化/俯臥改善充盈。"
+    ]
+  },
+  {
+    "id": "ct-venography",
+    "title": "CTV 充盈缺損：血栓還是假影",
+    "order": 9,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「CTV 充盈缺損：血栓還是假影」. Two transparent generic vessel tubes: persistent darkfillingdefect「血栓需考慮」 and contrastmixing lightdarklayer「混合／時相不足可造成假缺損」. Third magnifyingglass「合看連續切面與顯影品質」. Bottom「不能把單張充盈缺損直接等同血栓。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/ct-venography.md",
+    "source_sha256": "2c9ec8af17a55104039447edfedc2ecb80f7f8d89844dda944127505c1b53312",
+    "references": [
+      "[^1]: *Imaging of the Brain*（Expert Radiology Series）, p.476（題目所引；CTV 對 MRV 之三項優勢：較佳空間解析度、無 flow-related 假影、優於 TOF-MRV 呈現靜脈解剖。**未逐字核實該書頁**，依題目陳述與標準 CVT 影像教學）。",
+      "[^2]: *Dural venous sinus thrombosis*. Radiopaedia.org（輔助來源）。多平面重組 CTV 對該診斷敏感度約 95%（實際查證 accessed 2026-06-15）。",
+      "[^3]: Tier 1（同儕審查文獻）。Combined indirect CTV + CTPA 以單次注射對比劑同時偵測下肢 DVT 與肺栓塞，整體僅多約 3 分鐘。綜整自下肢 indirect CTV 與 combined CTV/CTPA 標準教學（PMC: Indirect CT venography of the lower extremities, Eur Radiol 2022, PMC9668790；accessed 2026-06-29）。",
+      "[^4]: Tier 1。Indirect CTV 注射後延遲掃描（下肢約 3–3.5 分鐘、上肢/骨盆約 60 秒，需 100–150 mL 對比劑）；direct CTV 經遠端靜脈注稀釋對比劑；下肢 popliteal CTV 於 30–210 秒延遲評估之時相研究。Eur Radiol 2022（PMC9668790）；CT venography 技術綜整（accessed 2026-06-29）。",
+      "[^5]: Tier 1。*Imaging of Cerebral Venous Thrombosis: Current Techniques, Spectrum of Findings, and Diagnostic Pitfalls*（RadioGraphics 重刊／PMC9410175）。腦 CTV 技術（20–40 mL、2–4 mL/s、延遲 35–45 s）、empty delta sign（須多切面）、intraluminal filling defect、cord/dense sign 首週 sensitivity ~64% / specificity ~97%、pitfalls（arachnoid granulation、flow artifact、sinus hypoplasia、high bifurcation pseudo-delta）；CT-CVT pooled sensitivity ~0.79、specificity ~0.90。DOI 10.1148/rg.26si055174 相關；accessed 2026-06-29。",
+      "[^6]: Tier 1。*Deep Venous Thrombosis: Spectrum of Findings and Pitfalls in Interpretation on CT Venography*（AJR 2001, DOI 10.2214/ajr.177.2.1770319）及 *Pitfalls in CT Venography of Lower Limbs and Abdominal Veins*（AJR 2002, DOI 10.2214/ajr.178.6.1781465）。急性 DVT：患側靜脈擴張、perivenous 軟組織浸潤、dense rim（vasa vasorum 染色）、側枝顯影；最常見陷阱為 flow-related 不均勻顯影／mixing artifact 假缺損（IVC 血液-對比分層 pseudothrombus），延遲掃描可鑑別；beam-hardening 假缺損。accessed 2026-06-29。",
+      "[^7]: Tier 2。靜脈解剖變異（May-Thurner：右髂總動脈跨壓左髂總靜脈；nutcracker：左腎靜脈受 SMA-主動脈夾壓；circumaortic/retroaortic LRV；duplicated IVC）以對比增強 CT 為最佳評估；綜整自 PMC10137930（Diagnostics 2023）與 IVC 病變放射回顧（Journal of Clinical Imaging Science）。accessed 2026-06-29。",
+      "[^8]: Tier 1（神經放射）。Arachnoid granulation 為正常結構，可在 transverse/superior sagittal sinus 模擬血栓，鑑別在於近遠端血流通暢、與硬膜面相連、圓形/分葉、可中央強化、密度近 CSF；CT angiography 評估腦靜脈竇血栓之文獻（AJNR 28:946 相關）與 RadioGraphics CVT pitfalls（PMC9410175）。accessed 2026-06-29。"
+    ]
+  },
+  {
+    "id": "dysmyelinating-u-fiber",
+    "title": "白質病變：皮質下 U-fibers 有沒有保留",
+    "order": 10,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「白質病變：皮質下 U-fibers 有沒有保留」. Two abstract cortical ribbons over white matter with shallow U fibersjustbeneath cortex. Left Ubandspared deepwhitecolored「深部白質受累，U-fibers 保留」 rightUbandcolored「U-fibers 也受累」. Cards「MLD／X-ALD：早期可保留」「Canavan／Alexander：可受累」. Bottom「分布隨疾病與階段改變；不是單一確診徵象。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/dysmyelinating-u-fiber.md",
+    "source_sha256": "cc39252ecf5d739983086dcdd08c0b6018a98d95ade75ba9507fdaac596126e8",
+    "references": [
+      "[^1]: Subcortical U-Fibers: Signposts to the Diagnosis of White Matter Disease. Neurographics, Volume 8, Number 4, 2018, pp. 234-243(10).",
+      "[^2]: **Tier 1** van der Knaap MS, Bugiani M. *Leukodystrophies: a proposed classification system based on pathological changes and pathogenetic mechanisms*. Acta Neuropathol 2017;134(3):351-382（據 PubMed，DOI [10.1007/s00401-017-1739-1](https://doi.org/10.1007/s00401-017-1739-1)；Journal Article, Review；PMC5563342；實際查證 accessed 2026-07-04）——由白質病變權威提出以 MRI 型態辨識結合基因診斷之分類架構，佐證 dysmyelinating 疾病以侵犯部位/U-fiber 是否保留作為判讀主軸之考點。原「Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "double-contrast-barium-study",
+    "title": "雙重對比：鋇劑與氣體分工",
+    "order": 11,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「雙重對比：鋇劑與氣體分工」. Generic hollow GI tube cutaway distended darkaircavity thin whitebarium coating mucosal folds. Two labeled arrows「鋇劑：薄層勾勒黏膜」「氣體：撐開管腔」. Bottom「一個描邊，一個撐開；雙重對比不是兩次曝光。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/double-contrast-barium-study.md",
+    "source_sha256": "831af8a5e763d61bb2581030fe7e1f9e640d0e27adccb9827648276c2e4062bc",
+    "references": [
+      "[^1]: Morgan M, Silverstone L. **Double contrast barium enema technique**. Reference article, Radiopaedia.org（rID 58932，Accessed 5 Jul 2026）。https://doi.org/10.53347/rID-58932 ——「Double contrast」指以硫酸鋇（少數用水溶性碘劑）之正性對比，搭配氣體（空氣／CO₂）之負性對比同時成像；與 single contrast 之僅用正性鋇劑相對。",
+      "[^2]: Rubesin SE, Levine MS, Laufer I, Herlinger H. **Double-Contrast Barium Enema Examination Technique**. *Radiology* 2000;215(3):661–671. https://doi.org/10.1148/radiology.215.3.r00jn36642 （Tier-1 技術回顧）——影像藉操作病人、鋇池與灌入氣量而成；判讀分析管腔輪廓、barium-coated en face 黏膜面與鋇池三面向；需高密度低黏度鋇劑薄層黏附；CO₂ 較空氣快吸收、不適較少但後段易撐脹不足；適當撐脹以 interhaustral folds 拉直、teniae 相距 2–3 cm 為準。"
+    ]
+  },
+  {
+    "id": "mr-spectroscopy-brain",
+    "title": "腦 MRS：NAA 與乳酸先分清",
+    "order": 12,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「腦 MRS：NAA 與乳酸先分清」. Two conceptual spectral cards. NAA singlepeak xlabel「約 2.02 ppm」 caption「神經元／軸突相關指標」. Lactate doublepeak xlabel「約 1.3 ppm」 caption「Doublet；相位受 TE 影響」. Bottom「譜峰需合看 TE、取樣位置與訊號重疊。」 Avoid cholineanddiagnoses.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/mr-spectroscopy-brain.md",
+    "source_sha256": "044004dc42e6a2c14a4a06dbfd780ed2cecb5bd41676c83dfba6ffc556d3b736",
+    "references": [
+      "[^1]: *Clinical Proton MR Spectroscopy in Central Nervous System Disorders.* Radiographics 2006;26 Suppl 1:S173-89（2018 交換考題詳解 p.228 引用；Tier 1 期刊；查證 accessed 2026-07-10）。Lactate 1.3 ppm doublet（J-coupling；短TE正立、intermediate TE 144ms倒轉區分lipid、long TE譜線乾淨故較易辨識，非僅long TE才有doublet）；NAA 2.02 ppm 為神經元標記；Canavan disease NAA增加；Choline為acetylcholine前驅物；meningioma 具特徵性 alanine peak（~1.47–1.5 ppm）且缺 NAA。",
+      "[^2]: *MR spectroscopy*. Radiopaedia.org rID 1630（DOI 10.53347/rID-1630；實際查證 accessed 2026-07-10）：Grossman & Yousem 名言「everything except Canavan has low NAA, high choline」；**non-glial tumors will have little, if any, NAA peak**（腦膜瘤為外軸/非神經膠質腫瘤，故無 NAA、可見 alanine）；MRS 可增加特異性、協助預測組織學分級。"
+    ]
+  },
+  {
+    "id": "mr-elastography-brain",
+    "title": "腦 MRE：從剪切波估計硬度",
+    "order": 13,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「腦 MRE：從剪切波估計硬度」. Three visual steps「機械振動」 wavegenerator icon →「MRI 編碼剪切波」 wavybrainoutline →「重建硬度圖」 abstractcolor mapwithlabel示意. Bottom「邊緣效應、部分容積與 CSF 都會影響估計。」 No linearrelationshipequationdiagnosis.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/mr-elastography-brain.md",
+    "source_sha256": "3592651421e55f330ce74dc17fc54e06245ebb47d38e5395cb10eb709bf91758",
+    "references": [
+      "[^1]: Fattahi N, et al. MR Elastography Demonstrates Increased Brain Stiffness in Normal Pressure Hydrocephalus. AJNR Am J Neuroradiol. 2015;37(3):462-7. 據 PubMed，[DOI](https://doi.org/10.3174/ajnr.A4560)（非侵入性 MRE；NPH 於 cerebrum、occipital/parietal/temporal lobe 硬度顯著增加）。",
+      "[^2]: Wymer DT, et al. Phase-Contrast MRI: Physics, Techniques, and Clinical Applications. RadioGraphics. 2020;40(1):122-140. 據 PubMed，[DOI](https://doi.org/10.1148/rg.2020190039)（MRE 屬 phase-contrast MRI：shear wave 波速正比於 shear modulus／硬度之原理）。"
+    ]
+  },
+  {
+    "id": "hepatobiliary-mri-contrast",
+    "title": "肝膽期：看肝細胞的攝取與排出",
+    "order": 14,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「肝膽期：看肝細胞的攝取與排出」. Simple threecompartmentdiagram「血液」→「肝細胞」→「膽道」. First arrow「OATP 攝取」 second「MRP2 排出」. Lower two signalchips「攝取較多：可呈較高訊號」「攝取較少：可呈較低訊號」. Bottom「肝膽期明暗不等於良惡性，需合看其他期相。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/hepatobiliary-mri-contrast.md",
+    "source_sha256": "43080fbba7a476bf4f2a4b87bd673117cf60ceabcbd1b74a251d811f6646e9ce",
+    "references": [
+      "[^2]: 官方 2017 詳解；European Society of Radiology, ECR 2014, C-0963（doi:10.1594/ecr2014/C-0963）：HCC肝膽期矛盾攝取機轉為OATP8(OATP1B3)表現量升高（非降低）搭配MRP2表現量降低，造成對比劑細胞質滯留呈現高訊號；腫瘤壓迫致膽汁分泌障礙亦可促成訊號滯留。",
+      "[^1]: *Gadoxetate disodium*. Radiopaedia.org（實際查證 accessed 2026-06-19）：「progressively into the **hepatocytes and bile ducts during the hepatobiliary phase** ... contrast MRI cholangiogram」;「linear, ionic molecule; **50% hepatic excretion, 50% renal excretion**」。肝膽期病灶攝取（FNH/OATP+ HCC vs 轉移不攝取）、OATP1B1/B3-MRP2 機轉、Gd-BOPTA ~3–5% 膽排為肝膽 MRI 共識（mriquestions.com / 肝臟 MRI 文獻）。",
+      "[^3]: *Cancer Imaging* (2013) 13(4), 567-579（2018 交換考題詳解 p.239 引用；Tier 2 期刊）。Gd-EOB-DTPA為肝膽特異性對比劑，具顯著肝膽排泄比例（約50%）；Gd-DTPA、Gd-DOTA、Gd-DO3A為一般細胞外對比劑，主要經腎排泄，無顯著肝膽排泄。",
+      "[^4]: *Gadoxetate disodium*. Radiopaedia.org（實際查證 accessed 2026-07-05）：「distributes into the vascular and extravascular spaces during the arterial, portal venous, and late dynamic phases, and then progressively into the **hepatocytes and bile ducts during the hepatobiliary phase**」；「**50% hepatic excretion, 50% renal excretion**」；「The next strongest hepatobiliary agent is gadobenate dimeglumine (MultiHance), with only **5%** of the injected dose taken up by the liver」；肝膽期於注射後 **20 分**取得；病灶攝取對比劑代表含肝細胞（FNH iso/hyperintense、adenoma hypointense），並可排除肝外轉移。",
+      "[^5]: **Tier 1** 肝膽期攝取/排出轉運子與 EOB 藥理（交換考題原始出處：Leonhardt 2010 *Drug Metab Dispos* 38:1024；König 1999 *Hepatology* 29:1156；Kitao 2015 *Radiology* 275:708；Kitao 2018 *Hepatol Res* 48:205）（實際查證：Radiopaedia Gadoxetate disodium 交叉比對 accessed 2026-07-05）：肝細胞經 **OATP1B3（sinusoidal，主要攝取轉運子）** 攝取 Gd-EOB-DTPA，經 **MRP2（canalicular）** 排入膽道、**MRP1/MRP3（sinusoidal）** 為 sinusoidal 側 export；無功能性肝細胞之病灶 OATP1B3 表現低/無，肝膽期不攝取；肝膽期呈高訊號之 HCC 常見 **β-catenin 與 HNF4α（HNF4A）活化**（伴 OATP1B3 表現升高、MRP2 降低）。",
+      "[^6]: **Tier 1** Fujita N, Nishie A, Asayama Y, et al. *Hyperintense Liver Masses at Hepatobiliary Phase Gadoxetic Acid-enhanced MRI.* RadioGraphics 2020;40(1):72-94（DOI [10.1148/rg.2020190037](https://doi.org/10.1148/rg.2020190037)，PMID 31834849；摘要＋全文索引 accessed 2026-07-12）——肝細胞經 sinusoidal 膜 OATP1B3 攝取 gadoxetic acid、經 canalicular MRP2（及 sinusoidal MRP1/MRP3）排出；FNH／FNH-like 因增生正常肝細胞攝取而肝膽期高訊號，部分 HCC 可矛盾攝取。",
+      "[^7]: **Tier 1** Baleato-González S, Vilanova JC, Luna A, et al. *Current and Advanced Applications of Gadoxetic Acid-enhanced MRI in Hepatobiliary Disorders.* RadioGraphics 2023;43(4):e220087（DOI [10.1148/rg.220087](https://doi.org/10.1148/rg.220087)，PMID 36952256；摘要 accessed 2026-07-12）——gadoxetic acid 動態期具細胞外對比劑分布、後排入膽道供肝膽系統結構/功能評估。",
+      "[^8]: **Radiopaedia（snippet/403，未實讀全文）** *Gadoxetate disodium*. Radiopaedia.org（rID 未取得，WebFetch 403；搜尋摘要 accessed 2026-07-12）——gadoxetate 膽/腎排泄約各半、肝膽期 10–20 分；gadobenate 約 3–5% 經肝細胞攝取。"
+    ]
+  },
+  {
+    "id": "mrcp",
+    "title": "MRCP：先看膽道，再想介入",
+    "order": 15,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「MRCP：先看膽道，再想介入」. Stylized biliary branch diagram with magnifier. Two cards「MRCP：非侵入性顯示膽道」「ERCP：可兼具治療用途」. Lower「術前辨識膽道變異」「評估結石與阻塞」. Bottom「檢查選擇取決於臨床問題與治療需求。」 No automatic algorithm.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/mrcp.md",
+    "source_sha256": "7ce70ab1b02099e90ce7e7652bf79f12a5bdbf92acd7019451237fa5e1102877",
+    "references": [
+      "[^1]: 官方 2017 詳解；Am J Case Rep 2017;18:242-245：MRCP 術前排除膽總管結石/膽石疾病;需介入機率低用 MRCP、高用 ERCP;MRCP 準確顯示膽道解剖變異（減少醫源性損傷）。",
+      "[^2]: Akisik MF, Sandrasegaran K, Aisen AA, et al. *Dynamic secretin-enhanced MR cholangiopancreatography*. RadioGraphics 2006;26:665-77（2018 交換考題詳解 p.273 引用；Tier 1 期刊）。Secretin為十二指腸S細胞分泌之27胺基酸多肽激素，刺激胰管細胞分泌富含碳酸氫鹽液體使胰管充盈顯影，並暫時增加Oddi括約肌張力、弱刺激膽汁分泌。"
+    ]
+  },
+  {
+    "id": "mri-flow-and-diffusion-artifacts",
+    "title": "DWI 假影：變形、動作與鬼影",
+    "order": 16,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「DWI 假影：變形、動作與鬼影」. Three abstract gridpatches: sheared grid「渦電流：幾何扭曲」; blurred circle「動作：模糊或失配」; repeated ghost circles「Ghosting：重複影像」. Bottom「先確認影像品質，再解讀擴散異常。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/mri-flow-and-diffusion-artifacts.md",
+    "source_sha256": "bb22ceeac77ab6d111ad8cf6ba37704ac53b22ae0dac54c0c90ae237ebaa9c82",
+    "references": [
+      "[^1]: *J Magn Reson Imaging*. 2006 Sep;24(3):478-88（2018 交換考題詳解 p.61 引用；Tier 1）。Diffusion MRI 常見偽影含渦電流、動作偽影、鬼影。",
+      "[^2]: *Magnetic Resonance Imaging - E-Book: Physical and Biological Principles*, p.334（2018 交換考題詳解 p.62 引用；Tier 3 教科書）。Flow-related enhancement 受 TR 長短、flip angle 大小、slice thickness 厚薄共同影響。"
+    ]
+  },
+  {
+    "id": "microscopic-fat-tumors",
+    "title": "含脂病灶：微觀與巨觀怎麼看",
+    "order": 17,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「含脂病灶：微觀與巨觀怎麼看」. Two abstract voxels. Mixedyellowfatbluewater「微觀脂：化學位移成對比較」 with IPbrightOOPdarkerchips; all yellowfat「巨觀脂：合看脂肪抑制影像」. Bottom「含脂肪是成分線索，不能單獨決定腫瘤良惡性。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/microscopic-fat-tumors.md",
+    "source_sha256": "682dcfbfaa111c505df323f9d243c19b6bd7b05d1e04ca105da7922857fb4b31",
+    "references": [
+      "[^1]: RadioGraphics 2016;36:718；Schieda N et al. Update on CT and MRI of Adrenal Nodules. AJR 2017;208:1206-1217.",
+      "[^2]: *Hepatic angiomyolipoma*. Radiopaedia.org rID 17271（DOI 10.53347/rID-17271；實際查證 accessed 2026-07-10）：依脂肪量分 mixed／lipomatous（>70% fat）／myomatous（<10%）／angiomatous；MRI **呈脂肪樣高訊號於 T1 與 T2、脂肪抑制後掉訊號**；偵測 lipid-poor AML 少量脂肪可用 **chemical shift（in-phase/out-of-phase）**——poor lipid-content 者**於 out-of-phase 掉訊號**；動脈期血管成分強化。",
+      "[^3]: **Tier 1** Prasad SR, Wang H, Rosas H, et al. *Fat-containing Lesions of the Liver: Radiologic-Pathologic Correlation.* RadioGraphics 2005;25(2):321–331（DOI 10.1148/rg.252045083；正文查證 accessed 2026-07-10）：AML 依脂肪量分類，**lipomatous ≥70% fat**；**AML 常高脂肪含量、T1 高訊號、脂肪抑制影像顯著掉訊號**；chemical shift 之 opposed-phase 於水脂並存 voxel 產生相位抵消而掉訊號；**MR imaging is the most specific imaging technique for demonstration of both microscopic and macroscopic fat**；HCC 含脂時 T1 高訊號、chemical shift 掉訊號。（正常肝/脾/胰臟之相對 T1/T2 訊號為腹部 MR 基礎判讀通則。）"
+    ]
+  },
+  {
+    "id": "myocardial-t1-mapping",
+    "title": "Native T1：上升與下降的線索",
+    "order": 18,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「Native T1：上升與下降的線索」. Central abstract cardiacring map. Up arrow「水腫／間質擴大：可上升」; downarrow「鐵或脂質相關變化：可下降」. Bottom「Native T1 為未注射對比劑的量測；參考值依序列與設備而異。」 No numericnormalranges.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/myocardial-t1-mapping.md",
+    "source_sha256": "df8b02fbe50ba06016170da06bd3ef54ac724be97d1c9cf2e30841b29e7520bd",
+    "references": [
+      "[^1]: Haaf P, et al. *Cardiac T1 Mapping and Extracellular Volume (ECV) in clinical practice: a comprehensive review*. Journal of Cardiovascular Magnetic Resonance 2016;18:89（2018 交換考題詳解 p.150 引用；Tier 1 期刊）。Native T1受細胞內外因素影響；上升見於水腫/間質擴大(纖維化疤痕心肌病)；下降見於脂肪過載(Anderson-Fabry)/鐵過載；3T平均native T1值1159-1286ms(0.15mmol/kg釓劑)。",
+      "[^2]: **Tier 1（摘要實讀）** Schelbert EB, Messroghli DR. *State of the Art: Clinical Applications of Cardiac T1 Mapping.* Radiology 2016;278(3):658-676（DOI [10.1148/radiol.2016141802](https://doi.org/10.1148/radiol.2016141802)，PMID 26885733；摘要 accessed 2026-07-12；2018 交換考題詳解 p.148-149 引用）。顯影劑造成T1縮短，postcontrast T1較native T1低；ECV量測應於注射後10-15分鐘穩態進行；單獨使用postcontrast T1易受劑量與擷取時間點干擾不建議單獨使用；心肌水腫同時使T1與T2皆上升，可伴隨急性缺血性與發炎性損傷；心肌T1上升非水腫特異性表現；native T1 下降對鐵過載與 Fabry「highly specific」。",
+      "[^3]: **Tier 1（摘要實讀）** Schelbert EB, Messroghli DR. *State of the Art: Clinical Applications of Cardiac T1 Mapping.* Radiology 2016;278(3):658-676（DOI [10.1148/radiol.2016141802](https://doi.org/10.1148/radiol.2016141802)，PMID 26885733；摘要 accessed 2026-07-12；2018 交換考題詳解 p.150 引用）。瀰漫性心肌纖維化通常同時造成native T1與ECV上升；ECV較native T1更穩健、與組織學相關性更佳（ECV 量化非梗塞心肌纖維化，預後價值與 LVEF 相當）；ECV上升亦可反映其他細胞外基質擴張過程非僅限於纖維化。",
+      "[^4]: **Tier 1** Messroghli DR, Moon JC, Ferreira VM, et al. *Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume: A consensus statement by the Society for Cardiovascular Magnetic Resonance (SCMR) endorsed by the European Association for Cardiovascular Imaging (EACVI)*. J Cardiovasc Magn Reson 2017;19(1):75（據 PubMed，DOI [10.1186/s12968-017-0389-8](https://doi.org/10.1186/s12968-017-0389-8)；實際查證 accessed 2026-07-04）——SCMR/EACVI mapping 共識：native T1 反映細胞內外整體、ECV 為釓劑基礎量化細胞外空間；鐵過載與 Anderson-Fabry 使 native T1 下降，纖維化/類澱粉/水腫使 native T1 與 ECV 上升；顯影後 T1 縮短；建議各臨床情境標準化應用。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。",
+      "[^5]: **Radiopaedia（snippet/403，未實讀全文）** *Myocardial mapping*. Radiopaedia.org, rID 74193, DOI [10.53347/rID-74193](https://doi.org/10.53347/rID-74193)（搜尋摘要 accessed 2026-07-12）——native T1 升高：水腫／纖維化／類澱粉；native T1 下降：鐵過載、Anderson-Fabry（脂質沉積，LVH 前即降）；ECV 升高：類澱粉／水腫；升降並存可互相抵消而限制鑑別。native T1 正常值依場強／廠商／序列而異。",
+      "[^6]: **非白名單（公式來源）** Kim PK, Hong YJ, Im DJ, et al. *Myocardial T1 and T2 Mapping: Techniques and Clinical Applications.* Korean J Radiol 2017;18(1):113-131（DOI [10.3348/kjr.2017.18.1.113](https://doi.org/10.3348/kjr.2017.18.1.113)）——ECV 計算式 ECV=(1−Hct)×(ΔR1_心肌/ΔR1_血池)。（非本次五來源白名單，僅供公式出處。）"
+    ]
+  },
+  {
+    "id": "breast-composition",
+    "title": "乳房組成：a–d 與遮蔽效應",
+    "order": 19,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「乳房組成：a–d 與遮蔽效應」. Four nonanatomical rounded grayscale square tissuepatches increasing brightfibroglandular islands labelled「a 幾乎全脂肪」「b 散在纖維腺體」「c 不均勻緻密」「d 極緻密」. Identicalsmallwhite spot progressivelyhidden. Bottom「緻密組織可能遮蔽病灶；分級不靠固定百分比。」 No patientbreasts.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-composition.md",
+    "source_sha256": "5a1a709a76fbd1b8dd450b0ad82729ba57be0f7d1b08d2a6665641b02ea1e2ed",
+    "references": [
+      "[^1]: ACR BI-RADS Atlas 5th ed.（2013），Breast Composition：「a. almost entirely fatty;b. scattered areas of fibroglandular density;c. heterogeneously dense ... obscure small masses;d. extremely dense ... lowers the sensitivity」;「the **percentages estimates of dense tissue were replaced by** a description of subjectively estimated breast density」。",
+      "[^2]: *Breast density (classification)*. Radiopaedia.org（實際查證 accessed 2026-06-18）：a/b/c/d 定義;5th ed「percentages estimates ... were replaced by a description of subjectively estimated breast density」。",
+      "[^3]: ACR BI-RADS Atlas 5th ed. / The Radiology Assistant, *BI-RADS for Mammography and Ultrasound 2013*（開放全文已讀 accessed 2026-06-29，radiologyassistant.nl）：「use of percentages is discouraged, because ... more important to take into account the chance that a mass can be obscured ... than the percentage」;範例：纖維腺體 <50% 但上部夠緻密足以遮蔽小腫塊故定 **c**;BPE 屬 MRI 正常實質強化、與 density 為不同概念。",
+      "[^4]: McCormack VA, dos Santos Silva I 等及後續系統性回顧;*Mammographic breast density and the risk of breast cancer: a systematic review and meta-analysis*. PMC9530665（開放全文已讀 accessed 2026-06-29）：緻密度為獨立風險因子;extremely dense 相對 scattered（B）約 2 倍（~2.11×）乳癌風險。",
+      "[^5]: *Update on Breast Density, Risk Estimation, and Supplemental Screening*. AJR Am J Roentgenol（依摘要未讀全文 accessed 2026-06-29）DOI:10.2214/AJR.19.21994：dense breast（C/D）兼具遮蔽效應降低乳攝敏感度與獨立提高乳癌風險之雙重意義。",
+      "[^6]: ACR Appropriateness Criteria® *Supplemental Breast Cancer Screening Based on Breast Density: 2024 Update*. J Am Coll Radiol（依摘要未讀全文 accessed 2026-06-29）DOI:10.1016/j.jacr.2025.xxxxx（S1546-1440(25)00129-2）；acsearch.acr.org doc 3158166：MRI／AB-MRI 補充篩檢敏感度與 CDR 最高、extremely dense 獲益最大;US（含 ABUS）提升 CDR 但偽陽性高;DBT 增益不一致。",
+      "[^7]: DENSE trial（Bakker MF 等, *Supplemental MRI Screening for Women with Extremely Dense Breast Tissue*, N Engl J Med 2019）及後續 DENSE-2;與 ACR AC 2024 一致（依摘要未讀全文 accessed 2026-06-29）：extremely dense 補充 MRI 顯著降低間隔癌。",
+      "[^8]: U.S. FDA, *MQSA Final Rule — National Breast Density Reporting Standard*（開放全文已讀 accessed 2026-06-29，fda.gov / densebreast-info.org）：自 2024-09-10 起乳攝報告須以「dense／not dense」告知病人，說明緻密組織較難偵測癌、增加罹癌風險並提示可考慮補充影像。",
+      "[^9]: *Comparison of breast density assessments according to BI-RADS 4th and 5th editions and experience level*. PubMed 32733694;及 *Breast Density Evaluation ... AI Automated vs Human Visual Assessment*. PMC10146726（依摘要未讀全文 accessed 2026-06-29）：定性分級具觀察者間變異、受經驗影響，AI 自動化評估用以提升一致性。",
+      "[^10]: ACR BI-RADS Atlas 5th ed.（MRI）, BPE 分級 minimal/mild/moderate/marked;*From Variability to Standardization: ... Breast Density on Background Parenchymal Enhancement*（依摘要未讀全文 accessed 2026-06-29，medRxiv 2025.04.15.25325851）：BPE 為 MRI／對比乳攝上正常實質強化程度，與乳攝緻密度為不同概念、可不平行。"
+    ]
+  },
+  {
+    "id": "breast-asymmetry",
+    "title": "乳攝不對稱：投影與時間都要看",
+    "order": 20,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「乳攝不對稱：投影與時間都要看」. Four panels with abstract projection cards only.「Asymmetry：單一投影」「Focal：兩個投影的局部不對稱」「Global：較大範圍不對稱」「Developing：新出現或更顯著」. Firstonecard; secondtwo; thirdlargepatch; fourtholdnewpairedpatch. Bottom「比對前片與追加影像，釐清重疊或真實變化。」 No managementcategories.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-asymmetry.md",
+    "source_sha256": "323846d40c667a2d177e8855a1fd8ed5318f979c02de1fbd7b2d9f1b47cad9b0",
+    "references": [
+      "[^1]: 教科書／圖譜級。ACR BI-RADS Atlas 5th ed.（2013）, Mammography — Asymmetries：focal asymmetry「visible on and has a similar shape on different mammographic projections ... lacks the **convex-outward borders** ... borders are **concave-outward**」;developing asymmetry「new, larger, or more conspicuous ... **Approximately 15%** ... malignant ... Absence of a sonographic correlate ... should not avert biopsy」;asymmetry「seen on only one projection」、global asymmetry 多為正常變異。",
+      "[^2]: 期刊原始系列（一級）。Leung JWT, Sickles EA. *Developing Asymmetry Identified on Mammography: Correlation with Imaging Outcome and Pathologic Findings.* AJR Am J Roentgenol 2007;188(3):667–675. DOI:10.2214/AJR.06.0413。發展性不對稱：篩檢偵測 PPV1 ~12.8%、診斷性偵測 PPV1 ~26.7%;「the likelihood of malignancy is sufficiently high to justify recall and biopsy」、「Normal sonographic findings do not exclude malignancy in the case of developing asymmetry」。",
+      "[^3]: 期刊回顧（RadioGraphics,一級）。Chesebro AL, Winkler NS, et al. *Developing Asymmetries at Mammography: A Multimodality Approach to Assessment and Management.* RadioGraphics 2016;36(2):322–334. DOI:10.1148/rg.2016150123。四型分類、評估流程（spot compression → lateral/rolled views → DBT → targeted US → MRI）、「lack of a US correlate should not preclude biopsy of a developing asymmetry」。",
+      "[^4]: 期刊（一級,輔助佐證無 US 對應之惡性率）。*Suspicious Ultrasound-Occult Non-Calcified Mammographic Masses, Asymmetries, and Architectural Distortions Are Moderate Probability for Malignancy.* Cancers (Basel) 2024。無 US 對應之 asymmetry 惡性率 44/194（22.7%）,屬 BI-RADS 4b 中度機率,支持切片建議。",
+      "[^5]: ACR BI-RADS Atlas 2013, Page 86（2018 交換考題詳解 p.285 引用；Tier 1 圖譜）。focal asymmetry範圍<一象限、global asymmetry範圍≥一象限(多為normal variant)；typically benign calcifications含round/rim/dystrophic/milk of calcium；architectural distortion可與asymmetry或鈣化並存。",
+      "[^6]: **Tier 1** *Nonmass Findings at Breast US: Definition, Classifications, and Differential Diagnosis.* RadioGraphics. 2020;40(2)（DOI [10.1148/rg.2020190125](https://doi.org/10.1148/rg.2020190125)；vault PDF「2020 RG Nonmass Findings at Breast US」；查證 accessed 2026-07-10）——**最常於超音波上呈 non-mass 表現之乳攝病灶＝鈣化、focal／developing asymmetry、architectural distortion**；spiculated mass 屬 mass（腫塊）表現而非 non-mass。",
+      "[^7]: **Radiopaedia（公開）**：Weerakkody Y, Kruger G. *Asymmetry (mammography)*. Radiopaedia.org, rID 15627, DOI [10.53347/rID-15627](https://doi.org/10.53347/rID-15627)（last revised 23 Mar 2023；accessed 2026-07-10）。乳房不對稱為單側纖維腺體緻密之形態學描述譜；含 asymmetry（僅單一投影）、focal asymmetry、global asymmetry、developing asymmetry 四型，佐證概念之四型分類與惡性度排序。"
+    ]
+  },
+  {
+    "id": "breast-mri-enhancement-patterns",
+    "title": "乳房 MRI：看強化的形態",
+    "order": 21,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「乳房 MRI：看強化的形態」. Three schematic lesion circles「暗色不強化內隔」 circlewithdarkseptum,「周邊環狀強化」 brightcircumferentialrim,「成簇強化」 clusterbrightspots labelNME. Bottom「型態與動力學合併判讀；單一強化型態不能確診。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-mri-enhancement-patterns.md",
+    "source_sha256": "e798bcacb23f70109e63c96f05d35e90072a7aa0245c6b45bf24dce3268d1f54",
+    "references": [
+      "[^1]: ACR BI-RADS Atlas, 5th ed（2013）Breast MRI section — 乳房 MRI 之 mass/non-mass enhancement lexicon（分佈、內部強化型態與良惡性關聯）之參考標準；併附下列 PubMed 驗證來源以強化出處。",
+      "[^2]: Benndorf M, Baltzer PAT, Kaiser WA. Assessing the degree of collinearity among the lesion features of the MRI BI-RADS lexicon. Eur J Radiol. 2010;80(3):e322-4. 據 PubMed，[DOI](https://doi.org/10.1016/j.ejrad.2010.11.030)（以 BI-RADS MRI lexicon 特徵分析 mass/non-mass 病灶之良惡性關聯）。",
+      "[^3]: Linda A, et al. Magnetic resonance imaging of radial sclerosing lesions (radial scars) of the breast. Eur J Radiol. 2012;81(11):3201-7. 據 PubMed，[DOI](https://doi.org/10.1016/j.ejrad.2012.01.038)（依 BI-RADS MRI lexicon 描述 mass/NME 之形態與動力學型態）。",
+      "[^4]: *Breast MRI*. Radiopaedia.org（實際查證 accessed 2026-07-06）：乳房 MRI 為偵測乳癌**敏感度最高（>90%）** 之方法；DCE-MRI 提供病灶形態與功能資訊；ACR 適應症含**高風險篩檢**（BRCA1/2、mantle radiotherapy >4 Gy、Li-Fraumeni、終生風險高族群）、疾病範圍評估、術後殘餘與新輔助化療反應評估。",
+      "[^5]: **Tier 1** Mann RM, Kuhl CK, Moy L. *Breast MRI: State of the Art*. Radiology 2019;292(3):520-536, DOI 10.1148/radiol.2019182947（實際查證 accessed 2026-07-06）：乳房 MRI 對高風險女性提高癌症偵測敏感度、但特異度較低、偽陽性率較高；MRI+乳房攝影之癌症偵測率高於（非低於）超音波+乳房攝影；MRI 為俯臥（prone）姿勢、需靜脈釓對比劑、成本較高。"
+    ]
+  },
+  {
+    "id": "breast-mri-focus-characterization",
+    "title": "乳房 MRI 小焦點：重點是變化與背景",
+    "order": 22,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「乳房 MRI 小焦點：重點是變化與背景」. Central tinyenhancingspot magnified with「Focus：太小，型態難以定性」. Threecards「對照前次」「合看 T2 與動力學」「納入臨床背景」. Bottom「T2 高訊號也有惡性例外；不能只看亮暗。」 No mmthresholdorBIRADScategory.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-mri-focus-characterization.md",
+    "source_sha256": "fb759356cee13b6c9a81cc59c6663e52907a6867bf7d163665734a2f33ebdddd",
+    "references": [
+      "[^1]: *Focus (MR)* (Dx). STATdx, updated 04/25/19. Elsevier——focus＝**≤4 mm 孤立圓/卵圓點狀強化、太小無法定性、惡性率低於 mass/NME**；偏良性特徵組合＝**persistent kinetics、T2 hyperintensity、premenopausal、stability**；警訊（washout、停經後新現 solitary、與已知癌同側/同象限）→ BI-RADS 4（20-53% 惡性）；baseline/對側 solitary focus BI-RADS 3 約 1-2% 惡性；**無 US correlate 不可靠代表良性**。原「官方 2020 詳解／ACR BI-RADS Atlas 2013 p33」弱來源已由此一手來源查核佐證。"
+    ]
+  },
+  {
+    "id": "breast-mri-morphology-features",
+    "title": "乳房 MRI 動力學：三種曲線",
+    "order": 23,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「乳房 MRI 動力學：三種曲線」. One plot with x時間 and y相對強化, no numericalticks. Three colored curves commoninitialrise then: persistentkeepsrising「Persistent 持續上升」, plateauflat「Plateau 高原」, washoutfalls「Washout 下降」. Bottom「曲線與良惡性有重疊；必須合看形態。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-mri-morphology-features.md",
+    "source_sha256": "effc3088cfdbab7b283ffdec2be63d809db5ba4c200cc86b0128cd47c84e53da",
+    "references": [
+      "[^1]: 官方2020詳解；Ref: Breast Imaging: The Requisites 3rd edition Ch7（題目所引）——良性型態：輕微強化、邊緣清楚或輕度分葉、均質強化、無強化內部分隔、沿Cooper's韌帶排列、中央先強化；惡性型態：明亮強化、針狀極不規則邊緣、環狀強化、異質強化、線狀/線狀分支/節段狀強化、聚集叢集環狀強化。",
+      "[^2]: 官方2020詳解（題目所引DDx補充）——中央強化(central enhancement)為病灶內核心顯著強化，與高惡性度乳管癌相關。",
+      "[^3]: 官方2020詳解；Ref: Grainger & Allison's Diagnostic Radiology Essentials, 2nd ed., p.676-689; radiopaedia.org/articles/breast-mri-enhancement-curves（題目所引）——Type I漸進/持續型多良性(僅9%惡性)；Type II高原型具惡性疑慮；Type III廓清型washout最強烈提示惡性。",
+      "[^4]: **參考標準** American College of Radiology. *ACR BI-RADS Atlas 5th edition — Breast MRI lexicon*（BI-RADS 2013；使用者館藏 `0筆記\\Radiology\\3. Resources\\論文s\\Books\\BI-RADS 2013.pdf`）——MRI 詞彙以 **mass（shape/margin/internal enhancement）** 與 **non-mass enhancement（distribution：focal/linear/segmental/regional；internal pattern：homogeneous/heterogeneous/clumped/clustered ring）** 加上 **kinetic curve（initial + delayed phase）** 描述病灶；佐證本卡良/惡性型態詞彙與 NME 惡性分布/內部型態之判讀依據。",
+      "[^5]: **Tier 1** Kuhl CK, Mielcareck P, Klaschik S, et al. *Dynamic breast MR imaging: are signal intensity time course data useful for differential diagnosis of enhancing lesions?* Radiology 1999;211(1):101-10（據 PubMed，DOI [10.1148/radiology.211.1.r99ap38101](https://doi.org/10.1148/radiology.211.1.r99ap38101)；實際查證 accessed 2026-07-04）——266 病灶（101 惡性/165 良性）之動態 MR 研究：**time-signal intensity 曲線分 type I（steady）、II（plateau）、III（washout）；乳癌之曲線分布 type I 8.9%/II 33.6%/III 57.4%，良性 type I 83.0%/II 11.5%/III 5.5%（p<.001）；曲線型態敏感度 91%、特異度 83%、準確度 86%，遠優於單看強化率（特異度 37%）；type III washout 為惡性之強指標且獨立於其他準則**。佐證本卡 kinetic curve 三型與其良惡性判別價值之原始實證。原「官方/Radiopaedia」弱來源已由本次 Radiology DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "breast-tomosynthesis",
+    "title": "DBT：把組織重疊拆成薄層",
+    "order": 24,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「DBT：把組織重疊拆成薄層」. Left abstract overlapping whiteblobs flattenedprojection「2D：組織疊加」. Right separatedstack slices「DBT：逐層檢視」. Scannerangularprojection iconabove. Bottom「減少重疊，不代表所有病灶都更容易定性。」 No doseclaims.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/breast-tomosynthesis.md",
+    "source_sha256": "6b74a0dadfaafd3d18ac7aa396596e4c061245d370937fbca0e294726a1c88e1",
+    "references": [
+      "[^1]: （Tier 輔助）*Digital breast tomosynthesis*. Radiopaedia.org（實際查證 accessed 2026-06-17）：DBT 以薄切片消除 summation,**改善腫塊形態與 architectural distortion 分析、降低 recall**;改善微鈣化「可見度」但**未提升其形態/分布評估**（masses 與 distortion 才是 morphological 分析受益者）。",
+      "[^2]: （Tier 2，免費 PMC review）Gao Y, et al. *Digital Breast Tomosynthesis: an Overview*. PMC8272763（accessed 2026-06-29）：多角度 15–60° 低劑量投影重建 ~1 mm 薄層去 summation;緻密乳房偵測率 +29%;OTST 6.1→8.0、STORM 5.3→8.1/1000、STORM false-positive −17%;DBT 偵測 architectural distortion 惡性率 10.2% vs FFDM 43.4%（各研究 6.8–50.7%）;synthesized 2D 劑量降 ~45%;DBT 單獨不可靠評估微鈣化、spot magnification FFDM 仍必要;判讀時間約倍增、檔案 200–450 MB、加 2 view 劑量增約 2 倍、step-and-shoot motion artifact、手術夾 ripple/皮膚假性增厚偽影。",
+      "[^3]: （Tier 2，免費 PMC review）Hooley RJ, et al. *Digital Breast Tomosynthesis: Lessons Learned from Early Clinical Implementation*. PMC4319526（accessed 2026-06-29）：callback 10.4%→8.8%（約 −24%,OR 1.24,P<.001）;Oslo 試驗整體癌偵測 +27%、侵襲癌 +40%;判讀時間約倍增;微鈣化偵測文獻分歧;synthesized 2D 與 DBT＋傳統 2D 準確度相當,可免額外曝照;逐層 scroll 定位病灶深度供標靶處置。",
+      "[^4]: Friedewald SM, et al. *Breast Cancer Screening Using Tomosynthesis in Combination With Digital Mammography.* JAMA 2014;311(24):2499-2507（Tier 1 原始研究；2018 交換考題詳解 p.12 引用）。DBT+FFDM 併用 recall rate 10.7% vs FFDM 單獨 10.3%(p=0.26)；癌偵測率 3.8/1000 vs 1.8/1000(p=0.005)；PPV1 3.6% vs 1.8%(p=0.006)。2019 交換考詳解另引 Skaane P et al. Comparison of digital mammography alone and digital mammography plus tomosynthesis in a population-based screening program. Radiology 2013;267:47-56：判讀時間 45秒(2D) vs 91秒(2D+3D，約2倍)；偵測率 6.1(2D) vs 8.0(2D+3D)/1000；額外偵測25例侵襲癌（約增40%）。",
+      "[^5]: 2019 交換考詳解；Breast Tomosynthesis E-Book, p.28：Tomosynthesis 對 focal asymmetry 陽性病灶之 recall rate 降幅最大。"
+    ]
+  },
+  {
+    "id": "synthetic-mammography",
+    "title": "合成 2D：由 DBT 資料產生",
+    "order": 25,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「合成 2D：由 DBT 資料產生」. Workflow source stack「DBT 資料」 branches to thinlayers「斷層影像」 and single overview「合成 2D」. Smallwarning「可能出現偽鈣化或模糊」. Bottom「合成 2D 本身不需另一次曝光；與 DBT 合併判讀。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/synthetic-mammography.md",
+    "source_sha256": "59e7f428f68110353d1c208bdcbce8172fac8a18a55bc8d3aea47593d97517a9",
+    "references": [
+      "[^1]: Chikarmane SA. Synthetic Mammography: Review of Benefits and Drawbacks in Clinical Use. J Breast Imaging. 2022;4(2):124-134. 據 PubMed，[DOI](https://doi.org/10.1093/jbi/wbac008)（SM 之優缺點、偽影與臨床效能回顧）。",
+      "[^2]: Svahn TM, Houssami N, Sechopoulos I, Mattsson S. Review of radiation dose estimates in digital breast tomosynthesis relative to those in two-view full-field digital mammography. Breast. 2015;24(2):93-9. 據 PubMed，[DOI](https://doi.org/10.1016/j.breast.2014.12.002)（以合成 2D 取代 FFDM 使乳房劑量約減半）。"
+    ]
+  },
+  {
+    "id": "fnac-vs-core-needle-biopsy",
+    "title": "FNAC 與 Core biopsy：取得的材料不同",
+    "order": 26,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「FNAC 與 Core biopsy：取得的材料不同」. Two nonprocedural specimenicons. FNAC small dropletofscatteredcells「細胞學材料」; Core cylinder of organizedtissue「保留組織架構」. Bottom「依臨床問題選擇；取樣品質與判讀經驗都影響結果。」 No needle insertion or accuracyclaims.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/fnac-vs-core-needle-biopsy.md",
+    "source_sha256": "0d1beafd82e7256a13e751685804928017d846c0b7f33105df5bb1700873f65d",
+    "references": [
+      "[^1]: 官方 2020 詳解（北榮）；Ref: Berg WA, et al. Diagnostic Imaging: Breast, 2006, V-2-41（題目所引）——FNAC 最適 US 導引、快且安全、亦可抽囊液；MR 導引多用於 core needle biopsy（已由下述一手來源查核佐證）。",
+      "[^2]: Mitra S, Dey P. *Fine-needle aspiration and core biopsy in the diagnosis of breast lesions: a comparison and review of the literature*. CytoJournal 2016;13:18, DOI 10.4103/1742-6413.189637（PMID 27651820, 開放全文；accessed 2026-07-03）——FNAC 敏感度/特異度受取樣與 cytopathologist 經驗影響、整體不確定度較 CNB 高；CNB 提供組織結構與分級、於 gray zone（B3/C3 以上）較能定診；FNAC 於明確良性（fibroadenoma）與囊液抽取有其優勢。"
+    ]
+  },
+  {
+    "id": "machine-learning-radiomics-basics",
+    "title": "Radiomics：從影像到可驗證模型",
+    "order": 27,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「Radiomics：從影像到可驗證模型」. Five pictorial workflow steps「影像取得」「前處理」「分割」「特徵擷取」「建模與驗證」. Lower train/test separatecards andwarning「訓練表現好，不代表未見資料也好」. No performancepercent.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/machine-learning-radiomics-basics.md",
+    "source_sha256": "d08f95b36acca17ecf5bb9e1d097cb54ee24e45056afaa24636b70591756be42",
+    "references": [
+      "[^1]: **Tier 2（全文已讀，開放取用）** Koçak B, Durmaz EŞ, Ateş E, Kılıçkesmez Ö. *Radiomics with artificial intelligence: a practical guide for beginners*. Diagn Interv Radiol. 2019 Nov;25(6):485-495（據 PubMed，DOI [10.5152/dir.2019.19321](https://doi.org/10.5152/dir.2019.19321)，PMC6837295，實際查證 accessed 2026-07-03）——機器學習分監督式(KNN/naïve Bayes/logistic regression/SVM/decision tree/random forest/neural networks)與非監督式(k-means/PCA)；radiomics 五步驟(獲取→前處理→分割→特徵提取→AI 分析)；關鍵概念過度擬合、訓練/驗證/測試集、交叉驗證(K-fold/leave-one-out/nested/bootstrap)、特徵可重現性以 ICC 評估。",
+      "[^2]: *Radiomics*. Radiopaedia.org（實際查證 accessed 2026-07-05）：radiomics 工作流程步驟為 initial image processing（重建演算法影響影像品質）→ image segmentation（手動／半自動／全自動 AI，2D ROI 或 3D VOI）→ features extraction and qualification（形狀、密度、強度、紋理等 semantic 與 agnostic 特徵）→後續建模；可套用於 X 光、超音波、CT、MRI、PET。**Backpropagation** 屬神經網路訓練演算法，非 radiomics 標準工作流程步驟（Q2022-381 之答案 E）。另 *Deep learning*. Radiopaedia.org（accessed 2026-07-05）：deep learning 為 machine learning 之子集，基於「多層」人工神經網路；convolutional neural network(CNN) 為其影像應用之主要架構——MLP／CNN／RNN／restricted Boltzmann machine 皆屬神經網路型深度學習架構，**support vector machine(SVM) 屬傳統機器學習、非深度學習**（Q2022-382 之答案 E）。",
+      "[^3]: **Tier 1** Chartrand G, Cheng PM, Vorontsov E, et al. *Deep Learning: A Primer for Radiologists*. RadioGraphics 2017;37(7):2113-2131（DOI [10.1148/rg.2017170077](https://doi.org/10.1148/rg.2017170077)，PMID 29131760；據 PubMed／RSNA 摘要實際查證 accessed 2026-07-05）——為放射科醫師回顧深度學習核心概念、技術需求與臨床應用；deep learning 建立於多層人工神經網路，CNN 為醫學影像分類之主力架構，並與傳統機器學習方法（如 SVM）作區分。"
+    ]
+  },
+  {
+    "id": "ionizing-radiation-characteristics",
+    "title": "游離輻射：能量讓電子離開原子",
+    "order": 28,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「游離輻射：能量讓電子離開原子」. Atomdiagram incidentenergyarrow ejectingoneelectron「游離」. Detectoricon「需要儀器量測」. Bottom「不能以有沒有感覺，判斷有沒有曝露。」 No doseorlegalclaimsorofficialexamanswer.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/ionizing-radiation-characteristics.md",
+    "source_sha256": "5ec935e904051006986942570d8a813f9bc3d89c15f2583e186fc00c6ef67ec2",
+    "references": [
+      "[^1]: Weerakkody Y, et al. *Ionizing radiation*. Radiopaedia, rID-59177, DOI 10.53347/rID-59177——游離輻射為能量足以把軌道電子撞出原子形成離子之輻射，主要以**游離**散逸能量並致生物分子傷害；間接（X 光/γ）與直接型。佐證能量以游離沉積、非可感知之熱。",
+      "[^2]: 官方 2020 詳解；Ref: 原子、輻射、與輻射防護, Ch.1, p.2（題目所引）——游離輻射特性為無色、無味、人體無法直接感知；官方詳解本身對答案 D 與熱效應之敘述存疑（見上方 [!warning]），建議醫師覆核。",
+      "[^3]: **Tier 1（權威一手）** ICRP. *The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103*. Ann ICRP 2007;37(2-4):1-332（據 PubMed，DOI [10.1016/j.icrp.2007.10.003](https://doi.org/10.1016/j.icrp.2007.10.003)；實際查證 accessed 2026-07-04）——國際放射防護體系之基準文件：**三大基本原則 justification／optimisation（ALARA）／application of dose limits**；更新 radiation/tissue weighting factors 與 equivalent/effective dose；區分 planned／emergency／existing 曝露情境並各設 dose/risk constraints 與 reference levels；維持計畫性曝露之個人劑量限值。佐證游離輻射須以儀器量測、以三原則防護（無法靠感官感知）。原「官方/Radiopaedia」弱來源已由本次 ICRP 權威一手來源查核升級。"
+    ]
+  },
+  {
+    "id": "radium-223-alpha-emitter",
+    "title": "Ra-223：骨定位與 α 放射",
+    "order": 29,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「Ra-223：骨定位與 α 放射」. Three molecularicons「鈣模擬物」→「骨轉換活躍處沉積」→「局部 α 粒子作用」. Alpha shorttracks near generic bone mineral NOThumans. Bottom「機轉示意；不是治療適應症或用藥指引。」 No uniqueapprovedclaim numbersorothernuclides.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/radium-223-alpha-emitter.md",
+    "source_sha256": "f0e393ae45c9d0bcc80ea3ef2f7d13fb576b5298a365019ea6778417e7f27a4e",
+    "references": [
+      "[^1]: *Radium-223 dichloride*. Radiopaedia.org（實際查證 accessed 2026-07-05）——Xofigo（Bayer）為核准治療攝護腺癌症狀性骨轉移（無內臟病）之放射藥物；模擬鈣、與羥基磷灰石結合於高骨轉換處；高能 α 粒子造成雙股 DNA 斷裂；半衰期 11.4 天、α decay（95.3% 能量為 α）、α 最大射程 <100 μm（<10 細胞直徑）。",
+      "[^2]: **Tier 1** Poeppel TD, Handkiewicz-Junak D, Andreeff M, et al. *EANM guideline for radionuclide therapy with radium-223 of metastatic castration-resistant prostate cancer.* Eur J Nucl Med Mol Imaging. 2018;45(5):824–845（DOI [10.1007/s00259-017-3900-4](https://doi.org/10.1007/s00259-017-3900-4)，PubMed 查證 accessed 2026-07-05）——Ra-223 為靶向 α 治療、選擇性沉積於高骨轉換之骨轉移；α 之高 LET（≈80 keV/μm）造成高頻率雙股 DNA 斷裂、射程 <100 μm（<10 細胞直徑）限制正常組織傷害；ALSYMPCA 證實存活效益、低骨髓抑制。"
+    ]
+  },
+  {
+    "id": "radiation-stochastic-effects",
+    "title": "機率效應：劑量影響發生機率",
+    "order": 30,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「機率效應：劑量影響發生機率」. Two abstract groups of dots lowdosefewcolored higherdosemorecolored labelled「發生機率隨劑量增加」. Equal size colored dots, caption「不表示每次傷害的嚴重度隨劑量增加」. Bottom「輻射防護常採無閾值風險模型；不作個人風險預測。」 No numericrisk.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/radiation-stochastic-effects.md",
+    "source_sha256": "50aa7938e6aaa4fe0d041962e8b1c5227822b7a21d867b80bc8af3db5aceb1ce",
+    "references": [
+      "[^1]: 輻射災害第一線應變人員手冊，page 65（2018 交換考題詳解 p.103 引用；Tier 2 官方手冊）。確定效應有劑量低限值、超過才發生；機率效應(致癌/遺傳)無劑量低限值、劑量越大越可能發生；急性曝露或年有效劑量達100 mSv時，每萬人約55人可能致癌、2人可能出現遺傳效應。**權威一手來源**：ICRP Publication 103（2007 Recommendations, icrp.org，accessed 2026-07-05）——全人口輻射總損害（detriment）名目風險係數約 5.7×10⁻²/Sv（其中致癌約 5.5×10⁻²/Sv、遺傳效應約 0.2×10⁻²/Sv），與本手冊「100 mSv 時致癌 55/10000、遺傳 2/10000」一致。"
+    ]
+  },
+  {
+    "id": "radiation-deterministic-effects",
+    "title": "組織反應：閾值與嚴重度",
+    "order": 31,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「組織反應：閾值與嚴重度」. Schematicplot x劑量 y反應嚴重度, staysflat until labeled「閾值示意」 then rises. Three pictorialcards「組織種類」「照射方式」「時間因素」. Bottom「閾值與反應依條件而異；此圖不提供臨床劑量門檻。」 No doseunitsorlaw.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/radiation-deterministic-effects.md",
+    "source_sha256": "5d334d255a45d7f2235d0a0d2e59ede88015b547c9b81ad9450d5c859b59509f",
+    "references": [
+      "[^1]: *Acute radiation syndrome*. Radiopaedia.org（實際查證 accessed 2026-06-17）：ARS「usually over 0.5 Gy」全身/部分照射;**hematopoietic 1–8 Gy**、gastrointestinal 5–20 Gy。",
+      "[^2]: 性腺/晶體確定性效應閾值（males, acute single exposure）。",
+      "[^3]: 102年第一次專門職業及技術人員高等考試 放射師考試（2018 交換考題詳解 p.289 引用；Tier 2/3 國考題）。輻射防護目的為防止發生確定效應(deterministic effects，有閾值可完全避免)、並限制機率效應(stochastic，無閾值)之發生率；輻射工作人員可在劑量限值內接受輻射。",
+      "[^3]: 官方2020詳解；The Essential Physics for Medical Imaging, 3rd ed., p.772（題目所引）——眼球水晶體劑量限度以防止確定效應（白內障）為考量而訂定；性腺/肺/甲狀腺劑量限度主要考量隨機效應；眼球水晶體職業等價劑量限度100mSv/5年或50mSv/年。",
+      "[^4]: 官方2020詳解；Ref: 原子、輻射、與輻射防護, Ch.13, p.566（題目所引）——確定性效應損害程度取決於劑量、存在閾值；隨機性效應損害程度與劑量無關、不存在閾值、發生機率與劑量有關；遺傳效應屬隨機性效應而非確定性效應。",
+      "[^5]: 官方2020詳解；Ref: 游離輻射防護安全標準第七條（民國94年修正版）（題目所引）——輻射工作人員有效劑量一年50mSv/五年100mSv；眼球水晶體等價劑量一年內不得超過150mSv；皮膚或四肢等價劑量一年內不得超過500mSv；一般人有效劑量1mSv、眼球水晶體15mSv/年、皮膚或四肢50mSv/年。"
+    ]
+  },
+  {
+    "id": "renal-vascular-anatomy",
+    "title": "腎動脈分支：沿路徑記位置",
+    "order": 32,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「腎動脈分支：沿路徑記位置」. Abstract branching tree noorgangeometry:「節段動脈」→「葉間動脈」→「弓形動脈」→「小葉間動脈」. Underinterlobar「錐體之間」 underarcuate「皮髓質交界」. Bottom「名稱相近，位置不同；示意非精確血管比例。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/renal-vascular-anatomy.md",
+    "source_sha256": "e8a1768d389cfee17076890bb46c55f332cd24d29bf2c5bebf49df43435fda5e",
+    "references": [
+      "[^1]: *Applied Radiological Anatomy*, The renal tract and retroperitoneum chapter（2018 交換考題詳解 p.138 引用；Tier 2 教科書）。腎動脈前division供應上下兩極；節段動脈於腎門分出後續分葉間動脈(走行錐體間)、弓形動脈(錐體基底部)、小葉間動脈；弓形動脈各自獨立成弓不互相吻合；腎靜脈位於腎盂前方；左腎靜脈位於主動脈前方。",
+      "[^2]: **Tier 1** Türkvatan A, Akinci S, Yildiz S, Olçer T, Cumhur T. *Multidetector computed tomography for preoperative evaluation of vascular anatomy in living renal donors*. Surg Radiol Anat 2008;31(4):227-235（據 PubMed，DOI [10.1007/s00276-008-0428-0](https://doi.org/10.1007/s00276-008-0428-0)；實際查證 accessed 2026-07-04）——Surgical and Radiologic Anatomy 影像解剖研究：雙期（動脈＋腎實質期）MDCT 血管攝影對腎動脈變異（副動脈、早期分叉）及主要腎靜脈變異（副靜脈、晚期匯合、環主動脈/主動脈後左腎靜脈）敏感度/特異度達 100%，惟小口徑靜脈變異敏感度約 79%；為術前腎血管地圖之標準影像判讀依據。原「Applied Radiological Anatomy 教科書」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "right-gastric-artery-origin",
+    "title": "右胃動脈：起源有變異",
+    "order": 33,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「右胃動脈：起源有變異」. Abstract branching network notanatomy. Main source「固有肝動脈：常見起源」 strongline to「右胃動脈」; dashed alternatives「總肝動脈」「胃十二指腸動脈」「左肝動脈」. Output「沿胃小彎，與左胃動脈吻合」. Bottom「介入前依個別血管影像確認。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/right-gastric-artery-origin.md",
+    "source_sha256": "9a53c3a97a9cf72b8301b7d19ef5988fcbe6523326e051249f6e941f62420b6d",
+    "references": [
+      "[^1]: *Right gastric artery*. Radiopaedia.org（實際查證 accessed 2026-07-05）：RGA 為肝動脈之非肝分支，供應胃小彎；最常見為 proper hepatic artery 或其遠端分支之非肝分支；變異起源 proper hepatic 43–53%（最常見）、common hepatic 9–20%、gastroduodenal 3–26%；沿胃小彎行於肝胃韌帶內、與胃左動脈吻合，分支呈直角。",
+      "[^2]: **Tier 1** *Abdominal Aorta and Visceral Vasculature Anatomy*. STATdx（Anatomy）Elsevier（實際查證 accessed 2026-07-05）：Right gastric artery 通常源自 proper hepatic artery，供應胃小彎並終端與胃左動脈吻合；小彎側形成 left gastric-to-right gastric 動脈弓（連接腹腔動脈與遠端肝動脈）。原題引用 Song SY et al. *Celiac axis and common hepatic artery variations in 5002 patients.* J Vasc Interv Radiol 2001;12:957–963（大宗肝動脈變異解剖研究，Tier 1 IR 期刊）。"
+    ]
+  },
+  {
+    "id": "hepatic-vein-variants",
+    "title": "右下肝靜脈：另一條直入 IVC 的路",
+    "order": 34,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「右下肝靜脈：另一條直入 IVC 的路」. Abstract drainage network.「右葉後下部」→「右下肝靜脈 RIHV」→「IVC」. Separate upperparallelpath「右肝靜脈 RHV」→IVC. Bottom「變異引流影響術前規劃；存在 RIHV 不等於 RHV 缺如。」 No percentages.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/hepatic-vein-variants.md",
+    "source_sha256": "35874fcd3441e2af6b5a353220294aa7e93b95e593c31750a09a4046659b695b",
+    "references": [
+      "[^1]: *Accessory right inferior hepatic vein*. Radiopaedia.org。最常見肝靜脈變異、可多條、引流右葉後下段(含 seg 6)入 IVC、可達約 48%、可占肝靜脈引流約 11%、肝切除/移植重要（實際查證 accessed 2026-06-15）。",
+      "[^2]: *Focal Liver Lesions: Detection, Characterization, Ablation*, p.69-70（題目所引；大 RIHV 引流 seg 6 約 15–20%；有 RIHV 則 RHV 較小；RHV 缺如需大 RIHV＋predominant MHV；MPR CT 有助。**未逐字核實該書頁**，依題目陳述與 [^1] 解剖）。",
+      "[^3]: **[Tier 1]** Hepatic vein variations in 500 patients: surgical and radiological significance. *The British Journal of Radiology* 2019（IF>5）。DOI: 10.1259/bjr.20190487。單一 RHV 91.6%；MHV–LHV 共幹 81%（405/500）、19% 各自入 IVC；accessory inferior RHV 37%（185/500，含多條）；RHV 較小時由 large RIHV 21%、accessory RHV 8.5%、發達 MHV 6.5% 代償。",
+      "[^4]: **[Tier 1]** Imaging Evaluation of Living Liver Donor Candidates: Techniques, Protocols, and Anatomy. *RadioGraphics* 2021。DOI: 10.1148/rg.2021210012。肝靜脈走葉間/門脈走段中央、三主肝靜脈與 Couinaud 分段、肝頂三支匯流型態、MPR 顯示與術前/介入規劃。",
+      "[^5]: **[Tier 2]** Surgical Implications of Portal Vein Variations and Liver Segmentations: A Recent Update. *PMC* PMC5376876。Couinaud 八段依門脈與肝靜脈分布；肝靜脈為段間平面（intersegmental）、門脈分支為段內中央（intrasegmental）。",
+      "[^6]: **[Tier 1]** Living Donor Liver Transplantation: Preoperative Planning and Postoperative Complications. *AJR* 2018。DOI: 10.2214/AJR.18.21064。RIHV 引流 seg 6/7、可單或多條；引流 MHV 的 V5/V8 大屬支（≥5 mm）與 accessory hepatic vein（≥3 mm）右葉移植常需重建以防瘀血。",
+      "[^7]: **[Tier 1]** Budd-Chiari Syndrome: Spectrum of Imaging Findings. *AJR* 2007。DOI: 10.2214/AJR.05.0168。BCS 直接徵象＝肝靜脈/IVC 阻塞與肝內側枝（spider-web、comma-shaped）、間接徵象＝尾葉肥大與不均勻強化；判讀前須辨識正常肝靜脈與變異以免誤判。",
+      "[^8]: *Atlas of Applied Internal Liver Anatomy*, p.149-194（2018 交換考題詳解 p.36 引用；Tier 3 教科書）。segment 5 可引流入 MHV、RHV、accessory inferior RHV，不引流入 LHV（LHV 屬左外側段引流）。"
+    ]
+  },
+  {
+    "id": "hepatic-ligaments-fetal-remnants",
+    "title": "肝韌帶：從胎兒結構記來源",
+    "order": 35,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「肝韌帶：從胎兒結構記來源」. Three pairedcards arrows「臍靜脈 → 圓韌帶」「靜脈導管 → 靜脈韌帶」「腹側腸繫膜 → 鐮狀韌帶」. Genericvessel-to-fibrouscord iconsfirsttwo sheettofoldthird. Bottom「鐮狀韌帶是腹膜皺褶；游離緣含圓韌帶。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/hepatic-ligaments-fetal-remnants.md",
+    "source_sha256": "a960a7f883971848d7525a2d373ddf13e5954c1d8485d359a6bc758dd1162288",
+    "references": [
+      "[^1]: 官方 2017 詳解；Ref: Abdomen 100 question exam（腹部解剖標準教材）——ligamentum teres 為臍靜脈殘留（鐮狀韌帶游離緣內）；falciform ligament 為腹側腸繫膜殘留（非血管）；ligamentum venosum 為靜脈導管殘留（左門靜脈至 IVC 線狀構造、分隔左葉與尾狀葉）。",
+      "[^2]: Gaillard F, et al. *Couinaud classification of hepatic segments*. Radiopaedia, rID-4474, DOI 10.53347/rID-4474（輔助來源）——尾狀葉（segment I）**前界為 ligamentum venosum、後外側界為 IVC 窩**；佐證靜脈韌帶分隔左葉與尾狀葉之解剖關係。",
+      "[^3]: **Tier 1** Lafortune M, Madore F, Patriquin H, Breton G. *Segmental anatomy of the liver: a sonographic approach to the Couinaud nomenclature*. Radiology 1991;181(2):443-8（據 PubMed，DOI [10.1148/radiology.181.2.1924786](https://doi.org/10.1148/radiology.181.2.1924786)；實際查證 accessed 2026-07-04）——以 Couinaud 命名建立肝段之簡化超音波描述：**以門靜脈分支指向各段中心為關鍵界標，並以肝靜脈、韌帶、裂隙與膽囊作為肝段之外部邊界**。佐證 ligamentum venosum（裂隙）分隔左葉與尾狀葉、ligamentum teres 裂隙分左葉內/外側段之影像界標角色。原「官方/Radiopaedia」弱來源已由本次 Radiology DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "peritoneal-fluid-watershed-areas",
+    "title": "腹膜液流：繫膜引導路徑",
+    "order": 36,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「腹膜液流：繫膜引導路徑」. Abstract transparent sheets direct bluefluidarrows, explicitlylabel「路徑概念示意」. Threecards「橫結腸繫膜」「小腸繫膜」「乙狀結腸繫膜」. Bottom「繫膜皺褶影響液流與聚積；不是自由均勻分布。」 No realistic abdominaldirections or erroneousflowmap.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/peritoneal-fluid-watershed-areas.md",
+    "source_sha256": "91a8fb497f566ce92301f85776577b1e59c49d48f6c272d60ab8c2603a749a7a",
+    "references": [
+      "[^1]: 2019 交換考詳解；Radiographics. 2009 Mar-Apr;29(2):347-373, p.348。"
+    ]
+  },
+  {
+    "id": "post-void-residual",
+    "title": "PVR：排尿後還剩多少",
+    "order": 37,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「PVR：排尿後還剩多少」. Beforeafter simple bladder icons latter smallfluid. Steps「排尿」「儘快量測」「記錄殘餘尿量」. Formula「估算體積 ≈ 長 × 寬 × 高 × 0.52」 note「長度用 cm，體積約為 mL」. Bottom「需結合症狀與量測條件；不以單一數值判斷原因。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/post-void-residual.md",
+    "source_sha256": "0f725adb6afaa57aca8b3b80191df4549ef43a01e17f255cf14b2dc10c6c3349",
+    "references": [
+      "[^1]: *Post-void residual*. Radiopaedia.org（rID 152111，DOI [10.53347/rID-152111](https://doi.org/10.53347/rID-152111)；實際查證 accessed 2026-07-06）：PVR 為排尿後膀胱內殘留尿量；**明確升高定義為超過 100–200 mL**；以超音波／膀胱掃描器估算。",
+      "[^2]: **Tier 1** Foster BR. *Benign Prostatic Hyperplasia* (Dx). STATdx, updated 09/02/25. Elsevier（經奇美 proxy 實際查證 accessed 2026-07-06）：膀胱／前列腺體積以**前列橢球體公式 長 × 寬 × 高 × 0.52** 估算；BPH 之膀胱出口阻塞可見**排尿後大量餘尿**、膀胱壁增厚小樑化、憩室與續發腎積水。",
+      "[^3]: *Sonography Exam Review: Physics, Abdomen, Obstetrics and Gynecology*（Hagen-Ansert）p295（交換考題所引來源）：正常成人排尿後餘尿量**不應超過約 20 mL**。",
+      "[^4]: Kaya E, Leslie SW, et al. *Bladder Post Void Residual Volume*. StatPearls（NCBI Bookshelf [NBK539839](https://www.ncbi.nlm.nih.gov/books/NBK539839/)；實際查證 accessed 2026-07-11）：成人 **<100 mL 正常、100–200 mL 可接受、>200 mL 排空不良、>300 mL 疑尿滯留、>400 mL 尿滯留**；兒童 **>20 mL** 即某程度異常（隨年齡而異）；並明言「兩性皆無公認之顯著升高 PVR 門檻、資料互相矛盾」。",
+      "[^5]: Lim CS, et al. *Normal postvoid residual urine in healthy adults*. Neurourol Urodynam. 2024;43(1)（PubMed [37767698](https://pubmed.ncbi.nlm.nih.gov/37767698/)，DOI [10.1002/nau.25294](https://doi.org/10.1002/nau.25294)；實際查證 accessed 2026-07-11）：n=515、36–89 歲。PVR 90th 百分位 **男 73.2 mL（25% BV）／女 60.5 mL（21% BV）**；95th **男 102.6／女 93.8 mL**；建議以 90th／95th 百分位作為正常 PVR 上限，超過者需進一步評估。",
+      "[^6]: **Tier 1（指引）** *EAU Guidelines on the Management of Non-neurogenic Male LUTS* — Diagnostic Evaluation. Uroweb（實際查證 accessed 2026-07-11）：因 test-retest 變異大且缺乏 outcome 研究，**尚未建立 PVR 治療門檻**（列為研究優先）；以 50 mL 為門檻預測膀胱出口阻塞之 **PPV 63%／NPV 52%**；基準 **PVR ≥ 350 mL** 與症狀進展相關；強烈建議測量 PVR 並追蹤趨勢。",
+      "[^7]: **Tier 1（指引，摘要層級）** *AUA Guideline: Management of LUTS Attributed to BPH*（2023 修訂；經指引檢索 accessed 2026-07-11，未親讀 PDF 全文）：PVR 列為 optional 檢查；**無普遍接受之「顯著 PVR」定義**、建議追蹤時間趨勢；任何殘尿量本身皆不強制侵入性治療。→ 待院內／登入核對原文全文。"
+    ]
+  },
+  {
+    "id": "prostate-zonal-anatomy",
+    "title": "攝護腺分區：位置與常見病變",
+    "order": 38,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「攝護腺分區：位置與常見病變」. Three abstract labeledzones cards noanatomicalpercent pie.「PZ 周邊區：後外側」「TZ 移行區：尿道周圍」「CZ 中央區：射精管周圍」. Associations thinlines「PZ：癌常見起源」「TZ：BPH 主要起源」. Bottom「好發位置不是排他條件；勿把 CZ 與 TZ 混同。」. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/prostate-zonal-anatomy.md",
+    "source_sha256": "0486a75418f572ad5057b37271c2cc1ba355b7b9b5e404f95fa3a55107cfd430",
+    "references": [
+      "[^1]: **Tier 1** To'o K, Fan RE. *Prostate*（Ultrasound, Pelvis, Anatomy）. STATdx，last updated 2021-07-01. Elsevier（實際查證 accessed 2026-07-03，7 references）：McNeal 分區 PZ(~70% 腺體、後外側、癌 70–75%)/TZ(~25%、BPH 主源、癌 20–25%)/CZ(~5–10%、環射精管、癌<5%)/periurethral(<1%、BPH)/AFS(非腺體、可達 1/3 質量)；**capsule 為濃縮纖維肌肉帶非真被膜、基部缺如尖部界線不清**；**pseudocapsule/surgical capsule＝TZ-PZ 交界受壓組織、corpora amylacea 鈣化 highlight**；癌分布 75% PZ/20% TZ/5% CZ、BPH 壓迫 CZ/PZ；EPE 徵象 NVB 不對稱/rectoprostatic angle 消失/輪廓突出；PZ 較內腺回音高、80% PZ 癌低回音；體積 W×H×L×0.523、>40 g 腫大。",
+      "[^2]: 官方 2020 詳解（題目所引）；原引 *MR Imaging of Prostate Zonal Anatomy*. Radiol Clin North Am 2018;56:197-209——「prostate capsule」為部分包覆之外層薄暗環（前方尖部不完整）、非真被膜；TZ-PZ 交界之帶稱假被膜（pseudocapsule/surgical capsule），組織學亦無真被膜，已由 [^1] STATdx 一手來源查核並補強分區腺體比例、癌分布與 EPE 判讀。",
+      "[^3]: *Prostate*. Radiopaedia.org（rID-26055；經實際查證 accessed 2026-07-09）：Zonal anatomy 段載明「Benign prostatic hypertrophy occurs in the transition zone」「The majority (70%) of prostatic tumors occur in the peripheral zone」「About 20% of prostatic cancers come from transition zone」，佐證 BPH 好發移行區、前列腺癌好發周邊區之考點。"
+    ]
+  },
+  {
+    "id": "uac-catheter-route",
+    "title": "UAC：動脈導管的路徑",
+    "order": 39,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「UAC：動脈導管的路徑」. Five LARGE connectednodes with downward then upward U shaped route ONLY labels「臍動脈」→「內髂動脈」→「總髂動脈」→「主動脈」. Genericcatheterline noinfantorrealisticanatomy. Bottom「路徑示意；尖端位置仍須依影像與臨床規範確認。」 No spinallevels.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/uac-catheter-route.md",
+    "source_sha256": "e35d519dc525470e939421ec8fddac16311ea01b47a9d717a280d44aa7c540b1",
+    "references": [
+      "[^1]: *Umbilical arterial catheters*. Radiopaedia.org（rID 12984，DOI [10.53347/rID-12984](https://doi.org/10.53347/rID-12984)；last revised 17 Mar 2026；經奇美 proxy 實際查證 accessed 2026-07-10）：導管應經 umbilicus → umbilical artery → internal iliac artery(前分支) → common iliac artery → aorta；tip 應置於主動脈，分高位線(T6-T10)與低位線(L3-L5)兩處。",
+      "[^2]: **Tier 1** Orscheln ES, Merrow AC Jr. *Umbilical Catheter Positions and Complications*. STATdx（Pediatrics, Dx, updated 10/27/21）Elsevier（經奇美 proxy 實際查證 accessed 2026-07-10）：UAC 正常路徑 umbilical artery → internal iliac artery → common iliac artery → aorta；tip 最佳位置為理想高位線降胸主動脈 T6-T10、可接受低位線遠端腹主動脈 L3-L4。錯位分類：Low(internal iliac artery 及分支)、High(主動脈弓/分支、經 ductus arteriosus 入肺動脈)、Wrong vessel(腹腔動脈、SMA、腎動脈、下肢)；首次置放 >50% 不正確；併發症含血栓、動脈瘤/假性動脈瘤與內臟/腎/肢體缺血。附圖說明 UAC 自臍部先下行入髂系統再上行至主動脈，可與 UVC 直接上行區分。"
+    ]
+  },
+  {
+    "id": "uvc-catheter-route",
+    "title": "UVC：經靜脈導管到腔靜脈交界",
+    "order": 40,
+    "prompt": "Use case scientific-educational. ONE landscape 16:9 Traditional Chinese medical teaching infographic. White background navy titles teal accents, large readable labels with ample spacing. Title「UVC：經靜脈導管到腔靜脈交界」. Five connectednodes「臍靜脈」→「Portal sinus」→「靜脈導管」→「IVC」→「IVC–RA 交界」. Onlyabstractvesselpipeline no anatomy. Sidecard「避免誤入門靜脈分支」. Bottom「理想尖端在交界處；此圖不表示應深入右心房。」 No vertebrallevels.. STRICT: only specified claims. No invented anatomy, extra text, treatment algorithm or thresholds. All visuals labelled schematics, no simulated patient scans. Footer MUST exactly「教學示意圖｜待醫師覆核」visible with margin.",
+    "source": "vault/concepts/uvc-catheter-route.md",
+    "source_sha256": "b95f6b74de5cf6461beebb00ef23c0bfe5eed1c0f2883d2c439cc024e5ca37b9",
+    "references": [
+      "[^1]: 2019 交換考詳解。",
+      "[^2]: **Tier 1** Hoellering AB, Koorts PJ, Cartwright DW, Davies MW. *Determination of umbilical venous catheter tip position with radiograph*. Pediatr Crit Care Med 2014;15(1):56-61（據 PubMed，DOI [10.1097/PCC.0b013e31829f5efa](https://doi.org/10.1097/PCC.0b013e31829f5efa)；實際查證 accessed 2026-07-04）——以超音波為對照比較 X 光判讀 UVC tip 之兩法：心影法(敏感度 86%/特異度 94%)優於椎體法(61%/74%)；最佳 tip 目標區僅約一個 T8 椎體高度，且導管常見錯位、超音波可快速確認。原「官方 2019 詳解」弱來源已由本次 DOI Tier 1 查核升級。",
+      "[^3]: *Umbilical venous catheters*. Radiopaedia.org（rID 12985，DOI [10.53347/rID-12985](https://doi.org/10.53347/rID-12985)；last revised 3 Apr 2025；經奇美 proxy 實際查證 accessed 2026-07-10）：UVC 自臍部直接上行、相對偏前，經 umbilical vein → ductus venosus → hepatic vein/IVC，tip 應位於 IVC 與 RA 交界；「wrong turn」指抵達 left portal vein 卻未續入 ductus venosus 而停於門脈（有門脈栓塞風險）；過長則可入 RA→SVC/RV，或經 PFO/ASD 入 LA→肺靜脈/LV。文中明列臍動脈導管(UAC)初始向尾側入左右髂動脈，與 UVC 直接上行相對照。",
+      "[^4]: **Tier 1** Orscheln ES, Merrow AC Jr. *Umbilical Catheter Positions and Complications*. STATdx（Pediatrics, Dx, updated 10/27/21）Elsevier（經奇美 proxy 實際查證 accessed 2026-07-10）：UVC 正常路徑 umbilical vein → umbilical recess → cross left portal vein → ductus venosus → middle/left hepatic vein → IVC → RA，tip 最佳位於 IVC-RA junction（至/略高於橫膈，多建議 T8-T9）；全程不經髂靜脈。UVC 錯位分類：Low（umbilical vein/recess）、High（RA、SVC、RV、經 PFO 入 LA/肺靜脈）、Wrong vessel（門脈分支/主幹、脾靜脈、SMV）。並強調首次置放 >50% 位置不正確、超音波為確認 UVC 位置與併發症最可靠工具。"
+    ]
+  }
+]

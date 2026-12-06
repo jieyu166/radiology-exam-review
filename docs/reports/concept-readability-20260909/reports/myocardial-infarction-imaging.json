@@ -1,0 +1,43 @@
+{
+  "id": "myocardial-infarction-imaging",
+  "source_sha256": "815ac667603b62958af92ff401c429a90b07459bd6b3b969966ba8b67148b0ca",
+  "draft": "vault/concept-rewrites/myocardial-infarction-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "myocardial-infarction-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "急慢性比較"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "LGE、CT、mapping、併發與DDx"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "重塑與治療限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原慢性≥8週、完全無T2水腫及contrast MR約echo2倍等需保留來源定義，不能作所有病程的固定界線。",
+    "「有存活心肌者CABG」與stress cardiomyopathy必須無CAD的原句過度簡化，須核對完整適應症與疾病條件。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

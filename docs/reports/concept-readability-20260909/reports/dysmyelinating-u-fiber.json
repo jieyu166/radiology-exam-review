@@ -1,0 +1,70 @@
+{
+  "id": "dysmyelinating-u-fiber",
+  "source_sha256": "cc39252ecf5d739983086dcdd08c0b6018a98d95ade75ba9507fdaac596126e8",
+  "draft": "vault/concept-rewrites/dysmyelinating-u-fiber.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "深部白質異常時，再看靠近皮質的弓狀纖維",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "深部白質異常時，再看靠近皮質的弓狀纖維／第一步：把例外和常見保留模式對照",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：把例外和常見保留模式對照；第二步：影像分類要連到細胞與病程；待核對：分布與治療狀態要帶著疾病階段",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第一步：把例外和常見保留模式對照；第二步：影像分類要連到細胞與病程；待核對：分布與治療狀態要帶著疾病階段",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "陷阱",
+      "destination": "第一步：把例外和常見保留模式對照；第二步：影像分類要連到細胞與病程；待核對：分布與治療狀態要帶著疾病階段",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿把遺傳性疾病普遍概括為對稱瀰漫、無明顯增強，並以「多數進行性、常致命、目前多無根治」總結；需核對個別疾病、階段及 2017 後治療進展。U-fiber 保留也不能不看病程就當固定規則，本輪未做新治療查證。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "深部白質異常時，再看靠近皮質的弓狀纖維／第一步：把例外和常見保留模式對照",
+      "第一步：把例外和常見保留模式對照；第二步：影像分類要連到細胞與病程；待核對：分布與治療狀態要帶著疾病階段",
+      "第一步：把例外和常見保留模式對照；第二步：影像分類要連到細胞與病程；待核對：分布與治療狀態要帶著疾病階段"
+    ],
+    "clinical_approval": false
+  }
+}

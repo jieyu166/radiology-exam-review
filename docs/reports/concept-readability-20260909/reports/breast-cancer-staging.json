@@ -1,0 +1,26 @@
+{
+  "id": "breast-cancer-staging",
+  "source_sha256": "96f56b48ca214b667d66f7157d38786e3e4d505935e7922feb2244a5db263b33",
+  "draft": "vault/concept-rewrites/breast-cancer-staging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "LCIS已新增來源更正；yc/yp與原T4d、cN/pN及全身影像適應症待核對"
+  ],
+  "new_sources": [
+    {
+      "url": "https://doi.org/10.2214/AJR.20.25223",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/33594908/",
+      "scope": "實讀AJR LCIS段與PubMed，僅LCIS/Tis更正",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "全部T/N/M、數值/原研究HR/P/分母、MRI優缺點與原題保留"
+  ]
+}

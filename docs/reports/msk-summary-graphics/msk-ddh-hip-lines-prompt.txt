@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: DDH｜骨盆正位的定位線
+Print these exact fact sentences with their qualifiers:
+Hilgenreiner line：通過兩側 triradiate cartilage
+Perkin line：髖臼外緣，垂直 Hilgenreiner line
+正常股骨頭位於內下象限；脫位可向外上移
+Shenton arc 正常平順；脫位可中斷
+Composition: Make a precise schematic infographic using two LARGE frontal infant pelvis diagrams, NORMAL and DISLOCATED one hip, with four text callouts. NO fake radiograph. Use transparent pale blue cartilaginous femoral heads with small ossification centers. Draw horizontal teal H line THROUGH BOTH triradiate cartilages at medial acetabular base (not through femoral neck), and two vertical navy P lines through lateral acetabular roofs. Normal head centers below H and medial to P; displaced head center above H and lateral to P on one side only. Orange Shenton arcs follow inferior femoral neck and superior obturator margin, continuous normal and clear step-off on displaced side. Label H/P with exact full names in callouts, ensure no intersecting confusing leaders. All text exactly as supplied. Do not depict all dysplasia as dislocation; second diagram label 脫位示例.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

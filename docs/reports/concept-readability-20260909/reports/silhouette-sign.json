@@ -1,0 +1,55 @@
+{
+  "id": "silhouette-sign",
+  "source_sha256": "235a70b235859b940d1534773247c30e347ee6bf7d3ce7a931ff81ade7f565ca",
+  "draft": "vault/concept-rewrites/silhouette-sign.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "silhouette-sign",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "介面消失與incomplete border"
+    },
+    {
+      "original_section": "判讀骨架（原理）",
+      "draft_destination": "直接鄰接、投影與歷史"
+    },
+    {
+      "original_section": "各部位定位對應表",
+      "draft_destination": "六輪廓及原RLL例外"
+    },
+    {
+      "original_section": "相關定位徵象（皆源自 silhouette sign）",
+      "draft_destination": "hilum、cervicothoracic及spine"
+    },
+    {
+      "original_section": "常見判讀陷阱",
+      "draft_destination": "fat pad、pectus、poor inspiration"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原題RLL不影響right heart border，[^5]卻列medial RLL可影響；保留典型RML地圖與解剖例外，需回原題影像。",
+    "原無air bronchogram即非肺炎、同前後平面即相鄰的簡化不能當充分條件；部位與假影來源部分只摘要，未本輪全文核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

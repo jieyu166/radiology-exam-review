@@ -1,0 +1,34 @@
+{
+  "id": "behcet-disease-neuro",
+  "source_sha256": "1cdbd9e855605720ec9dc62f1cc66d43a3202a829300a3dc831a87c3910c59cc",
+  "draft": "vault/concept-rewrites/behcet-disease-neuro.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "腦幹分布與官方爭議重複整併",
+    "實質/非實質分類與CSF/治療合併"
+  ],
+  "uncertainties": [
+    "官方中腦與手寫橋腦頻率爭議未解",
+    "血管型動靜脈模態與CVST抗凝前提"
+  ],
+  "coverage_notes": [
+    "Summary全部排序/1/3/腦幹細分限制保留",
+    "影像5點全部訊號/cascade/MS/慢性/血管完整保留",
+    "臨床5句含5–30/CSF/脊髓/藥物完整重寫",
+    "原題疑義完整原樣保留，Dataview與footnotes不改"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

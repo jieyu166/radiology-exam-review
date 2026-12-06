@@ -1,0 +1,104 @@
+{
+  "checked": 12,
+  "errors": [],
+  "inherited_link_warnings": [],
+  "checks": [
+    {
+      "id": "herpes-simplex-encephalitis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1925,
+      "draft_characters": 2564,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hip-labral-tear",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2478,
+      "draft_characters": 2603,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hypertensive-hemorrhage",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5765,
+      "draft_characters": 4748,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "hypertrophic-osteoarthropathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2296,
+      "draft_characters": 1963,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "hypothalamic-anatomy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1970,
+      "draft_characters": 2120,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "hypothalamic-hamartoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3164,
+      "draft_characters": 2893,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hypoxic-ischemic-encephalopathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2589,
+      "draft_characters": 2559,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "ia-thrombectomy-stroke-window",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6039,
+      "draft_characters": 5309,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "iatrogenic-femoral-pseudoaneurysm",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3678,
+      "draft_characters": 3325,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "ica-dissection-sites",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2460,
+      "draft_characters": 2609,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "ich-score",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2917,
+      "draft_characters": 2862,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2391,
+      "draft_characters": 2368,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

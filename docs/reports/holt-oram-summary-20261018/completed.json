@@ -1,0 +1,13 @@
+{
+  "image": "vault/summary-graphics/images/cv-ped-holt-oram-syndrome-v1.png",
+  "brief": "vault/summary-graphics/briefs/cv-ped-holt-oram-syndrome.md",
+  "asset": "asset-18ffe9645a0b69c2",
+  "sha256": "21e93142be44f8f1eb1f50f47e6cbc6fd7f9b7fbea31427cbcdaceeb759a5e48",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "concept_body_preserved": true,
+  "links_resolve": true,
+  "published": false
+}

@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Recurrent pyogenic cholangitis
+Layout: Single clear liver and biliary tree schematic with multiple intraductal dark pigment stones, alternating short narrow duct segments and dilated ducts; a smaller atrophic segment inset. Four concise side cards. Do not depict gallbladder stones as required feature.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 膽管內色素性結石（pigment stones）。
+2. 肝內外膽管擴張，合併多處狹窄。
+3. 可見肝葉或肝段萎縮。
+4. 注意肝膿瘍與膽管癌等併發症。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

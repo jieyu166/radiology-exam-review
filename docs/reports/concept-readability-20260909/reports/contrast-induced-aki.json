@@ -1,0 +1,78 @@
+{
+  "id": "contrast-induced-aki",
+  "source_sha256": "38b27267ab10c5b7928d6b2e82567b7606991797c6fd54ffb476138dc34b7213",
+  "draft": "vault/concept-rewrites/contrast-induced-aki.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "施打後肌酸酐上升，先分開時間相關與因果",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "施打後肌酸酐上升，先分開時間相關與因果／第一步：先辨認原稿使用哪個診斷時間窗",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "第一步：先辨認原稿使用哪個診斷時間窗；第二步：以腎功能和急性狀態分層；第三步：不要把動脈注射研究直接套到靜脈 CT；第四步：分清製劑選擇、透析及過敏急救；待核對：來源混用的門檻與安全絕對句",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：不要把動脈注射研究直接套到靜脈 CT；第四步：分清製劑選擇、透析及過敏急救；待核對：來源混用的門檻與安全絕對句",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "AKIN 分期標準（另一常見時間窗，非 CI-AKI 之 3 天定義）",
+      "destination": "第一步：先辨認原稿使用哪個診斷時間窗；第二步：以腎功能和急性狀態分層；第三步：不要把動脈注射研究直接套到靜脈 CT；第四步：分清製劑選擇、透析及過敏急救；待核對：來源混用的門檻與安全絕對句",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "正文 3 天／0.3 mg/dL、AKIN 48 小時，以及 2018-369 原題的 3 天／0.5 mg/dL 彼此不是同一標準；原題亦將 48 小時增加 50% 稱 CIN。需確認各年代定義，不能宣稱 ACR-NKF 一律採 3 天。[^1][^3]\n\n「正常腎功能幾乎不用擔心」、「無 dose-toxicity」及「只有極大劑量／心功能障礙才例外」應保留族群、劑量與容量風險限制；本輪未更新指引，也未將其他伴隨因子都視為已證实的獨立 CI-AKI 原因。[^1][^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 4,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "contrast-media-safety",
+    "nephrogenic-systemic-fibrosis"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "施打後肌酸酐上升，先分開時間相關與因果／第一步：先辨認原稿使用哪個診斷時間窗",
+      "第一步：先辨認原稿使用哪個診斷時間窗；第二步：以腎功能和急性狀態分層；第三步：不要把動脈注射研究直接套到靜脈 CT；第四步：分清製劑選擇、透析及過敏急救；待核對：來源混用的門檻與安全絕對句",
+      "第三步：不要把動脈注射研究直接套到靜脈 CT；第四步：分清製劑選擇、透析及過敏急救；待核對：來源混用的門檻與安全絕對句"
+    ],
+    "clinical_approval": false
+  }
+}

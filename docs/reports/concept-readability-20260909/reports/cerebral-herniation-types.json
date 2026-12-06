@@ -1,0 +1,33 @@
+{
+  "id": "cerebral-herniation-types",
+  "source_sha256": "6b2f495cbf9c375bc69f604d54b27a819a429eddcac32fd3b48ad15b33e1a9f1",
+  "draft": "vault/concept-rewrites/cerebral-herniation-types.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "四型血管、臨床五點與Summary合併表"
+  ],
+  "uncertainties": [
+    "descending最兇及Duret預後不能概括個案",
+    "脈絡叢動脈分支待核對"
+  ],
+  "coverage_notes": [
+    "四型位移、血管與所有梗塞部位 → 主表",
+    "Monro/四腦室水腦 → 表及段落",
+    "Kernohan/Duret位置側別 → 解釋段",
+    "原題較少後循環範圍保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

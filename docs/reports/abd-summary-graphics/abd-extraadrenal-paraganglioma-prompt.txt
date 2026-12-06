@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Extra-adrenal paraganglioma
+Print EXACTLY these facts, preserve qualifiers:
+腹部病灶可位於主動脈旁或 Zuckerkandl 器官。
+通常有明顯強化，反映豐富血管。
+T2 可呈高訊號，但表現並非完全一致。
+可伴出血、囊性變或壞死，造成異質性。
+Composition: Single central orange well circumscribed lobulated nodule beside a simple vertical red aorta. No renal/mesenteric branching anatomy. Separate conceptual circles showing bright T2 and heterogeneous enhancement, precisely labels 訊號概念示意. Four concise factcards. Do notaddCarney/syndromes/saltpepperorclinicalclaims.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

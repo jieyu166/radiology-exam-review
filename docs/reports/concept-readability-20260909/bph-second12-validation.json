@@ -1,0 +1,129 @@
+{
+  "batch": "bph-second12",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "diastematomyelia",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "1671c19bd5ba637a84abfaab9dda42647c39f38cc6e2d841e6f34f752f0dbe84",
+      "draft_bytes": 5211,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "dorsal-dermal-sinus",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "7ae23fe16767a902f21225068f8602a866e5b4d1f1db7bed6b7d86b9062faf32",
+      "draft_bytes": 4922,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-atresia",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "dfb20d4a6eb88f3a6fd02b3c88e7e0a8d1c63dc262d54bc07ed5d47ca91f3670",
+      "draft_bytes": 7126,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "henoch-schonlein-purpura",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5ea06d338012c5e97f1d51866d248c8d4d0ef15ce28927a330dcc8b5e835ccad",
+      "draft_bytes": 5812,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-neoplasm-pediatric",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d157c056075f0d30da6fad2e80d0d692bdd970e350b7b341f833b55fc756d8b4",
+      "draft_bytes": 6111,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "malrotation-volvulus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4a72437cfa189f3b13b885b2786c288062fc4a3c245dc2c560e81f5628b701fe",
+      "draft_bytes": 6546,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "meckel-diverticulum",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6dc316e29b2aa1adeca6ebe5c931dc6c618ccd4b7c0956ce5d7689d1e02a1d86",
+      "draft_bytes": 8896,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "meconium-ileus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3a51117900605cd6f1fc152c080dfa96eb38868f9faaf11b6677e6a684db839d",
+      "draft_bytes": 6239,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "multicystic-dysplastic-kidney",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f34373f2a7ba152354df3cea46f9b565809cb255a4a9b60c95ed516433c9dc3a",
+      "draft_bytes": 6924,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "necrotizing-enterocolitis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bc70fb0407032be04b361b3dd79289176454f431447e861866a11602ad619309",
+      "draft_bytes": 9919,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "neonatal-bowel-atresia-bubble-signs",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "820d5c1f0d31b3ab742434a80fd587f43383bc8dc0d035314e1f56715af4bae4",
+      "draft_bytes": 7571,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "neonatal-intestinal-obstruction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3b6ce7cb1b1da60b3b17b367b073b0bceec1cb93eff4f426ccdbd125f3c53bdd",
+      "draft_bytes": 4492,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lv-hypertrophy-ddx",
+  "source_sha256": "6731eb1a3b25e91261c215ea10187fbf40286bb90af3ab20406b982d3206d3a1",
+  "draft": "vault/concept-rewrites/lv-hypertrophy-ddx.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lv-hypertrophy-ddx",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "形態與mapping比較表"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "多參數CMR與限制"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "病因連到處理"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿開頭「唯獨鐵過載非肥厚」過於絕對，臨床段又把鐵過載列LVH鑑別；保留原選項相對答案，疾病完整表型待核對。",
+    "T2*<20 ms未交代磁場強度與序列；Fabry低T1、hypertension無LGE等均需保留階段及技術限制，不能單項確診。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

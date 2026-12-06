@@ -1,0 +1,80 @@
+{
+  "id": "column-of-bertin",
+  "source_sha256": "406b11f3d8140a4350481348d125da48c4d8b93ce06e1537abb3bd125b536d77",
+  "draft": "vault/concept-rewrites/column-of-bertin.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "可疑腎腫塊，先問它是否只是正常皮質往內延伸",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "可疑腎腫塊，先問它是否只是正常皮質往內延伸／第一步：US 比較三個「一樣」及一個輪廓",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "定義與好發位置",
+      "destination": "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像特徵（與皮質「處處相同」三準則）",
+      "destination": "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀流程與確認工具",
+      "destination": "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "其他需鑑別的正常變異（renal pseudotumor 家族）",
+      "destination": "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx：與真腫瘤的判讀差異",
+      "destination": "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿有「放心不必追蹤」、「真腫瘤均會推移輪廓」與「MRI 比 CT 更敏感」等未限定語句。需核對不典型病灶的確認條件與比較證據；這次保留其原意，但不以輪廓正常單獨排除腫瘤，也不宣稱完成臨床確認。[^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "可疑腎腫塊，先問它是否只是正常皮質往內延伸／第一步：US 比較三個「一樣」及一個輪廓",
+      "第一步：US 比較三個「一樣」及一個輪廓；第二步：不確定時，檢查是否全期同步；第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則",
+      "第三步：用外緣的位置與形狀比較其他 pseudotumor；第四步：真腫瘤的比較重點是與皮質不同；待核對：避免把典型組合改成單一排除規則"
+    ],
+    "clinical_approval": false
+  }
+}

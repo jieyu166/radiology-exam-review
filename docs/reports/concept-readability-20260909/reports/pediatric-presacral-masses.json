@@ -1,0 +1,69 @@
+{
+  "id": "pediatric-presacral-masses",
+  "source_sha256": "79b346c401b411a785ac20e0390202482d47d33e7e80f7482872cedabb0bacf8",
+  "draft": "vault/concept-rewrites/pediatric-presacral-masses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "薦前囊腫先問：有脂肪嗎？與硬膜相通嗎？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "成分分流與SC-GCT",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "meningocele連通、骨缺損、tailgut與淋巴DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "Currarino與穿刺風險／最常見及EST分類待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 「**Anterior sacral meningocele 是最常見先天脊椎脊膜膨出**」需核對原文是否限特定前方或薦前分類，不能直接擴成全部 spinal meningocele 排名。[^1]\n- 原稿稱 SCT 多良性，另寫「少數，尤其 **EST 型**惡性」；EST 與 teratoma 的組織型關係需明確核對，不當作一個簡單畸胎瘤亞型教學。[^1]\n- 「液液面**僅見於急性出血**」語氣過強，需核對適用條件；本篇保留出血關聯而不稱唯一機轉。[^1]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "成分分流與SC-GCT",
+      "meningocele連通、骨缺損、tailgut與淋巴DDx",
+      "Currarino與穿刺風險／最常見及EST分類待核對"
+    ],
+    "clinical_approval": false
+  }
+}

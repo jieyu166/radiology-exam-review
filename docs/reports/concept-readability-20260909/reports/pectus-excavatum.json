@@ -1,0 +1,43 @@
+{
+  "id": "pectus-excavatum",
+  "source_sha256": "483710789941e7a061815b8af7462c687fddfa887dd0872e126647343b2a587c",
+  "draft": "vault/concept-rewrites/pectus-excavatum.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pectus-excavatum",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "定義公式及分級"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "胸片、CT、補充指數與限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原normal<2.0與分級切點來源未重查，>3.25僅手術參考不是單一適應症；呼吸相／平台亦需一致。",
+    "「CT或胸片最凹軸切面」「較頭側較大」及降主動脈介面消失的適用情況需核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "lenticulostriate-arteries": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-8d025797-4607-4840-9c7a-6960cf7ca986.png",
+    "qa": "已移除不可靠的腦部定位圖，改以 ACA／MCA 至內側／外側豆紋動脈的抽象關係；讀回文字及箭頭。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Remove ALL brain illustrations and anatomically positioned artery diagrams. Replace with abstract red branching lines in two cards: ACA／A1 → 內側 lenticulostriate arteries ; MCA／M1 → 外側 lenticulostriate arteries. Both lead to a plain box 基底節等深部構造. Label 關係示意. Preserve core title and footer. No invented physical artery course. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "artery-of-adamkiewicz": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-df88b7e7-8748-4020-9047-d9ada1ccbd06.png",
+    "qa": "已移除錯置的脊椎解剖，保留髮夾形態、ASA 及起源變異，明示非解剖定位。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Remove ALL spine and cord anatomy illustrations. Replace center with a single schematic artery making a hairpin bend and joining a straight vertical red vessel labelled 前脊髓動脈（ASA）. Add 血管形態示意，非解剖定位. Keep existing text about variable origin and supply, do not add levels or laterality. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "rotator-cuff-interval": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-a2a1dfdc-73ed-4a52-bdc8-699da6741a84.png",
+    "qa": "已移除不準確的骨性附著定位，改為 CHL、SGHL 與 LHBT 的關係示意。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Remove ALL shoulder, bone, muscle anatomy illustrations. Replace with one abstract rope labelled LHBT supported by two bands labelled CHL and SGHL, without bony attachments. Caption 韌帶與肌腱關係示意. Preserve title and existing core text. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "talus-anatomy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-258b2472-601d-443c-8dda-aa73372860a0.png",
+    "qa": "已將不相符的骨折線改為抽象警示圖；保留軟骨、無肌腱附著與移位性頸部骨折供血風險。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace fracture illustration with a simple abstract broken-bone warning icon. Do not depict a specific talar fracture line. Preserve all existing text, title and other illustrations. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "synovial-bursa-communication": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-f42166e5-e6c6-46ab-9937-c6cc9dde59a7.png",
+    "qa": "已改用連通／分離空間示意，讀回膝部正常連通與肩部通常不相通。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Remove BOTH detailed shoulder/knee anatomy drawings. Replace left with two abstract blue reservoirs connected by an open channel, labelled 膝關節腔 and 髕上囊. Replace right with two separate unconnected reservoirs labelled 盂肱關節 and SASD bursa. No connection on right. Label 連通關係示意. Preserve existing core text. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "bone-age-assessment": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-91b707d8-2bf6-468f-9f06-ad61f4abbf8a.png",
+    "qa": "已移除骨骺與生長板等同的錯誤標籤，保留 GP／TW 與成熟度判讀。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace entire LEFT detailed hand/ossification illustration and its labels with a plain hand silhouette and caption 骨化與骨骺成熟度. Delete incorrect 骨骺（生長板） equivalence. Preserve GP/TW descriptions and right-side diagram. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "breast-cancer-molecular-subtypes": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-f0342b34-247a-415d-9906-061237f85aac.png",
+    "qa": "已移除將 ER 畫為膜受體的圖示，改成 ER 徽章；保留分子分類與外觀不等同。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace ALL ER membrane receptor illustrations with simple flat circular badges containing ER, disconnected from any cell membrane. ER is not a transmembrane receptor. Preserve subtype text and all other content. Do not add new biology claims. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "vacuum-assisted-breast-biopsy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-050bd0ff-5f98-4e91-82df-e6067f0aebc0.png",
+    "qa": "已將程序解剖改成定位、檢體、marker 圖示，避免錯誤針道；讀回殘餘惡性提醒。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace all 3 detailed breast procedural illustrations with abstract icons: 1 target with crosshair; 2 tissue sample pieces in dish; 3 small metal marker icon. No needle insertion anatomy, no realistic procedure. Preserve all text and footer. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "radiology-diagnostic-error-types": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-b17f8dba-df40-49e3-9e9d-f262f4a8ac06.png",
+    "qa": "已移除將 perceptual error 一律歸因於視線位置的說法；讀回兩類錯誤差異。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Change lower LEFT caption from 視線未落在異常處，因此沒有發現 to 異常未被辨識；可能涉及搜尋或注意力. This is not always a gaze failure. Preserve everything else. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "chest-radiographic-signs": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-b9082e48-db37-4b17-9b59-39256cc4598e.png",
+    "qa": "已修正 Luftsichel 與主動脈弓的關係，三徵象改採抽象圖示；讀回全部文字。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace all three panels with clean abstract icons and EXACT text only: Hilum convergence：肺血管朝肺門陰影會聚，支持血管性來源。 Luftsichel：左上葉塌陷時，左下葉上段可在主動脈弓旁形成新月透亮影。 Comet tail：血管／支氣管彎向圓形肺不張。 No realistic thorax or anatomical localization. Keep title and footer. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "pe-cta-pitfalls": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-e4612ec6-d1be-4e5b-a974-84923f41cf66.png",
+    "qa": "已區分血液／對比劑混合與部分容積，讀回三種假影說明及肺血管辨識。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. In the right artifact panel use exactly these captions: 混合：對比劑與未顯影血液混合 ; 動作：呼吸或心跳造成模糊 ; 部分容積：同一體素包含不同組織. Delete any explanation equating mixing with different structures in one pixel. Preserve other panels. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "cardiac-ct-contrast-injection": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9f342211-7102-4a6a-9076-1844f4dea4dc.png",
+    "qa": "已移除不正確的注射解剖路徑，改成靜脈圖示與先對比劑後食鹽水順序。計時曲線僅為概念，非觸發數值方案。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Remove all detailed torso/heart/injection-route anatomy. First panel simple contrast vial → generic vein icon. Saline panel use two sequential boxes 對比劑 → 食鹽水追注 with no cross-section or fluid direction drawing. Bolus tracking graph y axis label CT 值. Preserve title and remaining text. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "cranial-nerve-muscle-atrophy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-734db6e2-681e-4655-bf10-3c9123be0484.png",
+    "qa": "已移除錯誤神經走向及深部肌肉定位，簡化成肌群關係；讀回 V3、XI、XII 與時間變化。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace all THREE detailed head/neck anatomy illustrations with abstract relationship icons, no nerve course or muscle localization. Cards exactly V3 → 咀嚼肌 ; XI → 胸鎖乳突肌／斜方肌 ; XII → 舌肌. Preserve early edema/chronic fat atrophy text and footer. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  },
+  "spinal-metastasis-pathways": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-cf6db400-0b42-4e8f-93de-9e8e0f73e3ba.png",
+    "qa": "已移除不精確脊髓／椎間盤定位圖，改為血行、CSF、直接侵犯三條抽象路徑。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace ALL detailed spine illustrations with abstract route diagrams: 血行：動脈／椎靜脈叢 → 椎骨 ; CSF：沿腦脊髓液空間播散 ; 直接侵犯：鄰近病灶連續延伸. No anatomical cord/CSF cross-section, no disc invasion drawing. Keep title, bottom principle and footer. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims."
+  }
+}

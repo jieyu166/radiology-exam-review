@@ -1,0 +1,84 @@
+{
+  "id": "liver-living-donor-imaging",
+  "source_sha256": "96cce6972bef8fa4592f31cfa380740386e7404a21322842e34771847dade6f9",
+  "draft": "vault/concept-rewrites/liver-living-donor-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "捐者影像先列問題，再選模態",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "捐者影像先列問題，再選模態／CT 把動脈、靜脈與體積逐項描出",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像診斷",
+      "destination": "CT 把動脈、靜脈與體積逐項描出；MR 對實質與膽道提供互補資訊；報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "CT（4-phase ＋ volumetry）",
+      "destination": "CT 把動脈、靜脈與體積逐項描出；MR 對實質與膽道提供互補資訊；報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "MR / MRCP",
+      "destination": "CT 把動脈、靜脈與體積逐項描出；MR 對實質與膽道提供互補資訊；報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "CT 把動脈、靜脈與體積逐項描出；MR 對實質與膽道提供互補資訊；報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原正文與原題反覆稱單一模態不足，但引文明確寫 MRI-only assessment is feasible。保留 E 的原題答案，同時把「多數中心互補併用」與「所有人必須四期 CT＋MR」分開。脂肪禁忌程度、體積與 recipient 單一模態是否足夠均須依中心協定，不在本次改寫新增固定標準。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [
+    "liver-living-donor-imaging"
+  ],
+  "original_reference_links_preserved": [
+    "liver-living-donor-imaging"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "捐者影像先列問題，再選模態／CT 把動脈、靜脈與體積逐項描出",
+      "CT 把動脈、靜脈與體積逐項描出；MR 對實質與膽道提供互補資訊；報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧",
+      "報告整合成可用於手術的清單；待核對：原題「必須兩者」與來源的 MRI-only 矛盾；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Infiltrative HCC：邊界不清時看門脈
+Layout: Left simple liver illustration with ill-defined mottled infiltrative region merging with background, not perfectly round encapsulated mass. Right enlarged blue portal vein cutaway with intraluminal tumor tissue containing small red enhancing vessels. Clearly mark internal enhancement as clue. No fake scan or source images. Bottom vessel-dilatation caution in large text.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 肝內可呈浸潤性、邊界不清病灶，易與硬化背景混淆。
+2. 動脈期增強與 washout 可不均或不典型。
+3. 門脈瘤栓內增強／新生血管是重要線索。
+4. 門脈擴張本身不足以區分腫瘤瘤栓與一般血栓。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

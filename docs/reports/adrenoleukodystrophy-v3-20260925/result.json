@@ -1,0 +1,16 @@
+{
+  "image": "vault/summary-graphics/images/adrenoleukodystrophy-v3.png",
+  "sha256": "9538c6299a2503a7f1394ab29c50762a87a8fe59499f0e218665aac5682ab277",
+  "size": [
+    1672,
+    941
+  ],
+  "asset": "asset-1875de6e017a6465",
+  "current": "local-9538c6299a25",
+  "image_integrity": "passed",
+  "wikilinks": "passed",
+  "concept_body_unchanged": true,
+  "review_status": "physician-reviewed-per-user",
+  "upload": "not-performed",
+  "deployment": "not-performed"
+}

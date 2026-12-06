@@ -1,0 +1,69 @@
+{
+  "id": "congenital-hydronephrosis",
+  "source_sha256": "807f31ef9f1ce889a241dd2f708ecc83095a980c86af8e0aa23896ef10fc309f",
+  "draft": "vault/concept-rewrites/congenital-hydronephrosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "產前看到擴張，先問是否威脅腎功能",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一層自然史與病因／第三層目標／UTI 待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二層 UTD 六參數／第三層孕週門檻／病因表",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "UTD 8 學會、發生率、產後評估／治療與 VCUG 待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- **保守處置與抗生素。** 原稿將保守追蹤和預防性抗生素並列，容易被讀成人人都需要；實際適用的風險層級未交代，須查證後再形成醫囑。[^1][^2]\n- **「最常見」的分母。** 原稿同時寫多數為非阻塞／生理性擴張，並把 PUJ obstruction 稱作最常見原因；需確認後者是否限於特定病理性或持續性族群。[^1][^3]\n- **歷史 UTI／VCUG 條件。** 原稿列出 <6 個月有 atypical／recurrent UTI，以及 6 個月–3 歲有 US 擴張、尿流差、非 E. coli、VUR 家族史等評估條件。這裡原樣保留條件範圍，待核對使用哪一版指引與條件的邏輯關係，不能直接當成目前所有 UTI 的流程。原稿並非建議所有 UTI 先做 VCUG。[^1][^2]\n- **不要無限延後必要評估。** 原考題反對無論抗生素反應如何都延後影像的敘述；這個考點不代表每個孩子需要同一時間、同一模態，仍應由具體情境決定。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一層自然史與病因／第三層目標／UTI 待核對",
+      "第二層 UTD 六參數／第三層孕週門檻／病因表",
+      "UTD 8 學會、發生率、產後評估／治療與 VCUG 待核對"
+    ],
+    "clinical_approval": false
+  }
+}

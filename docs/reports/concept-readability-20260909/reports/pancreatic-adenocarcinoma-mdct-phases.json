@@ -1,0 +1,72 @@
+{
+  "id": "pancreatic-adenocarcinoma-mdct-phases",
+  "source_sha256": "85de0e8faf81890cf5570d8ac4274d296177aa3f6408794b950082afe6c3539b",
+  "draft": "vault/concept-rewrites/pancreatic-adenocarcinoma-mdct-phases.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "期相是為了回答不同分期問題",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "期相是為了回答不同分期問題／看不到低密度腫塊，也要查間接徵象",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "看不到低密度腫塊，也要查間接徵象；血管與轉移要獨立列出；待核對：各期都低密度與延遲等密度矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "血管與轉移要獨立列出；待核對：各期都低密度與延遲等密度矛盾；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原正文說各期皆相對低，腳註又說延遲可等密度，保留後者限制，不能用低增強作必要條件。35–40與40–50秒命名重疊、>180°可切除性及EUS首選需協定／臨床條件。2022-380合併PDF選項與diffuse enlargement涵蓋範圍需回原圖；本次不重建缺少的原選項。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "pancreatic-cancer-resectability-nccn"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "期相是為了回答不同分期問題／看不到低密度腫塊，也要查間接徵象",
+      "看不到低密度腫塊，也要查間接徵象；血管與轉移要獨立列出；待核對：各期都低密度與延遲等密度矛盾；回顧",
+      "血管與轉移要獨立列出；待核對：各期都低密度與延遲等密度矛盾；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

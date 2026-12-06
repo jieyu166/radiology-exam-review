@@ -1,0 +1,70 @@
+{
+  "id": "post-void-residual",
+  "source_sha256": "0f725adb6afaa57aca8b3b80191df4549ef43a01e17f255cf14b2dc10c6c3349",
+  "draft": "vault/concept-rewrites/post-void-residual.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先量出剩多少，再說這個數字依哪個標準",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先量出剩多少，再說這個數字依哪個標準／量測先減少時間與形狀誤差",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "各來源 PVR cutoff 並列（門檻分歧大）",
+      "destination": "量測先減少時間與形狀誤差；把不同來源並列，避免混用成人兒童；同時看排空後果，並比較前次；待核對：保留医師瑕疵題裁定與來源範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "量測先減少時間與形狀誤差；把不同來源並列，避免混用成人兒童；同時看排空後果，並比較前次；待核對：保留医師瑕疵題裁定與來源範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原題5／20／50／100mL選項不能因原標B便忽略其他來源，醫師已裁定無唯一解。AUA僅摘要未讀PDF，optional適用於哪個評估階段需核；EAU≥350mL與急性尿滯留或症狀進展的終點須分別核對。Radiopaedia正常<50是否有原文支持、兒童20mL的年齡條件及橢球近似限制也保留。本次未更新指引。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 7,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先量出剩多少，再說這個數字依哪個標準／量測先減少時間與形狀誤差",
+      "量測先減少時間與形狀誤差；把不同來源並列，避免混用成人兒童；同時看排空後果，並比較前次；待核對：保留医師瑕疵題裁定與來源範圍；回顧",
+      "同時看排空後果，並比較前次；待核對：保留医師瑕疵題裁定與來源範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

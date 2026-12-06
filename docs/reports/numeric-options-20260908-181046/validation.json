@@ -1,0 +1,342 @@
+{
+  "questions_checked": 13,
+  "checks": [
+    {
+      "id": "2018-400",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-200",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-201",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-202",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-218",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-219",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-221",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-329",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-344",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2019-345",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2020-392",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    },
+    {
+      "id": "2020-403",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "confirmed",
+      "scorable": true
+    },
+    {
+      "id": "2020-405",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "errors": [],
+      "option_text_preserved": true,
+      "answerStatus": "unresolved",
+      "scorable": false
+    }
+  ],
+  "remaining_publication_errors": 25,
+  "remaining_by_code": {
+    "question_options": 19,
+    "missing_required_asset": 6
+  },
+  "remaining_errors": [
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2020/2020-216.md",
+      "line": 20,
+      "message": "published question must contain 3-5 options; parsed 6"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-067.md",
+      "line": 27,
+      "target": "2021-067-2.png",
+      "message": "required embed not found: 2021-067-2.png"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-067.md",
+      "line": 28,
+      "target": "2021-067-3.png",
+      "message": "required embed not found: 2021-067-3.png"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-089.md",
+      "line": 23,
+      "target": "2021-089-1.png",
+      "message": "required embed not found: 2021-089-1.png"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-094.md",
+      "line": 22,
+      "target": "2021-094-1.jpg",
+      "message": "required embed not found: 2021-094-1.jpg"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-176.md",
+      "line": 23,
+      "target": "2021-176-1.jpg",
+      "message": "required embed not found: 2021-176-1.jpg"
+    },
+    {
+      "code": "missing_required_asset",
+      "sourcePath": "questions/2021/2021-178.md",
+      "line": 23,
+      "target": "2021-178-1.jpg",
+      "message": "required embed not found: 2021-178-1.jpg"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-351.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-361.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-363.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-364.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-365.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-374.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-375.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-379.md",
+      "line": 18,
+      "message": "published question must contain 3-5 options; parsed 2"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-380.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-384.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-388.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-389.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-392.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-393.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-395.md",
+      "line": 14,
+      "message": "published question must contain 3-5 options; parsed 0"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-398.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-399.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    },
+    {
+      "code": "question_options",
+      "sourcePath": "questions/2022/2022-401.md",
+      "line": 15,
+      "message": "published question must contain 3-5 options; parsed 1"
+    }
+  ]
+}

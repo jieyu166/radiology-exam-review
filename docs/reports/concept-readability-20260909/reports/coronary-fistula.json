@@ -1,0 +1,65 @@
+{
+  "id": "coronary-fistula",
+  "source_sha256": "74ea92677631504f38d5b87b4d62236da29f9a1c385bf3abe8fab29b512cba9a",
+  "draft": "vault/concept-rewrites/coronary-fistula.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "coronary-fistula",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀及第一、三步"
+    },
+    {
+      "original_section": "Note",
+      "draft_destination": "四步判讀"
+    },
+    {
+      "original_section": "影像判讀",
+      "draft_destination": "四步判讀"
+    },
+    {
+      "original_section": "解剖分類",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "引流部位頻率",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "CTA / 冠狀動脈攝影特徵",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "血流動力與併發症",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "鑑別診斷",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "完整引流七站比例集中，PA-VSD左冠65%獨立呈現。"
+  ],
+  "uncertainties": [
+    "原LAD42%與RG來源LCA42%不同，右冠50–60／左25–42／雙5是不同研究，不能混加。RV不是所有右側結構最低壓，原記憶因果不採為確定機轉。",
+    "原全部瘻管L→R需排左腔出口例外，cameral與全部CAF引流排行不可互換；症狀／起源關聯為原研究範圍。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Achondroplasia｜軟骨發育不全
+Print these exact fact sentences with their qualifiers:
+Rhizomelia：近端肢體縮短
+骨盆：方形髂骨翼、水平髖臼頂
+腰椎：椎弓根間距向尾側變窄
+短椎弓根：可伴椎管狹窄
+Composition: Four cards: simple upper arm proximal shortening, simplified symmetric square iliac wings with horizontal acetabular roofs, posterior lumbar schematic with paired pedicle dots and horizontal spacings becoming progressively narrower inferiorly, lateral short pedicle/inset small canal. Accurate metric arrows, no invented skeletal anomaly.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

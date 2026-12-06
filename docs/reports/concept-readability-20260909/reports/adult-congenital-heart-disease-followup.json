@@ -1,0 +1,49 @@
+{
+  "id": "adult-congenital-heart-disease-followup",
+  "source_sha256": "7ea90b052dfa9f11d08c68b0908564a66eb4db2687062beab9f7f6a8d246bed8",
+  "draft": "vault/concept-rewrites/adult-congenital-heart-disease-followup.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "adult-congenital-heart-disease-followup",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、四、五步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至五步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一、二、四、五步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "人口與術後重心各只解釋一次，臨床五句整併到相對應流程；原考點與題目保留。"
+  ],
+  "uncertainties": [
+    "原稿以單一 2018 AHA／ACC 指引腳註支持「2019 美國門診逾半成人」「CT／MRI 最大比例為術後併發症」及多個模態／疾病例子；本輪未逐項核對原指引的直接支持位置，人口統計與影像分布不能視為當前通用數據。",
+    "原稿導讀稱「多數並非根治而是姑息／矯正」，TGA 術後又合列 baffle 與冠狀動脈問題；需依病種及實際手術型態核對，避免把不同修補方式的追蹤點混用。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

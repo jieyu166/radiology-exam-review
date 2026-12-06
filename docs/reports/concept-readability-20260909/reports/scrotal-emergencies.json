@@ -1,0 +1,28 @@
+{
+  "id": "scrotal-emergencies",
+  "source_sha256": "8458217a11f60358c9d78dc947a469a57cdaae711ecf05e4bcd0706d890fbf93",
+  "draft": "vault/concept-rewrites/scrotal-emergencies.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "附件扭轉局部高血流位置待核對",
+    "6與72小時為歷史時效非允許等待期限"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "急性陰囊痛：先把位置與血流分開看",
+    "第一步：附睪尾在哪裡，感染如何分布？",
+    "第二步：睪丸缺血與充血要怎麼比較？",
+    "第三步：疼痛不一定只來自睪丸",
+    "第四步：外傷先看白膜、輪廓、實質與血流",
+    "時效數字是提醒，不能變成等待期限",
+    "回顧與待覆核處"
+  ]
+}

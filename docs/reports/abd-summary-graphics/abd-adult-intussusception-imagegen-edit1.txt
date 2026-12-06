@@ -1,0 +1,1 @@
+Edit this infographic's layout only: remove the entire fifth (rightmost) card, which has no text. Keep exactly FOUR cards, numbered 1, 2, 3, 4. Expand the existing four cards evenly across the width. Preserve their exact existing Chinese/English text and illustrations. Preserve the title and footer. Do not add any content or a fifth card.

@@ -1,0 +1,65 @@
+{
+  "id": "fluoroscopy-radiation-safety",
+  "source_sha256": "dbb02731e97df24f81e4c1210b813e2b16c7719df29d8585b6b64b7fdc9d7a33",
+  "draft": "vault/concept-rewrites/fluoroscopy-radiation-safety.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分開病人皮膚劑量與操作者散射暴露",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分開病人皮膚劑量與操作者散射暴露／少拍幀數，並善用已取得的影像",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "少拍幀數，並善用已取得的影像；幾何分成兩段，才不會把方向記反；操作者：從入射側與距離規劃站位；濾片與 grid 的功能不同；皮膚效應：保留劑量區間及時間；待核對：原稿已有方向相反及設備依賴的敘述；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原技術段寫「拉長 source-skin distance 反而增加皮膚劑量」，但 Summary、[^2] 與 [^4] 的數字都寫拉長可降低，須由醫師／物理師核對並修正原稿。放大與大視野、過度準直、低幀率效果均須明確限定設備與自動曝控條件；皮膚效應區間及時間也不宜作硬閾值。2018-352 官方 A（maximize filters）與通常濾片減劑量的原警示矛盾保留，未替官方改答案。[^7] 原已標 snippet／403、未讀全文，本次也未升級為已查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 4,
+  "image_count": 0,
+  "footnote_count": 7,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分開病人皮膚劑量與操作者散射暴露／少拍幀數，並善用已取得的影像",
+      "少拍幀數，並善用已取得的影像；幾何分成兩段，才不會把方向記反；操作者：從入射側與距離規劃站位；濾片與 grid 的功能不同；皮膚效應：保留劑量區間及時間；待核對：原稿已有方向相反及設備依賴的敘述；回顧",
+      "皮膚效應：保留劑量區間及時間；待核對：原稿已有方向相反及設備依賴的敘述；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

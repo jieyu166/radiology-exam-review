@@ -1,0 +1,85 @@
+{
+  "id": "postpartum-uterine-dehiscence-imaging",
+  "source_sha256": "c45d5a0b3d186dadcaded6c99619bc9e7a12b34d010307e6c7d866ae835eea1d",
+  "draft": "vault/concept-rewrites/postpartum-uterine-dehiscence-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問漿膜還在不在，再看周圍反應",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問漿膜還在不在，再看周圍反應／為何原題偏重MRI",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像診斷",
+      "destination": "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "MRI（分辨 rupture vs dehiscence 的首選）",
+      "destination": "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "CT",
+      "destination": "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "US",
+      "destination": "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿rupture需手術、dehiscence多可保守是一般處置對照，需生命徵象、感染與出血條件；MRI「最佳／首選」不能變成所有急症必先MRI。<1.5與>5cm門檻、肋膜積液／intrahepatic abscess的關聯與CT診斷率敘述需核原研究。原表rupture「同上但更重」不能直接當分級規則。本次未重新核文獻或提供個案處置。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問漿膜還在不在，再看周圍反應／為何原題偏重MRI",
+      "為何原題偏重MRI；間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧",
+      "間接支持徵象不能代替看到漿膜；待核對：術後急症不能一律等待MRI；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root268-1",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "ovarian-tumors-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9e49a6b38d6f0a769ba626c0b85e61e468e18e983d83037251f40a17d88fe3c5",
+      "draft_bytes": 5481,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "paget-disease-nipple",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d30f0e32acce3b5f4cf03805bfd29abdb1a9bf4ec6e96b94f04ce04f579ee24e",
+      "draft_bytes": 5893,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "pancreas-divisum",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "49dfb85c45374f208e6b8d63be581877fb87da4d77c826f1036bb0955387e732",
+      "draft_bytes": 4699,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "pancreatic-adenocarcinoma-mdct-phases",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "85de0e8faf81890cf5570d8ac4274d296177aa3f6408794b950082afe6c3539b",
+      "draft_bytes": 6328,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "pancreatic-anatomic-variants",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6610c207c192136749a479915b532ac7f7708790048dcf51655b503d695eb5db",
+      "draft_bytes": 3827,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "pancreatic-cancer-resectability-nccn",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e18eac61d25e50f5ad7eff4a06d1991c08651aec0d171ed926369ff06bd29c84",
+      "draft_bytes": 5814,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pancreatic-cystic-lesions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7e6dd5bf182e79ff58e2b1925c3221e99725e61db0954a80477b62136e91c4b2",
+      "draft_bytes": 11757,
+      "questions": 7,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "pancreatic-ipmn",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "28e8f96cb47daccc6396a4f729bc80b9ecec3f575408b164ca12ad9b710942d1",
+      "draft_bytes": 8412,
+      "questions": 4,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "pancreatic-neuroendocrine-tumors",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4370fbdfd7942630e525c77c95a625013193314f11575287ce053710c69c7cd1",
+      "draft_bytes": 11025,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "pancreatitis-severity",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "333777f13ea6fab0ee794895f5d54c28580558973c66bfd9578f347bb0863cf4",
+      "draft_bytes": 9905,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 6
+    },
+    {
+      "id": "papillary-necrosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4f99389f0a71f2a17635d3d5a73deb514bde1558b542d52419cbceaf09c5565a",
+      "draft_bytes": 6520,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "paraduodenal-hernia",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "350ba5ac6b1885d2d9dd346af028ba21e1326e89931f399a263af06d4dae91f0",
+      "draft_bytes": 4885,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

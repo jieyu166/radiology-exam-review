@@ -1,0 +1,36 @@
+{
+  "id": "brown-tumor",
+  "source_sha256": "ee7fe8ee2ddf3f923e7334733909d5beecc24d9c81527a2f5c5895a826bed9fd",
+  "draft": "vault/concept-rewrites/brown-tumor.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "原後半定義、模態、伴隨徵象與 DDx 重複段落整併"
+  ],
+  "uncertainties": [
+    "血鈣與 PTH 同升不可未分型套用 secondary HPT",
+    "一律免專屬治療及切片建議需依情境核對",
+    "肩關節非好發不等於肩帶排除"
+  ],
+  "coverage_notes": [
+    "病因／定義／臨床 → 修復過程與型別",
+    "各模態 → 第一步且保留15例34病灶細節",
+    "位置／肩部陷阱 → 第二步",
+    "HPT骨徵／生化 → 第三步",
+    "所有 DDx／毀損性手術陷阱 → 第四步",
+    "相互限制的切片與處置 → 待核對"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

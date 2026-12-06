@@ -1,0 +1,37 @@
+{
+  "id": "cerebral-venous-system",
+  "source_sha256": "9a4e55799e15691f9cae13c0a2580b703529ef88fb47e9b77f55d7766b3c07f6",
+  "draft": "vault/concept-rewrites/cerebral-venous-system.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "ISS/Galen與淺深系統重複集中",
+    "三正常變異與技術段整合"
+  ],
+  "uncertainties": [
+    "海綿竇內含清單未分外側壁/竇腔",
+    "CE不受慢流及CTV/MRV效能相當的條件待核對",
+    "低流速易栓及代償反流勿當異常範圍",
+    "來源5部分僅摘要"
+  ],
+  "coverage_notes": [
+    "所有硬膜竇+海綿竇內容/引流 → 地圖",
+    "79%、80%與兩軸 → 解剖",
+    "阻塞三領域 → 定位",
+    "全部原正文與footnote百分比/直徑 → 變異表",
+    "CE/TOF/PC、granulation/flowgap/骨孔 → 技術"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "chronic-venous-insufficiency",
+  "source_sha256": "ffc176636012af3569a7696c284b2f67d840db535b0d79f428e32b10ff4af950",
+  "draft": "vault/concept-rewrites/chronic-venous-insufficiency.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一及第三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至三步與回顧"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一步與回顧"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "方向性與近端檢查重複段合併，保留原未給逆流秒數範圍。"
+  ],
+  "uncertainties": [
+    "原把各種慢性靜脈疾病80%盛行與CVI並述，需核對族群／定義；CEAP臨床分級不應單獨決定影像深度，May-Thurner影像壓迫亦須臨床相關性。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

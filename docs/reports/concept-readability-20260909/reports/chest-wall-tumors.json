@@ -1,0 +1,37 @@
+{
+  "id": "chest-wall-tumors",
+  "source_sha256": "0a80d2b4c8bfe7696f8a102e2994213c3261bbfe131c7f5e69da59350ed4d152",
+  "draft": "vault/concept-rewrites/chest-wall-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "良性惡性清單與判讀及臨床重複集中"
+  ],
+  "uncertainties": [
+    "來源1年份DOI識別待核對",
+    "schwannoma85%分母",
+    "chondrosarcoma19%與雙峰適用範圍",
+    "DFSP高分化病理措辭",
+    "elastofibroma免切片限典型"
+  ],
+  "coverage_notes": [
+    "全部10種良性逐項 → 表與三病灶",
+    "elastofibroma10–66/9of9/90、帽2/3/100/98 → 特別段",
+    "全部惡性及全部數字 → 表及DFSP",
+    "模態分工與50–80 → 開頭",
+    "所有DDx形態/臨床/陷阱保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "secondary-pulmonary-lobule",
+  "source_sha256": "d08077c34a6b5abda7f2f0c11f5ff4a33c34bd2f8098b38ce82b094ac562bf28",
+  "draft": "vault/concept-rewrites/secondary-pulmonary-lobule.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "secondary-pulmonary-lobule",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "最小CT離散單位與組成"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "中心／周邊、三分布與病理septa"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "acinus與CT單位的區別"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原每小葉3–5 acini及「最小可辨」受術語／CT解析度語境影響，來源為教科書頁轉引，需回讀；正常septa不全可見已保留。",
+    "原smooth／nodular對應疾病為方向而非單徵象確診，本輪未新增病因。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

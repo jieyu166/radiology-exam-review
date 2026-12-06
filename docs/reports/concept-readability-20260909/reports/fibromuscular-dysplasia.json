@@ -1,0 +1,36 @@
+{
+  "id": "fibromuscular-dysplasia",
+  "source_sha256": "ad771502ee272b988b6e78d313843c3293f7149270a0126dfe89c9aacb057cc9",
+  "draft": "vault/concept-rewrites/fibromuscular-dysplasia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "血管排序以完整原表取代重複",
+    "舊分類與現代二型並列"
+  ],
+  "uncertainties": [
+    "肋外誤字及ECA/顱外混用",
+    "顱外≈椎和74.4/36.6矛盾",
+    "舊分類分母與影像二型映射",
+    "普遍aspirin及最常見分母"
+  ],
+  "coverage_notes": [
+    "447年及五血管所有比例/原題 → 開頭",
+    "舊三型及三亞型全部比例/現代二型 → 第一節",
+    "全部模態篩檢瘤剝離DDx → 第二節",
+    "全部臨床用藥PTA支架SCAD → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

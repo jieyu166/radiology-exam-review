@@ -1,0 +1,35 @@
+{
+  "id": "chemical-shift-mri",
+  "source_sha256": "a90ab166e7d96235826c4535966c94f99dee14c8cdf0c0e70385cd60dc31af35",
+  "draft": "vault/concept-rewrites/chemical-shift-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "五臨床點與Summary訊號方向合併"
+  ],
+  "uncertainties": [
+    "IPdrop依TE非名稱",
+    "≥某比例未提供不能當門檻",
+    "肝內脂幾乎僅等器官限制與巨觀脂絕對語氣待核對"
+  ],
+  "coverage_notes": [
+    "TR/TE2.2/4.4 → 開頭",
+    "全部微脂適用例及控制T1T2* → 原理",
+    "IndiaInk及巨脂fat-sat → 第二段",
+    "鐵黑色素等/共存 → 磁化率",
+    "全器官病灶與SI未定值 → 應用"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

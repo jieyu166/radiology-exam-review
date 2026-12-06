@@ -1,0 +1,22 @@
+{
+  "id": "autoimmune-pancreatitis",
+  "source_sha256": "fbe6d3c65d98902c2fe93b462182b67edb56c37c7f39d32137365f1c096debc2",
+  "draft": "vault/concept-rewrites/autoimmune-pancreatitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原稿歷史處置、來源推論與絕對描述另列"
+  ],
+  "new_sources": [
+    "PMID35192048 and PMC8938398 relevant guideline sections"
+  ],
+  "coverage_notes": [
+    "全篇教學式重寫，獨特原文主張保留並分清條件",
+    "AIP steroid trial/type 1及PSC關係新增指引引用；其他原數據不擴寫"
+  ]
+}

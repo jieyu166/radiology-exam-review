@@ -1,0 +1,37 @@
+{
+  "id": "hypertensive-hemorrhage",
+  "source_sha256": "99e782ce21db6ea804e5f87a4de41830a5f9867b1866f18725750dc393b69a0f",
+  "draft": "vault/concept-rewrites/hypertensive-hemorrhage.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "部位/CT時序/微出血與5句臨床重複整併為五步。"
+  ],
+  "uncertainties": [
+    "80–10–10加視丘造成分布矛盾，後文各10%亦有歧義。",
+    "CT全部HU/天與等低密度、水腫時序缺研究條件；慢性T2邊緣不等整灶。",
+    "Boston僅一前提不等完整標準；ICH score死亡率不可作個人確定預言，CTA陰性所有MRI需核對。"
+  ],
+  "coverage_notes": [
+    "全部穿通血管/機轉/各部位/3.5倍/矛盾百分比→第一步。",
+    "全部CT數字時序/水腫/IVH/完整herniation與後窩→第二步。",
+    "五期時間血成分全訊號→第三步。",
+    "CMB深葉混合/Boston/CAA抗凝、spotOR3–5→第四步。",
+    "ICH全計分/30天/0/3/5–6死亡率→第五步。",
+    "全續發清單及MRI建議/動脈瘤SAH原題→最後。",
+    "原題note引用查詢保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

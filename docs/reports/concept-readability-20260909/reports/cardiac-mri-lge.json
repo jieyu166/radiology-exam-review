@@ -1,0 +1,45 @@
+{
+  "id": "cardiac-mri-lge",
+  "source_sha256": "2fa6f76b1fb292de4dbb2e554d3661f3ce5e09bc7412fa7a5e280db0567bd181",
+  "draft": "vault/concept-rewrites/cardiac-mri-lge.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-mri-lge",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "把LGE原理、序列分工與病因分布重複句各整理一次，保留50%及假影資訊。"
+  ],
+  "uncertainties": [
+    "原「>50%壁厚視為transmural」需核對是否將預後分層門檻誤作透壁定義；原稿沒有處理恰50%與其他恢復影響因素，不作二分確定預測。",
+    "原「非缺血避開心內膜下」與其amyloidosis例相矛盾；保留所有原分布但不採用全面排除句。原「只有LGE看疤痕」及正常心肌把釓洗掉的說明也屬考題簡化，不應當成其他序列毫無相關資訊或完全清除對比劑。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

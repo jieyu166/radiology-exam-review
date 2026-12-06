@@ -1,0 +1,25 @@
+{
+  "id": "breast-mri-bpe",
+  "source_sha256": "aa94703405c8b01e5e4476f31188d32f6714e055412168492550a617d24331ea",
+  "draft": "vault/concept-rewrites/breast-mri-bpe.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "週期最佳排程以新研究限制；90秒/多點BPE與良性絕對句待核對"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31538142/",
+      "scope": "本輪已實讀摘要，新增週期排程限制",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "分級/密度/時間/focus/原良性線索/原題保留"
+  ]
+}

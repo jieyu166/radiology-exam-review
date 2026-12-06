@@ -1,0 +1,36 @@
+{
+  "id": "autoimmune-encephalitis",
+  "source_sha256": "d70a103c30e2e9d7e08da24c47e779f5ada8e5e0b960aa4fa4cc2e74b8c3f106",
+  "draft": "vault/concept-rewrites/autoimmune-encephalitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary分類與臨床5句整併為兩分類軸",
+    "ICI預後重複集中來源研究段"
+  ],
+  "uncertainties": [
+    "有無腫瘤稱機轉與潛在惡性用語",
+    "GAD等細胞內抗體分類過度通則化",
+    "ICI82例研究被外推全部AE影像/抗體/預後/DDx"
+  ],
+  "coverage_notes": [
+    "Summary4點與所有7腫瘤名單保留",
+    "影像4點與HSE等全部DDx保留",
+    "臨床5句及82例研究範圍完整重寫",
+    "所有原主張仍在正文或待核對，不添新醫學結論",
+    "原note/question/Dataview/footnotes逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

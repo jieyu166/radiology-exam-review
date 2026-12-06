@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: Anti-NMDAR encephalitis
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- 族群：常見於年輕患者，尤其年輕女性。
+- 臨床：病毒樣前驅期後，可有精神症狀、癲癇／運動異常及自主神經不穩。
+- 腫瘤關聯：注意卵巢畸胎瘤。
+- MRI：常正常，或僅有非特異T2／FLAIR高訊號。
+- 診斷：結合臨床與IgG anti-GluN1抗體，應包含CSF檢測；影像不能單獨確診。
+Composition instructions: 臨床進展橫軸＋MRI可能正常的重要底欄。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

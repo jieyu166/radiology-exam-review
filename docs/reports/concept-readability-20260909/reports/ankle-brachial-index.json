@@ -1,0 +1,20 @@
+{
+  "id": "ankle-brachial-index",
+  "source_sha256": "94709996b08624cb405c4af0df318a7d3a7bb27dc9b15c90496f20765cc6c851",
+  "draft": "vault/concept-rewrites/ankle-brachial-index.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複句合併"
+  ],
+  "uncertainties": [
+    "原文研究族群或機轉/處置之適用性另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整原主張逐節保留或入待核對區",
+    "standing wave新檢索更新來源不足聲明；其他無新增醫學來源"
+  ]
+}

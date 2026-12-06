@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 肩盂唇｜前下損傷與前上變異
+Layout: Three upper comparison cards of SAME enlarged anterior glenoid rim section: beige bone, triangular navy labrum, thin teal periosteal line. Label medial LEFT, lateral joint surface RIGHT. Bankart has labral separation PLUS visibly BROKEN periosteal line. Perthes labrum stays rim position with lifted but CONTINUOUS periosteal line. ALPSA labrum rolls LEFT along medial scapular neck while periosteal sleeve remains CONTINUOUS. Bottom wide fourth card Buford only: en-face glenoid outlined labrum, label anterior RIGHT superior TOP, absent TOP-RIGHT labral segment, separate thick teal cord labelled MGHL. Do not mix anterosuperior variant and anteroinferior injury. Exact fact captions, clean schematic, no clocks.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. Bankart：前下盂唇撕脫，伴骨膜破裂。
+2. Perthes：骨膜完整，盂唇無明顯移位。
+3. ALPSA：骨膜袖套完整，盂唇沿肩胛頸內側移位。
+4. Buford：前上盂唇缺如＋索狀中盂肱韌帶；可合併其他傷害。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

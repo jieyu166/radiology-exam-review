@@ -1,0 +1,19 @@
+{
+  "id": "breast-calcifications",
+  "source_sha256": "4298fbe6e93866194feee89b55d1599156189f8f9d57bb949c23291f7b902476",
+  "draft": "vault/concept-rewrites/breast-calcifications.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "10顆小鈣化≠已證多形、PPV範圍不一致與DCIS30–67%缺條件"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部形態尺寸/分布/PPV/版本/例外/技術/題目保留"
+  ]
+}

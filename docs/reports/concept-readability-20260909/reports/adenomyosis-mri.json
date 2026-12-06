@@ -1,0 +1,20 @@
+{
+  "id": "adenomyosis-mri",
+  "source_sha256": "0818badf99a621ababce47ef64de0121b96310c4cdc0fce58a5b445b2024fb98",
+  "draft": "vault/concept-rewrites/adenomyosis-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註、圖片、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/影像/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "已明列原文不宜推廣的數字、絕對措辭及來源對應"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節內容去向在主體及待核對區",
+    "保留所有原模態、鑑別、臨床重點與獨特數字"
+  ]
+}

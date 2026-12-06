@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：肘／近端前臂正中神經壓迫
+圖中文字逐字：
+壓迫層級：Struthers／lacertus fibrosus／pronator／FDS arch
+X 光尋找 supracondylar process
+US／MRI 尋找占位與壓迫來源
+MRI 評估相應肌群去神經變化
+AIN 為純運動表現，須與 pronator syndrome 區分
+構圖：五卡，不畫完整肘神經路徑。首卡列四個level文字，第二用骨刺小圖標不指定形態角度，第三通用神經受壓示意，第四肌纖維水腫與脂肪圖標，第五純文字AIN提醒。
+頁腳逐字：示意圖｜內容待醫師覆核

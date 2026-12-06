@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 骨骼 Sarcoidosis｜花邊狀指骨病灶
+Layout: Single enlarged stylized finger with 3 phalanges separated by joints. Lace-like interconnected small lucencies confined to phalangeal bone, subtle swollen soft tissue silhouette. Right clinical-imaging cards. No lacy pattern on adjacent unrelated tissues.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 指骨可見多發囊狀透亮病灶，形成 lacy／花邊狀外觀。
+2. 可伴皮質侵蝕與手指軟組織腫脹。
+3. 長骨與中軸骨病灶在 MRI 可更容易被發現。
+4. 影像表現可重疊；需結合全身病史與必要的組織診斷。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

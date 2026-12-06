@@ -1,0 +1,65 @@
+{
+  "id": "colon-volvulus",
+  "source_sha256": "497cbdce821411dc3e7f569eca00c052b7f663987a46b2a9c810cec5b0edc9db",
+  "draft": "vault/concept-rewrites/colon-volvulus.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認扭轉位置，再判斷腸管是否還有灌流",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認扭轉位置，再判斷腸管是否還有灌流／第一步：用病史與腸管位置建立方向",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：用病史與腸管位置建立方向；第二步：CT 找扭轉中心與漸窄的兩端；第三步：兩型都必須主動找缺血與穿孔；第四步：相似外觀，處置路徑並不相同；待核對：northern exposure 與單一徵象的絕對性",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：兩型都必須主動找缺血與穿孔；第四步：相似外觀，處置路徑並不相同；待核對：northern exposure 與單一徵象的絕對性",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿將 northern exposure 同時寫為超過橫結腸、跨越橫膈及與肝重疊，須對照原影像定義，避免把投影位置寫成真正穿越橫膈。另稱 whirl「近乎 pathognomonic」，需核對病人背景及研究範圍，不宜由單一漩渦獨立定論。[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認扭轉位置，再判斷腸管是否還有灌流／第一步：用病史與腸管位置建立方向",
+      "第一步：用病史與腸管位置建立方向；第二步：CT 找扭轉中心與漸窄的兩端；第三步：兩型都必須主動找缺血與穿孔；第四步：相似外觀，處置路徑並不相同；待核對：northern exposure 與單一徵象的絕對性",
+      "第三步：兩型都必須主動找缺血與穿孔；第四步：相似外觀，處置路徑並不相同；待核對：northern exposure 與單一徵象的絕對性"
+    ],
+    "clinical_approval": false
+  }
+}

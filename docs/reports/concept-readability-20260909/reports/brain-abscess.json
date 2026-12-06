@@ -1,0 +1,35 @@
+{
+  "id": "brain-abscess",
+  "source_sha256": "a9066533c3342a2443fbf996ad0c52d032e3a5cc23e4eb844cbd4da591fd425f",
+  "draft": "vault/concept-rewrites/brain-abscess.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "合併 Summary、影像與 cerebritis 考點的重複敘述"
+  ],
+  "uncertainties": [
+    "Dual rim 75% 的序列與族群範圍待核對",
+    "5 對 4 例 DWI 研究不可當普遍排除規則",
+    "MRS、發燒比例與處置的逐項來源涵蓋待核對"
+  ],
+  "coverage_notes": [
+    "Summary／四階段 → 病程表",
+    "DWI／rim／dual rim → 中心與外圈",
+    "DDx／MRS → 整合鑑別",
+    "臨床五點 → 感染來源與追蹤",
+    "兩張 Summary 圖與原考點保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

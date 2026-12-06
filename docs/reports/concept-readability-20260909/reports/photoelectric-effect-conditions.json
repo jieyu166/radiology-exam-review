@@ -1,0 +1,75 @@
+{
+  "id": "photoelectric-effect-conditions",
+  "source_sha256": "b24c48e3283122da14638a9e28448d353809a8decdcf3a60ad15f82f4bce150a",
+  "draft": "vault/concept-rewrites/photoelectric-effect-conditions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看光子消失，再談哪些材料更容易吸收",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看光子消失，再談哪些材料更容易吸收／內層空缺如何形成及釋放能量",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "內層空缺如何形成及釋放能量；先用倍數，再讀近似公式；再連到曝光與散射的整體架構；待核對：比例的量綱與參數條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "物理原理與影像應用重點",
+      "destination": "內層空缺如何形成及釋放能量；先用倍數，再讀近似公式；再連到曝光與散射的整體架構；待核對：比例的量綱與參數條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "應用重點（5 句）",
+      "destination": "內層空缺如何形成及釋放能量；先用倍數，再讀近似公式；再連到曝光與散射的整體架構；待核對：比例的量綱與參數條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文將「機率」直接寫成 Z³/E³×ρ，需分清原子截面、質量或線性衰減量與適用近似；「能量愈低愈易」不能跨吸收邊無條件使用。低 kVp「一定增加劑量」、加濾片「一定改善品質」、Compton「與 Z 無關」皆須連設備、曝光控制與量測定義。原稿 K-edge 等於／略高門檻的說法保留，但未新增精確截面或其他常數。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看光子消失，再談哪些材料更容易吸收／內層空缺如何形成及釋放能量",
+      "內層空缺如何形成及釋放能量；先用倍數，再讀近似公式；再連到曝光與散射的整體架構；待核對：比例的量綱與參數條件；回顧",
+      "再連到曝光與散射的整體架構；待核對：比例的量綱與參數條件；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

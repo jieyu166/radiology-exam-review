@@ -1,0 +1,64 @@
+{
+  "id": "hepatic-neoplasm-pediatric",
+  "source_sha256": "d157c056075f0d30da6fad2e80d0d692bdd970e350b7b341f833b55fc756d8b4",
+  "draft": "vault/concept-rewrites/hepatic-neoplasm-pediatric.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "兒童肝腫塊，先把年齡與 AFP 放回影像",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "發生率分母／第一步年齡-AFP／第二步完整候選",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第三步 MRI-CEUS／滯留用語待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第一步無痛腫塊、AFP追蹤與相關背景／末段可切除性",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿另稱「甚至 hemangioma 亦可有不同程度滯留」，但沒有清楚區分使用的對比劑、延遲相或肝膽相，也未交代是何種滯留機轉。這句原主張在此保留待核對；不把它教成 hemangioma 有功能性肝細胞攝取。[^1]\n\n原稿的腹腔腫瘤排序與 HCC「常伴肝病」亦為概括背景，未交代研究族群，不能據此排除沒有肝病的個案。[^1]\n\n### 最後：影像結果要連到治療問題\n\n原稿以手術切除、可合併化療作為治療摘要，並強調可切除性與預後；整個小兒肝腫瘤譜的臨床行為則從自限到致命皆有。這些不是所有病種共用的一張處方，而是提醒判讀需要先釐清病灶候選與範圍。[^1]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "發生率分母／第一步年齡-AFP／第二步完整候選",
+      "第三步 MRI-CEUS／滯留用語待核對",
+      "第一步無痛腫塊、AFP追蹤與相關背景／末段可切除性"
+    ],
+    "clinical_approval": false
+  }
+}

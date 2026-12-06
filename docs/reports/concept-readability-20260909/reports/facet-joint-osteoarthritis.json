@@ -1,0 +1,35 @@
+{
+  "id": "facet-joint-osteoarthritis",
+  "source_sha256": "5a5892ec5152a8d9121a7b300a9a331e7f892c71251553a28bb4a6d90785c046",
+  "draft": "vault/concept-rewrites/facet-joint-osteoarthritis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "年齡題點與模態重複集中"
+  ],
+  "uncertainties": [
+    "SPECTCT最佳/確認與假陽性",
+    "形態退化非痛源證明",
+    "年齡分母與節段未全文核對",
+    "不過膝絕對化"
+  ],
+  "coverage_notes": [
+    "全部機轉與併發 → 開頭",
+    "50/95/30/15–45及三級順序 → 第一節",
+    "全部模態附加徵象與兩分級 → 第二節",
+    "全部症狀DDx注射 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

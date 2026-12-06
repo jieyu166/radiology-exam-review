@@ -1,0 +1,36 @@
+{
+  "id": "dural-av-fistula",
+  "source_sha256": "c19510aed2c49feeec01e284de2ab10218311524fe128623e8d8be27cfb0f9b4",
+  "draft": "vault/concept-rewrites/dural-av-fistula.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "常見部位與最佳線索集中",
+    "CVD與風險整合"
+  ],
+  "uncertainties": [
+    "最常見部位/後天/純硬膜供血範圍",
+    "靜脈增粗不能代替動態逆流",
+    "歷史年出血率適用條件"
+  ],
+  "coverage_notes": [
+    "全部核心部位本質 → 開頭",
+    "所有BordenCognard與兩年出血率 → 第一節",
+    "全部影像陷阱及DSA → 第二節",
+    "AVM/CCF → 第三節",
+    "10–15%所有成因治療 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

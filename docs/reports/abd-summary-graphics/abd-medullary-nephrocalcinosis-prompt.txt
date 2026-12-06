@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Medullary nephrocalcinosis
+圖中文字逐字：
+鈣化定位在腎髓質 pyramids。
+非增強 CT：髓質高密度。
+US：髓質高回音，可伴聲影。
+考慮副甲狀腺亢進、distal RTA、medullary sponge kidney。
+構圖：簡單腎臟剖面輪廓，髓質三角錐內白色鈣點，外圍皮質不放鈣點；下方三個病因卡。禁止掃描樣式。
+頁腳逐字：示意圖｜內容待醫師覆核

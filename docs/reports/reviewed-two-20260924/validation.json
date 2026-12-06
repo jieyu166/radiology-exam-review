@@ -1,0 +1,47 @@
+{
+  "remote_image_hashes_match": true,
+  "checks": [
+    {
+      "command": [
+        "scripts/audit_vault_native_cutover.py",
+        "--vault",
+        "vault",
+        "--report",
+        "tmp/cutover-audit.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "scripts/build_vault_site.py",
+        "--vault",
+        "vault",
+        "--output",
+        "dist",
+        "--report",
+        "dist/build-report.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "scripts/validate_vault_site.py",
+        "--vault",
+        "vault",
+        "--output",
+        "dist",
+        "--report",
+        "tmp/validate.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "scripts/build_static_site.py",
+        "--output",
+        "dist"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

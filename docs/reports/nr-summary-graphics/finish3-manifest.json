@@ -1,0 +1,27 @@
+{
+  "count": 3,
+  "errors": [],
+  "images": [
+    {
+      "slug": "cholesterol-granuloma-petrous-apex",
+      "selected_image": "vault/summary-graphics/images/cholesterol-granuloma-petrous-apex-v1.png",
+      "sha256": "5a4c2ecd3a34953f1a74a66f5f3c341d6f05aabc2065fd6b343f61268f5a0173",
+      "qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "hemichorea-hemiballism",
+      "selected_image": "vault/summary-graphics/images/hemichorea-hemiballism-v2.png",
+      "sha256": "cf78566d7547a0e8abe7fcae03592f5362942207c53e45f97dbba41dfec3c3e6",
+      "qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "subdural-empyema",
+      "selected_image": "vault/summary-graphics/images/subdural-empyema-v1.png",
+      "sha256": "c7704a942db6ea16a4e9f019666ba46253f05ecae670d75fe43a6650c5865b78",
+      "qa": "AI source and visual readback completed; physician pending"
+    }
+  ],
+  "rejected_images": [
+    "vault/summary-graphics/images/hemichorea-hemiballism-v1.png"
+  ]
+}

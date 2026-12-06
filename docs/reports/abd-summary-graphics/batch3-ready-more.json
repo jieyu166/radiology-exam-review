@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "medullary-nephrocalcinosis",
+    "title": "Medullary nephrocalcinosis",
+    "facts": [
+      "鈣化定位在腎髓質 pyramids。",
+      "非增強 CT：髓質高密度。",
+      "US：髓質高回音，可伴聲影。",
+      "考慮副甲狀腺亢進、distal RTA、medullary sponge kidney。"
+    ],
+    "source": "Spilling the Beans: An Inside Scoop on the Imaging of Renal Parenchymal Disease. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9273813/",
+    "access": "搜尋索引實讀 Medullary nephrocalcinosis 段與 Fig. 3；四句逐項對應，不列比例或必然聲影。",
+    "layout": "簡單腎臟剖面輪廓，髓質三角錐內白色鈣點，外圍皮質不放鈣點；下方三個病因卡。禁止掃描樣式。"
+  },
+  {
+    "slug": "meigs-syndrome",
+    "title": "Meigs syndrome",
+    "facts": [
+      "良性卵巢腫瘤，典型為 fibroma。",
+      "合併腹水。",
+      "合併肋膜積水。",
+      "典型積液於腫瘤切除後消退。"
+    ],
+    "source": "Sex cord-stromal tumors of the ovary: a comprehensive review and update for radiologists. 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4498422/",
+    "access": "搜尋索引實讀 Fibroma 段：classic Meigs hydrothorax, ascites, benign ovarian tumor，切除後消退。限三聯症辨識，不沿用一律無腹膜結節的排除說法。",
+    "layout": "三個獨立簡單圖標，實質卵巢腫塊、腹部輪廓少量藍水、胸廓輪廓一側底部藍水；第四句底部。"
+  },
+  {
+    "slug": "melioidosis",
+    "title": "Melioidosis：肝脾膿瘍線索",
+    "facts": [
+      "可見多發肝臟與脾臟膿瘍。",
+      "較大肝膿瘍可呈 honeycomb 多房外觀。",
+      "US 可見低回音膿瘍。",
+      "蜂窩狀並非專一，須結合感染背景。"
+    ],
+    "source": "Can the imaging manifestations of melioidosis prognosticate the clinical outcome? A 6-year retrospective study. 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6375099/ ; Human Melioidosis. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7067580/ ; Honeycomb and necklace signs in liver abscesses secondary to melioidosis. 2017. https://pmc.ncbi.nlm.nih.gov/articles/PMC5665342/",
+    "access": "搜尋索引實讀第一篇 Abdomen 支援1、2及其他膿瘍重疊；第二篇影像段支援3；第三篇discussion明確蜂窩可見於非melioid支援4。",
+    "layout": "兩獨立器官圖標肝和脾多個小膿瘍；一個放大多房膿瘍細分隔，不畫細菌或地圖，不畫真實US。"
+  },
+  {
+    "slug": "mesenteric-lymphoma-ultrasound",
+    "title": "Mesenteric lymphoma：sandwich sign",
+    "facts": [
+      "腸繫膜融合淋巴結形成團塊。",
+      "血管與脂肪被夾在團塊之間。",
+      "血管可被包繞而無明顯狹窄。",
+      "Sandwich sign 提示淋巴瘤，仍須病理確認。"
+    ],
+    "source": "Typical and Atypical Imaging Features of Malignant Lymphoma in the Abdomen and Mimicking Diseases. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10721420/ ; Vascular Contact With Soft Tissue: A Sign of Mesenteric Masses at Computed Tomography. 2009. https://pmc.ncbi.nlm.nih.gov/articles/PMC2724062/",
+    "access": "搜尋索引實讀 Fig. 1 與 nodal 段，標準sandwich與無狹窄；第二篇敘述suggestive非絕對診斷。限徵象不宣稱US獨有。",
+    "layout": "極簡局部上下兩團紫色融合結節，中央黃色脂肪夾著平行紅藍血管，血管均勻粗細穿過，不畫漢堡食物。"
+  },
+  {
+    "slug": "mirizzi-syndrome",
+    "title": "Mirizzi syndrome：外壓性膽道阻塞",
+    "facts": [
+      "膽囊頸／膽囊管結石嵌塞。",
+      "從外側壓迫 common hepatic duct。",
+      "上游肝內膽管擴張。",
+      "遠端膽管可維持正常口徑。"
+    ],
+    "source": "Mirizzi syndrome: History, current knowledge and proposal of a simplified classification. 2012. https://pmc.ncbi.nlm.nih.gov/articles/PMC3442202/",
+    "access": "搜尋索引實讀 MRCP、ERCP 及 intraoperative 段，四句逐項支援；不列癌症風險比例、治療與分類。",
+    "layout": "局部機轉圖不要完整膽道樹：綠色縱管標CHD，上端粗下端細；側邊膽囊頸內一顆棕石隔著完整綠管壁向外壓CHD使凹陷。結石絕不可畫在CHD管腔內。"
+  },
+  {
+    "slug": "necrotizing-enterocolitis",
+    "title": "NEC：三種氣體定位",
+    "facts": [
+      "Pneumatosis：氣體位於腸壁內。",
+      "Portal venous gas：氣體沿肝內門脈分支。",
+      "Pneumoperitoneum：腹腔游離氣提示穿孔。",
+      "影像須結合新生兒臨床背景。"
+    ],
+    "source": "Imaging for Diagnosis and Assessment of Necrotizing Enterocolitis. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9976546/ ; Necrotizing Enterocolitis, chapter Imaging. https://pmc.ncbi.nlm.nih.gov/articles/PMC7271182/",
+    "access": "搜尋索引實讀 pneumatosis、PVG 與 Fig. 2，第二來源明記pneumatosis非NEC專一；不沿用必然按階梯進展或US100%敏感。",
+    "layout": "三格獨立極簡圖：粉色腸壁截面裡的小黑圓、肝臟輪廓內向周邊分叉門脈含黑圓、腸管外的游離氣小黑圓；明確內外分隔，不畫擬真腹部X光。"
+  },
+  {
+    "slug": "ogilvie-syndrome",
+    "title": "Ogilvie syndrome",
+    "facts": [
+      "急性結腸假性阻塞。",
+      "近端結腸擴張，可至脾彎附近。",
+      "須排除機械性阻塞病灶。",
+      "CT 同時檢查缺血與穿孔併發症。"
+    ],
+    "source": "Advances and Challenges in the Management of Acute Colonic Pseudo-Obstruction (Ogilvie Syndrome). 2012. https://pmc.ncbi.nlm.nih.gov/articles/PMC3348732/",
+    "access": "搜尋索引實讀 Diagnosis 段逐項支援；不列盲腸直徑治療閾值或單用平片排除阻塞。",
+    "layout": "簡化結腸輪廓，右側結腸與橫結腸粗，下行細，內無塞住腫塊，旁邊放大鏡圖標檢查阻塞。不要患者或CT。"
+  }
+]

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Baker cyst｜膕窩囊腫
+Print these exact fact sentences with their qualifiers:
+定位：膝後內側，半膜肌腱與腓腸肌內側頭之間
+MRI：典型液體訊號，T1 低、T2 高
+囊內可見分隔、碎屑或游離體
+破裂後液體可沿小腿延伸；症狀可模仿 DVT
+Composition: First card minimal labeled axial conceptual arrangement of two tendon/muscle ovals named 半膜肌腱 and 腓腸肌內側頭 with blue cyst neck BETWEEN them; no full unlabeled knee anatomy. Second paired simple cyst icons darker T1/brighter T2 explicitly conceptual. Third cyst cross-section septum and few debris. Fourth posterior calf silhouette blue fluid tracks distally from knee, DVT caution text. No actual venous clot inside cyst.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

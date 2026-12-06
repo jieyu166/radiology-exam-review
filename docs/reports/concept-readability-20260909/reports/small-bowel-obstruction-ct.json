@@ -1,0 +1,26 @@
+{
+  "id": "small-bowel-obstruction-ct",
+  "source_sha256": "ea9c390b33111cf0eed07d9eaefbaf1fb772a7214df3f812ce3679ac74b52bb3",
+  "draft": "vault/concept-rewrites/small-bowel-obstruction-ct.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "小腸轉移vs原發腺癌原因排名分母",
+    "糞便徵非程度病程單一判準",
+    "RG引用無完整篇名"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "SBO 的 CT，先定位再解釋原因",
+    "第一步：在過渡點附近整理病因",
+    "第二步：若病因是膽石，找完整的三件事",
+    "第三步：Small bowel feces sign 幫忙找路，不能包辦診斷",
+    "回顧與覆核範圍"
+  ]
+}

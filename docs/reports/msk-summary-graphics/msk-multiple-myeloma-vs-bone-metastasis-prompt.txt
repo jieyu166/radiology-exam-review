@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 骨髓瘤 vs 骨轉移｜避免單徵象定論
+Layout: Two columns of cutaway BONE BLOCKS, not complex vertebra. Left MM block several punched-out cavities and marrow infiltrative red areas. Right metastasis 3 small bone blocks side by side: lytic holes, dense ivory sclerotic trabeculae, mixed both. No skull scan, no literal cancer cells icon implying histologic diagnosis. Two wide lower caution cards. Fourth card text clearly states pedicle not absolute distinction but DO NOT draw vertebral pedicles to avoid anatomical error. All4exactcaptions prominent.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. MM：常以溶骨病灶或骨髓浸潤表現。
+2. 轉移：可呈溶骨、硬化或混合，須整合原發癌病史。
+3. MM 骨掃描可能低估病灶；CT／MRI／PET 各有角色。
+4. 椎弓根可被 MM 侵犯；不能以此單徵象排除。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

@@ -1,0 +1,24 @@
+{
+  "id": "renal-vascular-anatomy",
+  "source_sha256": "e8a1768d389cfee17076890bb46c55f332cd24d29bf2c5bebf49df43435fda5e",
+  "draft": "vault/concept-rewrites/renal-vascular-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 分支名稱跟位置一起記",
+    "2. 靜脈先看典型路徑，再看例外",
+    "3. CTA報告要讓手術者知道可用血管",
+    "4. 效能數字需帶設備與研究背景",
+    "覆核範圍"
+  ]
+}

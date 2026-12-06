@@ -1,0 +1,157 @@
+{
+  "2-hydroxyglutarate-idh-mutant-glioma": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-705ceb73-c84e-4a97-90cb-2e2380af926e.png",
+    "qa": "已移除不可靠的 2-HG 球棒化學結構，改成有標記的代謝物圖示；IDH → 2-HG → MRS 與訊號重疊限制可讀。",
+    "edit_prompt": "Replace central ball-and-stick model ONLY with three plain teal circles labelled「2-HG」and a small label「代謝物示意，非分子結構」. Preserve all other text panels and footer. Do not draw atoms or chemical bonds."
+  },
+  "adc-msk-imaging": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-b05c34ee-2ee5-46ca-b04c-7916201075eb.png",
+    "qa": "液體／myxoid 可有高 ADC、血腫可低 ADC；未以單一 ADC 判斷良惡性。",
+    "edit_prompt": ""
+  },
+  "bone-marrow": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-645f0b4f-ba20-4e75-b2f0-db9f3f87b3a2.png",
+    "qa": "T1 灰階示意為紅骨髓較肌肉亮；造血與脂肪成分、局灶外觀及化學位移／分布提醒可讀。",
+    "edit_prompt": "Replace the two red colored texture squares labeled T1 with two neutral gray swatches and retain the labels「紅骨髓（T1）」and「肌肉（T1）」. Marrow swatch moderately lighter than muscle. Add small「訊號比較示意」. Keep the rest including footer; no real scans."
+  },
+  "chest-radiography-technique": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-13b80e83-a150-492a-94e3-eac548df784f.png",
+    "qa": "已將錯誤幾何投影改為 SID 距離比較；Grid 與距離的作用分開說明。",
+    "edit_prompt": "Replace entire LEFT panel diagrams with two simple source-distance icons, no rays and no projected size comparisons: near source to detector short ruler labeled「較短 SID」and farther source longer ruler labeled「較長 SID」. Keep panelheading「較長 SID：減少幾何放大」and add sentence「其他幾何條件相同時比較」. Remove all circles and raytraces in left panel. Right grid panel unchanged. Preserve footer."
+  },
+  "cardiac-ct-artifacts": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-156d98d3-4faa-404e-8740-25c06de0e7e3.png",
+    "qa": "Beam hardening、noise、slab 間差異分開展示，未將假影當成病灶。",
+    "edit_prompt": ""
+  },
+  "cardiac-mri-function": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-8c5da364-863e-445d-8857-a3c34933f0f1.png",
+    "qa": "EDV、ESV 與 EF=(EDV−ESV)/EDV×100% 公式可讀；短軸容積示意與完整涵蓋提醒保留。",
+    "edit_prompt": ""
+  },
+  "cardiomyopathy-mri": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-c1fd9db3-3ff3-4515-b2a7-bd0ebf287029.png",
+    "qa": "DCM 擴腔與 HCM 肥厚示意分開；組織特徵用 LGE／T2* 補充，非病患影像。",
+    "edit_prompt": ""
+  },
+  "ct-urography": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-b1c32440-612a-476b-90fe-5d860b182cd8.png",
+    "qa": "未增強、腎實質及排泄期分工清楚；不宣稱每個 CTU 都必須三期。",
+    "edit_prompt": ""
+  },
+  "dysmyelinating-u-fiber": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-4112c8b0-7e76-42ed-a6bc-a5edbd03432a.png",
+    "qa": "U-fibers 位於皮質下；MLD／X-ALD 早期保留與 Canavan／Alexander 可受累有階段限制。",
+    "edit_prompt": ""
+  },
+  "double-contrast-barium-study": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-7b9a304d-24c7-4a49-a63a-817e37bdbcbe.png",
+    "qa": "鋇劑薄層勾勒黏膜、氣體撐開管腔，圖文一致。",
+    "edit_prompt": ""
+  },
+  "mr-elastography-brain": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-15cf03e9-fbbb-4f8c-a758-91225c55fee2.png",
+    "qa": "機械振動 → MRI 編碼剪切波 → 硬度圖；CSF、部分容積及邊緣效應提醒可讀。",
+    "edit_prompt": ""
+  },
+  "hepatobiliary-mri-contrast": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-d44ff9f9-cd59-4d8c-89b6-f268b61a08db.png",
+    "qa": "OATP 攝取與 MRP2 排出方向正確；肝膽期訊號不等同良惡性。",
+    "edit_prompt": ""
+  },
+  "mrcp": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-e77b3744-97ff-4a6a-9803-83ace1a40d31.png",
+    "qa": "MRCP 非侵入性顯示膽道與 ERCP 可治療分工；變異／結石為示意，依臨床選擇。",
+    "edit_prompt": ""
+  },
+  "mri-flow-and-diffusion-artifacts": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-46a7ce13-169c-4ee1-9825-c6376610a3f1.png",
+    "qa": "渦電流幾何扭曲、動作模糊與 ghosting 重複影像均有區別。",
+    "edit_prompt": ""
+  },
+  "microscopic-fat-tumors": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9111616d-25b7-455f-962f-84ff4ffc8b4f.png",
+    "qa": "微觀脂水混合反相位下降與巨觀脂抑制下降分開；含脂不等同良性。",
+    "edit_prompt": ""
+  },
+  "myocardial-t1-mapping": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-b9e8350b-1327-41d9-92f8-b3366b5a12bd.png",
+    "qa": "Native T1 水腫／間質擴大可升、鐵／脂質可降；未增強及設備序列差異提醒。",
+    "edit_prompt": ""
+  },
+  "breast-composition": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-89134d90-1862-432b-a32a-60179eff0139.png",
+    "qa": "a–d 四類組織遮蔽示意，無固定百分比分類；不是實際乳攝。",
+    "edit_prompt": ""
+  },
+  "breast-mri-focus-characterization": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9db43258-11b6-46c5-bb59-e8e0676fa7ba.png",
+    "qa": "小焦點合看前次、T2／動力學與臨床背景；T2 高訊號仍有惡性例外。所有影像為 AI 示意。",
+    "edit_prompt": ""
+  },
+  "breast-mri-morphology-features": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9eb28e4c-4915-4fb0-8981-cbfa93b488fb.png",
+    "qa": "Persistent 上升、plateau 高原與 washout 下降曲線可讀；無風險百分比或確診結論。",
+    "edit_prompt": ""
+  },
+  "breast-tomosynthesis": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-85156c5b-154e-4fc7-bbc0-bc3973f2f209.png",
+    "qa": "DBT 多角度投影及逐層檢視示意；保留並非所有病灶皆可因此定性之限制。",
+    "edit_prompt": ""
+  },
+  "synthetic-mammography": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-37d8920d-3504-4da0-8a68-c28d370796dc.png",
+    "qa": "同一 DBT 資料生成斷層與合成 2D；合成 2D 本身不另曝光，偽鈣化／模糊提醒。",
+    "edit_prompt": ""
+  },
+  "fnac-vs-core-needle-biopsy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-8a8455b1-0898-4346-82d6-325bfb8db338.png",
+    "qa": "FNAC 細胞學材料與 core 組織架構分開；未提供穿刺操作指示。",
+    "edit_prompt": ""
+  },
+  "machine-learning-radiomics-basics": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-75faaf52-cd3a-4486-9cfa-73137382aa44.png",
+    "qa": "影像取得 → 前處理 → 分割 → 特徵 → 建模驗證；訓練／測試角色及泛化限制可讀。",
+    "edit_prompt": ""
+  },
+  "ionizing-radiation-characteristics": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9875a283-8fb1-41ce-9507-8eefeab37a92.png",
+    "qa": "游離電子與儀器量測示意；不可用感覺判斷曝露。",
+    "edit_prompt": ""
+  },
+  "radium-223-alpha-emitter": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-45d48ab9-46da-4dfe-9588-528a8001e37e.png",
+    "qa": "Ra-223 鈣模擬、骨轉換處沉積與局部 α 作用為機轉圖，未提供用藥適應症。",
+    "edit_prompt": ""
+  },
+  "radiation-stochastic-effects": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-83881928-984d-40ff-abc6-8d5ac9e1818c.png",
+    "qa": "同大小圓點示意機率增加；未將嚴重度隨劑量增加混同，無閾值風險模型明確。",
+    "edit_prompt": ""
+  },
+  "right-gastric-artery-origin": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-7d8387dd-dcd7-44ee-a2d7-0b7c981d76d7.png",
+    "qa": "右胃動脈常見與可能起源分開；沿小彎吻合及個別血管確認提醒。",
+    "edit_prompt": ""
+  },
+  "hepatic-ligaments-fetal-remnants": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-092e880e-be5d-4c27-b910-5ee18584a682.png",
+    "qa": "臍靜脈→圓韌帶、靜脈導管→靜脈韌帶、腹側腸繫膜→鐮狀韌帶對照可讀。",
+    "edit_prompt": ""
+  },
+  "post-void-residual": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-9a5ee44b-7aa6-45ec-a278-61224bf99b50.png",
+    "qa": "PVR 排尿後儘快量測、記錄；長×寬×高×0.52 與 cm→mL 單位正確，未以單值診斷。",
+    "edit_prompt": ""
+  },
+  "uac-catheter-route": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-ec336f6b-bf48-41cb-9238-b9ae55c9888b.png",
+    "qa": "UAC 臍動脈→內髂→總髂→主動脈次序正確；尖端另依影像規範確認。",
+    "edit_prompt": ""
+  },
+  "uvc-catheter-route": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-3293f333-14b6-4da2-9f59-9332f89dabb6.png",
+    "qa": "UVC 臍靜脈→portal sinus→靜脈導管→IVC→IVC-RA 交界；避免門脈分支及深入右心房。",
+    "edit_prompt": ""
+  }
+}

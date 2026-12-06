@@ -1,0 +1,11 @@
+{
+  "commit": "0c458f9bbf740eefea846118ea51f0027d017f97",
+  "workflow_run": "https://github.com/jieyu166/radiology-exam-review/actions/runs/35979953561",
+  "status": "success",
+  "live_visual_check": "Both concept pages visually confirmed new graphics and physician-reviewed footer; GitHub Actions build, smoke tests and deploy succeeded.",
+  "scope": ["vault/concepts/acute-cholecystitis.md", "vault/concepts/acquired-cystic-kidney-disease.md", "vault/concepts/acalculous-cholecystitis.md", "vault/questions/2017/2017-288.md"],
+  "isolation": "Published from codex/reviewed-two-20260924 worktree based on origin/main. Original main at 683ac2a and its unrelated unpushed commit were preserved. Original checkout and remote now have divergent histories; do not force push or reset. Integrate carefully before a future main push.",
+  "local_build": {"errors": 0, "warnings": 6791, "published": 4124},
+  "image_edit": "Built-in imagegen; only footer changed from 示意圖・待醫師覆核 to 示意圖・醫師已覆核. Visual read-back passed; both remote image hashes match local v2.",
+  "physician_review_scope": "Two Summary graphics explicitly approved by user; article rewrites are not newly physician-approved."
+}

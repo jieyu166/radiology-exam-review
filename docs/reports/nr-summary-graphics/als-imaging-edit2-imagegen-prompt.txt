@@ -1,0 +1,1 @@
+Remove ONLY the teal arrow in the upper-right CST panel, which points beside the blue tract instead of onto it. Leave the blue bilateral CST schematic and ALL text and all other panels exactly unchanged. No new elements.

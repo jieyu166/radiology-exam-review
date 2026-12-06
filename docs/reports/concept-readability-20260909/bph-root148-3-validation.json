@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root148-3",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "half-value-layer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3770944e21aa5be21de8550e074c162590426178b3c837999f1f352e8018a82a",
+      "draft_bytes": 4976,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hcc-imaging-diagnosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5fb3901a9612a0003f7dd436878f70bd98e6a168719f1e8b319fdfe7894cd770",
+      "draft_bytes": 16749,
+      "questions": 8,
+      "images": 0,
+      "footnotes": 12
+    },
+    {
+      "id": "hcc-tace-collateral",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4a224d252bc75f819f6d6aa24bea1ec2980ed9b170008777b000f1013712811",
+      "draft_bytes": 3101,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hemochromatosis-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6792dda7003f39a212d611a018150bf4e93452485456e2905fe676ad9de00016",
+      "draft_bytes": 6890,
+      "questions": 4,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "hemodialysis-access",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ab4a355b6ccc15c788ce1da007dc0c49de35986a7711f62860ecc43c09693f52",
+      "draft_bytes": 7759,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "hepatic-carcinoid-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cea4f38cfd5a15fea5f28baec67f6c939a4463368f1de431b9b3c6d1e4384db2",
+      "draft_bytes": 4379,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-hemangioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "27efe49ecc25da92b3f8b4c3aafc1e08453e53493c08f62fc814c88a3178a901",
+      "draft_bytes": 9170,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatic-hilum-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "398dbd1f6bbc575684c7a2569017573054abb376e56a66d98448dd228b4a0a12",
+      "draft_bytes": 4434,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-hydatid-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fb164f9de3ee3196d58d345db20d1166708ce683bee39a518d6ce0b1c5166060",
+      "draft_bytes": 8466,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-iron-overload-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "abe5578c263943843cbf05b181136cedf5ec5537b45e5e197c3204d89c1e3e13",
+      "draft_bytes": 5283,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-ligaments-fetal-remnants",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a960a7f883971848d7525a2d373ddf13e5954c1d8485d359a6bc758dd1162288",
+      "draft_bytes": 5242,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-lymphatic-drainage",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b8a71f5f1a7a07caf9bf2d6232dfff765e4c575bd0926571a09ecbdaffec3e4e",
+      "draft_bytes": 5804,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

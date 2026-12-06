@@ -1,0 +1,44 @@
+{
+  "id": "hematologic-malignancy-pulmonary",
+  "source_sha256": "ead352ae10a5e93ea38f87981887a6198ff30089635eb019c925ed44cc4a7bfb",
+  "draft": "vault/concept-rewrites/hematologic-malignancy-pulmonary.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "hematologic-malignancy-pulmonary",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀至第二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留考題立場但明標不等於臨床可可靠區分，肺內外範圍完整保留。"
+  ],
+  "uncertainties": [
+    "原「影像可以區分」以主型態二分過度確定，且leukostasis與leukemic infiltration概念混用，須原文實讀；CMV/RSV發生時間、淋巴腫大最常見的白血病族群也待核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "abdominal-sarcoidosis",
+  "source_sha256": "a2bb885c8d8503737b91340d9b157c628226854c00b6f5cb4bc517db310a1694",
+  "draft": "vault/concept-rewrites/abdominal-sarcoidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片",
+    "原題目與Dataview",
+    "全部原footnote定義"
+  ],
+  "merged_repetitions": [
+    "Summary與判讀重點重複概念整併"
+  ],
+  "uncertainties": [
+    "見草稿原稿疑義與本輪查證／原考題與尚待核實段"
+  ],
+  "new_sources": [
+    "PubMed書目及Chrome可讀HTML全文，詳見rw1"
+  ],
+  "coverage_notes": [
+    "導讀與Summary重写",
+    "影像判讀重點改為循序講解",
+    "臨床重點分散於背景與疑義區",
+    "DDx及全部獨特細節保留於主體／疑義區，未核實不宣稱查證完成"
+  ]
+}

@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 胰臟 SPN：實質、囊變與出血
+Layout: Single pancreas silhouette with an encapsulated round mass, enlarged cutaway shows solid tissue, fluid/cystic spaces and dark red internal hemorrhage. A dark rim represents capsule; label components with supplied caption terms. No bright glowing contrast presumed everywhere, no real MRI texture.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 常為邊界清楚、具包膜的胰臟腫塊。
+2. 實質與囊性成分可混合存在。
+3. MRI 有助辨識瘤內出血。
+4. 包膜可呈 T2 低訊號，增強後可強化。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

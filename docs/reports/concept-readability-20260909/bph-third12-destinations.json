@@ -1,0 +1,14 @@
+{
+  "neonatal-small-left-colon-syndrome": ["功能不成熟與母體背景", "灌腸範圍、rectosigmoid 與完整 DDx 表", "灌腸安全、緩解與持續症狀、HD/CF差異"],
+  "pediatric-airway-neoplasms": ["位置與四種腫瘤表", "持續肺不張、CT重組及遠端變化", "醫院系列族群、74%與預後、袖狀切除"],
+  "pediatric-hepatic-artery-aneurysm": ["真性/假性病因、HHT與非病因", "CTA-US-MRA-DSA及報告關係", "不同來源比例與破裂/栓塞主張待核對"],
+  "pediatric-intussusception-types": ["臨床情境與各套疊型態", "US平面、脂肪/淋巴結、血流、coil spring模態", "復位/禁忌/復發及研究比例；引用範圍待核對"],
+  "pediatric-lateral-condyle-fracture": ["年齡、機轉、SH及關節內範圍", "軟骨隱藏範圍、內斜位與Milch", "外上髁/髁上DDx；應力方向待核對"],
+  "pediatric-liver-tumors": ["三種良性病灶、AFP與排名", "第一站動態/MRI／第二站IHH-CHH／第三站胎兒表", "第四站題目其他肝病線索／舊名及治療語氣待核對"],
+  "pediatric-neuroblastic-tumors": ["來源譜系與三個排名", "IDRF、位置、53例研究的CT-MIBG/年齡", "觀察病理前提與系列結果／惡性推論待核對"],
+  "pediatric-presacral-masses": ["成分分流與SC-GCT", "meningocele連通、骨缺損、tailgut與淋巴DDx", "Currarino與穿刺風險／最常見及EST分類待核對"],
+  "pediatric-supracondylar-fracture": ["族群、機轉與Gartland表", "脂肪墊、年齡修正前肱骨線與移位", "血管神經、嬰兒非意外傷害、Volkmann與處置待核對"],
+  "polyposis-syndromes-gi": ["組織學分类／PJS與腸外線索", "分布比例、各症候群表、模態及DDx", "遺傳/風險數字、外胚層表現／CCS與基因等待核對"],
+  "prune-belly-syndrome": ["三聯、性別與合併異常比例", "產前US、產後US、VCUG、MRU與PUV/MMIHS", "完整來源影像路線、處置與腎功能長期；原不當措辭改為發育不良"],
+  "pyloric-stenosis": ["年齡、傳統數字與研究比較表", "所有模態徵象／動態、體位、黏膜與DDx", "olive與血流題／月齡、量測方法及來源分歧待核對"]
+}

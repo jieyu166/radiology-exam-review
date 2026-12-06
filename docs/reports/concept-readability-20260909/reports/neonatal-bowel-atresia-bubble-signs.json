@@ -1,0 +1,69 @@
+{
+  "id": "neonatal-bowel-atresia-bubble-signs",
+  "source_sha256": "820d5c1f0d31b3ab742434a80fd587f43383bc8dc0d035314e1f56715af4bae4",
+  "draft": "vault/concept-rewrites/neonatal-bowel-atresia-bubble-signs.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "氣泡先幫忙定位，遠端腸氣再決定下一個問題",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一步泡泡對腸段／第四步不同機轉",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二步遠端腸氣與volvulus／第三步減壓與模態／第四步續發徵象",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第五步合併異常、CF、分型與預後／孕週與處置待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿說十二指腸閉鎖為「**胚胎第 12 週再管化失敗**」，需回胚胎學來源核對精確時間；本篇保留再管化機轉，但不將該孕週視為已重查。[^2]\n- 「**double bubble 無遠端氣本質上即可診斷**」、「有遠端氣**必須立即 UGI**」、「無法排除即緊急剖腹」及「閉鎖緊急但非急症」皆需維持原稿所指病況與檢查情境，不能作為不分穩定度的獨立醫囑。[^2]\n- 原稿的「microcolon＝遠端無胎便」、「meconium ileus 影像完全相同」是概括句；需以各模態與個案表現核對，不因此省略鑑別。[^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一步泡泡對腸段／第四步不同機轉",
+      "第二步遠端腸氣與volvulus／第三步減壓與模態／第四步續發徵象",
+      "第五步合併異常、CF、分型與預後／孕週與處置待核對"
+    ],
+    "clinical_approval": false
+  }
+}

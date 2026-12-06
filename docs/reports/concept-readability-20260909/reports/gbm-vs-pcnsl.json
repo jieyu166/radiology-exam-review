@@ -1,0 +1,35 @@
+{
+  "id": "gbm-vs-pcnsl",
+  "source_sha256": "dce42f5ab60c16268892b88c1553772dd3e021ffe2924c1e77a0ad4e4afb662a",
+  "draft": "vault/concept-rewrites/gbm-vs-pcnsl.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "ADC、壞死、rCBV、SWI比較整併分步與對照表。"
+  ],
+  "uncertainties": [
+    "GBM IDH分類年代待核對；大小/邊緣不是GBM專一徵象。",
+    "原DWI/SWI研究不足以自動支持所有灌流、流行病學及處置主張；類固醇避免用法缺情境限制。"
+  ],
+  "coverage_notes": [
+    "形態、相對發生率、成人GBM、PCNSL DLBCL與免疫背景→第一步。",
+    "ADC細胞密度、非典型無壞死GBM→第二步。",
+    "rCBV含與metastasis比較→第三步。",
+    "SWI IDHwt、DWI/SWI基因輔助→第四步。",
+    "MTX、手術放化療、ghost tumor活檢與IDH預後→臨床意義及疑義。",
+    "全部原題目查詢、圖片與引用保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

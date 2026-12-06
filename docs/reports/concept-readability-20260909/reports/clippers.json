@@ -1,0 +1,33 @@
+{
+  "id": "clippers",
+  "source_sha256": "4fee320372cbd78bb781207c2c9c2be2168433ce841f20f3f46d096e51597860",
+  "draft": "vault/concept-rewrites/clippers.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "排除診斷與steroid/停藥反覆合併"
+  ],
+  "uncertainties": [
+    "非典型務必切片與長期治療條件",
+    "前惡性為假說不確立"
+  ],
+  "coverage_notes": [
+    "全部後腦脊髓幕上範圍/<3mm → 影像",
+    "水腫mass/出血及mimics → 影像限制",
+    "所有症狀Tcell無PN與準則 → 臨床",
+    "50例nosology/治療預後 → 後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

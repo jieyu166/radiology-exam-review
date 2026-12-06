@@ -1,0 +1,1 @@
+Remove ONLY the two small labels ICA and CN VI and their leader lines in the bottom panel. Keep bottom fact sentence CN VI：緊鄰ICA、常受累，可引起複視。 and illustration unchanged. Preserve every other panel and all text exactly. No other edits.

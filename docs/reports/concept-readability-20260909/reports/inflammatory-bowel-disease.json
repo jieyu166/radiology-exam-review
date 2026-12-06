@@ -1,0 +1,25 @@
+{
+  "id": "inflammatory-bowel-disease",
+  "source_sha256": "e0daed15f0c909082fad35504a747d523fd376b72172bc4676c073a424088a9a",
+  "draft": "vault/concept-rewrites/inflammatory-bowel-disease.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview；醫師既有裁決"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文數字版本、來源範圍及絕對句逐項標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 用「分布＋深度」比較典型 UC 與 Crohn",
+    "2. Enterography 為何能補內視鏡的不足？",
+    "3. SAR 用語：量測前提比背門檻重要",
+    "4. 慢性 UC 的 lead-pipe 如何辨認？",
+    "5. 腸外也要一起看",
+    "覆核範圍"
+  ]
+}

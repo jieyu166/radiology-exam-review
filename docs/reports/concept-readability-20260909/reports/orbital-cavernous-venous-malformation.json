@@ -1,0 +1,24 @@
+{
+  "id": "orbital-cavernous-venous-malformation",
+  "source_sha256": "10dee95feb4c5756313d07edced8ec548586b2ceb805e4c56bc29efc7110ec58",
+  "draft": "vault/concept-rewrites/orbital-cavernous-venous-malformation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 名稱、族群與生長方式",
+    "2. 先看與鄰近構造的關係",
+    "3. 依模態看慢流如何呈現",
+    "4. 肌錐內腫塊的鑑別線索",
+    "5. 報告與原題"
+  ]
+}

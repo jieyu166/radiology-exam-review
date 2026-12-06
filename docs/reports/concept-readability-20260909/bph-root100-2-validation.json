@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root100-2",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "contrast-media-safety",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3efb63ffc5275d02d6302d21e8d0cba1a16c7c41e9bdbdb8eaee80bdc0de75b8",
+      "draft_bytes": 12445,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "corona-mortis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "830f34907bf8f5edcb1011ed1b0f68f9afb48777d81e45969685c0ff73dc6d2f",
+      "draft_bytes": 7906,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "covid-vaccine-axillary-adenopathy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4cb3597bfd0516bf94d7fbd0b1a2c83e7d379d419cd883d281b5939cca93c5c9",
+      "draft_bytes": 6751,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ct-attenuation-hounsfield-units",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "69504b648d634ea4407594e05326fb9c4e4e6433f5d9b9b4fb7e3ff724bd4b60",
+      "draft_bytes": 9991,
+      "questions": 5,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "ct-image-quality-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ad03f65187099db805a79191f3abca4e472d5a0b246206e72b0dd7b102f3c06e",
+      "draft_bytes": 5254,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "ct-scan-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bae801d1f9434497bb5a74e1564769603a2fa42ec3a316b4c62c070e374441d4",
+      "draft_bytes": 3677,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ct-urography",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a8b14da625f55eeb71cef8ecc0adca72efb181c6796b5c43677c7a21957397ab",
+      "draft_bytes": 10378,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 6
+    },
+    {
+      "id": "cytotoxic-lesions-corpus-callosum",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "1631065b48c5658f220155dca7703d27efc675ea920c4a83cbf4d29d2991d9bc",
+      "draft_bytes": 3226,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "dbt-artifact",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a01a6f0afab14884b2d78e42e89732dcfba1dc209b7045f9c27c46082a522e6e",
+      "draft_bytes": 3965,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "dce-mri-perfusion",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c53fc555b17d7ec1a98c78fc8a0ab5dea6203419dbb5dffed0669e5cfc8d92a7",
+      "draft_bytes": 4557,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "decidualized-endometriotic-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8094f75f32cbdff9d7a6a089cbeca7bdcc435f4c9b43da2c0dc54dec5b1acc54",
+      "draft_bytes": 6627,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "diabetic-mastopathy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a345676125f39c55597155e9f6631063ea8f64ff7b1fcdf5a5c9ba9fdfe2eb94",
+      "draft_bytes": 4929,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

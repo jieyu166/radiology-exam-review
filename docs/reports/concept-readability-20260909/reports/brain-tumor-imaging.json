@@ -1,0 +1,38 @@
+{
+  "id": "brain-tumor-imaging",
+  "source_sha256": "4b7672f8065115efa4b875f77d6bccb893c235debbcd08c541a737d146e40743",
+  "draft": "vault/concept-rewrites/brain-tumor-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "原鑑別表整合到擴散及核心/瘤周兩步法",
+    "位置年齡與Summary合併"
+  ],
+  "uncertainties": [
+    "舊來源不能證實PXA等均grade1–2及現行分子分類",
+    "CSF cleft等號無侵犯過度絕對",
+    "PXA年齡、PCNSL均質、T2暗環需限典型",
+    "灌流各cutoff及preload校正的研究條件待核對"
+  ],
+  "coverage_notes": [
+    "PA/PXA/GG與瀰漫型所有年齡位置 → 第一層",
+    "全部軸內外徵象 → 定位",
+    "4–10倍、0.85、1/0.8及偽陽性 → 第二層",
+    "1.75、2.18、0.98、0.94、5%/10%與preload → 第三層",
+    "MRS含腳註rCBF/rFA/rMD、GBM重疊區與gradeII指標 → MRS",
+    "五點臨床及grade分類疑義 → 臨床段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "epiphyseal-bone-tumors",
+  "source_sha256": "364f5b240fb776e00a156f0bfb58973806202357f409490cf491cc16416a07d2",
+  "draft": "vault/concept-rewrites/epiphyseal-bone-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "骨骺清單與Ewing考點集中"
+  ],
+  "uncertainties": [
+    "Ewing不常非完全排除",
+    "感染無界清與Brodie矛盾",
+    "GCT硬化/年齡與良性至中度惡性用詞",
+    "比例不同定義"
+  ],
+  "coverage_notes": [
+    "全部DDx及Ewing四比例 → 前兩段",
+    "全部chondro年齡性別位置尺寸 → 第二節",
+    "所有XRCTMR病理百分比 → 第三節",
+    "全部模仿者及治療復發 → 後兩段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

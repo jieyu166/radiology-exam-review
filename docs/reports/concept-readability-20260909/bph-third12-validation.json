@@ -1,0 +1,129 @@
+{
+  "batch": "bph-third12",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "neonatal-small-left-colon-syndrome",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "655ed29647f9b178acc0a03387c272bdf18538c4243f4d95caff81811a9cb7ab",
+      "draft_bytes": 5294,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pediatric-airway-neoplasms",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "abfc5501802c7608adf26c04bdc1a5d1bf75dd81bc3ddf995f2e1f28d5b4b615",
+      "draft_bytes": 3451,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pediatric-hepatic-artery-aneurysm",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "1460edae5f61c28db45e3fe6f5eab84b0fca1f8add985e29d857abede6552e67",
+      "draft_bytes": 5534,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "pediatric-intussusception-types",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9451bd81d255469c5ace80fe0f337259494910481120ba90c9576757876a42d5",
+      "draft_bytes": 8173,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "pediatric-lateral-condyle-fracture",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cfdb0ca8617d2a50e96a8f49f961e32d93375e6ddd5632552732585a64787492",
+      "draft_bytes": 4784,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pediatric-liver-tumors",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "995126bda7f8e092511ee931265450cc047d66fbae9dc336642f381323895432",
+      "draft_bytes": 9275,
+      "questions": 5,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "pediatric-neuroblastic-tumors",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c9324a1953436ee22c58634b253278afdf2b1f8d7c8296fe0251c8e0a693fe53",
+      "draft_bytes": 5760,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "pediatric-presacral-masses",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "79b346c401b411a785ac20e0390202482d47d33e7e80f7482872cedabb0bacf8",
+      "draft_bytes": 4811,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "pediatric-supracondylar-fracture",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "46953736bf303fb0222585ffb824b93d1da9914a1fdf7b04ed46e741246b621c",
+      "draft_bytes": 5367,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "polyposis-syndromes-gi",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2a8385cda75d9d9cdbcf7d9be8a7ce6d680a0240131ff5b3bedebce1592f82b0",
+      "draft_bytes": 8515,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "prune-belly-syndrome",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "a66fb63a5d3811f2956cab817d7fba83457d9d188205da20798d1ae6d215bc45",
+      "draft_bytes": 8949,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "pyloric-stenosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9acb71e3db591debe0cf7511d350709bde72c32cefe587b40206b039ba45892c",
+      "draft_bytes": 10924,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 8
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

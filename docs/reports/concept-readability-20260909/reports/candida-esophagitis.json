@@ -1,0 +1,22 @@
+{
+  "id": "candida-esophagitis",
+  "source_sha256": "2bc9191bfd7dbb7624e4c0052658919d67e41a41c0f774b67714df14d3bedd3f",
+  "draft": "vault/concept-rewrites/candida-esophagitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要/判讀整併"
+  ],
+  "uncertainties": [
+    "原引用範圍、绝對主張與數值矛盾已逐節保留標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "斑塊/進展/併發症→第一節",
+    "全部族群與兩組PPV→第二節",
+    "七組DDx→第三節",
+    "最佳工具/CT/foamy→第四節"
+  ]
+}

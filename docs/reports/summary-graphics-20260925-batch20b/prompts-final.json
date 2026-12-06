@@ -1,0 +1,122 @@
+[
+  {
+    "id": "honeycombing-interstitial-lung-disease",
+    "title": "蜂巢肺｜先確認囊，再判讀分布",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「蜂巢肺｜先確認囊，再判讀分布」. Three panels: stacked shared-wall subpleural cysts; branching traction bronchiectasis seen across consecutive slices; basal distribution on simple lung drawing. Text:「胸膜下成群囊狀空間」「共用囊壁，可呈堆疊」「多見於肺底」「牽引性支氣管擴張：追蹤管狀連續性」「蜂巢肺代表已建立的纖維化」「型態與臨床整合，不能單憑蜂巢肺診斷 IPF」",
+    "notes": "省略將蜂巢肺直接等同 IPF 的推論；優先覆核囊壁與管狀連續性示意。"
+  },
+  {
+    "id": "calcified-pulmonary-metastases",
+    "title": "鈣化肺轉移｜有鈣化不一定良性",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「鈣化肺轉移｜有鈣化不一定良性」. Lung with nodules central, four surrounding illustrated cards:「骨／軟骨肉瘤：腫瘤基質鈣化」「黏液性腺癌」「甲狀腺癌」「治療後轉移灶」. Bottom two separate boxes:「Calcified metastases：腫瘤轉移」「Metastatic pulmonary calcification：代謝性鈣沉積，非腫瘤轉移」.",
+    "notes": "只整理來源列出的病因；不放鈣化 HU 或專一性數值。"
+  },
+  {
+    "id": "cavitary-lung-nodule",
+    "title": "肺空洞｜形態、分布與情境",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「肺空洞｜形態、分布與情境」. Four illustrated lung cards:「不規則厚壁｜鱗狀細胞癌」「空洞伴液平面｜肺膿瘍」「上葉＋tree-in-bud｜結核」「多發周邊結節／空洞｜敗血性栓塞」. Footer takeaway「影像線索需整合臨床；壁厚不能單獨排除惡性」. Do not imply exclusive diagnoses.",
+    "notes": "省略不一致壁厚閾值；四類為常見線索而非排他診斷。"
+  },
+  {
+    "id": "innominate-artery-compression",
+    "title": "頭臂動脈壓迫｜氣管前壁的線索",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「頭臂動脈壓迫｜氣管前壁的線索」. Anterior and sagittal simplified diagrams, brachiocephalic artery from arch passes anterior to trachea toward patient's right. Labels「頭臂動脈」「氣管」「前壁壓迫」. Text「嬰幼兒喘鳴／呼吸暫停」「CT／MRI：看血管與氣管關係」「動態評估：注意氣管軟化」「輕度壓痕可為變異，須與症狀整合」. No vascular ring.",
+    "notes": "省略手術百分比門檻；優先覆核血管與氣管前後关系。"
+  },
+  {
+    "id": "breast-implant-rupture-imaging",
+    "title": "矽膠植入物破裂｜囊內 vs 囊外",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「矽膠植入物破裂｜囊內 vs 囊外」. Two large abstract implant cutaway medical diagrams, no external breast or nude person. Intact fibrous capsule encloses collapsed shell on left; silicone escapes fibrous capsule on right. Text「囊內 Intracapsular」「矽膠仍在纖維囊內」「MRI：linguine」「US：stepladder」「囊外 Extracapsular」「矽膠超出纖維囊」「US：snowstorm」「MRI：囊外矽膠」. Bottom「正常 radial folds 勿誤判破裂」.",
+    "notes": "省略發生比例與敏感度絕對敘述；示意圖不是實際超音波或 MRI。"
+  },
+  {
+    "id": "chronic-pulmonary-thromboembolism",
+    "title": "慢性肺栓塞｜血管與灌注一起看",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「慢性肺栓塞｜血管與灌注一起看」. Four illustrated cards with pulmonary artery cutaway and lung:「偏心貼壁血栓，可鈣化」「管腔內 web／band」「馬賽克灌注」「周邊線狀陰影、側枝血管」. Bottom「CT 徵象提示慢性病變；CTEPH 須整合血流動力學與臨床」.",
+    "notes": "不由 CT 單獨診斷肺高壓；省略治疗建議。"
+  },
+  {
+    "id": "cirrhosis-ultrasound",
+    "title": "肝硬化超音波｜形態＋門脈高壓",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「肝硬化超音波｜形態＋門脈高壓」. Illustrated liver with nodular contour, inset coarse texture, enlarged caudate carefully labeled; spleen and ascites small icons. Text「表面結節狀」「實質粗糙不均」「尾葉相對肥大」「脾腫大／腹水／側枝」「回音增強並非肝硬化專一徵象」.",
+    "notes": "省略餐後 RI 與再生結節細節；圖示僅概念，不冒充超音波。"
+  },
+  {
+    "id": "craniosynostosis-suture-fusion",
+    "title": "顱縫早閉｜縫線對應頭型",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「顱縫早閉｜縫線對應頭型」. Four top-view skull cartoons, anterior clearly top: sagittal fused long narrow scaphocephaly; metopic fused triangular forehead; unilateral coronal fused asymmetric anterior plagiocephaly; bilateral coronal fused short broad brachycephaly. Text「矢狀縫 → 舟狀長頭」「額縫 → 三角頭」「單側冠狀縫 → 前部斜頭」「雙側冠狀縫 → 短頭」. Highlight fused sutures orange and other sutures gray; legend「橘線：早閉縫線」.",
+    "notes": "範圍限四種常見配對；優先覆核縫線位置及頭型。"
+  },
+  {
+    "id": "knee-bone-contusion-patterns",
+    "title": "膝部骨挫傷｜從分布回推機轉",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「膝部骨挫傷｜從分布回推機轉」. Three illustrated anatomical panels with explicit view labels: lateral knee sagittal pivot shift bruises lateral femoral condyle + posterior lateral tibial plateau; sagittal hyperextension bruises anterior femoral/tibial surfaces; axial patellofemoral transient lateral patellar dislocation bruises medial patella and lateral femoral condyle. Exact text「Pivot shift：外側股骨髁＋外側脛骨平台後側」「過度伸直：股骨與脛骨前側對吻挫傷」「髕骨外側脫位：內側髕骨＋外側股骨髁」「依骨挫傷分布，回查韌帶與軟骨」.",
+    "notes": "不納入來源較易混淆的外翻合併機轉；優先覆核挫傷位置與方向。"
+  },
+  {
+    "id": "le-fort-fracture",
+    "title": "Le Fort 骨折｜三種分離層次",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「Le Fort 骨折｜三種分離層次」. Three front skull illustrations colored fracture paths: I horizontal low maxilla above tooth roots; II pyramidal nasal bridge inferior orbital rims maxilla; III craniofacial disjunction orbital walls zygomatic arches. Text「I｜水平型：floating palate」「II｜錐狀型：floating maxilla」「III｜顱顏分離：floating face」. Small side inset pterygoid plates labeled. Bottom「三型皆涉及翼突板；可混合存在」「CT 評估骨折範圍與中臉支柱」.",
+    "notes": "示意非完整手術分型；優先覆核骨折線與翼突板。"
+  },
+  {
+    "id": "liver-transplant-doppler",
+    "title": "肝移植 Doppler｜三條血流路徑",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「肝移植 Doppler｜三條血流路徑」. Three horizontal rows, drawn qualitative waveforms clearly labeled示意 not measurements. HA rapid systolic normal vs downstream blunted tardus-parvus; portal vein hepatopetal vs focal narrowing with localized aliasing; hepatic vein phasic vs flattened waveform. Text「肝動脈：吻合處流速升高／下游 tardus-parvus」「門靜脈：向肝血流／局部狹窄與 aliasing」「肝靜脈：觀察波形與流出道」「單一異常波形需結合術後時序與其他徵象」.",
+    "notes": "省略互有差異的 RI 閾值；波形異常僅提示，避免單相波直接等同狹窄。"
+  },
+  {
+    "id": "nonspecific-interstitial-pneumonia",
+    "title": "NSIP｜分布與纖維化線索",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「NSIP｜分布與纖維化線索」. Large coronal lungs lower bilateral symmetric shaded ground glass, fine reticulation; magnified peripheral thin spared strip. Labels「雙側對稱、下肺為主」「GGO＋細網狀影」「可見 subpleural sparing」「牽引性支氣管擴張」「蜂巢肺通常較少」. Bottom「NSIP 是型態；整合結締組織疾病、藥物與臨床背景」.",
+    "notes": "不畫不可驗證的 CT；不將 cellular／fibrotic 直接視為必然演進。"
+  },
+  {
+    "id": "pediatric-lateral-condyle-fracture",
+    "title": "兒童肱骨外髁骨折｜小骨片，大範圍",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「兒童肱骨外髁骨折｜小骨片，大範圍」. Pediatric elbow frontal anatomical cartoon, humerus radius ulna correctly arranged, ossified bone beige and cartilage pale blue with legend. Orange fracture through lateral condyle includes cartilage, small bony fragment. Text「關節內骨折」「X 光可能只見小骨片」「未骨化軟骨使傷勢被低估」「注意關節面、位移與積液」. No numerical surgery threshold.",
+    "notes": "避免所有外髁骨折皆為固定 SH 分型；優先覆核軟骨與骨折線。"
+  },
+  {
+    "id": "persistent-stapedial-artery",
+    "title": "持續性鐙動脈｜中耳血管變異",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「持續性鐙動脈｜中耳血管變異」. Simplified middle ear anatomy diagram with ICA branch through stapes obturator foramen toward facial canal and MMA, clean labels ICA PSA MMA stapes. Separate bony canal icons「棘孔缺如」「前鼓室段顏面神經管擴大」. Text「可無症狀；亦可有搏動性耳鳴或傳導性聽損」「不是 vidian canal 缺如」.",
+    "notes": "不納入罕見症候群列表；優先覆核細小血管路徑。"
+  },
+  {
+    "id": "pulmonary-fibrosis-signs",
+    "title": "肺纖維化｜四個影像線索",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「肺纖維化｜四個影像線索」. Four equally sized drawn lung-detail tiles: reticulation fine intersecting interstitial lines; traction bronchiectasis widened irregular branching bronchi; honeycomb shared-wall subpleural cysts; volume loss smaller lung with displaced fissure. Exact text「網狀影 Reticulation」「牽引性支氣管擴張」「蜂巢肺 Honeycombing」「肺容積減少 Volume loss」. Bottom「整合徵象與分布；單一網狀影不足以定論」.",
+    "notes": "此篇為四徵象總覽，與蜂巢肺專圖互補；不使用缺乏來源的 eponym 或分級。"
+  },
+  {
+    "id": "temporal-bone-trauma-ossicular",
+    "title": "聽小骨外傷｜兩個關節都要看",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「聽小骨外傷｜兩個關節都要看」. Three drawn anatomical panels: malleus/incus/stapes chain with incudostapedial joint orange; axial simplified ice cream cone normal malleus rounded head and incus triangular body; disrupted cone separation. Text「砧鐙關節：常見脫位位置」「砧槌關節：看 ice-cream cone 對位」「中耳出血可能遮蔽細小損傷」「薄切 CT＋多平面觀察」.",
+    "notes": "不沿用完整顳骨骨折總論；优先覆核聽小骨位置。"
+  },
+  {
+    "id": "temporomandibular-joint-disorder-mri",
+    "title": "顳顎關節 MRI｜開口後是否復位",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「顳顎關節 MRI｜開口後是否復位」. 2x2 sagittal diagram table columns閉口/開口 rows可復位/不復位. Anterior to left, arrow前 each. Closed discs anterior of condyle both rows; open condyle translates anterior inferior on eminence, upper row disc intermediate zone restored between condyle and eminence, lower stays anterior. Exact labels「前移位，可復位」「前移位，不復位」「閉口＋開口位比較」「盤位須結合疼痛、積液與骨性變化」.",
+    "notes": "省略存在爭議的角度閾值；優先覆核開口髁突位移與盤髁關係。"
+  },
+  {
+    "id": "tibial-plateau-fracture-classification",
+    "title": "脛骨平台骨折｜三柱觀點",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「脛骨平台骨折｜三柱觀點」. Stylized axial tibial plateau overview with anterior at top, fibula lateral; medial lateral posterior regions schematic not precise boundary. Four conceptual blocks「0 柱：純壓陷，柱壁完整」「1 柱：單柱皮質破裂」「2 柱：兩柱分離骨塊」「3 柱：三柱皆受累」. Bottom「CT 務必描述後柱骨塊、關節面壓陷與分離程度」. Mark region diagram「分區概念示意」.",
+    "notes": "不畫精準 O/A/B/C/D 柱界，不提供固定手術方案或過度一對一 Schatzker 對應。"
+  },
+  {
+    "id": "visceral-artery-aneurysm",
+    "title": "內臟動脈瘤｜先辨識血管性病灶",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「內臟動脈瘤｜先辨識血管性病灶」. Main simplified splenic artery with saccular aneurysm and spleen. Two cutaways true aneurysm all wall layers expanded vs pseudoaneurysm wall defect contained sac. Text「脾動脈是常見部位」「真動脈瘤：全層管壁擴張」「假性動脈瘤：管壁破損後包覆血腫」「CTA：確認供血動脈、瘤腔與血栓」「胰周富血管病灶：先排除血管性病因」.",
+    "notes": "不使用來源不一致治療大小閾值；重點為血管性病灶辨識。"
+  },
+  {
+    "id": "wrist-ulnar-variance-carpal-instability",
+    "title": "腕部判讀｜尺骨長度與月狀骨方向",
+    "prompt": "Create ONE polished landscape 1536x1024 Traditional Chinese Taiwan radiology teaching Summary infographic. White background, navy title, teal accents, clear textbook-style anatomical ILLUSTRATIONS, restrained orange pathological highlights, spacious readable typography. NOT a photograph, NOT simulated diagnostic CT/MRI/US images. No invented facts, no decorative nonsensical labels, no citations to unread websites. Use only the specified medical text. Footer exact「AI 教學示意｜待醫師覆核」. Title「腕部判讀｜尺骨長度與月狀骨方向」. Four diagram cards: positive vs negative ulnar variance simplified distal radius ulna; ulnar impaction medial lunate contact; DISI lunate dorsal tilt associated scapholunate; VISI volar tilt associated lunotriquetral. Exact text「正尺骨變異：尺骨相對較長」「尺骨撞擊：注意 TFCC 與尺側月狀骨」「DISI：月狀骨背傾／SL 損傷」「VISI：月狀骨掌傾／LT 損傷」. Every side view mark掌側/背側. Bottom「尺骨變異受姿勢影響；需整合影像判讀」.",
+    "notes": "聚焦尺骨撞擊與腕骨不穩定，省略將負尺骨變異等同 Kienböck。"
+  }
+]

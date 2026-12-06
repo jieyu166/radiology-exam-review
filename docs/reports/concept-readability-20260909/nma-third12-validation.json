@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "avascular-necrosis-knee",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2275,
+      "draft_characters": 2375,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "avulsion-fracture-attachments",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5528,
+      "draft_characters": 5419,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "baker-cyst",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2815,
+      "draft_characters": 2549,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "basal-ganglia-t1-shortening",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2172,
+      "draft_characters": 2275,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "basilar-artery-occlusion",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3791,
+      "draft_characters": 4212,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "behcet-disease-neuro",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2281,
+      "draft_characters": 2498,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "bilateral-subcortical-dwi-hyperintensity-ddx",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5848,
+      "draft_characters": 5885,
+      "footnote_definitions": 10
+    },
+    {
+      "id": "bone-age-assessment",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3510,
+      "draft_characters": 3225,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "bone-lesion-sclerotic-border",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5339,
+      "draft_characters": 4782,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "bone-marrow",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6517,
+      "draft_characters": 5197,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "bowed-legs-children-ddx",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5097,
+      "draft_characters": 4812,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "brachial-plexus-anatomy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4627,
+      "draft_characters": 4355,
+      "footnote_definitions": 4
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

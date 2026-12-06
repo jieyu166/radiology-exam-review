@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Chest wall chondrosarcoma｜軟骨肉瘤
+Print these exact fact sentences with their qualifiers:
+可起於前胸壁肋骨／肋軟骨交界
+分葉腫塊可見 chondroid rings-and-arcs 鈣化
+CT 評估骨皮質破壞與軟組織延伸
+MRI 評估骨髓與骨外侵犯範圍
+Composition: Four local schematic cards: anterior short rib segment blending into costal cartilage near sternum with small mass at junction (not sternoclavicular). Enlarged lobulated mass with several clear mineral rings and arcs, no fake CT. Same rib cross section with interrupted cortex and extraosseous lobulated extension. Generic MRI equipment plus small local mass schematic with dashed perimeter showing marrow and soft-tissue extent. Do not add grades, percentages, metastasis, or stage.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

@@ -1,0 +1,69 @@
+{
+  "id": "congenital-adrenal-hyperplasia",
+  "source_sha256": "5732f03cdb1eacf55c369951d0df6ec1d1b40fdab387f7bd4f325ac2ad096c28",
+  "draft": "vault/concept-rewrites/congenital-adrenal-hyperplasia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "外生殖器不典型時，影像要接上哪一條線索？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "CAH 酵素與生化路徑／第一步 US",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步肢長肢寬、形態／第二步生化與正常 US 限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步 TART 與腎上腺腫瘤／比例適用範圍待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 長度 ≥20 mm、寬度 ≥4 mm，以及組合條件的寬度 >4 mm，須確認量測方式與年齡；92%／100% 也需確認研究族群及判定標準。[^2]\n- 原稿稱 TART 出現在「多數男性」，另列腎上腺腫瘤 20–30%；需要回查年齡、病型與研究分母，不能從概括句推論每個病人的風險。[^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "CAH 酵素與生化路徑／第一步 US",
+      "第一步肢長肢寬、形態／第二步生化與正常 US 限制",
+      "第三步 TART 與腎上腺腫瘤／比例適用範圍待核對"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "congenital-syphilis-skeletal",
+  "source_sha256": "118e0bf5347554beea0eea4bd73e36dcd778a4a7360d2b66e995aa6a4169bf5c",
+  "draft": "vault/concept-rewrites/congenital-syphilis-skeletal.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "嬰兒骨折之外，先看分布是否對稱",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一步骨幹端三徵象與骨膜／病理性骨折",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二步對稱與 DDx／第三步感染活動限制／同名徵象待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步無症狀比例／把骨骼放回整體疾病",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿寫：「勿與骨質疏鬆性 Wimberger ring（視網膜母細胞瘤／壞血病無關之另一同名徵象）混淆。」這句把骨質、疾病與同名徵象的關係寫得不清楚，需回來源核對，不能直接拿來教學。**本篇可先牢記的是原稿 Wimberger sign 的定位：近端脛骨內側骨幹端破壞。**[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一步骨幹端三徵象與骨膜／病理性骨折",
+      "第二步對稱與 DDx／第三步感染活動限制／同名徵象待核對",
+      "第三步無症狀比例／把骨骼放回整體疾病"
+    ],
+    "clinical_approval": false
+  }
+}

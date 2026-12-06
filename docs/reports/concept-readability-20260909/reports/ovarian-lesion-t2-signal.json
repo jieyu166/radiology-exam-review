@@ -1,0 +1,24 @@
+{
+  "id": "ovarian-lesion-t2-signal",
+  "source_sha256": "e5efcf1420d8f46d69ed3e45c11077d676fa1a88234717eec3b1f6ebdf137673",
+  "draft": "vault/concept-rewrites/ovarian-lesion-t2-signal.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 比較的是哪個區域、哪個參照？",
+    "2. 用成分整理原稿的鑑別線索",
+    "3. 出血的T2會隨階段改變",
+    "4. 回到臨床問題，而非用T2單點下結論",
+    "覆核範圍"
+  ]
+}

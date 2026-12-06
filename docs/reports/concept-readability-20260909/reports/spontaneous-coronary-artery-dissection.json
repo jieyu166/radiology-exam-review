@@ -1,0 +1,52 @@
+{
+  "id": "spontaneous-coronary-artery-dissection",
+  "source_sha256": "03620cb8d1ab9d7998402b2b9a11523ccf741892fb51f664d5c99a911c0202d8",
+  "draft": "vault/concept-rewrites/spontaneous-coronary-artery-dissection.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "spontaneous-coronary-artery-dissection",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "定義、背景及診斷路線"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "Saw型態、遠近端差異與CCTA"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "相關疾病、FMD篩檢及處置"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "double lumen非必要、CCTA限制及應考慮非必須"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原IMH所在層次以intima／media作簡述，不能視為所有SCAD的完整病理定義。",
+    "原0.1%、84%、peripartum 15–20%與FMD高達86%的分母／年代未核實，不能直接當現行族群盛行率。",
+    "原AHA引文should be considered in all與正文強制全身篩檢語氣不一致；已保留差異，不擅自擴大建議。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

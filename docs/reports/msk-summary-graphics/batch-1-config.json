@@ -1,0 +1,709 @@
+[
+  {
+    "slug": "achondroplasia",
+    "title": "Achondroplasia｜軟骨發育不全",
+    "facts": [
+      "Rhizomelia：近端肢體縮短",
+      "骨盆：方形髂骨翼、水平髖臼頂",
+      "腰椎：椎弓根間距向尾側變窄",
+      "短椎弓根：可伴椎管狹窄"
+    ],
+    "sources": [
+      [
+        "Legare & Modaff. Achondroplasia. GeneReviews, 2026",
+        "https://www.ncbi.nlm.nih.gov/books/NBK1152/",
+        "公開章節全文可取，已讀診斷與影像段落"
+      ]
+    ],
+    "composition": "Four cards: simple upper arm proximal shortening, simplified symmetric square iliac wings with horizontal acetabular roofs, posterior lumbar schematic with paired pedicle dots and horizontal spacings becoming progressively narrower inferiorly, lateral short pedicle/inset small canal. Accurate metric arrows, no invented skeletal anomaly.",
+    "review": "不畫原稿有疑義的固定L5/S1診斷句，不納入治療或基因機率。"
+  },
+  {
+    "slug": "acro-osteolysis",
+    "title": "Acro-osteolysis｜常見 DDx 線索",
+    "facts": [
+      "共同表現：末節指骨骨吸收",
+      "Systemic sclerosis：末端骨吸收＋軟組織鈣化",
+      "Psoriatic arthritis：合併 DIP 侵蝕與骨增生",
+      "Hyperparathyroidism：合併骨膜下骨吸收"
+    ],
+    "sources": [
+      [
+        "Limenis et al. Lost bones. Pediatric Rheumatology 2021",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278612/",
+        "PMC直接open遇驗證；公開搜尋索引已讀文章引言、PsA、SSc及HPT段落"
+      ]
+    ],
+    "composition": "Four clear cards with enlarged single-finger or finger-pair diagrams. Show distal tuft resorption, separate soft tissue calcification next to distal finger, DIP erosions and periosteal new bone for PsA, cortex-side resorption for HPT. Labels exactly match affected regions. Not exhaustive differential.",
+    "review": "本圖為三個常見系統性DDx線索；兒童尚需遺傳病，另有缺血、神經病變、外傷等，不排除其他原因。"
+  },
+  {
+    "slug": "aneurysmal-bone-cyst",
+    "title": "Aneurysmal bone cyst｜ABC",
+    "facts": [
+      "常見於年輕族群；長骨幹骺端好發",
+      "偏心、膨脹性溶骨病灶，可有薄硬化緣",
+      "MRI：fluid–fluid levels，並非 ABC 專屬",
+      "厚結節強化或軟組織腫塊：留意 telangiectatic osteosarcoma"
+    ],
+    "sources": [
+      [
+        "Restrepo et al. Update on aneurysmal bone cyst, 2022",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9360065/",
+        "公開搜尋索引讀回影像、TOS鑑別及結論段落"
+      ]
+    ],
+    "composition": "Four cards. Long bone location map highlights metaphysis but no physis crossing rule. Enlarged eccentric expanded cyst with thin shell. A simple color cross-section containing multiple cyst spaces with straight horizontal fluid-fluid levels. Final caution card shows thick irregular enhancing septa/nodules conceptually, not actual scan.",
+    "review": "不沿用原稿1995年的非腫瘤概括或DSA低血管性；fluid-fluid不能排除惡性，必要病理由醫師決策。"
+  },
+  {
+    "slug": "accessory-ossicles-foot",
+    "title": "足部常見 accessory ossicles",
+    "facts": [
+      "Os trigonum：距骨後外側",
+      "Accessory navicular：舟狀骨內側；Type II 可有症狀",
+      "Os peroneum：骰骨外側足底、腓骨長肌腱內",
+      "副骨常有完整皮質；疼痛時仍需評估骨折或周邊病變"
+    ],
+    "sources": [
+      [
+        "Keles-Celik et al. Accessory Ossicles of the Foot and Ankle, 2017",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5786346/",
+        "公開搜尋索引已讀位置與ossicle敘述"
+      ],
+      [
+        "Vora & Wong. Common accessory ossicles of the foot, 2018",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5915634/",
+        "公開搜尋索引已讀引言與navicular相關段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "composition": "Three isolated close-up anatomical schematic location cards rather than one overloaded foot: lateral hindfoot labeled talus with tiny ossicle behind it; medial midfoot labeled navicular plus separate type-II ossicle; plantar lateral midfoot labeled cuboid and peroneus longus tendon with ossicle inside tendon. Fourth caution card shows smooth corticated ossicle and question marker. Carefully label view direction. No full-body or extra variants.",
+    "review": "限三種常見副骨，完整皮質只是支持變異，不能保證無急性病變；省略罕見多副骨定位。"
+  },
+  {
+    "slug": "ankylosing-spondylitis",
+    "title": "Ankylosing spondylitis｜影像線索",
+    "facts": [
+      "薦髂關節：常見雙側 sacroiliitis",
+      "MRI：關節旁骨髓水腫可反映活動性發炎",
+      "脊椎：椎體方形化、邊緣性 syndesmophytes",
+      "晚期骨橋可形成 bamboo spine；留意脊椎骨折"
+    ],
+    "sources": [
+      [
+        "Østergaard & Lambert. Imaging in ankylosing spondylitis, 2012",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3403247/",
+        "公開搜尋索引已讀MRI與syndesmophyte段落"
+      ],
+      [
+        "McVeigh & Cairns. Diagnosis and management of ankylosing spondylitis, 2006",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570004/",
+        "公開搜尋索引已讀影像及骨折段落"
+      ]
+    ],
+    "fact_sources": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "composition": "Four clean cards: symmetric SI joints highlighted, magnified joint with juxta-articular edema colored on bone side, squared vertebral body with thin marginal vertical syndesmophyte bridging outside disc, bamboo spine small overview and subtle fracture caution icon. Not pseudo MRI.",
+    "review": "MRI骨髓水腫並非AS專屬；不照搬過時ASAS切片數判定或DISH完全不侵犯SIJ的絕對句。"
+  },
+  {
+    "slug": "avascular-necrosis-knee",
+    "title": "膝部 AVN｜Avascular necrosis",
+    "facts": [
+      "MRI：蛇行邊界包圍骨壞死區",
+      "早期中央脂肪骨髓訊號可保留：T1 高訊號",
+      "T2 double-line sign：外暗、內亮",
+      "AVN 與 subchondral insufficiency fracture（SIFK）須區分"
+    ],
+    "sources": [
+      [
+        "Ochi et al. Subchondral insufficiency fracture of the knee: review of current concepts and radiological differential diagnoses, 2022",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068663/",
+        "公開搜尋索引已讀AVN鑑別段落"
+      ]
+    ],
+    "composition": "Four simple color diagrams. Use only one distal femur cutout for geographic serpiginous marrow boundary. T1 concept diagram shows bright central fat with dark rim. T2 isolated magnified ring uses OUTER dark ring INNER bright ring with explicit outside/inside labels. Last card just AVN and SIFK separate boxes with not-equal symbol; no detailed SIFK anatomy. Do not draw pseudo MRI. No unverified mechanism labels or claims all AVN doubleline.",
+    "review": "本圖限系統性AVN的核心辨識，不把SONK/SIFK等同AVN。double-line成因有化學位移效應討論，故不畫固定病理對應。"
+  },
+  {
+    "slug": "baker-cyst",
+    "title": "Baker cyst｜膕窩囊腫",
+    "facts": [
+      "定位：膝後內側，半膜肌腱與腓腸肌內側頭之間",
+      "MRI：典型液體訊號，T1 低、T2 高",
+      "囊內可見分隔、碎屑或游離體",
+      "破裂後液體可沿小腿延伸；症狀可模仿 DVT"
+    ],
+    "sources": [
+      [
+        "Frush & Noyes. Baker’s Cyst: Diagnostic and Surgical Considerations, 2015",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/",
+        "公開搜尋索引讀回MRI與鑑別段落"
+      ],
+      [
+        "Erkus et al. Compartment syndrome secondary to Baker’s cyst rupture, 2019",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6625324/",
+        "公開搜尋索引已讀摘要"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "composition": "First card minimal labeled axial conceptual arrangement of two tendon/muscle ovals named 半膜肌腱 and 腓腸肌內側頭 with blue cyst neck BETWEEN them; no full unlabeled knee anatomy. Second paired simple cyst icons darker T1/brighter T2 explicitly conceptual. Third cyst cross-section septum and few debris. Fourth posterior calf silhouette blue fluid tracks distally from knee, DVT caution text. No actual venous clot inside cyst.",
+    "review": "破裂不等同排除DVT，需醫師整合臨床與血管評估；省略發生率及處置門檻。"
+  },
+  {
+    "slug": "brodie-abscess",
+    "title": "Brodie abscess｜亞急性骨髓炎",
+    "facts": [
+      "局限性骨內膿瘍，常位於長骨幹骺端",
+      "X 光：溶骨腔周圍可見反應性硬化緣",
+      "T1 penumbra sign：肉芽層比膿瘍中心亮",
+      "Penumbra sign 非專屬；需整合臨床與其他影像"
+    ],
+    "sources": [
+      [
+        "The Many Faces of Osteomyelitis: A Pictorial Review, 2017",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6032807/",
+        "公開搜尋索引讀回Brodie圖說"
+      ],
+      [
+        "Afshar & Mohammadi. The Penumbra Sign on Magnetic Resonance Images of Brodie’s Abscess, 2011",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3522364/",
+        "公開搜尋索引已讀訊號層次及非專屬敘述"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "composition": "Four simple educational cards. Metaphyseal cavity location in long bone; small oval cavity with sclerotic white rim; isolated T1 ring diagram with dark center and intermediate brighter granulation ring, label arrows to correct layers; caution icon comparison not exhaustive DDx. Do not add T2 four-layer claims, not pseudo scan.",
+    "review": "不沿用原稿T2肉芽層固定低訊號；T1 penumbra相對中心較高且非病理專屬。"
+  },
+  {
+    "slug": "brown-tumor",
+    "title": "Brown tumor｜副甲狀腺機能亢進",
+    "facts": [
+      "反應性骨重塑病灶，非真正腫瘤",
+      "可單發或多發，呈溶骨性或混合性病灶",
+      "可伴骨膜下骨吸收等 hyperparathyroidism 線索",
+      "須合併 PTH、鈣磷與腎功能；影像仍可能與腫瘤重疊"
+    ],
+    "sources": [
+      [
+        "Xie et al. Imaging of brown tumours: a pictorial review, 2019",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663953/",
+        "公開搜尋索引已讀摘要、病例與結論"
+      ],
+      [
+        "Update on brown tumor of hyperparathyroidism, 2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164281/",
+        "公開搜尋索引已讀影像及鑑別段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "composition": "Four cards use bone-remodeling conceptual icon, small bone cutaways with lucent and mixed lesions, magnified single middle-phalanx cortex with subperiosteal resorption, laboratory icons PTH Ca P and kidney plus uncertainty icon. No generic metastatic map or neck anatomy, no fixed Ca up arrow.",
+    "review": "原發及續發HPT的鈣磷可不同；不把PTH上升者全部溶骨病灶定為brown tumor，保留必要病理鑑別。"
+  },
+  {
+    "slug": "buford-complex",
+    "title": "Buford complex｜肩盂唇變異",
+    "facts": [
+      "前上方 glenoid labrum 缺如",
+      "MGHL 呈粗厚 cord-like 外觀",
+      "勿直接誤判為前上方盂唇撕裂",
+      "仍可合併 SLAP tear，須檢視其餘盂唇"
+    ],
+    "sources": [
+      [
+        "The Buford complex: a review of embryology, imaging, technical considerations, and clinical significance, 2025",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12047549/",
+        "公開搜尋索引已讀摘要、引言及圖說"
+      ]
+    ],
+    "composition": "One large simple en-face glenoid diagram with explicit 上 at top and 前 on RIGHT side. Upper RIGHT quadrant of labrum ABSENT smooth bony rim, remaining rim continuous posterior/inferior. Thick rope-like MGHL branches from superior labrum and extends inferiorly anterior to glenoid, not filling the absent rim. Four numbered fact callouts plus only necessary labeled anatomy. NO clock numbers, no extra full shoulder bones. SLAP warning is text and small magnifying icon, don't draw additional actual tear in main variant.",
+    "review": "不宣稱絕對先天或無合併傷；區別缺如與剝離，實際MRI需醫師覆核。"
+  },
+  {
+    "slug": "calcific-tendinitis",
+    "title": "Calcific tendinitis｜鈣化性肌腱炎",
+    "facts": [
+      "肩部常見於 rotator cuff，尤其 supraspinatus",
+      "X 光：肌腱鈣化可緻密，吸收期可較模糊",
+      "MRI：鈣化低訊號，周圍水腫可呈 T2 高訊號",
+      "MRI 發炎外觀可明顯；需對照 X 光或 US 鈣化"
+    ],
+    "sources": [
+      [
+        "Kim et al. Diagnosis and treatment of calcific tendinitis of the shoulder, 2020",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726362/",
+        "公開搜尋索引已讀影像段落"
+      ],
+      [
+        "Imaging of calcific tendinopathy: natural history, migration patterns, pitfalls, and management: a review, 2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11135804/",
+        "公開搜尋索引已讀鈣化／MRI與對照圖說"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "composition": "Four simple tendon-focused cards. Local humeral-head/supraspinatus insertion crop with tiny deposit IN tendon above greater tuberosity. Isolated dense deposit versus fluffy edges in tendon. Conceptual dark calcium focus with surrounding colored edema, explicitly no fake MRI. Last paired modality icons to crosscheck deposit. No treatments or needle interventions.",
+    "review": "不以MRI单一低訊號排除其他病灶，不畫未核實治療或固定分期閾值。"
+  },
+  {
+    "slug": "charcot-arthropathy-foot",
+    "title": "Charcot foot｜神經病變性關節病",
+    "facts": [
+      "周邊神經病變背景；常涉及足部多個關節",
+      "早期 MRI：關節周圍骨髓水腫，X 光可正常",
+      "進展可見碎裂、半脫位與足弓塌陷",
+      "潰瘍或竇道連到異常骨：留意合併 osteomyelitis"
+    ],
+    "sources": [
+      [
+        "Rosskopf et al. The Charcot foot: a pictorial review, 2019",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682845/",
+        "公開搜尋索引已讀早晚期及感染鑑別完整段落"
+      ]
+    ],
+    "composition": "Four local schematic cards. Multi-joint midfoot highlight on simplified block-bone layout; two adjacent small bones red edema near joint not entire arbitrary foot; lateral low arch with fragmented midfoot as a clear simple schematic; close-up skin ulcer with sinus tract reaching cortex and marrow, arrows track connectivity. No pseudo MRI and no absolute discrimination infection versus noninfection.",
+    "review": "感染可與Charcot同存；骨髓水腫非專屬，不能單靠痛覺或正常實驗室排除感染。"
+  },
+  {
+    "slug": "chondroblastoma",
+    "title": "Chondroblastoma｜軟骨母細胞瘤",
+    "facts": [
+      "多見於年輕族群；好發骨骺或骨突",
+      "界線清楚的溶骨病灶，常有薄硬化緣",
+      "可見點狀鈣化；CT 較易辨識",
+      "MRI 可有明顯周圍水腫，亦可伴 ABC-like 變化"
+    ],
+    "sources": [
+      [
+        "Retrospective Study of Multimodality Imaging Features of Chondroblastoma, 2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11333660/",
+        "公開搜尋索引已讀52例研究摘要"
+      ],
+      [
+        "Imaging of the unusual pediatric blastomas, 2009",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2651735/",
+        "公開搜尋索引已讀chondroblastoma影像段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "composition": "Four simple bone lesion cards: distal femoral epiphyseal lesion below clear physis and within epiphysis; magnified well-defined lytic lesion with thin sclerotic rim; internal tiny punctate calcium; edema halo and small secondary cystic spaces with straight fluid-fluid interface. Do not imply compulsory physeal crossing or absence of crossing. No real scan.",
+    "review": "水腫不代表必然惡性；骨骺定位與骨齡需整合，省略未核實發生率。"
+  },
+  {
+    "slug": "chordoma",
+    "title": "Chordoma｜脊索瘤",
+    "facts": [
+      "中軸骨骼病灶：斜坡、脊椎與薦尾骨",
+      "CT：中線溶骨性破壞，可伴軟組織腫塊",
+      "典型 MRI：T2 明顯高訊號，可有低訊號分隔",
+      "T1 多低至中等訊號，強化可不均勻"
+    ],
+    "sources": [
+      [
+        "Chordoma at the skull base, spine, and sacrum: A pictorial essay, 2022",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479632/",
+        "公開搜尋索引已讀跨部位摘要與clival影像段落"
+      ],
+      [
+        "Chordoma—Current Understanding and Modern Treatment Paradigms, 2021",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7961966/",
+        "公開搜尋索引已讀Diagnosis/Imaging及薦骨圖說"
+      ],
+      [
+        "Senne et al. Demystifying Sacral Masses: A Pictorial Review, 2021",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8299490/",
+        "公開搜尋索引已讀Chordoma Imaging及圖說"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "composition": "Four precise schematic cards. First a clean axial-skeleton outline with three small location dots labeled 斜坡, 脊椎, 薦尾骨; NOT imply peripheral appendicular sites. Second isolated sacrum with midline lower sacral bone erosion and lobulated soft tissue extension, no other pelvic organs. Third a conceptual lobulated bright mass with thin dark septations labeled T2. Fourth paired conceptual mass icons T1 dark-intermediate and variable heterogeneous enhancement colored, not fake MR scans. No ranking of site frequency, no treatment.",
+    "review": "範圍含薦骨典型影像，可供sacral-chordoma有限共用；不沿用原稿互相矛盾的部位排名。T2高訊號限典型，低分化例外不概括。"
+  },
+  {
+    "slug": "cleidocranial-dysplasia",
+    "title": "Cleidocranial dysplasia｜鎖骨顱骨發育不全",
+    "facts": [
+      "鎖骨可發育不全或缺如",
+      "顱縫閉合延遲，可見 Wormian bones",
+      "牙齒：多生齒、恆齒萌出延遲或阻生",
+      "骨盆骨化延遲，可見恥骨聯合增寬"
+    ],
+    "sources": [
+      [
+        "Cleidocranial dysplasia, 2010",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2946725/",
+        "公開搜尋索引已讀放射影像段落"
+      ],
+      [
+        "Cleidocranial Dysplasia: A Case Report, 2010",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005677/",
+        "公開搜尋索引已讀摘要及影像描述"
+      ]
+    ],
+    "composition": "Four isolated closeups: shoulder girdle with one short hypoplastic clavicle and contralateral absent segment marked dashed; skull calvarium with persistent sutures and a few small sutural ossicles, not skull fracture; simple jaw with teeth plus embedded extra teeth; pubic symphysis closeup widened central unossified gap. No unrelated skeletal anomalies, no real scans.",
+    "review": "特徵可變，鎖骨亦有正常罕見表現；不画固定遺傳比例或pyknodysostosis排除規則。"
+  },
+  {
+    "slug": "cppd-chondrocalcinosis",
+    "title": "CPPD｜Chondrocalcinosis 線索",
+    "facts": [
+      "軟骨鈣化：玻璃軟骨或纖維軟骨內點狀、線狀密度",
+      "典型位置：膝半月板、腕部 TFCC",
+      "可伴不典型分布的退化，如髕股關節優勢",
+      "Chondrocalcinosis 支持 CPPD，但並非必有或專屬"
+    ],
+    "sources": [
+      [
+        "Miksanek & Rosenthal. Imaging of Calcium Pyrophosphate Deposition Disease, 2015",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5471493/",
+        "公開搜尋索引已讀Conventional Radiography段落"
+      ],
+      [
+        "Imaging and Management of Calcium Pyrophosphate Deposition Disease, 2025",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12234802/",
+        "公開搜尋索引已讀Conventional Radiography段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "composition": "Four simple conceptual cards: enlarged cartilage blue strip with small mineral dots and a thin line INSIDE cartilage, not on surface. Second isolated crescent meniscus and triangular TFCC patch each labeled with internal calcification; avoid full wrist anatomy. Third small sagittal patellofemoral joint with narrowed cartilage, patella ANTERIOR to femoral trochlea. Fourth uncertainty icon with exact qualifier, no pseudo scans or diagnoses beyondfacts.",
+    "review": "不把全部CPPD等同pseudogout；本圖避用US double contour以免與gout混淆。"
+  },
+  {
+    "slug": "crmo",
+    "title": "CNO／CRMO｜非細菌性骨發炎",
+    "facts": [
+      "多見兒童與青少年，可反覆骨痛",
+      "常見部位：長骨幹骺端、鎖骨內側、脊椎",
+      "MRI 可見骨髓水腫；WB-MRI 可找無症狀病灶",
+      "影像並非專屬，須排除感染與惡性病變"
+    ],
+    "sources": [
+      [
+        "Chronic nonbacterial osteomyelitis: the role of whole-body MRI, 2022",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9481810/",
+        "公開搜尋索引已讀摘要與影像分布段落"
+      ],
+      [
+        "Chronic Noninfectious Osteomyelitis: A Review of Imaging Findings, 2024",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11651854/",
+        "公開搜尋索引已讀臨床模式及WB-MRI段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "composition": "Four cards use child silhouette with pain icon; three isolated bones labeled long bone metaphysis, MEDIAL clavicle end adjacent sternum, vertebral body with edema foci; generic MRI equipment and plain body map with multiple small foci (not a fake WB-MRI); caution checklist infection/malignancy. No absolute multifocality or all lesions symmetric.",
+    "review": "CNO可單發，CRMO為多發反覆表現；不概括所有CNO必多發或典型影像可完全免病理。"
+  },
+  {
+    "slug": "carpal-arcs-lunate-dislocation",
+    "title": "Lunate vs perilunate dislocation",
+    "facts": [
+      "正常側位：radius、lunate、capitate 對位",
+      "Perilunate：lunate 仍對位 radius，capitate 向背側脫位",
+      "Lunate dislocation：lunate 向掌側翻轉移位",
+      "正位亦須檢視 carpal arcs 與合併骨折"
+    ],
+    "sources": [
+      [
+        "Multimodality Imaging in Wrist Fractures and Dislocations, 2025",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12169939/",
+        "公開搜尋索引已讀脫位影像段落"
+      ],
+      [
+        "Perilunate injuries, 2011",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3041883/",
+        "公開搜尋索引已讀lateral圖說"
+      ]
+    ],
+    "composition": "Three LARGE side-by-side minimalist lateral alignment diagrams using ONLY radius shaft below, crescent cup lunate in middle, round capitate above. Mark 掌側 LEFT and 背側 RIGHT in each. Normal all centered. Perilunate: lunate centered on radius and cup opens UP, capitate displaced RIGHT/dorsal and no contact. Lunate dislocation: lunate moved LEFT/volar and cup rotated LEFT; capitate descends centered on radius. Fourth fact is bottom full-width caution strip, no complex PA bones needed. Clear leaders to named bones and no other carpal bones. Do not swap volar/dorsal.",
+    "review": "本圖聚焦常見側位DDx，不沿用原稿Gilula弧線凹凸或特定單一arc不連續的過度描述。"
+  },
+  {
+    "slug": "crps",
+    "title": "CRPS｜影像的角色與限制",
+    "facts": [
+      "診斷以臨床 Budapest criteria 為核心",
+      "X 光可見關節周圍斑片狀骨質減少",
+      "MRI 可見水腫，但缺乏專一性",
+      "骨掃描不能單獨確診；正常影像亦不排除"
+    ],
+    "sources": [
+      [
+        "European Pain Federation task force standards (2019)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593444/",
+        "公開搜尋索引之標準診斷段落"
+      ],
+      [
+        "Modern Principles of Diagnosis and Treatment in CRPS (2023)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10011717/",
+        "公開索引 eBOX 影像檢查表完整段落"
+      ],
+      [
+        "Wertli et al. Bone scintigraphy meta-analysis (2017)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5354289/",
+        "公開索引討論與結論段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "review": "原稿性別無差異與女性較多自相矛盾；骨掃描最佳/敏感度最高需更正語境，本圖只呈現不能單獨確診。第四點正常影像不排除另見 Modern Principles eBOX。",
+    "composition": "Four conceptual cards: clinician plus checklist headed Budapest; two isolated adjacent joint bones with patchy sparse trabeculae around joint; enlarged bone with nonspecific blue edema and MRI equipment icon; generic bone-scan equipment plus uncertainty question mark. No invented real scans, no full hand anatomy, no extra diagnostic thresholds."
+  },
+  {
+    "slug": "avulsion-fracture-attachments",
+    "title": "Pelvic avulsion｜常見附著點",
+    "facts": [
+      "ASIS：sartorius／tensor fascia lata 附著",
+      "AIIS：rectus femoris 直頭起點",
+      "Ischial tuberosity：hamstrings 附著",
+      "X 光尋骨片；MRI 評估水腫與附著軟組織"
+    ],
+    "sources": [
+      [
+        "Choi et al. Avulsion injuries: an update on radiologic findings (2021)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688780/",
+        "公開索引髂棘、坐骨段落與影像導論/結論"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "review": "本圖限三種常見骨盆撕脫附著點，不代表原稿膝部 Segond/ACL 等全身附著點已涵蓋。保留 TFL 與 sartorius，避免 ASIS 只有單一肌肉的簡化。",
+    "composition": "Three isolated lateral hemipelvis closeups with clearly labeled anatomical landmarks: ASIS superior anterior iliac projection, AIIS separate inferior anterior projection just above acetabulum, ischial tuberosity posteroinferior under acetabulum. One SMALL avulsed bone chip next to each correct landmark with short tendon strip; no whole body muscles or invented trajectories. Label anterior left and posterior right. Fourth bottom strip exact modality sentence with equipment icons, not fake scans."
+  },
+  {
+    "slug": "ac-joint-injury",
+    "title": "AC joint injury｜影像辨識重點",
+    "facts": [
+      "先看 AC 關節間隙與鎖骨相對肩峰位置",
+      "CC 距離可增寬；對照另一側",
+      "正位／Zanca 配合其他投影評估移位",
+      "MRI 可評估 AC 與 CC 韌帶完整性"
+    ],
+    "sources": [
+      [
+        "Mantripragada and Peh. AC joint imaging features (2022)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9251252/",
+        "公開索引解剖與 Figure 9 影像段落"
+      ],
+      [
+        "Acromioclavicular joint separation review (2024)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10891146/",
+        "公開索引 radiographic diagnosis/MRI 段落"
+      ],
+      [
+        "Acute AC joint injury imaging systematic review (2017)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5721483/",
+        "公開索引 bilateral radiograph/vertical-horizontal stability 段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "review": "原稿 AC 間隙的垂直測量說明易與 CC 距離混淆。圖不提供分級百分比、手術門檻或 universal 投影流程；須結合投影品質與健側。",
+    "composition": "Four cards. First local shoulder-girdle diagram only distal clavicle and acromion with small true horizontal AC gap highlighted. Second clavicle above coracoid with vertical double arrow CC distance and tiny normal comparison, NO acromion-to-clavicle vertical distance called AC gap. Third abstract AP and axial viewing direction icons no invented scans. Fourth two distinct ligament bands AC across clavicle-acromion, CC linking clavicle inferior surface to coracoid superior surface, highlighted integrity. Label clavicle/acromion/coracoid accurately; omit ribcage and humeral head if unneeded."
+  },
+  {
+    "slug": "desmoid-tumor",
+    "title": "Desmoid tumor｜共用既有圖稿",
+    "facts": [
+      "纖維母細胞腫瘤：局部侵犯",
+      "MRI band sign：T1／T2 低訊號膠原帶",
+      "強化程度隨組織成分而變化",
+      "Band sign 非專屬：仍須整合病理"
+    ],
+    "sources": [
+      [
+        "Rosa et al. Multimodality imaging features of desmoid tumors (2020)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520866/",
+        "本輪重新讀回公開索引：生物行為、MRI 訊號、Table 2 與 band sign 段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "review": "直接共用 ABD 已生成的同疾病圖；本輪已重新看圖與來源，不變更舊圖/舊 brief。",
+    "composition": "Existing ABD image reused without generation."
+  },
+  {
+    "slug": "chest-wall-malignancy",
+    "title": "Chest wall chondrosarcoma｜軟骨肉瘤",
+    "facts": [
+      "可起於前胸壁肋骨／肋軟骨交界",
+      "分葉腫塊可見 chondroid rings-and-arcs 鈣化",
+      "CT 評估骨皮質破壞與軟組織延伸",
+      "MRI 評估骨髓與骨外侵犯範圍"
+    ],
+    "sources": [
+      [
+        "Capps et al. Chest wall chondrosarcoma (2009)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760173/",
+        "公開索引病例、Figure 1 與 Imaging considerations 完整段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "review": "本圖只涵蓋胸壁 chondrosarcoma，非全胸壁惡性腫瘤 DDx。原稿 desmoid 歸入惡性列表應改為局部侵襲性生物行為語境。Rings-and-arcs 不是每例可見，圖保留可見。",
+    "composition": "Four local schematic cards: anterior short rib segment blending into costal cartilage near sternum with small mass at junction (not sternoclavicular). Enlarged lobulated mass with several clear mineral rings and arcs, no fake CT. Same rib cross section with interrupted cortex and extraosseous lobulated extension. Generic MRI equipment plus small local mass schematic with dashed perimeter showing marrow and soft-tissue extent. Do not add grades, percentages, metastasis, or stage."
+  },
+  {
+    "slug": "bowed-legs-children-ddx",
+    "title": "兒童 O 型腿｜常見 DDx 線索",
+    "facts": [
+      "生理性：常對稱，隨成長逐漸改善",
+      "Blount disease：近端脛骨內側幹骺端 beaking",
+      "Rickets：幹骺端 cupping、fraying、splaying",
+      "整合年齡、對稱性、影像與生化檢查"
+    ],
+    "sources": [
+      [
+        "AAOS OrthoInfo. Bowed Legs (Blount disease)",
+        "https://www.orthoinfo.org/diseases--conditions/bowed-legs-blounts-disease/",
+        "官方頁面正文已讀回：physiologic genu varum、diagnostic evaluation"
+      ],
+      [
+        "Blount disease: a rickets mimicker (2016)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885452/",
+        "公開索引病例、Figure 2、learning points 段落"
+      ],
+      [
+        "Rickets in Children: An Update (2021)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301330/",
+        "公開索引影像與生化評估段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "review": "比較限三種常見原因，非完整 skeletal dysplasia 鑑別。Blount 來源將 metaphyseal-diaphyseal angle 寫成 110° 為可疑排版，本圖不用該閾值。第四點年齡與對稱性另見 AAOS。",
+    "composition": "Three clear columns and a fourth bottom caution strip. First two simple symmetric smoothly bowed legs with tiny next-to-next age progression to straighter legs, no numbered age. Second isolated proximal tibia AP with MEDIAL side labeled and a triangular medial metaphyseal beak below growth plate. Third isolated widened metaphysis with cupped concave irregular frayed edge, not fracture or osteophytes. Avoid full pelvis. Show only the exact facts; no treatment thresholds."
+  },
+  {
+    "slug": "ddh-hip-lines",
+    "title": "DDH｜骨盆正位的定位線",
+    "facts": [
+      "Hilgenreiner line：通過兩側 triradiate cartilage",
+      "Perkin line：髖臼外緣，垂直 Hilgenreiner line",
+      "正常股骨頭位於內下象限；脫位可向外上移",
+      "Shenton arc 正常平順；脫位可中斷"
+    ],
+    "sources": [
+      [
+        "Noordin et al. Developmental dysplasia of the hip (2010)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3143976/",
+        "公開索引 ultrasonography/plain radiographs 段落與 Figure 1"
+      ],
+      [
+        "Correlations between ultrasonographic and subsequent radiographic findings of DDH (2019)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920622/",
+        "公開索引正常股骨頭內下象限與 Shenton 連續段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "review": "限骨盆正位定位，不含 Graf 超音波分型、AI 年齡門檻。DDH 涵蓋 dysplasia/subluxation/dislocation，並非所有 DDH 均向外上脫位或 Shenton 中斷。原稿 alpha >60 與 >=60、beta 77 分型語境須另覆核。",
+    "composition": "Make a precise schematic infographic using two LARGE frontal infant pelvis diagrams, NORMAL and DISLOCATED one hip, with four text callouts. NO fake radiograph. Use transparent pale blue cartilaginous femoral heads with small ossification centers. Draw horizontal teal H line THROUGH BOTH triradiate cartilages at medial acetabular base (not through femoral neck), and two vertical navy P lines through lateral acetabular roofs. Normal head centers below H and medial to P; displaced head center above H and lateral to P on one side only. Orange Shenton arcs follow inferior femoral neck and superior obturator margin, continuous normal and clear step-off on displaced side. Label H/P with exact full names in callouts, ensure no intersecting confusing leaders. All text exactly as supplied. Do not depict all dysplasia as dislocation; second diagram label 脫位示例."
+  },
+  {
+    "slug": "developmental-dysplasia-hip",
+    "title": "DDH｜共用骨盆正位定位圖",
+    "facts": [
+      "Hilgenreiner line：通過兩側 triradiate cartilage",
+      "Perkin line：髖臼外緣，垂直 Hilgenreiner line",
+      "正常股骨頭位於內下象限；脫位可向外上移",
+      "Shenton arc 正常平順；脫位可中斷"
+    ],
+    "sources": [
+      [
+        "Noordin et al. Developmental dysplasia of the hip (2010)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3143976/",
+        "公開索引 ultrasonography/plain radiographs 段落與 Figure 1"
+      ],
+      [
+        "Correlations between ultrasonographic and subsequent radiographic findings of DDH (2019)",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920622/",
+        "公開索引正常股骨頭內下象限與 Shenton 連續段落"
+      ]
+    ],
+    "fact_sources": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "review": "共用 ddh-hip-lines 圖，只呈現正位定位。未涵蓋嬰兒超音波、分型、風險與治療。DDH 可為髖臼發育不良但仍居中，不能一律視為脫位。",
+    "composition": "Reuse ddh-hip-lines selected image after QA; do not generate a second image."
+  }
+]

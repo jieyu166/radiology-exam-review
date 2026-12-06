@@ -1,0 +1,33 @@
+{
+  "id": "eac-exostoses",
+  "source_sha256": "1865a523ae09435d62df96f7298e4512f9d2b9ceee181b1ae258a566f8a26589",
+  "draft": "vault/concept-rewrites/eac-exostoses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "兩骨性病灶對照集中"
+  ],
+  "uncertainties": [
+    "雙側many與all原來源差異",
+    "最常見實質腫瘤與反應性骨增生用詞"
+  ],
+  "coverage_notes": [
+    "全部骨外觀冷水史 → 開頭表",
+    "骨軟骨交界與軟組織DDx → 表",
+    "CT狹窄耵聹阻塞 → 後段",
+    "兩原題關鍵 → 正文"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "fnh",
+  "source_sha256": "9e4715a6fc8dd308f3e01f54a4243059cf8c0721ede127087a3ac8fa42727ffe",
+  "draft": "vault/concept-rewrites/fnh.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先把中央供血、增強時序與肝膽期串起來",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先把中央供血、增強時序與肝膽期串起來／結構如何對到典型影像",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "結構如何對到典型影像；看動脈期之後，仍要繼續看；用比較表保留各自的線索；非典型 FNH：把缺少與新增的徵象分開；待核對：輪輻與肝膽期都不是單項確診式；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "典型 vs 非典型影像特徵（2018-414）",
+      "destination": "結構如何對到典型影像；看動脈期之後，仍要繼續看；用比較表保留各自的線索；非典型 FNH：把缺少與新增的徵象分開；待核對：輪輻與肝膽期都不是單項確診式；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿「看到輪輻就喊 FNH」與「因含膽管而肝膽期高、adenoma 因無膽管必低」過度簡化，需核對攝取機轉及各病灶例外。原文年齡 decade 與數字界線、無門脈／無包膜的絕對措辭也須保留典型範圍。本次不新增亞型知識，只把原主張的界限明示並保留原題答案。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "hepatic-hemangioma"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先把中央供血、增強時序與肝膽期串起來／結構如何對到典型影像",
+      "結構如何對到典型影像；看動脈期之後，仍要繼續看；用比較表保留各自的線索；非典型 FNH：把缺少與新增的徵象分開；待核對：輪輻與肝膽期都不是單項確診式；回顧",
+      "非典型 FNH：把缺少與新增的徵象分開；待核對：輪輻與肝膽期都不是單項確診式；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

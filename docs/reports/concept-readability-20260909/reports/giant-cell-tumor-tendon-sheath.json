@@ -1,0 +1,34 @@
+{
+  "id": "giant-cell-tumor-tendon-sheath",
+  "source_sha256": "6ccacd697752f6e27a271f83c3828e9870aa870e01f7e5e3b39e1cb034c05bc8",
+  "draft": "vault/concept-rewrites/giant-cell-tumor-tendon-sheath.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "掌背側、GRE考點重複敘述整併為定位與序列步驟。"
+  ],
+  "uncertainties": [
+    "局灶GCTTS文章引用整體TSGCT之惡性3%與復發4–44%可能族群不一致。",
+    "鈣化排除與T1/T2皆低為過度絕對說法；起源範圍需依亞型來源核對。"
+  ],
+  "coverage_notes": [
+    "命名、良性滑膜/纖維組織性與各起源→導讀及第一步。",
+    "第二常見、85%、3–5十年、F:M2:1、拇食中指DIP/近端指骨→第一步。",
+    "XR20%/10–28%、US動態血流、MRI訊號水腫增強GRE→第二三步。",
+    "纖維瘤/類風濕/痛風/amyloid、非典型侵襲、復發惡性所有數字→鑑別與處置。",
+    "原題目note圖片引用Dataview保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

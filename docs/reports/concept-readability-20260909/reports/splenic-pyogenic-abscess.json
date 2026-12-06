@@ -1,0 +1,28 @@
+{
+  "id": "splenic-pyogenic-abscess",
+  "source_sha256": "787bd82a51742d42d9c852999c048623b75d707b5d9f2d463f826a2c2554a8d0",
+  "draft": "vault/concept-rewrites/splenic-pyogenic-abscess.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "1–10%分母是心內膜炎患者",
+    "不是最常見不等於梗塞絕不相關",
+    "氣體及房室不能單一確診或定手術",
+    "15cm成功個案非尺寸門檻"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "脾臟液性病灶：影像像囊腫，怎麼知道需不需要想到感染？",
+    "先理解感染來源，而非只找既往梗塞",
+    "CT 與 US 各自描述哪些部分？",
+    "為什麼房室與分隔值得寫進報告？",
+    "別忘記回頭找來源與其他病灶",
+    "回顧與原題重點"
+  ]
+}

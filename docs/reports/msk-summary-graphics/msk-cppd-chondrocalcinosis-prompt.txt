@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: CPPD｜Chondrocalcinosis 線索
+Print these exact fact sentences with their qualifiers:
+軟骨鈣化：玻璃軟骨或纖維軟骨內點狀、線狀密度
+典型位置：膝半月板、腕部 TFCC
+可伴不典型分布的退化，如髕股關節優勢
+Chondrocalcinosis 支持 CPPD，但並非必有或專屬
+Composition: Four simple conceptual cards: enlarged cartilage blue strip with small mineral dots and a thin line INSIDE cartilage, not on surface. Second isolated crescent meniscus and triangular TFCC patch each labeled with internal calcification; avoid full wrist anatomy. Third small sagittal patellofemoral joint with narrowed cartilage, patella ANTERIOR to femoral trochlea. Fourth uncertainty icon with exact qualifier, no pseudo scans or diagnoses beyondfacts.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

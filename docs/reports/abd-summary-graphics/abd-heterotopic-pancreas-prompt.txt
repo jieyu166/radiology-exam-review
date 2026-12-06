@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Heterotopic pancreas：胃竇黏膜下病灶
+Print EXACTLY these facts, preserve qualifiers:
+常見於胃、十二指腸與近端小腸。
+胃竇／十二指腸病灶多朝腔內生長。
+病灶可呈微分葉或邊界不清。
+中央臍凹與導管樣結構可提供線索。
+Composition: One enlarged generic gastricwall cutaway raised submucosal nodule with central small dimple and tiny duct enteringit, caption 胃壁概念示意. Four facts. No whole stomach anatomy, no separate original pancreas, no enhancement numbers.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

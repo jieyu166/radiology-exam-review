@@ -1,0 +1,56 @@
+{
+  "id": "neonatal-chylothorax",
+  "source_sha256": "c71b9cf3fd614ce0b370dd504fcb5eaad1281bdd1ede3862bfc1847f3f22e51b",
+  "draft": "vault/concept-rewrites/neonatal-chylothorax.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "neonatal-chylothorax",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "病因、積液、胸液與定位"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "產前後到淋巴影像流程"
+    },
+    {
+      "original_section": "產前影像（胎兒 US 首檢）",
+      "draft_destination": "胎兒US/MRI段"
+    },
+    {
+      "original_section": "產後影像與滲漏定位",
+      "draft_destination": "產後及DCE-MRL段"
+    },
+    {
+      "original_section": "判讀陷阱與 DDx",
+      "draft_destination": "禁食生化及其他胸水"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "背景、診斷與治療階梯"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原開頭「胸管從頸流向胸」疑反向，與同庫淋巴回流解剖不合；不沿用為正常流向。",
+    "0.06%盛行率及44%乳白、14%低TG與822/241中位值的研究分母未核對，新生兒不能直接承接成人／混合胸水研究。",
+    "胎兒介入指標、DCE-MRL最佳與各治療階梯均欠完整適應症；原足以支持需評估，未足以直接安排療法。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ipf",
+  "source_sha256": "235f391ea4de92d5a67611fdb3a9a84cd128639c0ce9c0044b6d43068cf8270c",
+  "draft": "vault/concept-rewrites/ipf.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ipf",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭與肺底纖維化"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "肺底外圍的結構與分類表"
+    },
+    {
+      "original_section": "CT / HRCT — UIP pattern",
+      "draft_destination": "肺底外圍的結構如何被改變"
+    },
+    {
+      "original_section": "UIP pattern 影像分類（2018 ATS/ERS/JRS/ALAT，2022 沿用）",
+      "draft_destination": "2018／2022分類表"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "分布與囊腫鑑別"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "將重複的肺底／胸膜下分布與UIP影像特徵整併。"
+  ],
+  "uncertainties": [
+    "原稿稱2018移除「2013 inconsistent with UIP」分類；年代、indeterminate完整定義及2022免切片的條件未重新開啟指引核對。",
+    "80–81%與42%為原稿引述的研究結果，研究族群與分母待核對；2022-261題幹及解釋不完整，保留原文待醫師確認。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

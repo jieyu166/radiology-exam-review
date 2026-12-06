@@ -1,0 +1,19 @@
+{
+  "id": "breast-dcis",
+  "source_sha256": "100436f33e652a5b236ca60517bea13df1c1a44dfa6ca562b1465dff002f7294",
+  "draft": "vault/concept-rewrites/breast-dcis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "不強化/persistent排侵犯與影像敏感度通用化待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "NME/各模態/曲線/second-look/DDx/upgrade完整保留"
+  ]
+}

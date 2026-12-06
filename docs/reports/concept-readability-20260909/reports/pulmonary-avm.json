@@ -1,0 +1,48 @@
+{
+  "id": "pulmonary-avm",
+  "source_sha256": "b932780ab21456f7a9c8fc14dd7db73dc59e5209d00338bde41a54a332f1b7ae",
+  "draft": "vault/concept-rewrites/pulmonary-avm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-avm",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "直接交通、影像與治療理由"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "分型、分流檢查及DDx"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "HHT、症狀、篩檢及栓塞後變化"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原feeding ≥3 mm及永久閉塞>98%不能直接當現行全部器材／全部病灶的適應症與長期成效；本輪未查證新版處置指引。",
+    "原bubble echo用2–5秒而非心搏數，需核對原測量條件；HHT各比例與HPS「50%末期肝病」需確認族群分母。",
+    "原simple／complex以供血和引流數量合併定義，需回讀解剖分類，未自行補新標準。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

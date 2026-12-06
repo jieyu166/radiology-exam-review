@@ -1,0 +1,46 @@
+{
+  "id": "pericardial-germ-cell-tumor",
+  "source_sha256": "c389fca9fca9e9a37962dbd6dfad7ceb8aebe4da69dca4923b65f453681d5a76",
+  "draft": "vault/concept-rewrites/pericardial-germ-cell-tumor.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pericardial-germ-cell-tumor",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "位置與成分"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "心包內定位與積液"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "產前後循環與治療"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原唯一RG2013頁碼來源未給文章標題及完整適應症；成分排序／年齡頻率與胎兒介入時機待實讀確認。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

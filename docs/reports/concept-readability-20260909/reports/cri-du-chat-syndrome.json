@@ -1,0 +1,37 @@
+{
+  "id": "cri-du-chat-syndrome",
+  "source_sha256": "b8d93a0eeb985ba2df477af712c808cbcab6a1cb9df0933de8b2d316fb8d18f1",
+  "draft": "vault/concept-rewrites/cri-du-chat-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "核心臨床及遺傳描述集中",
+    "小頭通用框架與本症分開"
+  ],
+  "uncertainties": [
+    "smallerbutnormal小腦中文歧義",
+    "通用microcephaly影像不能當本症特異",
+    "舊候選基因/檢測流程與顱面比來源",
+    "Turner gonadoblastoma條件"
+  ],
+  "coverage_notes": [
+    "全部遺傳發生率及1963 → 前兩節",
+    "所有口顏面/較少見畸形/候選基因 → 第一二節",
+    "OFC3SD三個比例、全部MRI/CT異常與DDx → 第三節",
+    "全部產前與確診流程 → 第四節",
+    "原題配對及照護曲線 → 第五節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

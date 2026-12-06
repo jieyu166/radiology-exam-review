@@ -1,0 +1,69 @@
+{
+  "id": "pediatric-neuroblastic-tumors",
+  "source_sha256": "c9324a1953436ee22c58634b253278afdf2b1f8d7c8296fe0251c8e0a693fe53",
+  "draft": "vault/concept-rewrites/pediatric-neuroblastic-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先認識同一譜系，再看影像能推論到哪裡",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "來源譜系與三個排名",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "IDRF、位置、53例研究的CT-MIBG/年齡",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "觀察病理前提與系列結果／惡性推論待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿把較高 MIBG 攝取與鈣化直接連到「惡性度較高」，並稱「整體無腫瘤相關死亡」。需回 53 例的亞型、分母與追蹤範圍核對；**無死亡的系列結果不等於任何良性端病灶都無風險**。最常見偶見腎上腺腫塊的排名也需保留原題族群。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "來源譜系與三個排名",
+      "IDRF、位置、53例研究的CT-MIBG/年齡",
+      "觀察病理前提與系列結果／惡性推論待核對"
+    ],
+    "clinical_approval": false
+  }
+}

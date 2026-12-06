@@ -1,0 +1,48 @@
+{
+  "id": "lymphoid-interstitial-pneumonia",
+  "source_sha256": "0b1e1bc2642da623583254471e96fb5b97ddbb738ba3e36b8ffd2ad3452cb9ce",
+  "draft": "vault/concept-rewrites/lymphoid-interstitial-pneumonia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lymphoid-interstitial-pneumonia",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "混合影像與兒童背景"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "囊腫外的結節間質及鑑別"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "年齡、HIV、自體免疫與病程"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原note稱centrilobular nodules非典型，與22例系列100%及原主體矛盾；原note原樣保留，不延續其排除判斷。",
+    "原稿「LAM無GGO」「無囊偏PCP」過於簡化；囊腫不能單獨區分PCP與LIP。",
+    "兒童AIDS第二常見與<13歲定義的歷史版本、CD4相對較高、LIP支持HIV診斷用語需限定。約5%淋巴瘤來自snippet/403來源，未取得全文，不標已查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

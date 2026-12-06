@@ -1,0 +1,33 @@
+{
+  "id": "hypothalamic-anatomy",
+  "source_sha256": "2a6bd0900e954eb9ab6214bf9d9edb50f129510f38c4f44f323755da06cf4e85",
+  "draft": "vault/concept-rewrites/hypothalamic-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "灰隆起方向與矢狀界標重複整併。"
+  ],
+  "uncertainties": [
+    "mammillarybody乳突體中文與簡化後界需核對。",
+    "漏斗上緣2–3mm未述精確測量部位，增厚不直接等腫瘤。"
+  ],
+  "coverage_notes": [
+    "灰隆起前後上下與漏斗→第一步。",
+    "第三腦室/全界線/矢狀MRI起源→第二步。",
+    "全部DDx及漏斗厚度→第三步。",
+    "原題note引用查詢保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

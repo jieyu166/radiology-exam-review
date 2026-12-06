@@ -1,0 +1,19 @@
+{
+  "id": "breast-mri-enhancement-patterns",
+  "source_sha256": "e798bcacb23f70109e63c96f05d35e90072a7aa0245c6b45bf24dce3268d1f54",
+  "draft": "vault/concept-rewrites/breast-mri-enhancement-patterns.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "clumped≠clustered ring、單特徵分級/來源範圍與4Gy門檻待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "mass/NME/曲線/效能數值/適應症/全部原題保留"
+  ]
+}

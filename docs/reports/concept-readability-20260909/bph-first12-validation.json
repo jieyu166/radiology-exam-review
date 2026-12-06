@@ -1,0 +1,129 @@
+{
+  "batch": "bph-first12",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "ajcc-head-neck-8th",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0a8f6b666424d34869191c5781681730158cec347fb66c9fbc0dfe82a8ed4494",
+      "draft_bytes": 5711,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "ata-thyroid-guideline",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3919f92a3894319c6d89d3e47a3386f119b456ed32eee1097dee6fb6cd71f003",
+      "draft_bytes": 6045,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "bilateral-enlarged-kidneys-ddx",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "02cbc3cb0a61349a9dceef116b12f675f3e7af9826c9b43d2bf5c5bb98c4a3e9",
+      "draft_bytes": 10457,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "bladder-anomalies",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "630897af8f29e92ba4d7282adf820be3a7a627e5ddf634971484fdcde059d3ab",
+      "draft_bytes": 5115,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "child-abuse-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9aa2c7b7212a35bd9d75f617f573a1562f22d644c8ef22438bff54e897d29167",
+      "draft_bytes": 8255,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "congenital-adrenal-hyperplasia",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5732f03cdb1eacf55c369951d0df6ec1d1b40fdab387f7bd4f325ac2ad096c28",
+      "draft_bytes": 6112,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "congenital-hydronephrosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "807f31ef9f1ce889a241dd2f708ecc83095a980c86af8e0aa23896ef10fc309f",
+      "draft_bytes": 8398,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "congenital-sensorineural-hearing-loss",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bbb257d508e5da7ec120651ba5d7707179e50d725cf8af6ba550653dca7fe57d",
+      "draft_bytes": 8923,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "congenital-syphilis-skeletal",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "118e0bf5347554beea0eea4bd73e36dcd778a4a7360d2b66e995aa6a4169bf5c",
+      "draft_bytes": 5012,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "cross-fused-renal-ectopia",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "112f86ecc73b8c7ecabd67f56cac1739f74550b451cf30eccb4edd107c4e25bf",
+      "draft_bytes": 6593,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "croup-steeple-sign",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "14240e1f4fcfb0563f5126a6c5532bb92cdd83b929d2ec69f5e30c551e62453a",
+      "draft_bytes": 8732,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "desmoplastic-small-round-cell-tumor",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "7261bcfa1aca1fd65cffd3f1cec0e4a2f7c637aac185fea5a7df7a7cb0025457",
+      "draft_bytes": 6971,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

@@ -1,0 +1,771 @@
+{
+  "counts": {
+    "已有選定圖・待醫師覆核": 84,
+    "暫緩": 1
+  },
+  "briefs": [
+    {
+      "slug": "adrenoleukodystrophy",
+      "title": "X-linked ALD：兒童腦型",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/adrenoleukodystrophy-v1.png"
+      ]
+    },
+    {
+      "slug": "aicardi-syndrome",
+      "title": "Aicardi syndrome",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/aicardi-syndrome-v1.png"
+      ]
+    },
+    {
+      "slug": "als-imaging",
+      "title": "ALS：MRI提示徵象",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/als-imaging-v1.png"
+      ]
+    },
+    {
+      "slug": "angioinvasive-aspergillosis",
+      "title": "Angioinvasive aspergillosis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/angioinvasive-aspergillosis-v1.png"
+      ]
+    },
+    {
+      "slug": "anti-nmda-encephalitis",
+      "title": "Anti-NMDAR encephalitis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/anti-nmda-encephalitis-v1.png"
+      ]
+    },
+    {
+      "slug": "arterial-dissection-mri",
+      "title": "Arterial dissection：MRI重點",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/arterial-dissection-mri-v1.png"
+      ]
+    },
+    {
+      "slug": "atypical-teratoid-rhabdoid-tumor",
+      "title": "AT/RT",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/atypical-teratoid-rhabdoid-tumor-v1.png"
+      ]
+    },
+    {
+      "slug": "brain-abscess",
+      "title": "化膿性腦膿瘍 — Summary 圖稿",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/brain-abscess-v1.png"
+      ]
+    },
+    {
+      "slug": "capillary-telangiectasia-vs-ccm",
+      "title": "Capillary telangiectasia vs cavernous malformation",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/capillary-telangiectasia-vs-ccm-v1.png"
+      ]
+    },
+    {
+      "slug": "capillary-telangiectasia",
+      "title": "CNS capillary telangiectasia",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/capillary-telangiectasia-vs-ccm-v1.png"
+      ]
+    },
+    {
+      "slug": "carotid-cavernous-fistula",
+      "title": "Carotid–cavernous fistula",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/carotid-cavernous-fistula-v1.png"
+      ]
+    },
+    {
+      "slug": "central-neurocytoma",
+      "title": "Central neurocytoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/central-neurocytoma-v2.png"
+      ]
+    },
+    {
+      "slug": "cerebral-amyloid-angiopathy",
+      "title": "CAA：出血分布",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cerebral-amyloid-angiopathy-v2.png"
+      ]
+    },
+    {
+      "slug": "cerebral-cavernous-malformation",
+      "title": "Cerebral cavernous malformation",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/capillary-telangiectasia-vs-ccm-v1.png"
+      ]
+    },
+    {
+      "slug": "cerebral-microbleeds",
+      "title": "Cerebral microbleeds：分布導向DDx",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cerebral-microbleeds-v1.png"
+      ]
+    },
+    {
+      "slug": "cerebral-proliferative-angiopathy",
+      "title": "CPA vs AVM",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cerebral-proliferative-angiopathy-v1.png"
+      ]
+    },
+    {
+      "slug": "cholesterol-granuloma-petrous-apex",
+      "title": "Petrous apex cholesterol granuloma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cholesterol-granuloma-petrous-apex-v1.png"
+      ]
+    },
+    {
+      "slug": "clippers",
+      "title": "CLIPPERS",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/clippers-v1.png"
+      ]
+    },
+    {
+      "slug": "cns-germinoma",
+      "title": "CNS germinoma：位置與 MRI",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cns-germinoma-v1.png"
+      ]
+    },
+    {
+      "slug": "corpus-callosum-agenesis-signs",
+      "title": "Corpus callosum agenesis：三個影像徵象",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/corpus-callosum-agenesis-signs-v1.png"
+      ]
+    },
+    {
+      "slug": "corpus-callosum-dysgenesis",
+      "title": "Corpus callosum dysgenesis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/corpus-callosum-dysgenesis-v1.png"
+      ]
+    },
+    {
+      "slug": "cpa-masses",
+      "title": "CPA masses：常見三者",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/cpa-masses-v2.png"
+      ]
+    },
+    {
+      "slug": "dandy-walker-malformation",
+      "title": "Dandy–Walker malformation",
+      "status": "hold-source-scope",
+      "label": "暫緩",
+      "images": []
+    },
+    {
+      "slug": "dural-avf",
+      "title": "Dural arteriovenous fistula",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/dural-avf-v1.png"
+      ]
+    },
+    {
+      "slug": "eac-exostoses",
+      "title": "外耳道骨性病灶：Exostoses vs osteoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/eac-exostoses-v1.png"
+      ]
+    },
+    {
+      "slug": "empty-sella",
+      "title": "Empty sella",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/empty-sella-v1.png"
+      ]
+    },
+    {
+      "slug": "ependymoma",
+      "title": "第四腦室 ependymoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/ependymoma-v2.png"
+      ]
+    },
+    {
+      "slug": "ev71-cns-complications",
+      "title": "EV71：Polio-like radiculomyelitis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/ev71-cns-complications-v1.png"
+      ]
+    },
+    {
+      "slug": "facial-fracture-complications",
+      "title": "眼眶外傷：SOFS vs orbital apex syndrome",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/facial-fracture-complications-v1.png"
+      ]
+    },
+    {
+      "slug": "facial-nerve-schwannoma",
+      "title": "Facial nerve schwannoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/facial-nerve-schwannoma-v1.png"
+      ]
+    },
+    {
+      "slug": "fahr-disease",
+      "title": "Primary familial brain calcification（舊稱Fahr disease）",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/fahr-disease-v3.png"
+      ]
+    },
+    {
+      "slug": "gbm-vs-pcnsl",
+      "title": "GBM vs PCNSL",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/gbm-vs-pcnsl-v1.png"
+      ]
+    },
+    {
+      "slug": "gbm",
+      "title": "Glioblastoma：典型 MRI",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/gbm-v2.png"
+      ]
+    },
+    {
+      "slug": "glomus-jugulare",
+      "title": "Jugular paraganglioma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/glomus-jugulare-v1.png"
+      ]
+    },
+    {
+      "slug": "glutaric-aciduria-type1",
+      "title": "Glutaric aciduria type 1",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/glutaric-aciduria-type1-v1.png"
+      ]
+    },
+    {
+      "slug": "head-melanoma-mri-signal",
+      "title": "Melanoma：Melanotic vs amelanotic",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/head-melanoma-mri-signal-v1.png"
+      ]
+    },
+    {
+      "slug": "hemangioblastoma",
+      "title": "Hemangioblastoma：囊與壁結節",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hemangioblastoma-v3.png"
+      ]
+    },
+    {
+      "slug": "hemichorea-hemiballism",
+      "title": "Diabetic striatopathy",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hemichorea-hemiballism-v2.png"
+      ]
+    },
+    {
+      "slug": "hemimegalencephaly",
+      "title": "Hemimegalencephaly",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hemimegalencephaly-v1.png"
+      ]
+    },
+    {
+      "slug": "hepatic-encephalopathy-manganese-deposition",
+      "title": "基底核T1高訊號：Manganese vs gadolinium",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hepatic-encephalopathy-manganese-deposition-v2.png"
+      ]
+    },
+    {
+      "slug": "hypothalamic-hamartoma",
+      "title": "Hypothalamic hamartoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hypothalamic-hamartoma-v2.png"
+      ]
+    },
+    {
+      "slug": "hypoxic-ischemic-encephalopathy",
+      "title": "HIE：分布與嚴重度",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/hypoxic-ischemic-encephalopathy-v1.png"
+      ]
+    },
+    {
+      "slug": "intraventricular-tumors",
+      "title": "腦室內腫瘤：年齡與位置 DDx",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/intraventricular-tumors-v1.png"
+      ]
+    },
+    {
+      "slug": "large-vestibular-aqueduct",
+      "title": "Large vestibular aqueduct",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/large-vestibular-aqueduct-v1.png"
+      ]
+    },
+    {
+      "slug": "lemierre-syndrome",
+      "title": "Lemierre syndrome",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/lemierre-syndrome-v1.png"
+      ]
+    },
+    {
+      "slug": "lipomyelomeningocele",
+      "title": "Lipomyelomeningocele vs lipomyelocele",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/lipomyelomeningocele-v2.png"
+      ]
+    },
+    {
+      "slug": "metachromatic-leukodystrophy",
+      "title": "Metachromatic leukodystrophy",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/metachromatic-leukodystrophy-v1.png"
+      ]
+    },
+    {
+      "slug": "methanol-toxicity",
+      "title": "Methanol toxicity",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/methanol-toxicity-v1.png"
+      ]
+    },
+    {
+      "slug": "moyamoya-disease",
+      "title": "Moyamoya disease",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/moyamoya-disease-v2.png"
+      ]
+    },
+    {
+      "slug": "mucopolysaccharidosis-imaging",
+      "title": "MPS：神經影像與脊椎",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/mucopolysaccharidosis-imaging-v1.png"
+      ]
+    },
+    {
+      "slug": "mucormycosis",
+      "title": "Rhino-orbito-cerebral mucormycosis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/mucormycosis-v2.png"
+      ]
+    },
+    {
+      "slug": "multinodular-vacuolating-neuronal-tumor",
+      "title": "MVNT：皮質下泡泡群",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/multinodular-vacuolating-neuronal-tumor-v2.png"
+      ]
+    },
+    {
+      "slug": "multiple-sclerosis-imaging",
+      "title": "Multiple sclerosis：影像辨識",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/multiple-sclerosis-imaging-v2.png"
+      ]
+    },
+    {
+      "slug": "neurocutaneous-melanosis",
+      "title": "Neurocutaneous melanosis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/neurocutaneous-melanosis-v2.png"
+      ]
+    },
+    {
+      "slug": "neurofibromatosis-type-1",
+      "title": "NF1：典型影像關聯",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/neurofibromatosis-type-1-v1.png"
+      ]
+    },
+    {
+      "slug": "normal-pressure-hydrocephalus",
+      "title": "NPH：DESH 影像組合",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/normal-pressure-hydrocephalus-v2.png"
+      ]
+    },
+    {
+      "slug": "npsle-imaging",
+      "title": "NPSLE：影像表現",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/npsle-imaging-v1.png"
+      ]
+    },
+    {
+      "slug": "optic-nerve-sheath-meningioma",
+      "title": "Optic nerve sheath meningioma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/optic-nerve-sheath-meningioma-v1.png"
+      ]
+    },
+    {
+      "slug": "otosclerosis",
+      "title": "Otosclerosis：Fenestral vs retrofenestral",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/otosclerosis-v1.png"
+      ]
+    },
+    {
+      "slug": "parathyroid-adenoma",
+      "title": "Parathyroid adenoma：US",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/parathyroid-adenoma-v1.png"
+      ]
+    },
+    {
+      "slug": "pelizaeus-merzbacher-disease",
+      "title": "Pelizaeus–Merzbacher disease",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/pelizaeus-merzbacher-disease-v1.png"
+      ]
+    },
+    {
+      "slug": "perimesencephalic-sah",
+      "title": "Perimesencephalic SAH pattern",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/perimesencephalic-sah-v1.png"
+      ]
+    },
+    {
+      "slug": "pilocytic-astrocytoma",
+      "title": "Pilocytic astrocytoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/pilocytic-astrocytoma-v1.png"
+      ]
+    },
+    {
+      "slug": "pituicytoma",
+      "title": "Pituicytoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/pituicytoma-v1.png"
+      ]
+    },
+    {
+      "slug": "pres",
+      "title": "PRES：典型影像與背景",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/pres-v1.png"
+      ]
+    },
+    {
+      "slug": "psp-imaging-signs",
+      "title": "PSP：中腦萎縮徵象",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/psp-imaging-signs-v2.png"
+      ]
+    },
+    {
+      "slug": "remote-cerebellar-hemorrhage",
+      "title": "Remote cerebellar hemorrhage",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/remote-cerebellar-hemorrhage-v1.png"
+      ]
+    },
+    {
+      "slug": "retinoblastoma",
+      "title": "Retinoblastoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/retinoblastoma-v1.png"
+      ]
+    },
+    {
+      "slug": "rhombencephalosynapsis",
+      "title": "Rhombencephalosynapsis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/rhombencephalosynapsis-v1.png"
+      ]
+    },
+    {
+      "slug": "ring-enhancing-ddx",
+      "title": "Ring-enhancing lesion — 常見 DDx",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/ring-enhancing-ddx-v1.png"
+      ]
+    },
+    {
+      "slug": "second-impact-syndrome",
+      "title": "Second-impact syndrome",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/second-impact-syndrome-v2.png"
+      ]
+    },
+    {
+      "slug": "skull-base-osteomyelitis",
+      "title": "Skull base osteomyelitis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/skull-base-osteomyelitis-v2.png"
+      ]
+    },
+    {
+      "slug": "solitary-fibrous-tumor-hemangiopericytoma",
+      "title": "Dural mass：SFT vs meningioma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/solitary-fibrous-tumor-hemangiopericytoma-v1.png"
+      ]
+    },
+    {
+      "slug": "spinal-avm",
+      "title": "Spinal dural AVF：MRI 線索",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/spinal-avm-v2.png"
+      ]
+    },
+    {
+      "slug": "spinal-cord-astrocytoma",
+      "title": "髓內腫瘤：Astrocytoma vs ependymoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/spinal-cord-astrocytoma-v1.png"
+      ]
+    },
+    {
+      "slug": "spinal-ewing-sarcoma",
+      "title": "Spinal Ewing sarcoma",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/spinal-ewing-sarcoma-v1.png"
+      ]
+    },
+    {
+      "slug": "spontaneous-skull-base-cephalocele",
+      "title": "Spontaneous skull-base cephalocele",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/spontaneous-skull-base-cephalocele-v1.png"
+      ]
+    },
+    {
+      "slug": "sturge-weber-syndrome",
+      "title": "Sturge–Weber：顱內表現",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/sturge-weber-syndrome-v1.png"
+      ]
+    },
+    {
+      "slug": "subacute-combined-degeneration",
+      "title": "Subacute combined degeneration",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/subacute-combined-degeneration-v1.png"
+      ]
+    },
+    {
+      "slug": "subdural-empyema",
+      "title": "Subdural empyema",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/subdural-empyema-v1.png"
+      ]
+    },
+    {
+      "slug": "superficial-siderosis",
+      "title": "Superficial siderosis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/superficial-siderosis-v1.png"
+      ]
+    },
+    {
+      "slug": "takayasu-arteritis",
+      "title": "Takayasu arteritis",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/takayasu-arteritis-v1.png"
+      ]
+    },
+    {
+      "slug": "temporal-bone-inflammatory",
+      "title": "外耳道病灶：常見 DDx",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/temporal-bone-inflammatory-v2.png"
+      ]
+    },
+    {
+      "slug": "tuberous-sclerosis",
+      "title": "TSC：中樞神經影像",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/tuberous-sclerosis-v3.png"
+      ]
+    },
+    {
+      "slug": "vertebrobasilar-dolichoectasia",
+      "title": "Vertebrobasilar dolichoectasia",
+      "status": "image-generated-needs-physician-review",
+      "label": "已有選定圖・待醫師覆核",
+      "images": [
+        "summary-graphics/images/vertebrobasilar-dolichoectasia-v1.png"
+      ]
+    }
+  ]
+}

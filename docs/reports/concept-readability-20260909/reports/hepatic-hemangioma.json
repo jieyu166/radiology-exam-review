@@ -1,0 +1,97 @@
+{
+  "id": "hepatic-hemangioma",
+  "source_sha256": "27efe49ecc25da92b3f8b4c3aafc1e08453e53493c08f62fc814c88a3178a901",
+  "draft": "vault/concept-rewrites/hepatic-hemangioma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看是否跟血池同步，再看填充方向",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看是否跟血池同步，再看填充方向／US：後方增強與慢流是兩個不同觀察",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀核心徵象（cross-modality hallmark）",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波（US／CEUS）",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "不典型型態與判讀陷阱（pitfalls）",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷（DDx）",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "核醫（problem-solving）",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原前言把「血池像水所以後方增強」當比喻，不能當完整超音波機轉。原正文無 halo 卻也列脂肪肝低回音暈，原 2022-264 又有相反 rim 描述，需回題圖與原來源核對。Giant 尺寸、flash-filling 尺寸及 pseudo-washout 時相亦有不同表述。典型模式近 100% 與 SPECT「確診」、sclerosed 常須切片都須限定；本次不新增侵入性處置建議。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 1,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "fnh"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看是否跟血池同步，再看填充方向／US：後方增強與慢流是兩個不同觀察",
+      "US：後方增強與慢流是兩個不同觀察；MRI：長 T2 與動態互相支持；不典型分四條路線；鑑別與 problem-solving；病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧",
+      "病程與處理先看是否真典型；待核對：典型與不典型措辭的內部界限；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

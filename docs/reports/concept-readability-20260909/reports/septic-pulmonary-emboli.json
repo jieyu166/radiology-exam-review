@@ -1,0 +1,52 @@
+{
+  "id": "septic-pulmonary-emboli",
+  "source_sha256": "3dcfd3770115766f4aad7c47820bbbd44725b8f0a5d35eef86001f78b92653ed",
+  "draft": "vault/concept-rewrites/septic-pulmonary-emboli.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "septic-pulmonary-emboli",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "血行與多階段時序"
+    },
+    {
+      "original_section": "判讀骨架（影像）",
+      "draft_destination": "原系列數據、halo及feeding vessel演進"
+    },
+    {
+      "original_section": "臨床來源（找「進血流的感染灶」）",
+      "draft_destination": "心內膜、導管、IJV與深部感染"
+    },
+    {
+      "original_section": "DDx（多發肺結節±空洞±暈徵）",
+      "draft_destination": "metastases、GPA、OP與病程限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原metastases大小較一致／同時到達、12週切點、gram-positive產氣機轉過度概括；未以其排除感染或惡性。",
+    "原feeding vessel常見度與其真正供血機轉需分開；原開頭因果口訣不能覆蓋後續MPR再解釋。",
+    "原[^4]為多review整合缺逐項來源，原2022題tree-in-bud／CTA大分支缺損也需回原文核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

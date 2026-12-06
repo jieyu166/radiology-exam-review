@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Hepatocellular adenoma：MRI 線索與例外
+Layout: Three simple signal-comparison cards without liver anatomy. HNF1A card: same circular lesion on in-phase and opposed-phase, latter visibly darker, labelled脂肪. Inflammatory card: pale T2-bright ring around lesion labelledatoll sign, no vascular ring. Hepatobiliary card: three small brightness options and caption多數偏低／部分等或高. Bottom diagnostic overlap line. No full subtype pie chart, prevalence, malignancy percentages, or treatment.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. HNF1A 失活型常有瀰漫脂肪，opposed-phase 可掉訊號。
+2. 發炎型可見 T2 高訊號與周邊 atoll sign。
+3. 多數 HCA 肝膽期偏低訊號，但部分亞型可呈等或高訊號。
+4. 不能單靠肝膽期亮度排除 HCA 或確定 FNH。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

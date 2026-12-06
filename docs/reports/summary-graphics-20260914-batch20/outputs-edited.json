@@ -1,0 +1,30 @@
+{
+  "gre-hemorrhage-detection": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-501ba564-1f45-4e12-aec9-f44aff3fb1e5.png",
+    "qa": "已刪除初稿錯誤的固定 90° RF 敘述，改為 RF 激發與梯度反轉；保留 blooming 與非血產物也可低訊號的限制。"
+  },
+  "atlantodental-interval": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-d57dcdfd-a7a6-480b-8b40-9c5748026387.png",
+    "qa": "已修正前後方被誤標為頭尾側的錯誤，改成三個量測端點示意；AADI／PADI 的端點文字與箭頭相符，不按解剖比例。"
+  },
+  "elbow-ossification-centers": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-4dffcbe9-49cc-4b97-99a4-37dabd4be9d3.png",
+    "qa": "已移除初稿不可靠的骨化中心位置插圖；六個英文名稱、CRITOE 順序及近似年齡保留，僅作時序記憶。"
+  },
+  "medial-meniscus-attachment": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-8c7bad79-b750-404f-9a20-f4a4bb29ef99.png",
+    "qa": "已刪除初稿中央腓骨側別錯誤的小圖；深層 MCL、淺層 MCL 與外側 FCL 的關係文字已讀回。"
+  },
+  "lateral-ankle-ligaments": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-925afb41-7a02-4864-85d1-bd331c38047a.png",
+    "qa": "已移除初稿錯誤的韌帶走向圖，改以腓骨與距骨前後部／跟骨的連結關係圖；不作精確起止點示範。"
+  },
+  "true-diverticulum": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-a0cee5cd-2b4b-4481-a2de-b1d4c30979a1.png",
+    "qa": "已移除初稿層次標線端點錯誤；真憩室全層與假憩室肌層缺口的核心比較保留，頁尾待覆核標示已補回。"
+  },
+  "normal-myelination-pattern": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-88b7fb78-b126-4b8d-a29e-7a3e85a3ec44.png",
+    "qa": "已刪除不可靠的腦部箭頭與假 MR 圖，改成一般成熟方向與 T1／T2 訊號趨勢；未採用原文互相矛盾的月齡描述。"
+  }
+}

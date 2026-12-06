@@ -1,0 +1,20 @@
+{
+  "id": "acute-cholecystitis",
+  "source_sha256": "c50c1fdc5a01062d9f6e4cfe9721681dafe3e03553b0a05b4825c576153bac85",
+  "draft": "vault/concept-rewrites/acute-cholecystitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原 footnotes、原題目與 Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary 與影像主體重複敘述整併"
+  ],
+  "uncertainties": [
+    "原文門檻及來源未逐項重新查證，疑義另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節改寫原影像表現、鑑別及臨床限制",
+    "保留原文不同門檻，不自行選定統一數字"
+  ]
+}

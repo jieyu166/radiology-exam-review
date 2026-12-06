@@ -1,0 +1,43 @@
+{
+  "id": "lymphangitic-carcinomatosis",
+  "source_sha256": "0ff910b54724e7ed209d928fcc2a4f1188996b1bd95e4e948deb5d1542270bfb",
+  "draft": "vault/concept-rewrites/lymphangitic-carcinomatosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lymphangitic-carcinomatosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "原發癌清單"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "淋巴網、串珠與鑑別"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "症狀、確認與治療背景"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿「不同於肺水腫」而保留肺結構的對照不精確：結構保留不能單獨排水腫。",
+    "原稿治療皆屬緩解性、整體存活短及腦腫瘤極少經淋巴轉移的概括，未逐項核對；需依原發癌、分期與治療背景限定。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

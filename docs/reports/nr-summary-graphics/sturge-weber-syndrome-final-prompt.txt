@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Sturge–Weber：顱內表現
+Print ONLY these facts verbatim:
+- 軟腦膜靜脈血管畸形。
+- 淺層皮質靜脈引流異常，深部髓質／室管膜下靜脈代償。
+- CT 可見 tram-track 迴旋狀鈣化。
+- 患側腦萎縮、脈絡叢增大。
+- 可見軟腦膜強化。
+Composition: Use three independent conceptual close-ups of cerebral cortex: leptomeningeal surface vessels, cortical gyriform paired white tram-track deposits, and enlarged choroid plexus inside a small ventricle pocket. Caption 分區示意（非同一切面）. Do not place CP outside ventricle or decorate with whole-brain false anatomy. Five exact cards, venous drainage supplied text only.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

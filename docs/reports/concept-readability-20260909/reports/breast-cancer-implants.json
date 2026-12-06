@@ -1,0 +1,19 @@
+{
+  "id": "breast-cancer-implants",
+  "source_sha256": "2235e6c8ed4f123b563a2851e3ad4a2e7bc2e96eeee401a69b32d74cba9970db",
+  "draft": "vault/concept-rewrites/breast-cancer-implants.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "遮蔽推遲診斷的因果簡化、破裂徵象絕對句與BIA-ALCL檢驗規格待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "54例全部分母/比例、植入物材質位置、Eklund、全部破裂與晚發病變保留"
+  ]
+}

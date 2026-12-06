@@ -1,0 +1,65 @@
+{
+  "id": "klatskin-tumor",
+  "source_sha256": "3c1832c17dbbafcfc2b8845a0261b2dc6d2395168358fc1eebb09c10769c4873",
+  "draft": "vault/concept-rewrites/klatskin-tumor.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用擴張在哪一側找阻塞高度",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先用擴張在哪一側找阻塞高度／找到肝門後，再看腫瘤沿哪裡走",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "找到肝門後，再看腫瘤沿哪裡走；可切除性需要超越一個膽管狹窄；與遠端阻塞和良性肝門狹窄分開比較；待核對：定位特徵與癌別排名的分母；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "與遠端阻塞和良性肝門狹窄分開比較；待核對：定位特徵與癌別排名的分母；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "肝內擴張／肝外正常是原典型定位，不是只屬 Klatskin 的專屬診斷。原「perihilar 是最常見解剖亞型、屬肝膽第二常見惡性腫瘤」混接亞型與整體膽管癌排名，需核分母。Bismuth–Corlette 與生長型態亦需分開；原來源完整影像及治療條件本次未重新核實。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先用擴張在哪一側找阻塞高度／找到肝門後，再看腫瘤沿哪裡走",
+      "找到肝門後，再看腫瘤沿哪裡走；可切除性需要超越一個膽管狹窄；與遠端阻塞和良性肝門狹窄分開比較；待核對：定位特徵與癌別排名的分母；回顧",
+      "與遠端阻塞和良性肝門狹窄分開比較；待核對：定位特徵與癌別排名的分母；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

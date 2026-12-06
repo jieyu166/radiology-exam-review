@@ -1,0 +1,68 @@
+{
+  "id": "pulmonary-amyloidosis",
+  "source_sha256": "8885652f52e1ac83d5f8fd620e2f78e5482346ee88a5b7e03de6a2f79b413c5f",
+  "draft": "vault/concept-rewrites/pulmonary-amyloidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-amyloidosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "分布先於名稱的路線"
+    },
+    {
+      "original_section": "病理與型別",
+      "draft_destination": "錯摺蛋白、AL／AA／ATTR"
+    },
+    {
+      "original_section": "胸部影像表現",
+      "draft_destination": "三分布分步比較"
+    },
+    {
+      "original_section": "Nodular parenchymal（AL）",
+      "draft_destination": "局部結節、鈣化與病程"
+    },
+    {
+      "original_section": "Tracheobronchial",
+      "draft_destination": "環形氣道壁與後膜壁DDx"
+    },
+    {
+      "original_section": "Diffuse alveolar-septal",
+      "draft_destination": "間質分布與systemic AL"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "型別、分布與原矛盾"
+    },
+    {
+      "original_section": "圖示參考",
+      "draft_destination": "原PDF與圖號原樣保留"
+    },
+    {
+      "original_section": "心臟＋氣管影像特徵（2018-185）",
+      "draft_destination": "心臟LGE與氣道主張待核對，原區另保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原末段「通常沒有長段tracheal stenosis／thickening」與前述tracheobronchial amyloidosis矛盾，需核對題目否定項及來源語境；原段完整保留，不當已確認結論。",
+    "原ATTR列於hereditary例子，不能等同全部ATTR皆遺傳；原AL美國最常見systemic類型亦需確認來源年代與統計範圍。",
+    "原PDF wikilink若不存在屬繼承的缺檔，本輪不新增／下載；原約三分之一與題目30–50%鈣化比例保留差異。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

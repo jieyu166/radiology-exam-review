@@ -1,0 +1,44 @@
+{
+  "id": "coronary-allograft-vasculopathy",
+  "source_sha256": "68521209160f303485e64d2d2003763cdbe2ef7b9cdee5b561ee0798034dab9b",
+  "draft": "vault/concept-rewrites/coronary-allograft-vasculopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "coronary-allograft-vasculopathy",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀及第一步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀、第二步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "整合兩次去神經化與監測敘述，將CAC限制獨立。"
+  ],
+  "uncertainties": [
+    "原遠端往近端、外徑不變、CAV對一般鈣化斑塊及每年ICA＋IVUS固定監測均需核對範圍；原「無症狀心衰」不能代替無症狀缺血。CAC NPV限定該研究族群，不能普遍套用。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "image_sha256": "351d446958f6842b381f72d4857c887fd626d13a1fd9660d96a7dee846d9f1f1",
+  "source_before_sha256": "b42317247e10c03bcea9414f2a646d76236073e3c33f6fa6b41a60995ba31fd5",
+  "source_after_sha256": "5da6e6aa19e417edc2307757a60c515f96a84a10d0b2e4a7df0cff6970af996f",
+  "image_decode_passed": true,
+  "old_image_preserved": true,
+  "old_versions_preserved": true,
+  "medical_text_unchanged": true,
+  "asset_current": "local-351d446958f6",
+  "errors": 0,
+  "published": false
+}

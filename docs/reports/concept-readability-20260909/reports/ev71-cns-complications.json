@@ -1,0 +1,35 @@
+{
+  "id": "ev71-cns-complications",
+  "source_sha256": "c4eeffc90e2cdf80d9bc8e8a19ab82ab324052c6bbc832c3d62f4a095c0e7c55",
+  "draft": "vault/concept-rewrites/ev71-cns-complications.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "前角同側及腦幹部位集中"
+  ],
+  "uncertainties": [
+    "同側不能推絕不能雙側",
+    "listeria非病毒分類錯",
+    "最致命與部位預後族群",
+    "IVIGmilrinone臨床階段與舊疫苗時效"
+  ],
+  "coverage_notes": [
+    "前角根部全部影像 → 第一節",
+    "所有腦部部位訊號增強預後 → 第二節",
+    "HFMD所有臨床病毒檢體/DDx → 第三節",
+    "1997三疫苗與兩治療 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

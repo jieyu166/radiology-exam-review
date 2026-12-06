@@ -1,0 +1,31 @@
+{
+  "id": "scrotal-trauma",
+  "source_sha256": "d4450b4c4345c79ff3cd75d874f2b822dbe9a8742cf79df088ba74902de8152b",
+  "draft": "vault/concept-rewrites/scrotal-trauma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "原TRUE/FALSE與醫師D更正並存",
+    "fracture白膜條件矛盾",
+    "95%與10–15%分母及2項規則待查",
+    "附睪扭轉及白膜最強用詞待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "要學會的不是「有沒有受傷」，而是受傷在哪一層",
+    "從機轉走到損傷名稱",
+    "US 先做好比較，再判斷異常",
+    "血腫、hematocele 與腫瘤為什麼要分開？",
+    "若陰囊內找不到睪丸，記得檢查位置",
+    "臨床時效：數字背後是儘速評估，不是等待",
+    "題目更正與名詞疑義，分開保留",
+    "回顧"
+  ]
+}

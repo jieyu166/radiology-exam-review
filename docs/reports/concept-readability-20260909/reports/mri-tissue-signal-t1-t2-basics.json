@@ -1,0 +1,80 @@
+{
+  "id": "mri-tissue-signal-t1-t2-basics",
+  "source_sha256": "c50e830c71abc5bd16a28b2b2c09110ab1c33a0752346ee7947dcfed53be4d71",
+  "draft": "vault/concept-rewrites/mri-tissue-signal-t1-t2-basics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "亮之前，先問是T1還是T2加權",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "亮之前，先問是T1還是T2加權／TR與TE選出不同的回復差異",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像診斷",
+      "destination": "TR與TE選出不同的回復差異；T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "T1 weighted image（T1WI）",
+      "destination": "TR與TE選出不同的回復差異；T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "T2 weighted image（T2WI）",
+      "destination": "TR與TE選出不同的回復差異；T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "TR與TE選出不同的回復差異；T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "短TR／TE與長TR／TE的簡表以原SE框架為主，不直接套所有GRE或抑制序列。蛋白性液體T2「常亮」及金屬／鈣一律T1高都需要濃度、化學形態與序列條件；原清單是可能原因，不是每種沉積的必然訊號。本次未逐項另查來源。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "亮之前，先問是T1還是T2加權／TR與TE選出不同的回復差異",
+      "TR與TE選出不同的回復差異；T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧",
+      "T1高訊號不是脂肪的專屬；待核對：序列與濃度決定例外；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

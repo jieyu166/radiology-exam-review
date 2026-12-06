@@ -1,0 +1,38 @@
+{
+  "id": "ct-venography",
+  "source_sha256": "2c9ec8af17a55104039447edfedc2ecb80f7f8d89844dda944127505c1b53312",
+  "draft": "vault/concept-rewrites/ct-venography.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "CTV優勢與flow陷阱並列澄清",
+    "技術數字集中"
+  ],
+  "uncertainties": [
+    "TOF相位措辭與CTV無流動影響絕對化",
+    "protocol及效能不同分母",
+    "PMC/DOI書目可能混接及慢性段缺引用",
+    "脫水高Hct與假缺損混用",
+    "壓迫解剖與症候群不同"
+  ],
+  "coverage_notes": [
+    "全部優勢/取捨 → 開頭",
+    "全部模式部位劑量速度秒分鐘含30–210 → 表",
+    "全部急慢性/解剖 → 第二節",
+    "所有腦竇徵象數字正常變異 → 第三節",
+    "所有mixing時相beam/心輸出陷阱 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

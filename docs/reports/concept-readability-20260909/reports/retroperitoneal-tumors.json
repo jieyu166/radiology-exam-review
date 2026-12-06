@@ -1,0 +1,24 @@
+{
+  "id": "retroperitoneal-tumors",
+  "source_sha256": "93a28dfdc9c847628cc03a1a5863577b165560c8edae1aae46b9239e2043e588",
+  "draft": "vault/concept-rewrites/retroperitoneal-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原來源警示"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文過度概括、分母／物件及治療條件待核已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 先回答來源，才有正確鑑別清單",
+    "2. 脂肪確認後，還要找非脂肪成分",
+    "3. Myelolipoma的良性定位與其他含脂病灶分開",
+    "4. 少脂大腫塊，報告先把範圍說完整",
+    "覆核範圍"
+  ]
+}

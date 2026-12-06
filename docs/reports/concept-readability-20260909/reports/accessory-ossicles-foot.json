@@ -1,0 +1,32 @@
+{
+  "id": "accessory-ossicles-foot",
+  "source_sha256": "90f10da03a3b5527833f0cd8c0a03dc4936eb3b85b59ab1f5476f8b70d9967ca",
+  "draft": "vault/concept-rewrites/accessory-ossicles-foot.md",
+  "status": "needs-physician-review",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "四種副骨位置與症狀整併成導航表",
+    "trigonum與FHL在Summary/判讀/解剖重複部分整併"
+  ],
+  "uncertainties": [],
+  "coverage_notes": [
+    "開頭與Summary全部位置／症狀／type II→位置表",
+    "影像骨折vs副骨、trigonum/Steida/FHL、navicular、peroneum、進階工具→三步判讀",
+    "臨床5點全部→臨床段",
+    "原引用25%保留且標原來源紀錄；所有footnotes及題目、圖與Dataview原樣保留",
+    "Dataview原 [[accessory-ossicles-foot]] 未rebasing，依root指示保留查詢語意；非正文導航"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Giant gastric folds：重點鑑別
+Print EXACTLY these facts, preserve qualifiers:
+Scirrhous carcinoma：瀰漫浸潤，胃壁僵硬、擴張度下降。
+Lymphoma：胃壁可明顯增厚，但通常仍可擴張。
+Ménétrier disease：胃體與胃底巨大皺襞，胃竇相對保留。
+外觀可重疊；需結合內視鏡、病理與臨床。
+Composition: Three comparison columns, each simple abstract gastric cross-section. First thick rigid narrow stomach, second thick wall with capacious lumen, third enlarged folds in upper body/fundus and relatively spared distal antrum. Labels are the exact fact sentences only. Bottom fourth fact. No extra DDx. Do not print this composition instruction.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

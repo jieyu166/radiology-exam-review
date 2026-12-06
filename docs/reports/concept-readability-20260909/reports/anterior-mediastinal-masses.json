@@ -1,0 +1,52 @@
+{
+  "id": "anterior-mediastinal-masses",
+  "source_sha256": "082cc06b5efa1ef9855a86bcfba7fc4a1d873748bb1a122f9b7ea37f6ca20180",
+  "draft": "vault/concept-rewrites/anterior-mediastinal-masses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "anterior-mediastinal-masses",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第一、二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "Cardiophrenic angle（心膈角）好發病灶（2018-416）",
+      "draft_destination": "第四步重寫；原區塊仍保留於來源後以維持原題目前後文"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "4T 的 Summary 與詳細影像整併表格；神經源性定位只解釋一次，心膈角獨立講解。"
+  ],
+  "uncertainties": [
+    "原稿以單一 [^3] 支持 40 歲、thymoma 合併 MG 三至四成、goiter「顯影明顯延遲」等細節；本輪未核對各主張直接支持位置與適用條件，保留數字和原措辭供覆核。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

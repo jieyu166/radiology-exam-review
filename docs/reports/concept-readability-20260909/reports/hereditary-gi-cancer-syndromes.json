@@ -1,0 +1,70 @@
+{
+  "id": "hereditary-gi-cancer-syndromes",
+  "source_sha256": "e8916b04bb2d890a3c86990df3b5126d167295b4b2c4216d474006411ad168c9",
+  "draft": "vault/concept-rewrites/hereditary-gi-cancer-syndromes.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看是哪一種遺傳背景，再決定要找哪些病灶",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看是哪一種遺傳背景，再決定要找哪些病灶／Lynch：先抓大腸與子宮內膜這兩條主線",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "Lynch：先抓大腸與子宮內膜這兩條主線；瘜肉型態與腸外表現幫忙分類；監測工具與確診後分期分開讀；待核對：舊版監測與來源範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "監測工具與確診後分期分開讀；待核對：舊版監測與來源範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "每年經陰道 US ± 切片能否作為 Lynch 卵巢／子宮內膜癌的通用篩檢建議，必須查當前證據，不能僅沿用舊題。將 HDGC 一併列為胰臟 MRI／EUS 監測對象也需確認適應情境。原來源已指出 2015;35:1031- 頁碼存疑，部分 Radiopaedia 只有 snippet／403；近 100% FAP 風險應保留原始族群與治療背景。2019 RG 作者與頁數更正紀錄照原腳註保留，本次未重新認證全文。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看是哪一種遺傳背景，再決定要找哪些病灶／Lynch：先抓大腸與子宮內膜這兩條主線",
+      "Lynch：先抓大腸與子宮內膜這兩條主線；瘜肉型態與腸外表現幫忙分類；監測工具與確診後分期分開讀；待核對：舊版監測與來源範圍；回顧",
+      "監測工具與確診後分期分開讀；待核對：舊版監測與來源範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

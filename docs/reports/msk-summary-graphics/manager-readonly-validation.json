@@ -1,0 +1,63 @@
+{
+  "selected_images": 119,
+  "MSK_assets_in_catalog": 115,
+  "selected_images_listed": true,
+  "image_responses": [
+    {
+      "path": "vault/summary-graphics/images/abd-desmoid-tumor-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/abd-peripheral-nerve-sheath-tumor-mri-signs-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/msk-crmo-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/msk-hemorrhagic-mass-vs-hematoma-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/msk-nf1-dystrophic-scoliosis-v2.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/msk-rheumatoid-arthritis-imaging-v2.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/msk-tuberculous-osteomyelitis-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/spinal-cord-astrocytoma-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/spinal-ewing-sarcoma-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    }
+  ],
+  "mutations": 0,
+  "browser_ui_tested": false
+}

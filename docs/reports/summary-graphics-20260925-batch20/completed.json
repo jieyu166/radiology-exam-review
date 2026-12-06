@@ -1,0 +1,262 @@
+[
+  {
+    "id": "accessory-cardiac-bronchus",
+    "image": "vault/summary-graphics/images/batch20-20260925-accessory-cardiac-bronchus-v1.png",
+    "sha256": "020ba0424bc0d40f551c93370d98bb332043a6bcef28a5e7a0e63e6a53a66676",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-accessory-cardiac-bronchus-v1.md",
+    "asset": "asset-b47048c58bf93b2a",
+    "source_sha256": "c06c966913ea099b4c9d3fa2b3edb68768e6e724694c927ce8540a7fbb54906c",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "acute-pyelonephritis-imaging",
+    "image": "vault/summary-graphics/images/batch20-20260925-acute-pyelonephritis-imaging-v1.png",
+    "sha256": "cba36d0fe5ccca84ae2b0ee07af51571c3010789447cb3f5a497f057f4963707",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-acute-pyelonephritis-imaging-v1.md",
+    "asset": "asset-494218f5563f6a0f",
+    "source_sha256": "aa85690dd67c2d72125e4c0076a0716d342ed2d34e5ec11d18fb788a3454671c",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "adnexal-torsion",
+    "image": "vault/summary-graphics/images/batch20-20260925-adnexal-torsion-v1.png",
+    "sha256": "7967917c423a3cc1e177ceba32c4eb6893d27481bb48ba0c837cf12287eaa54c",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-adnexal-torsion-v1.md",
+    "asset": "asset-373e950c410768e9",
+    "source_sha256": "f9256fe8f4f968a7e26937c84f6d156b29add69d0e10d5e958ab57c6d34c27ba",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "air-trapping",
+    "image": "vault/summary-graphics/images/batch20-20260925-air-trapping-v1.png",
+    "sha256": "be604930e19cb7ac962d1745d54a6a418e043033cac67968f9d3d20fc810910f",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-air-trapping-v1.md",
+    "asset": "asset-41de08da11d28e76",
+    "source_sha256": "b102a70e53e1e093b4bee3c60de3f3719223580f326c8c861b0fc2fe7a31a161",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "anterior-mediastinum-masses",
+    "image": "vault/summary-graphics/images/batch20-20260925-anterior-mediastinum-masses-v1.png",
+    "sha256": "524e9afaf5e623f7eda0f1d5f56f03071ba14af0efdeb48ba17e310074d4b32b",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-anterior-mediastinum-masses-v1.md",
+    "asset": "asset-9d913cfa070144cc",
+    "source_sha256": "531fe937c0ab04420649a383209ade348b5afacf7a7ee8931e06d1d4e2e0a653",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "autoimmune-encephalitis",
+    "image": "vault/summary-graphics/images/batch20-20260925-autoimmune-encephalitis-v1.png",
+    "sha256": "5ee2a5c814579b0d81ce8e96528cde7b8f78684f70530184f2a5dba386b10589",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-autoimmune-encephalitis-v1.md",
+    "asset": "asset-9b19e19b79f5038f",
+    "source_sha256": "d70a103c30e2e9d7e08da24c47e779f5ada8e5e0b960aa4fa4cc2e74b8c3f106",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "basal-ganglia-t1-shortening",
+    "image": "vault/summary-graphics/images/batch20-20260925-basal-ganglia-t1-shortening-v1.png",
+    "sha256": "f0948215731dab912e5e7cd408420e1cd08ff2156c99580eda811a685cb80573",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-basal-ganglia-t1-shortening-v1.md",
+    "asset": "asset-1964535375473b0c",
+    "source_sha256": "b8fe954d4c964ef5d4f1dc1643d65677b61edb28e2594e26c7ba2c9252a55f95",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "dandy-walker-malformation",
+    "image": "vault/summary-graphics/images/batch20-20260925-dandy-walker-malformation-v1.png",
+    "sha256": "ec820e17f5162992c113ebeffa2735c69c22055722a91ab4cbdb72970b6c8a44",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-dandy-walker-malformation-v1.md",
+    "asset": "asset-67c6a8f9b06549e6",
+    "source_sha256": "beb654dd5362fe1e5ac478733d00421bfe527880b82ae968601995ee14ba1f8d",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "renal-aml-tuberous-sclerosis",
+    "image": "vault/summary-graphics/images/batch20-20260925-renal-aml-tuberous-sclerosis-v1.png",
+    "sha256": "b2af318fb614d0aa5586fe2720ce19b348f3cbe073f4cb50a1a19b8325d59c80",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-renal-aml-tuberous-sclerosis-v1.md",
+    "asset": "asset-40cb011bbd24f2ea",
+    "source_sha256": "269ce662adaca01af44e6d46a9dcfe3574b2389212fd9d7081a640e03658cf06",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "renal-lymphoma-imaging",
+    "image": "vault/summary-graphics/images/batch20-20260925-renal-lymphoma-imaging-v1.png",
+    "sha256": "2eb88b211be9a0610ce5c90b0ec66ec63839eebd40899182b64d149692475ad4",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-renal-lymphoma-imaging-v1.md",
+    "asset": "asset-f2f5f7697ca53696",
+    "source_sha256": "5cce461bb0ce0676a71bf19ff0e643d14a8333f33b7e15a6d41568e44df96c66",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "peritoneal-lymphoma",
+    "image": "vault/summary-graphics/images/batch20-20260925-peritoneal-lymphoma-v1.png",
+    "sha256": "ee5908837e929527cfa17da6d30631fda87e76734661dc8cf6fc62a4f853b75f",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-peritoneal-lymphoma-v1.md",
+    "asset": "asset-d088fded7969cf8e",
+    "source_sha256": "240d0a0f4bccfc52c66a613e8cc56a0b0946b5e28dfbb6e09c047cde7382d527",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "thymoma",
+    "image": "vault/summary-graphics/images/batch20-20260925-thymoma-v1.png",
+    "sha256": "ec3c7f1eca4c77f8fd8cdf41af44dc2037135f23be58be387c9a6ec7dcae16de",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-thymoma-v1.md",
+    "asset": "asset-0800d8810113c506",
+    "source_sha256": "15632da6d9e66d09ba038ba22c7765fdd5331964efea2fd7d046e298faa67e54",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "pulmonary-ossification",
+    "image": "vault/summary-graphics/images/batch20-20260925-pulmonary-ossification-v1.png",
+    "sha256": "2206bea2b0575849dfa700aac30a088effc2018d9c556219f2fdf1418d2a4747",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-pulmonary-ossification-v1.md",
+    "asset": "asset-19d8c315777297a3",
+    "source_sha256": "cddc4f62cb9b633ae9052e5bb9ef15ca1f9d8221463aba1da3e0827547dd904a",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "silhouette-sign",
+    "image": "vault/summary-graphics/images/batch20-20260925-silhouette-sign-v1.png",
+    "sha256": "47aac61fc1cc9d261fd48edaad6bf012b4a78e8784e0cfc24fe2244869f604b0",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-silhouette-sign-v1.md",
+    "asset": "asset-ca45551bfb245edc",
+    "source_sha256": "235a70b235859b940d1534773247c30e347ee6bf7d3ce7a931ff81ade7f565ca",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "pyloric-stenosis",
+    "image": "vault/summary-graphics/images/batch20-20260925-pyloric-stenosis-v1.png",
+    "sha256": "ad3b8d739009a1c8bb7bf144d18291d3a974b171156c4f5c22f7d69b5ba0e000",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-pyloric-stenosis-v1.md",
+    "asset": "asset-56f557cc1842737f",
+    "source_sha256": "9acb71e3db591debe0cf7511d350709bde72c32cefe587b40206b039ba45892c",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "perilymphatic-nodules-lung",
+    "image": "vault/summary-graphics/images/batch20-20260925-perilymphatic-nodules-lung-v1.png",
+    "sha256": "e25bcb2f5e7feb4f856b2772b06e267728896af3e3b24c51bd6b50c7ce4d9e73",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-perilymphatic-nodules-lung-v1.md",
+    "asset": "asset-75502d6d49eab042",
+    "source_sha256": "b5a232185f248a456ff6c5df4adbfe3eb567790512502ab1da4d49b7b8fa6251",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "rib-congenital-anomalies",
+    "image": "vault/summary-graphics/images/batch20-20260925-rib-congenital-anomalies-v1.png",
+    "sha256": "a4591c5e3a84fe09f323347930850dcc377da616eee9d84027c5472a551f0eca",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-rib-congenital-anomalies-v1.md",
+    "asset": "asset-a39c0a0915a75162",
+    "source_sha256": "39d732dee2a7b027ff11899eab96cde50026c5ac12b07d60e909995cb1811e61",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "brain-herniation-syndromes",
+    "image": "vault/summary-graphics/images/batch20-20260925-brain-herniation-syndromes-v1.png",
+    "sha256": "bda231345fb19fcba767df5f82ff1f7992f2559a2f4eddcabe77a6e420280f92",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-brain-herniation-syndromes-v1.md",
+    "asset": "asset-734fe45607d84701",
+    "source_sha256": "8971e64c7808885cbdf8d926f1e2ca063b25da32af2bfa97bf441faf3becdaa4",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "temporal-bone-fracture",
+    "image": "vault/summary-graphics/images/batch20-20260925-temporal-bone-fracture-v1.png",
+    "sha256": "5859bd2c15e6e78006d4e34b4f83281f76f9103e408c64e3856090c84b096184",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-temporal-bone-fracture-v1.md",
+    "asset": "asset-0a071beeb2885f70",
+    "source_sha256": "3dbea90af317a29b85ade1827f522dd5e1b0f97ebe59626353c2e4635e4bdd91",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "spontaneous-abdominal-hemorrhage",
+    "image": "vault/summary-graphics/images/batch20-20260925-spontaneous-abdominal-hemorrhage-v1.png",
+    "sha256": "15d936a6506d9f7ae33917741e5d8fc35e9ffb99089935a4484bc331bf160c11",
+    "size": [
+      1672,
+      941
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20-20260925-spontaneous-abdominal-hemorrhage-v1.md",
+    "asset": "asset-bfb3778877f9f8a0",
+    "source_sha256": "e369a53028b05414f8c3605416f7f2fe8a3bb54e2514fec8bc06f1badd5bfda4",
+    "status": "needs-physician-review"
+  }
+]

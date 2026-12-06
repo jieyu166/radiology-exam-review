@@ -1,0 +1,46 @@
+{
+  "id": "cad-rads",
+  "source_sha256": "23ff34d0711bade6e7c1919a812da66a2a619fca66a98beecd6f3bcf39fa0039",
+  "draft": "vault/concept-rewrites/cad-rads.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cad-rads",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "數字/字母/ACS對照各一次說明，全部舊版數值保留並標版本，避免重複清單冒充教學。"
+  ],
+  "uncertainties": [
+    "原稿4A僅寫單支，LM門檻>50%，三血管正文≥70%但2018-437題解>70%；需核對2016原表完整支數與邊界，不自行修正原題。",
+    "原稿「見正性重塑等便標V」沒有特徵數目規則，N的category／modifier使用也未展開；原樣保留特徵但不當作完整操作規範。",
+    "全文來源2016，原稿未區分後續版本；本草稿明確標2016考題版，若作現行臨床報告需另行查證新版，沒有假稱已更新。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

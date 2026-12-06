@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Calcific tendinitis｜鈣化性肌腱炎
+Print these exact fact sentences with their qualifiers:
+肩部常見於 rotator cuff，尤其 supraspinatus
+X 光：肌腱鈣化可緻密，吸收期可較模糊
+MRI：鈣化低訊號，周圍水腫可呈 T2 高訊號
+MRI 發炎外觀可明顯；需對照 X 光或 US 鈣化
+Composition: Four simple tendon-focused cards. Local humeral-head/supraspinatus insertion crop with tiny deposit IN tendon above greater tuberosity. Isolated dense deposit versus fluffy edges in tendon. Conceptual dark calcium focus with surrounding colored edema, explicitly no fake MRI. Last paired modality icons to crosscheck deposit. No treatments or needle interventions.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

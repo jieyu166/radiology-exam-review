@@ -1,0 +1,22 @@
+{
+  "id": "angiography-standing-wave",
+  "source_sha256": "ba98c1967ecb769393e8b56614142a01813f7f612573ac039ffaf9b9eeb370ad",
+  "draft": "vault/concept-rewrites/angiography-standing-wave.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複句合併"
+  ],
+  "uncertainties": [
+    "原文研究族群或機轉/處置之適用性另列"
+  ],
+  "new_sources": [
+    "PMID33661157/7876008 abstracts read in Chrome"
+  ],
+  "coverage_notes": [
+    "完整原主張逐節保留或入待核對區",
+    "standing wave新檢索更新來源不足聲明；其他無新增醫學來源"
+  ]
+}

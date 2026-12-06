@@ -1,0 +1,70 @@
+{
+  "id": "hepatic-hydatid-cyst",
+  "source_sha256": "fb164f9de3ee3196d58d345db20d1166708ce683bee39a518d6ce0b1c5166060",
+  "draft": "vault/concept-rewrites/hepatic-hydatid-cyst.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先認出母子囊與內膜，再談活動性",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先認出母子囊與內膜，再談活動性／原 US 分型：保留 CE3 的兩種外觀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "原 US 分型：保留 CE3 的兩種外觀；結構如何連到其他模態；破裂分型決定要找的範圍；暴露、症狀與處理保留適用條件；待核對：CE3、鈣化與介入不能一行決定；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "暴露、症狀與處理保留適用條件；待核對：CE3、鈣化與介入不能一行決定；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原簡表 CE3 一概過渡，須核對 CE3a／3b 的活動性及處理差異；看到子囊也不能只屬 CE2。完整鈣化與非活性的關係、子囊自由漂移、高達 60% 多發及破裂百分比均需限定來源。原穿刺相對禁忌與 PAIR 並列，需完整選案、膽道交通及防溢漏條件，不能由分型直接給穿刺指令。來源本次未重讀，歷史名稱完整保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先認出母子囊與內膜，再談活動性／原 US 分型：保留 CE3 的兩種外觀",
+      "原 US 分型：保留 CE3 的兩種外觀；結構如何連到其他模態；破裂分型決定要找的範圍；暴露、症狀與處理保留適用條件；待核對：CE3、鈣化與介入不能一行決定；回顧",
+      "暴露、症狀與處理保留適用條件；待核對：CE3、鈣化與介入不能一行決定；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

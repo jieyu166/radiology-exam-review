@@ -1,0 +1,34 @@
+{
+  "id": "siderotic-nodules-liver",
+  "source_sha256": "ff55958ee425b1c48628cc5d6d37fd3e0b1300ab1c8f046b270fcd148c46e0ee",
+  "draft": "vault/concept-rewrites/siderotic-nodules-liver.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註定義",
+    "原題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床重點依教學路線整併"
+  ],
+  "uncertainties": [
+    "含鐵再生結節不等同高級不良增生或必然癌變",
+    "RG兩篇來源不同及2009電子出版2010卷期"
+  ],
+  "new_sources": [
+    {
+      "pmid": "19901085",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19901085/",
+      "access": "PubMed search abstract and metadata",
+      "scope": "2010 volume versus 2009 electronic date; not full text"
+    }
+  ],
+  "coverage_notes": [
+    "肝結節在 T2 很暗，這個「暗」代表什麼？",
+    "第一步：把鐵沉積與訊號減損連起來",
+    "第二步：先問背景肝是否也很暗",
+    "第三步：T2 低訊號的鑑別不只一項",
+    "第四步：找結節裡是否有不同的部分",
+    "臨床意義與不能過度延伸的地方",
+    "來源與回顧"
+  ]
+}

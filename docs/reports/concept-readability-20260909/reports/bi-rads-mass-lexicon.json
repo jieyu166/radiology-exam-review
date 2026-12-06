@@ -1,0 +1,20 @@
+{
+  "id": "bi-rads-mass-lexicon",
+  "source_sha256": "61cd9589a2392762dde62bfd6d0a1dd2043de18cfae11bd8f7c269240681e701",
+  "draft": "vault/concept-rewrites/bi-rads-mass-lexicon.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview與圖片"
+  ],
+  "merged_repetitions": [
+    "Summary與判讀重點重複整併"
+  ],
+  "uncertainties": [
+    "obscured與真正可疑margin不同；原任一詞自動升級說法待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "保留三軸、US對應、研究κ/PPV、相關特徵與circumscribed癌例",
+    "主體全篇教學式重寫；歷史來源不冒稱新查證"
+  ]
+}

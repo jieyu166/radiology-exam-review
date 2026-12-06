@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "cerebral-proliferative-angiopathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2404,
+      "draft_characters": 2308,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cerebral-pseudoaneurysm",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1854,
+      "draft_characters": 1741,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cerebral-venous-system",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5958,
+      "draft_characters": 4234,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "cerebral-venous-thrombosis-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1021,
+      "draft_characters": 1365,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "cerebrovascular-malformations",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4238,
+      "draft_characters": 3401,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "cervical-nerve-root-dermatome",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1967,
+      "draft_characters": 2115,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cervical-radiculopathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 766,
+      "draft_characters": 1097,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "cervical-spine-fracture-stability",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2706,
+      "draft_characters": 2632,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "charcot-arthropathy-foot",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4500,
+      "draft_characters": 4084,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "chemical-shift-artifact",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6161,
+      "draft_characters": 5932,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "chemical-shift-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3292,
+      "draft_characters": 2900,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "chest-wall-malignancy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1773,
+      "draft_characters": 1762,
+      "footnote_definitions": 1
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

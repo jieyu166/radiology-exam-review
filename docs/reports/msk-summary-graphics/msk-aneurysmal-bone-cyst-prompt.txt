@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Aneurysmal bone cyst｜ABC
+Print these exact fact sentences with their qualifiers:
+常見於年輕族群；長骨幹骺端好發
+偏心、膨脹性溶骨病灶，可有薄硬化緣
+MRI：fluid–fluid levels，並非 ABC 專屬
+厚結節強化或軟組織腫塊：留意 telangiectatic osteosarcoma
+Composition: Four cards. Long bone location map highlights metaphysis but no physis crossing rule. Enlarged eccentric expanded cyst with thin shell. A simple color cross-section containing multiple cyst spaces with straight horizontal fluid-fluid levels. Final caution card shows thick irregular enhancing septa/nodules conceptually, not actual scan.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

@@ -1,0 +1,497 @@
+{
+  "count": 48,
+  "errors": [],
+  "source_hashes_unchanged": 48,
+  "questions": 65,
+  "images": 17,
+  "footnotes": 170,
+  "dataviews": 48,
+  "statuses": {
+    "needs-source-verification": 47,
+    "needs-physician-review": 1
+  },
+  "results": [
+    {
+      "id": "cirrhotic-liver-nodules",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4ea6103bc8a6665783583df539ddb4a2fc7fa7a093dd83ea3303bfc7d0e17b09",
+      "draft_bytes": 7615,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "closed-loop-obstruction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d5752480e5c01220827fa746ed12caca73f422246275b111586148d62ac5056f",
+      "draft_bytes": 3003,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "colon-volvulus",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "497cbdce821411dc3e7f569eca00c052b7f663987a46b2a9c810cec5b0edc9db",
+      "draft_bytes": 6066,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "color-vs-power-doppler",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cf6a5dcd7e1c4c10ee35d22b228b0671daf890ff25dd3ee729b9efe1edbeab3c",
+      "draft_bytes": 7733,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "colorectal-cancer-obstruction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5b43ca29b8519ab62f02bc8f7912449b791b592918d1e12cae747e2f5211ced6",
+      "draft_bytes": 5381,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "colorectal-cancer-screening",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b1cd412ec9df7f80e17e0a6ce15c6d533366322fee4495f08f268ac58b501ca1",
+      "draft_bytes": 5757,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "column-of-bertin",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "406b11f3d8140a4350481348d125da48c4d8b93ce06e1537abb3bd125b536d77",
+      "draft_bytes": 6020,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "congenital-syphilis-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "044a9ce439850d38e9b208424e2816b42e2b31b0ae991defd4059fcca11be6ad",
+      "draft_bytes": 4683,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "contrast-adverse-reactions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3c87cbb63151233ce0511d0dfe9aff7f6410cc7e8f3fc737b0c6f5c12679b4bd",
+      "draft_bytes": 13511,
+      "questions": 6,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "contrast-enhanced-ultrasound",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "07d93225c161e1f856ca19c311edaaa25a3e87c9aa7ceceb3201cca20a8578db",
+      "draft_bytes": 4209,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "contrast-induced-aki",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "38b27267ab10c5b7928d6b2e82567b7606991797c6fd54ffb476138dc34b7213",
+      "draft_bytes": 8759,
+      "questions": 4,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "contrast-induced-nephropathy-prevention",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8b32ddb70c90349a8c8e5bc764a2df33e9d71ed9cdceb590be6a89c48a6659f1",
+      "draft_bytes": 6392,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "contrast-media-safety",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3efb63ffc5275d02d6302d21e8d0cba1a16c7c41e9bdbdb8eaee80bdc0de75b8",
+      "draft_bytes": 12445,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "corona-mortis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "830f34907bf8f5edcb1011ed1b0f68f9afb48777d81e45969685c0ff73dc6d2f",
+      "draft_bytes": 7906,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "covid-vaccine-axillary-adenopathy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4cb3597bfd0516bf94d7fbd0b1a2c83e7d379d419cd883d281b5939cca93c5c9",
+      "draft_bytes": 6751,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ct-attenuation-hounsfield-units",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "69504b648d634ea4407594e05326fb9c4e4e6433f5d9b9b4fb7e3ff724bd4b60",
+      "draft_bytes": 9991,
+      "questions": 5,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "ct-image-quality-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ad03f65187099db805a79191f3abca4e472d5a0b246206e72b0dd7b102f3c06e",
+      "draft_bytes": 5254,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "ct-scan-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bae801d1f9434497bb5a74e1564769603a2fa42ec3a316b4c62c070e374441d4",
+      "draft_bytes": 3677,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "ct-urography",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a8b14da625f55eeb71cef8ecc0adca72efb181c6796b5c43677c7a21957397ab",
+      "draft_bytes": 10378,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 6
+    },
+    {
+      "id": "cytotoxic-lesions-corpus-callosum",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "1631065b48c5658f220155dca7703d27efc675ea920c4a83cbf4d29d2991d9bc",
+      "draft_bytes": 3226,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "dbt-artifact",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a01a6f0afab14884b2d78e42e89732dcfba1dc209b7045f9c27c46082a522e6e",
+      "draft_bytes": 3965,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "dce-mri-perfusion",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c53fc555b17d7ec1a98c78fc8a0ab5dea6203419dbb5dffed0669e5cfc8d92a7",
+      "draft_bytes": 4557,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "decidualized-endometriotic-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8094f75f32cbdff9d7a6a089cbeca7bdcc435f4c9b43da2c0dc54dec5b1acc54",
+      "draft_bytes": 6627,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "diabetic-mastopathy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a345676125f39c55597155e9f6631063ea8f64ff7b1fcdf5a5c9ba9fdfe2eb94",
+      "draft_bytes": 4929,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "digital-radiography-detectors",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "5de4b951febed2756fe3761bab2af4ee8ed61fd8e3562e8d561c022a1e736c5b",
+      "draft_bytes": 3848,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "diverticulitis-vs-colon-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8f8b9b4dbeefe7d21c6e353265320b8215bdfec8f63295f16f8583248164c5d8",
+      "draft_bytes": 5341,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "doppler-optimization",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "65e064020b0c017a95629b2a84a10164d0b6615dd62029e9d6222fdfa2c4bee5",
+      "draft_bytes": 4767,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "doppler-ultrasound-physics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "78eb7d681040a4e471dfa678264bbf4e1300df722ff9737980aef5ec2fbdbbf5",
+      "draft_bytes": 4793,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "double-contrast-barium-study",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "831af8a5e763d61bb2581030fe7e1f9e640d0e27adccb9827648276c2e4062bc",
+      "draft_bytes": 4716,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "duplex-collecting-system",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ff8f62663c27bf576671222d9a4f96c5b408d7a4cb288ff4f62bef9eb413271e",
+      "draft_bytes": 5578,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "dysmyelinating-u-fiber",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cc39252ecf5d739983086dcdd08c0b6018a98d95ade75ba9507fdaac596126e8",
+      "draft_bytes": 3464,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "ectopic-pregnancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "78d8e93afade7117a1ce192e518434a5ce36e407ea2af529649b849e86cac118",
+      "draft_bytes": 7631,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "ectopic-ureter",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8a5174978ccd85cb8ecbb1eaecf648123c2a8b7b0ff94aadd8c3713a7475e756",
+      "draft_bytes": 7627,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "embolic-materials",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4d712b2723c0c7f69cd1d8254a72e30af04b59f2ccb50c192760a83ac199486",
+      "draft_bytes": 3684,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "endometrial-cancer-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d9fc89db80fc73979d822ff8c1b70fa9d2b19b0b7b890283df7d404c1d6ae8b",
+      "draft_bytes": 7518,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "endometrioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2cb759ce3aec943835b53827a4c3dcdd819d1b7af45f47d001113b2a13a94436",
+      "draft_bytes": 7418,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "endometriosis-extragenital-sites",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "aa75c5f54898f7c18b551aa09e5f3e81f1336b407e2891d3d257313472f2eea3",
+      "draft_bytes": 5325,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "endometriosis-malignant-transformation",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef2392616b0046b226b3717053cd5c4b8415798740a19aff7d073407049ca907",
+      "draft_bytes": 6816,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "enteric-nervous-system-plexuses",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "740789438345118980bcb6193dac668b64035416f849d556ba815e66b91074d8",
+      "draft_bytes": 4647,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "epiploic-appendagitis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0a24caed3653fab1e567ab487462312e3f33848d3d70a5a61c9d278875411ce9",
+      "draft_bytes": 3930,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-diverticula",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "95d09dca95033c7978eb681c824d2c139c54def2d7501fc541aad66dc8deb32e",
+      "draft_bytes": 5785,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-rings",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "456882ba3420bfbe79984d529e1258ced56de63ed26d160ee5d139a78072966a",
+      "draft_bytes": 4525,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-stricture-etiology",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "11aabbf28153f7222edb96ada3df3223c5991412f8bc64f3ea547c2340996123",
+      "draft_bytes": 5453,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "extraadrenal-paraganglioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "95f75875e32d8c78a8ea5e1cfb52d8d9c16739ec2fbaf4b3be062619df448e31",
+      "draft_bytes": 7284,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "extratesticular-scrotal-mass-ddx",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3deb23c1b0c00ce81d8acdb37ccc7d57e5b7f4c78bcfeed585a1c14e9daa201c",
+      "draft_bytes": 5741,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "falciform-ligament-artery",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d4c66586f9925a4ed6bce868bb59b41fbf2ab068eae3c1f251ae64af30837ee6",
+      "draft_bytes": 7356,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "fast-exam",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7bea1faeb3c06bacaca85c2b131ffb7a0f7f4580ea51f543d55f3e2ff278b3d3",
+      "draft_bytes": 8737,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "fatty-liver",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3cdaecbc53d52828b9131121771e440821051227e0e6ec6376338d107000a1a7",
+      "draft_bytes": 9555,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 5
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "rib-congenital-anomalies",
+    "status": "hold",
+    "reason": "先天變異與多種分叉亞型分類，並非單一疾病；適合保留原解剖筆記及實例影像，暫不濃縮成疾病圖。",
+    "brief": "vault/summary-graphics/briefs/msk-rib-congenital-anomalies.md",
+    "image": null
+  },
+  {
+    "slug": "rib-tumor",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-rib-tumor.md",
+    "image": "vault/summary-graphics/images/msk-rib-tumor-v1.png"
+  },
+  {
+    "slug": "rotator-cuff-interval",
+    "status": "hold",
+    "reason": "多平面滑車解剖、韌帶束與損傷分型、沾黏性關節囊炎門檻混合；需分成解剖與病變專題。",
+    "brief": "vault/summary-graphics/briefs/msk-rotator-cuff-interval.md",
+    "image": null
+  },
+  {
+    "slug": "rotator-cuff-muscles",
+    "status": "hold",
+    "reason": "主要為 SITS 肌肉與功能解剖列表，非單一疾病或常見影像 DDx。",
+    "brief": "vault/summary-graphics/briefs/msk-rotator-cuff-muscles.md",
+    "image": null
+  },
+  {
+    "slug": "sacral-chordoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-sacral-chordoma.md",
+    "image": "vault/summary-graphics/images/msk-chordoma-v1.png"
+  },
+  {
+    "slug": "sacroiliitis-spondyloarthropathy",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sacroiliitis-spondyloarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-sacroiliitis-spondyloarthropathy-v1.png"
+  },
+  {
+    "slug": "salter-harris",
+    "status": "hold",
+    "reason": "完整生長板分類與預後、延伸分型及多部位陷阱；依本次疾病／DDx範圍暫緩，需專門骨折分類圖。",
+    "brief": "vault/summary-graphics/briefs/msk-salter-harris.md",
+    "image": null
+  },
+  {
+    "slug": "sarcoidosis-msk",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sarcoidosis-msk.md",
+    "image": "vault/summary-graphics/images/msk-sarcoidosis-msk-v1.png"
+  },
+  {
+    "slug": "scaphoid-fracture",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scaphoid-fracture.md",
+    "image": "vault/summary-graphics/images/msk-scaphoid-fracture-v2.png"
+  },
+  {
+    "slug": "scfe-imaging",
+    "status": "shared",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scfe-imaging.md",
+    "image": "vault/summary-graphics/images/msk-slipped-capital-femoral-epiphysis-v2.png"
+  },
+  {
+    "slug": "scheuermann-disease",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scheuermann-disease.md",
+    "image": "vault/summary-graphics/images/msk-scheuermann-disease-v1.png"
+  },
+  {
+    "slug": "sclerosing-bone-dysplasias",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sclerosing-bone-dysplasias.md",
+    "image": "vault/summary-graphics/images/msk-sclerosing-bone-dysplasias-v1.png"
+  },
+  {
+    "slug": "scoliosis-cobb-angle-management",
+    "status": "hold",
+    "reason": "角度量測與年齡、骨骼成熟度及處置門檻混合；需依現行處置指引另行醫師確認，不能以單一角度自動決定治療。",
+    "brief": "vault/summary-graphics/briefs/msk-scoliosis-cobb-angle-management.md",
+    "image": null
+  },
+  {
+    "slug": "scurvy-skeletal",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scurvy-skeletal.md",
+    "image": "vault/summary-graphics/images/msk-scurvy-skeletal-v2.png"
+  },
+  {
+    "slug": "seronegative-spondyloarthropathy",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-seronegative-spondyloarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-seronegative-spondyloarthropathy-v1.png"
+  },
+  {
+    "slug": "shoulder-dislocation",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-shoulder-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-shoulder-dislocation-v1.png"
+  },
+  {
+    "slug": "skeletal-sarcoidosis",
+    "status": "shared",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-skeletal-sarcoidosis.md",
+    "image": "vault/summary-graphics/images/msk-sarcoidosis-msk-v1.png"
+  },
+  {
+    "slug": "slipped-capital-femoral-epiphysis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-slipped-capital-femoral-epiphysis.md",
+    "image": "vault/summary-graphics/images/msk-slipped-capital-femoral-epiphysis-v2.png"
+  },
+  {
+    "slug": "spinal-cord-astrocytoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-cord-astrocytoma.md",
+    "image": "vault/summary-graphics/images/spinal-cord-astrocytoma-v1.png"
+  },
+  {
+    "slug": "spinal-ewing-sarcoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-ewing-sarcoma.md",
+    "image": "vault/summary-graphics/images/spinal-ewing-sarcoma-v1.png"
+  },
+  {
+    "slug": "spinal-metastasis-pathways",
+    "status": "hold",
+    "reason": "骨轉移、軟腦膜播散與多種解剖路徑混合，不宜一張圖概括；原文淋巴與血行的絕對排序亦需覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-metastasis-pathways.md",
+    "image": null
+  },
+  {
+    "slug": "spinal-osteoblastoma",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-osteoblastoma.md",
+    "image": "vault/summary-graphics/images/msk-spinal-osteoblastoma-v2.png"
+  },
+  {
+    "slug": "spondylodiscitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spondylodiscitis.md",
+    "image": "vault/summary-graphics/images/msk-spondylodiscitis-v1.png"
+  },
+  {
+    "slug": "spondylolysis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spondylolysis.md",
+    "image": "vault/summary-graphics/images/msk-spondylolysis-v2.png"
+  },
+  {
+    "slug": "spontaneous-osteonecrosis-knee",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spontaneous-osteonecrosis-knee.md",
+    "image": "vault/summary-graphics/images/msk-spontaneous-osteonecrosis-knee-v1.png"
+  },
+  {
+    "slug": "subtle-fracture-radiographic-signs",
+    "status": "hold",
+    "reason": "跨部位間接徵象與投影／癒合時間混合；原文脂肪液平「只要看到就代表骨折」過於絕對，需另做實際病例教學。",
+    "brief": "vault/summary-graphics/briefs/msk-subtle-fracture-radiographic-signs.md",
+    "image": null
+  },
+  {
+    "slug": "sufe-vs-perthes-disease",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sufe-vs-perthes-disease.md",
+    "image": "vault/summary-graphics/images/msk-sufe-vs-perthes-disease-v2.png"
+  },
+  {
+    "slug": "synovial-bursa-communication",
+    "status": "hold",
+    "reason": "肩、髖、膝、肘正常變異與病理相通路徑混合，需依關節拆圖，非本次單病範圍。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-bursa-communication.md",
+    "image": null
+  },
+  {
+    "slug": "synovial-osteochondromatosis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-osteochondromatosis.md",
+    "image": "vault/summary-graphics/images/msk-synovial-osteochondromatosis-v2.png"
+  },
+  {
+    "slug": "synovial-sarcoma",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-sarcoma.md",
+    "image": "vault/summary-graphics/images/msk-synovial-sarcoma-v1.png"
+  },
+  {
+    "slug": "talus-anatomy",
+    "status": "hold",
+    "reason": "距骨表面與多來源供血解剖；需經醫師核對的專門解剖圖，避免把分區血供簡化成互不重疊。",
+    "brief": "vault/summary-graphics/briefs/msk-talus-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "tarsal-coalition-signs",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tarsal-coalition-signs.md",
+    "image": "vault/summary-graphics/images/msk-tarsal-coalition-signs-v2.png"
+  },
+  {
+    "slug": "tarsal-tunnel-syndromes",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tarsal-tunnel-syndromes.md",
+    "image": "vault/summary-graphics/images/msk-tarsal-tunnel-syndromes-v1.png"
+  },
+  {
+    "slug": "tb-spondylitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tb-spondylitis.md",
+    "image": "vault/summary-graphics/images/msk-tb-spondylitis-v1.png"
+  },
+  {
+    "slug": "tfcc-palmer-classification",
+    "status": "hold",
+    "reason": "TFCC 細部解剖、創傷及退化九型與 DRUJ 穩定度混合，需獨立多圖分類教材。",
+    "brief": "vault/summary-graphics/briefs/msk-tfcc-palmer-classification.md",
+    "image": null
+  },
+  {
+    "slug": "thalassemia-skeletal-survey",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-thalassemia-skeletal-survey.md",
+    "image": "vault/summary-graphics/images/msk-thalassemia-skeletal-survey-v1.png"
+  },
+  {
+    "slug": "tibial-plateau-fracture-classification",
+    "status": "hold",
+    "reason": "CT 三柱、Schatzker 對應、骨塊數及固定策略混合，原分類對應應先醫師覆核後製作。",
+    "brief": "vault/summary-graphics/briefs/msk-tibial-plateau-fracture-classification.md",
+    "image": null
+  },
+  {
+    "slug": "tmj-internal-derangement",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tmj-internal-derangement.md",
+    "image": "vault/summary-graphics/images/msk-tmj-internal-derangement-v3.png"
+  },
+  {
+    "slug": "trauma-injury-mechanism-patterns",
+    "status": "hold",
+    "reason": "全身多器官碰撞機轉與伴隨損傷清單，不能當成單病或局限 DDx 摘要。",
+    "brief": "vault/summary-graphics/briefs/msk-trauma-injury-mechanism-patterns.md",
+    "image": null
+  },
+  {
+    "slug": "tuberculous-osteomyelitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tuberculous-osteomyelitis.md",
+    "image": "vault/summary-graphics/images/msk-tuberculous-osteomyelitis-v1.png"
+  },
+  {
+    "slug": "ulnar-collateral-ligament-injury",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-ulnar-collateral-ligament-injury.md",
+    "image": "vault/summary-graphics/images/msk-ulnar-collateral-ligament-injury-v1.png"
+  },
+  {
+    "slug": "upper-extremity-nerve-entrapment-syndromes",
+    "status": "hold",
+    "reason": "跨肩、肘、腕的神經層級與多種肌肉去神經分布；本輪優先單一部位概念，不以總覽取代完整定位。",
+    "brief": "vault/summary-graphics/briefs/msk-upper-extremity-nerve-entrapment-syndromes.md",
+    "image": null
+  },
+  {
+    "slug": "weber-ankle-fracture-classification",
+    "status": "hold",
+    "reason": "骨折高度分類與韌帶穩定度／處置混合，需專門分類圖；不可由 A/B/C 字母單獨判斷穩定度。",
+    "brief": "vault/summary-graphics/briefs/msk-weber-ankle-fracture-classification.md",
+    "image": null
+  },
+  {
+    "slug": "wrist-ulnar-variance-carpal-instability",
+    "status": "hold",
+    "reason": "尺骨變異、撞擊、兩種腕骨壞死、DISI/VISI 與 TFCC 正常變異混合，並有原考題答案爭議，應拆成主題再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-wrist-ulnar-variance-carpal-instability.md",
+    "image": null
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "scope": "CH/CV fifth12 pedagogical rewrites",
+  "drafts": 12,
+  "errors": [],
+  "inherited_missing_links": [
+    [
+      "cavitary-lung-nodule",
+      "2016-111"
+    ]
+  ],
+  "medical_review": "pending physician review; structural validation is not clinical approval",
+  "new_sources": 0,
+  "rows": [
+    {
+      "id": "cardiac-mri-safety",
+      "source_sha256": "c972614c20ef9f1373c7c29c201be342bc352d34b8917d5da3e6eaef37cca537",
+      "draft_sha256": "77f5c7a71b14e7652d5473597c8eb382c438663a0bd4473036850f1b951eb145",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiac-storage-disease",
+      "source_sha256": "2ed1edbff768ae1b85f0e3ed629ac183a20be9ce4ed13058592b14549964959b",
+      "draft_sha256": "9898775c4377718cc1bfaaae4ab97ab6b8c4c25ae913cb2fd735a7eb016ba1d8",
+      "status": "needs-source-verification",
+      "footnote_count": 1,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiac-tamponade",
+      "source_sha256": "01e715f772ab0e6db6c0a86b3490cbb6241f8502083e0dfa13ace117e6b4352d",
+      "draft_sha256": "1565b7ee26102b451ecb3d64d0d5af33814900c9f9f31416fe449687f4730f2d",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiac-thrombus",
+      "source_sha256": "942c0fddfc940d6aaa1ccd0e0f5226fcead0f45366727c0a57f039da1b445778",
+      "draft_sha256": "fac42fe16ed3d777fc536dfcd0eb7345687d9d132acc459bb6fe74b093a8e82d",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiac-tumors",
+      "source_sha256": "6b6e5ef60342de5db2ba6285cfaab38af0989795d5214694d767248f1f7eadfa",
+      "draft_sha256": "9c53affd3da06e5f278e2cbf181939493c8281d21d82f65644e5ab9457af922b",
+      "status": "needs-source-verification",
+      "footnote_count": 10,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiomyopathy-mri",
+      "source_sha256": "3c1aaf31f1c0a3daa800f4b347aff3e772428f3eda873158c07edeea55d63090",
+      "draft_sha256": "7e54a8a7c34381b95b4fc1b0a351042b1091b0adb2fad62947ba8d56329ed086",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 2,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cardiooncology-imaging",
+      "source_sha256": "b5e3905300c6645addb340b1ee39e4202a107920f52fb33df69faaf3e98bb862",
+      "draft_sha256": "3ca46f7fb7ea9d08035c9a187fc9d3f3ddc67804141758f7210c27e9b49fd0bd",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cavitary-lung-lesions",
+      "source_sha256": "7a025f885212bf95f69e166f1141f8824f97ab9c52794a8142d3a83b7b3ed357",
+      "draft_sha256": "0ce740a6bb69af4dfda8528100273b79be243ea6b5baa2b6d87cc7036f116de5",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cavitary-lung-nodule",
+      "source_sha256": "01fda5d751b32f10f4c2ce9d391a82b0208029c4b27e98599ad6ef6bde1312f3",
+      "draft_sha256": "4ba5205a06066c8ebad31eaffe3658121b96b3f194878312ddde330288b8b3eb",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cavitating-lung-nodule",
+      "source_sha256": "7cc84a765fcf52fb475b7214940d06eafb1cca93d28ec6ab2960e425b86d5ec4",
+      "draft_sha256": "4e4d61c530471c24925197a8052ff2e443f202a66feb57ff2a02723c82df5f8e",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "ccam",
+      "source_sha256": "5de7536832af6d3c43cb68b209a9e7b064f874d4daa266b472346c7fb5cf34d5",
+      "draft_sha256": "a3a145797e71130b084a6158c76e567a2714f8108e4b754bc57702eeb7c7a9f3",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "ccta",
+      "source_sha256": "73f764fa57ae2db13ecf48b8e294bc925ea83fc89dad7c133130133393a828cf",
+      "draft_sha256": "6b8aab57fb551bddca2156836013c165395aadb24cc5bdc73c29428d87ee4942",
+      "status": "needs-source-verification",
+      "footnote_count": 12,
+      "question_count": 4,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    }
+  ]
+}

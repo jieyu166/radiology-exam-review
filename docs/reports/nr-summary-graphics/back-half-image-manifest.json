@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "hypoxic-ischemic-encephalopathy",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e9-1b50-7692-ad6b-35c4d1bc255a\\exec-6d1ae956-2086-4565-8373-d5003a15bcf1.png",
+    "qa": "已逐字讀回；重生簡化示意，未作真實斷層影像使用。",
+    "selected": "vault/summary-graphics/images/hypoxic-ischemic-encephalopathy-v1.png"
+  },
+  {
+    "slug": "large-vestibular-aqueduct",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e9-1b50-7692-ad6b-35c4d1bc255a\\exec-451ef191-6a3a-40e5-86ac-31834fd6a3c6.png",
+    "qa": "已逐字讀回；改用簡化示意並移除錯誤細節。",
+    "selected": "vault/summary-graphics/images/large-vestibular-aqueduct-v1.png"
+  },
+  {
+    "slug": "lemierre-syndrome",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e9-1b50-7692-ad6b-35c4d1bc255a\\exec-08ac1eeb-df59-4b04-88ec-a483d32d7cab.png",
+    "qa": "已逐字讀回；改用簡化示意並移除錯誤細節。",
+    "selected": "vault/summary-graphics/images/lemierre-syndrome-v1.png"
+  },
+  {
+    "slug": "moyamoya-disease",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-d3e2c846-d923-4d95-80d4-f9ea93f766b3.png",
+    "selected": "vault/summary-graphics/images/moyamoya-disease-v2.png",
+    "qa": "5項文字已讀回；移除擬真MRI，採簡化示意，待醫師覆核。"
+  },
+  {
+    "slug": "mucormycosis",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-a1e4dc57-4e33-485a-84cf-b9ab4226e66e.png",
+    "selected": "vault/summary-graphics/images/mucormycosis-v2.png",
+    "qa": "5項文字已讀回；採分離器官圖示與強化概念示意，待醫師覆核。"
+  },
+  {
+    "slug": "multiple-sclerosis-imaging",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-5d4ba99a-fbc8-409a-bf2e-2d233a7a8687.png",
+    "selected": "vault/summary-graphics/images/multiple-sclerosis-imaging-v2.png",
+    "qa": "4 項文字已核對；Dawson fingers 示意移除錯誤箭頭，待醫師覆核。"
+  },
+  {
+    "slug": "neurocutaneous-melanosis",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-c4f38019-2951-4d34-9d08-9a5d59ae4432.png",
+    "selected": "vault/summary-graphics/images/neurocutaneous-melanosis-v2.png",
+    "qa": "4 項文字已核對；選用抽象圖示與 T1 高訊號概念，待醫師覆核。"
+  },
+  {
+    "slug": "neurofibromatosis-type-1",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-c88c1ac3-09af-4769-9354-14ed8cb548e8.png",
+    "selected": "vault/summary-graphics/images/neurofibromatosis-type-1-v1.png",
+    "qa": "4 項文字及 NF2 新名稱已核對；器官／神經示意不作定位圖，待醫師覆核。"
+  },
+  {
+    "slug": "npsle-imaging",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-00b3c98e-8575-48f9-a15f-1981a4956de3.png",
+    "selected": "vault/summary-graphics/images/npsle-imaging-v1.png",
+    "qa": "4 項文字已核對；保留可見、可能及非特異限定，待醫師覆核。"
+  },
+  {
+    "slug": "otosclerosis",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-16ad9490-92ee-434f-a14e-73c46c044621.png",
+    "selected": "vault/summary-graphics/images/otosclerosis-v1.png",
+    "qa": "4 項比較文字已核對；採 oval window 與耳蝸周 halo 概念圖，待醫師覆核。"
+  },
+  {
+    "slug": "parathyroid-adenoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-94248c73-29c8-4d8b-868c-fe371f2c3d13.png",
+    "selected": "vault/summary-graphics/images/parathyroid-adenoma-v1.png",
+    "qa": "4 項文字及前後方向已核對；血流與界面為概念示意，待醫師覆核。"
+  },
+  {
+    "slug": "pilocytic-astrocytoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-29c007af-dbf0-45fe-84a0-51b2933aae7c.png",
+    "selected": "vault/summary-graphics/images/pilocytic-astrocytoma-v1.png",
+    "qa": "4 項文字及囊壁結節示意已核對；保留通常、多、部分可限定，待醫師覆核。"
+  },
+  {
+    "slug": "pituicytoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-fb15ff89-2aed-4b53-9029-5e599d888159.png",
+    "selected": "vault/summary-graphics/images/pituicytoma-v1.png",
+    "qa": "4 項文字已核對；保留 TTF-1 支持限定與抽象起源／推擠示意，待醫師覆核。"
+  },
+  {
+    "slug": "psp-imaging-signs",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-bdbd8455-96f7-4f25-998c-17dfd5f3c47d.png",
+    "selected": "vault/summary-graphics/images/psp-imaging-signs-v2.png",
+    "qa": "4 項文字已核對；移除自行擴寫的錯誤 MRPI 全名及誤導定位標示，輪廓為概念示意，待醫師覆核。"
+  },
+  {
+    "slug": "remote-cerebellar-hemorrhage",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-6b2bf129-ccd8-4f69-ab54-cdb2fce352b6.png",
+    "selected": "vault/summary-graphics/images/remote-cerebellar-hemorrhage-v1.png",
+    "qa": "4 項文字與 folia 條紋示意已核對；機轉保留可能與虛線，待醫師覆核。"
+  },
+  {
+    "slug": "retinoblastoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-715aee39-40a2-4c78-a433-d456510525ad.png",
+    "selected": "vault/summary-graphics/images/retinoblastoma-v1.png",
+    "qa": "5 項內容及視網膜腫塊、白瞳示意已核對；DDx 保留原列 4 項，待醫師覆核。"
+  },
+  {
+    "slug": "second-impact-syndrome",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-d855d2ce-adf8-4b74-8157-92346c8d15fc.png",
+    "selected": "vault/summary-graphics/images/second-impact-syndrome-v2.png",
+    "qa": "5 項文字已核對；修正錯誤標題，保留定義與機轉爭議醒目限制，待醫師覆核。"
+  },
+  {
+    "slug": "skull-base-osteomyelitis",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-ae72d552-ef4d-4be2-a84a-eecccad467df.png",
+    "selected": "vault/summary-graphics/images/skull-base-osteomyelitis-v2.png",
+    "qa": "4 項文字已核對；修正錯誤標題，保留通常／可能需切片，器官符號為概念示意，待醫師覆核。"
+  },
+  {
+    "slug": "solitary-fibrous-tumor-hemangiopericytoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-a5a086c8-2dc1-4ad6-b851-eefa461ae259.png",
+    "selected": "vault/summary-graphics/images/solitary-fibrous-tumor-hemangiopericytoma-v1.png",
+    "qa": "5 項文字與窄／廣基附著、骨變化對照已核對，保留重疊限制，待醫師覆核。"
+  },
+  {
+    "slug": "spinal-cord-astrocytoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-ceff42e4-661b-4a47-956d-5bbf7d866fe9.png",
+    "selected": "vault/summary-graphics/images/spinal-cord-astrocytoma-v1.png",
+    "qa": "4 項文字與偏心、膨大、cap 指標已核對，保留相對／可有，待醫師覆核。"
+  },
+  {
+    "slug": "spinal-ewing-sarcoma",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-b61fb9fe-f035-4694-9b0d-7e7af0dc6632.png",
+    "selected": "vault/summary-graphics/images/spinal-ewing-sarcoma-v1.png",
+    "qa": "4 項文字及骨破壞、軟組織腫塊概念已核對；訊號保留範圍，待醫師覆核。"
+  },
+  {
+    "slug": "spontaneous-skull-base-cephalocele",
+    "source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-45cd0688-a385-4b5b-9037-163cb43a21bc.png",
+    "selected": "vault/summary-graphics/images/spontaneous-skull-base-cephalocele-v1.png",
+    "qa": "4 項文字與骨缺損、腦膜腦膨出連續性已核對；標示非解剖切面並保留可提示，待醫師覆核。"
+  }
+]

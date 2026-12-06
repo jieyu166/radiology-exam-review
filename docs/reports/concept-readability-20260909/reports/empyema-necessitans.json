@@ -1,0 +1,48 @@
+{
+  "id": "empyema-necessitans",
+  "source_sha256": "6f7c2664bbbd30ce952f693398938b6429874b506f25fda7020f8581fa6eb1e4",
+  "draft": "vault/concept-rewrites/empyema-necessitans.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "empyema-necessitans",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "以連通路徑取代重複定義，完整保留罕見延伸處與病菌名。"
+  ],
+  "uncertainties": [
+    "TB約70%及病原排序沿原來源，未確認是否適用現今所有地區；放線菌硫磺顆粒是病理／臨床線索，不能當CT直接可見徵象。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

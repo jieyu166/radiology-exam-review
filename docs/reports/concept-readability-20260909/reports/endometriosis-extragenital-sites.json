@@ -1,0 +1,70 @@
+{
+  "id": "endometriosis-extragenital-sites",
+  "source_sha256": "aa75c5f54898f7c18b551aa09e5f3e81f1336b407e2891d3d257313472f2eea3",
+  "draft": "vault/concept-rewrites/endometriosis-extragenital-sites.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "「最常見」之前，先把比較範圍說清楚",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "「最常見」之前，先把比較範圍說清楚／第一步：用分布表建立搜尋順序",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：用分布表建立搜尋順序；第二步：MRI 按腔室測繪，超音波提供動態線索；待核對與回顧：併發比例及治療不可泛化",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第一步：用分布表建立搜尋順序；第二步：MRI 按腔室測繪，超音波提供動態線索；待核對與回顧：併發比例及治療不可泛化",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿「腸道受累 7–23% 致 SBO」需核對分母；全身分布把子宮列入子宮外病灶也需確認解剖定義。原文稱手術是標準治療、MRI 優於單一 US，需保留病灶深度、操作者及治療目的，不能套所有無症狀個案。影像測繪的價值在術前定位與辨識腸阻塞／泌尿阻塞，本輪未更新治療規則。[^1][^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "「最常見」之前，先把比較範圍說清楚／第一步：用分布表建立搜尋順序",
+      "第一步：用分布表建立搜尋順序；第二步：MRI 按腔室測繪，超音波提供動態線索；待核對與回顧：併發比例及治療不可泛化",
+      "第一步：用分布表建立搜尋順序；第二步：MRI 按腔室測繪，超音波提供動態線索；待核對與回顧：併發比例及治療不可泛化"
+    ],
+    "clinical_approval": false
+  }
+}

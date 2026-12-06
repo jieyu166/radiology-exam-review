@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): FNH：中央供血與肝膽期線索
+Layout: Four teaching cards: first central red artery with spokes and small arrows directed OUTWARD from the CENTER, no circumferential inward arrows. Second a pair of contrast-intensity disks: arterial lesion brighter than surrounding liver, later lesion same brightness as surrounding liver. Third side-by-side optional star-scar and no-scar nodules, with a small question mark to show not obligatory, not different diagnoses. Fourth liver diagram with iso/bright lesion and note to compare HCA. Schematic vector art only, no fake scan or diagnostic equality signs, no added percentages.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 可見中央動脈向外放射的 spoke-wheel 血流。
+2. 典型動脈期均勻明顯增強；後續常接近肝實質。
+3. 中央疤痕並非每例都有，缺乏疤痕不能排除。
+4. 肝膽期多為等／高訊號；仍須合併其他特徵鑑別 HCA。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

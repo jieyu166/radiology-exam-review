@@ -1,0 +1,22 @@
+{
+  "id": "acute-mesenteric-ischemia",
+  "source_sha256": "99bd96ece6377587a80e71f2fcd72baac9caf8c39264bbb3d6d70d5840e3d6fe",
+  "draft": "vault/concept-rewrites/acute-mesenteric-ischemia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原footnotes、圖片、原考題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複段落整併"
+  ],
+  "uncertainties": [
+    "未逐項核對原來源，疑義完整列於文中"
+  ],
+  "new_sources": [
+    "WSES 2022 PMID36261857 metadata and PMC full-text relevant sections"
+  ],
+  "coverage_notes": [
+    "病因/CTA/DSA/CMI/原預後數字保留",
+    "原積氣=壞死與升壓劑禁用措辭依全文限定"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cardioembolic-stroke",
+  "source_sha256": "90a5ac79f05c90e6de7b0852603d4ed8c082066465d98f4d9b2184c26c97a99f",
+  "draft": "vault/concept-rewrites/cardioembolic-stroke.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "原Summary與影像判讀重複分布、SVS、HT合併"
+  ],
+  "uncertainties": [
+    "右心非腦栓塞絕對句與PFO/ASD矛盾栓塞需並列",
+    "多領域特異性、HT及SVS數字研究範圍待核對",
+    "分水嶺單一機轉及所有心源性完全阻塞過度概括"
+  ],
+  "coverage_notes": [
+    "所有栓塞來源與ARVC → 來源表",
+    "分布／全部血管與腔隙20mm → 第二步",
+    "5.4/3.9、11.2/16.6、100/68.2、MRA限制 → SVS",
+    "27.8/7.6與HT分布 → 第四步",
+    "AF及感染心內膜炎處置 → 臨床連結"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

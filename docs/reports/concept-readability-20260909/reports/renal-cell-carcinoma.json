@@ -1,0 +1,28 @@
+{
+  "id": "renal-cell-carcinoma",
+  "source_sha256": "05d244ee368cce49c7a7d6bbb8fb0a304adda14f886a886e6d3b322eb9a9465b",
+  "draft": "vault/concept-rewrites/renal-cell-carcinoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇來源限制、分類／分期舊稱與絕對句已標示"
+  ],
+  "new_sources": [
+    "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 三大亞型的比較先看增強",
+    "2. 微觀脂肪、中央疤痕都不是良性的保證",
+    "3. T分期沿實際侵犯範圍走",
+    "4. 腫瘤栓要找內部活性與原腫瘤關係",
+    "5. 年齡與遺傳背景的例外不能漏掉",
+    "6. 臨床與追蹤：留意異質性及不典型部位",
+    "本輪來源與覆核範圍"
+  ]
+}

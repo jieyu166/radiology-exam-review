@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: CNO／CRMO｜非細菌性骨發炎
+Print these exact fact sentences with their qualifiers:
+多見兒童與青少年，可反覆骨痛
+常見部位：長骨幹骺端、鎖骨內側、脊椎
+MRI 可見骨髓水腫；WB-MRI 可找無症狀病灶
+影像並非專屬，須排除感染與惡性病變
+Composition: Four cards use child silhouette with pain icon; three isolated bones labeled long bone metaphysis, MEDIAL clavicle end adjacent sternum, vertebral body with edema foci; generic MRI equipment and plain body map with multiple small foci (not a fake WB-MRI); caution checklist infection/malignancy. No absolute multifocality or all lesions symmetric.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

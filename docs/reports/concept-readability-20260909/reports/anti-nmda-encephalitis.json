@@ -1,0 +1,36 @@
+{
+  "id": "anti-nmda-encephalitis",
+  "source_sha256": "ceb110af9a7d1f944dfe661b213f51adb5b886dfab39308eb8ea9c06572062a4",
+  "draft": "vault/concept-rewrites/anti-nmda-encephalitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "兩套完整影像段逐項整併",
+    "Summary臨床5句與Dalmau細節合併，所有數值保留"
+  ],
+  "uncertainties": [
+    "CSF或血清與definite CSF定義、probable完整條件",
+    "近期HSE排除與HSE後AE關係",
+    "HSE20–27%與畸胎瘤40–60%分母",
+    "2019治療階梯/影像路徑與無出血壞死絕對措辭"
+  ],
+  "coverage_notes": [
+    "MRI4型53/13/13/21與33–55、所有部位/晚期小腦萎縮完整保留",
+    "PET梯度與腫瘤/陰性複查、所有DDx與脫髓鞘5%完整保留",
+    "Dalmau細節全部9項(診斷、療法、472/47/57、NEOS、HSE/HLA)均實質改寫",
+    "原note兩段/圖/Dataview/footnotes保留，正文題目連到questions/2016路徑"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

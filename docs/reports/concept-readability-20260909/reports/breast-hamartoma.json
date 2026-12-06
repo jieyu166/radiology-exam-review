@@ -1,0 +1,19 @@
+{
+  "id": "breast-hamartoma",
+  "source_sha256": "24c3f95d914e1ba0438c4dc408ee085e59646e784c9e02ea2b1afdd57af5d848",
+  "draft": "vault/concept-rewrites/breast-hamartoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "PTEN風險非單一MH風險、phyllodes病理簡化與歷史百分比待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部模態/大小/比例/DDx/PTEN條件與原題保留"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "batch": "bph-fourth12",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "retropharyngeal-abscess",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4ceebad947785f34ce0cd52d1e0fe5f3134feecbcded583abf21c7c3e34a9e54",
+      "draft_bytes": 5415,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "shwachman-diamond",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "62463132bab87b733c5cc5a157a8e728c056612869d56104e3473490f05f2c9f",
+      "draft_bytes": 6099,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "spinal-meningocele",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a7fdc9521d2fc460030250ee0f9ec94864aedf80a5cd23032a1cf60cbbfb83dd",
+      "draft_bytes": 4236,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "torch-infection-neuroimaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7b6f15cb4daea8b942e73dd65ae7cd4b165c462b30a900f271afb699d4ecbb5d",
+      "draft_bytes": 8691,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "tracheoesophageal-fistula",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "7c24dcd42e4afe88ff2d5ac7711336c519a56e9795fc8356f20d9fa3aa400867",
+      "draft_bytes": 4273,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "uac-catheter-route",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e35d519dc525470e939421ec8fddac16311ea01b47a9d717a280d44aa7c540b1",
+      "draft_bytes": 5220,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "ureteral-anomalies-congenital",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "daae4b26cfe9e6735a99e915e8558a253c7093dbdf6cb830091a5da4710fae81",
+      "draft_bytes": 4038,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "ureteral-duplication",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "96d6e2d86b196b117c547ad8e5209126631151f93bbe0da5f0e11b1981da27a8",
+      "draft_bytes": 9453,
+      "questions": 4,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "urethral-anomalies-congenital",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f68e5043bdadb1538fc1d3606293d9970728889f9536f940a82d5cd5445a06a5",
+      "draft_bytes": 6248,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "urinary-tract-congenital-anomalies",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fe360a5140f281d0213f46949882adf7fd1f76f52e9eae02bab148e9349443b4",
+      "draft_bytes": 5372,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "vesicoureteral-reflux-grading",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "69f49f9113e4e172608bb2cd85901f90ffc5a1388071204ce2432d358a020528",
+      "draft_bytes": 7792,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "wilms-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "01903dabb9ec7402b85fd3635d7ec6669ea942e96a34d058b5d64d049a9c9acb",
+      "draft_bytes": 11088,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 10
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

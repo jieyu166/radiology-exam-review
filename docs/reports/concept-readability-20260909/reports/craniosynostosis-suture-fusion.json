@@ -1,0 +1,33 @@
+{
+  "id": "craniosynostosis-suture-fusion",
+  "source_sha256": "629459ce2356cdb7ff32a5c2cb3ac8b4ee122cd954e1c60644e1f9c55aae609a",
+  "draft": "vault/concept-rewrites/craniosynostosis-suture-fusion.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "各縫配對完整整合單表"
+  ],
+  "uncertainties": [
+    "多縫頭型固定組合與pachycephaly待核實",
+    "CT首選需區分篩檢/術前",
+    "流病分母"
+  ],
+  "coverage_notes": [
+    "全部型態含pachy/postnatal → 表及後文",
+    "全部CTUSXR徵象 → 第二節",
+    "2000–2500 3:1 8%及三症候群 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "female-pelvis-cystic-lesions-location",
+  "source_sha256": "05fd13330d225e5536127a9561481181c0e7d1b3cbcfb144238aad0f52b9188d",
+  "draft": "vault/concept-rewrites/female-pelvis-cystic-lesions-location.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用解剖高度縮小囊腫名稱",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先用解剖高度縮小囊腫名稱／三個高度，對應三種來源",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "三個高度，對應三種來源；定位之後，再看液體成分與交通；把影像放回症狀範圍；待核對：通則的適用範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "把影像放回症狀範圍；待核對：通則的適用範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文「無症狀可觀察、有症狀才需引流或切除」及 MRI「最佳工具」為概括整理，仍須回到個別病灶與來源條件，不能直接當成所有外陰／陰道囊腫的處置規則。T1 高僅提示成分差異，原稿列舉的感染或內膜異位不能由此單獨確診。本次沿用引用，未更新處置證據。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先用解剖高度縮小囊腫名稱／三個高度，對應三種來源",
+      "三個高度，對應三種來源；定位之後，再看液體成分與交通；把影像放回症狀範圍；待核對：通則的適用範圍；回顧",
+      "把影像放回症狀範圍；待核對：通則的適用範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

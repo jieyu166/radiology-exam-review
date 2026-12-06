@@ -1,0 +1,65 @@
+{
+  "id": "pcos-mri",
+  "source_sha256": "6bd1ece5ef309a3025ab22fc77173e2fd32c32bf31648bdff552f1d604114db6",
+  "draft": "vault/concept-rewrites/pcos-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "影像先描述形態，症候群再整合診斷",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "影像先描述形態，症候群再整合診斷／從周邊濾泡理解典型外觀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從周邊濾泡理解典型外觀；US 報告不只寫一個形容詞；再連到臨床，而不是由珍珠串直接下診斷；待核對：舊門檻與診斷排除條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "再連到臨床，而不是由珍珠串直接下診斷；待核對：舊門檻與診斷排除條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "≥12 濾泡的標準沿用原稿及 2012 文獻，未更新到現行設備與指引；不能冒充今天的通用門檻。Rotterdam 三取二的排除其他病因條件、青少年適用性、心血管風險及各藥物適用情境原文未完整列出，需進一步查證。周邊排列、雙側與 stroma 是典型形態描述，不作必要充分條件。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "影像先描述形態，症候群再整合診斷／從周邊濾泡理解典型外觀",
+      "從周邊濾泡理解典型外觀；US 報告不只寫一個形容詞；再連到臨床，而不是由珍珠串直接下診斷；待核對：舊門檻與診斷排除條件；回顧",
+      "再連到臨床，而不是由珍珠串直接下診斷；待核對：舊門檻與診斷排除條件；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

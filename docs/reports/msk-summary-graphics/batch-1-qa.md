@@ -1,0 +1,48 @@
+# MSK 第 1 批圖像 QA
+
+醫師覆核前草稿；未發布。
+
+- ac-joint-injury：generated；v1額外錯誤 Zanca 軸位說明已移除；v2 AC 水平間隙、CC 垂直距離與韌帶附著讀回通過。
+- accessory-ossicles-foot：generated；v1舟狀骨誤標距骨未選用；v2隔離舟狀骨與內侧副骨，四點及os peroneum肌腱內位置已讀回。
+- achondroplasia：generated；v1比例不明確未選用；v2已讀回近端肱骨明顯短、方形髂骨及水平髖臼頂，椎弓根距向下縮小。
+- acl-reconstruction-tunnel-mri：hold；核心為術後骨隧道量測、切面與多種重建技術，非單一疾病摘要；需先分開技術位置與併發症再製圖。
+- acro-osteolysis：generated；已逐字讀回四點；末端吸收、軟組織鈣化、DIP侵蝕增生及皮質側吸收箭頭符合示意。
+- adc-msk-imaging：hold；ADC 原理與骨／軟組織腫瘤的方向不一致，受脂肪、壞死及序列影響；不宜用單一閾值或良惡性二分圖。
+- aneurysmal-bone-cyst：generated；四點逐字讀回；偏心幹骺端、水平液液層、薄緣與厚結節示意對應，保留非專屬與惡性鑑別。
+- ankle-mortise-view：hold；攝影擺位與投射量測技術，非單病／常見 DDx；角度與正常值需校對標準攝影流程。
+- ankylosing-spondylitis：generated；v1脊椎骨橋不明確未選用；v2方形椎體與跨椎間盤細骨橋、bamboo spine和骨折提醒已讀回。
+- atlantodental-interval：hold；純量測筆記且混合成人兒童、動態、CT 與介入門檻；不能壓成通用數字圖。
+- avascular-necrosis-knee：generated；已讀回蛇行邊界、早期T1脂肪保留及T2外暗內亮；圖面明列AVN不等同SIFK。
+- avulsion-fracture-attachments：generated；v2已更正骨片與母骨間裂隙、肌腱附著骨片外側；三個附著點及文字讀回。
+- baker-cyst：generated；已讀回頸部位於两結構間、T1低T2高、分隔碎屑、破裂小腿延伸；未宣稱排除DVT。
+- bone-age-assessment：hold；手部骨齡圖譜與方法學，需要年齡性別校準及標準參照，非適合四點疾病示意。
+- bone-lesion-sclerotic-border：hold；跨多種腫瘤、感染與骨齡的邊界判讀框架；硬化緣不能等同良性，需先拆主題。
+- bone-marrow：hold；包含正常轉換、再轉換、浸潤、多種序列與全身分布；範圍過廣，單圖易把正常變異與疾病混淆。
+- bowed-legs-children-ddx：generated；v3改隔離近端脛骨與生長板，內側幹骺端beaking清楚；Rickets另為寬杯狀毛刷狀幹骺端，三類文字讀回。
+- brachial-plexus-anatomy：hold；神經叢根幹束支及多肌肉去神經支配時序，屬廣泛解剖圖，非單病／常見DDx。
+- brodie-abscess：generated；已逐字讀回；幹骺端與硬化緣位置、T1較亮肉芽層/較暗中心示意及非專屬提醒相符。
+- brown-tumor：generated；四點已讀回，保留單多發/混合性與實驗室整合；無鈣磷固定方向箭頭。
+- buford-complex：generated；前上方缺如與粗厚MGHL皆呈現；上下前後已標，保留可合併SLAP及勿誤判提醒。
+- calcific-tendinitis：generated；v1末欄錯誤骨內鈣化縮圖已刪除；v2設備圖示對照、肌腱鈣化及水腫四點讀回通過。
+- carpal-arcs-lunate-dislocation：generated；v2加大脫位位移，月骨掌側翻轉與capitate背側分別對應；三骨對位及掌背方向逐字讀回。
+- carpal-instability：hold；混合舟狀骨骨折、韌帶不穩定、角度與治療；先用另一篇月狀骨／月狀骨周圍脫位比較，完整本篇暫緩。
+- cervical-nerve-root-dermatome：hold；純皮節與肌節對照；個體重疊且缺單一病灶影像特徵，不以固定體表邊界圖取代臨床定位。
+- cervical-radiculopathy：hold；原稿主要為神經根／皮節定位及椎間盤節段映射，影像病因尚未聚焦；待拆單一狹窄或壓迫主題。
+- cervical-spine-fracture-stability：hold；原稿將 Jefferson 與 Hangman 概括為不穩定，需依骨折亞型、TAL／椎間盤韌帶校對；涉及臨床穩定性，不宜直接製圖。
+- charcot-arthropathy-foot：generated；v1誤畫六趾已修為五趾；v2逐字及關節周圍水腫、塌陷、潰瘍竇道連骨讀回通過。
+- chemical-shift-mri：hold；序列物理與多器官脂肪判讀技術，非單病／常見DDx；訊號下降需控制TE與混合脂水比例。
+- chest-wall-malignancy：generated；四點讀回；肋骨肋軟骨交界、分葉環弧鈣化、皮質破壞及骨外延伸對應。限 chondrosarcoma。
+- chest-wall-tumors：hold；涵蓋大量良惡性、神經、骨軟骨與軟組織實體；來源書目及頻率仍須醫師校對，完整清單不適合單圖。
+- child-abuse-skeletal-survey：hold；兒虐全骨骼攝影涉及年齡、投照組合、追加追蹤與鑑別脈絡；屬完整檢查流程，不壓成少量診斷徵象。
+- chondroblastoma：generated；v1病灶誤置生長板上方已棄用；v2病灶位於骨骺，四點及液液層、薄硬化緣逐字讀回通過。
+- chordoma：generated；已讀回四點及典型限定；中軸位置為概略圖，薦骨中線破壞/軟組織與T2分隔相符。
+- cleidocranial-dysplasia：generated；四點文字清晰；鎖骨缺損、縫間骨、多生/阻生齒與恥骨聯合增寬示意讀回通過。
+- compartment-syndrome-imaging：hold；混合急性／慢性運動型、筋膜疝、壓力與手術門檻；急性診斷不能等待MRI，先分拆再製圖。
+- coracoid-process-bone-tumors：hold；侷限罕見解剖部位的多腫瘤清單；18例研究比例不可當普遍惡性機率，需更完整病例選樣與來源查核。
+- coracoid-process：hold；核心為多條肌肉及韌帶附著，另混合罕見腫瘤頻率；應拆解剖與疾病筆記，非單一概念摘要。
+- cppd-chondrocalcinosis：generated；v2軟骨變薄箭頭已移至髕股間；鈣化位於軟骨內，保留非必有非專屬，四點讀回。
+- crmo：generated；四點讀回；幹骺端、內側鎖骨、椎體病灶與WB-MRI概念相符，感染惡性排除保留。
+- crps：generated；v2已移除模擬骨掃描；四點保留臨床核心、影像非專屬及正常不排除，讀回通過。
+- ddh-hip-lines：generated；v2明確標示 triradiate cartilage，H 穿過兩側Y交會；P與股骨頭象限、Shenton中斷示例讀回。
+- desmoid-tumor：shared；重新讀回四點與來源；舊 ABD 檔案未變更。
+- developmental-dysplasia-hip：shared；共用已讀回 ddh-hip-lines v2，限定正位定位範圍。

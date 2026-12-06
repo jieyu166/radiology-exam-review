@@ -1,0 +1,30 @@
+{
+  "id": "breast-tomosynthesis",
+  "source_sha256": "6b74a0dadfaafd3d18ac7aa396596e4c061245d370937fbca0e294726a1c88e1",
+  "draft": "vault/concept-rewrites/breast-tomosynthesis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/原腳註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "各重複Summary及臨床重點分流整併"
+  ],
+  "uncertainties": [
+    "正文分段標示引用涵蓋、原絕對主張及資料來源適用限制"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25058084/",
+      "scope": "Chrome實讀摘要，Friedewald13中心研究數據與原誤植並列",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "技術/合成2D/CEM→第一節",
+    "效益與鈣化→第二節",
+    "原全部研究數字→第三節，誤植並列新來源",
+    "時間/檔案/偽影→第四節",
+    "劑量組合→第五節",
+    "原題號差異→題目回顧"
+  ]
+}

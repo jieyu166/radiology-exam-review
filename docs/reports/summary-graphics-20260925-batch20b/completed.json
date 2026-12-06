@@ -1,0 +1,262 @@
+[
+  {
+    "id": "honeycombing-interstitial-lung-disease",
+    "image": "vault/summary-graphics/images/batch20b-20260925-honeycombing-interstitial-lung-disease-v1.png",
+    "sha256": "eb37c6aeb39017c64aa73052abb8cd4211c22e370251da7d0ae81e1b1fa29230",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-honeycombing-interstitial-lung-disease-v1.md",
+    "asset": "asset-e3e0a5e96501d06d",
+    "source_sha256": "1ddd5f71179ae2aefc85cd9400f4432b7c65d8f4e04fbfa7b15b90948a6aad42",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "calcified-pulmonary-metastases",
+    "image": "vault/summary-graphics/images/batch20b-20260925-calcified-pulmonary-metastases-v1.png",
+    "sha256": "294fd531dcc1cfcc086636837dd2ba6a5d993bf3704289f5887fcd9e92adecf2",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-calcified-pulmonary-metastases-v1.md",
+    "asset": "asset-6a3e365cc831d984",
+    "source_sha256": "3fd40cd057b4cf21ac2263ffc8c06d2c121273cd514a2ff12c7950011d2421c1",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "cavitary-lung-nodule",
+    "image": "vault/summary-graphics/images/batch20b-20260925-cavitary-lung-nodule-v1.png",
+    "sha256": "64b53004ea8c229d2310639c2c3f880cfdc1445c8de9beb861e282861b0c5c10",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-cavitary-lung-nodule-v1.md",
+    "asset": "asset-0824ccfffe7dc88c",
+    "source_sha256": "01fda5d751b32f10f4c2ce9d391a82b0208029c4b27e98599ad6ef6bde1312f3",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "innominate-artery-compression",
+    "image": "vault/summary-graphics/images/batch20b-20260925-innominate-artery-compression-v1.png",
+    "sha256": "7aec4ed7b33e315d08dd0338718b3c823bd97ba19cb6e443249e6ac5f46af6b2",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-innominate-artery-compression-v1.md",
+    "asset": "asset-ff105f392cd4afb2",
+    "source_sha256": "5b6238079d89fbe569d5e54d0f943e67a21c69c3872e7d32bf0ca947dee7112c",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "breast-implant-rupture-imaging",
+    "image": "vault/summary-graphics/images/batch20b-20260925-breast-implant-rupture-imaging-v1.png",
+    "sha256": "233d5a0e3e5b748525ba5c5b2c8d1cc4dc75f259be090e25af3be13ce947d829",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-breast-implant-rupture-imaging-v1.md",
+    "asset": "asset-9e55b6ab3d06a58d",
+    "source_sha256": "19e14b09baefe09f72155f1bdb20d086e22245c825bb48b665482708b0bdfaa1",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "chronic-pulmonary-thromboembolism",
+    "image": "vault/summary-graphics/images/batch20b-20260925-chronic-pulmonary-thromboembolism-v1.png",
+    "sha256": "9b87ee48148bd3deedc6bd6e67fbb9d861496f819f6d922aa1e77ffd203092dd",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-chronic-pulmonary-thromboembolism-v1.md",
+    "asset": "asset-fd6c4ed6ddd16e0d",
+    "source_sha256": "7234eb8f64e7e555f6ba4c8b56d5dbb1fa187c3222163bd494583557ce9cba64",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "cirrhosis-ultrasound",
+    "image": "vault/summary-graphics/images/batch20b-20260925-cirrhosis-ultrasound-v1.png",
+    "sha256": "e1362137352d91055db27a3fe6b5e5a28f9ed6368a239e33906074613a97a4b9",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-cirrhosis-ultrasound-v1.md",
+    "asset": "asset-99540053c70c062c",
+    "source_sha256": "eafadd031f56f453f4b7a4b873f34d0866244999b6a9f8bbe9c49c597b3f96f0",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "craniosynostosis-suture-fusion",
+    "image": "vault/summary-graphics/images/batch20b-20260925-craniosynostosis-suture-fusion-v1.png",
+    "sha256": "f2c978494c4aa1d266d6829c325280b5efde42d67468563e4e7574fa2b9d4082",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-craniosynostosis-suture-fusion-v1.md",
+    "asset": "asset-1969fdf23537d48c",
+    "source_sha256": "629459ce2356cdb7ff32a5c2cb3ac8b4ee122cd954e1c60644e1f9c55aae609a",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "knee-bone-contusion-patterns",
+    "image": "vault/summary-graphics/images/batch20b-20260925-knee-bone-contusion-patterns-v1.png",
+    "sha256": "5b3e47256dd964aafc747bf49ba4c1a986412fc52c6b9147295d00a0b8b7bcee",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-knee-bone-contusion-patterns-v1.md",
+    "asset": "asset-6243c35070889e62",
+    "source_sha256": "7765afaee6c36cf1432a19148f733cd675e9a33a5b6a3c5c1e0a31ea943e32a5",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "le-fort-fracture",
+    "image": "vault/summary-graphics/images/batch20b-20260925-le-fort-fracture-v1.png",
+    "sha256": "c339af99bad6afee03a74f4f02562039497d3b3083d5c8f4ac51b6edc5c4ca4c",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-le-fort-fracture-v1.md",
+    "asset": "asset-314add5853c419e1",
+    "source_sha256": "c5d7840b4a5ce6e56a089a9212edcc86b7e2d4405eddc5eedc4b53b3405f8a24",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "liver-transplant-doppler",
+    "image": "vault/summary-graphics/images/batch20b-20260925-liver-transplant-doppler-v1.png",
+    "sha256": "6406d31a2a9177b3c94cb9d3c7d652cfbe683eb74e451c36fe512c75108b82a8",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-liver-transplant-doppler-v1.md",
+    "asset": "asset-f3895b4d60336c47",
+    "source_sha256": "373b35c7e307a3da4a4eb2218beabbf3aef0ea2c29e9ab343bdce54a7d07ade9",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "nonspecific-interstitial-pneumonia",
+    "image": "vault/summary-graphics/images/batch20b-20260925-nonspecific-interstitial-pneumonia-v1.png",
+    "sha256": "0aa4213b213f63e2fc49ec9c1824f6954fcfcbb2f4cb37785bbf61d38bd13059",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-nonspecific-interstitial-pneumonia-v1.md",
+    "asset": "asset-50f0350b6ef68a8c",
+    "source_sha256": "efdb954f13e1ee860bd5ba528970c38b06dd8c9eaffd4eeb1e68193b4e18a6e2",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "pediatric-lateral-condyle-fracture",
+    "image": "vault/summary-graphics/images/batch20b-20260925-pediatric-lateral-condyle-fracture-v1.png",
+    "sha256": "fdc0be0e48898ce80e42e4624f2810d3a6c0ca27afb3818a82e51f5c039f0256",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-pediatric-lateral-condyle-fracture-v1.md",
+    "asset": "asset-f43fd847dd7d70ef",
+    "source_sha256": "cfdb0ca8617d2a50e96a8f49f961e32d93375e6ddd5632552732585a64787492",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "persistent-stapedial-artery",
+    "image": "vault/summary-graphics/images/batch20b-20260925-persistent-stapedial-artery-v1.png",
+    "sha256": "097f0934f4638e833a1a65968d09e5cf418f94020730228ef465bd025e3118d2",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-persistent-stapedial-artery-v1.md",
+    "asset": "asset-b6d2b34c2c406173",
+    "source_sha256": "ba4e56abd82ea47bf19bbb2977c6d9c86a7cac308b44a3997f1b4f2d7523722f",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "pulmonary-fibrosis-signs",
+    "image": "vault/summary-graphics/images/batch20b-20260925-pulmonary-fibrosis-signs-v1.png",
+    "sha256": "3a64ffd43601cc9b84f3b4ef6e52a17d9c62f0f0ef7fd18a3021bf0c30ba7627",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-pulmonary-fibrosis-signs-v1.md",
+    "asset": "asset-1e4e467261d01094",
+    "source_sha256": "cecf38cafb3501cb561917c9556a963450849c5d0c21cb42ba23379fbab176e1",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "temporal-bone-trauma-ossicular",
+    "image": "vault/summary-graphics/images/batch20b-20260925-temporal-bone-trauma-ossicular-v1.png",
+    "sha256": "cd4b63e6f8bc52c710fa89e686025acec6d3dbc9d991fbd62f19e33c8cafa0cf",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-temporal-bone-trauma-ossicular-v1.md",
+    "asset": "asset-bbbc093fcdab8923",
+    "source_sha256": "b1b144d336f99f8c15189c0c7c51a5da7a6caac215c519c7d225588d68fe8295",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "temporomandibular-joint-disorder-mri",
+    "image": "vault/summary-graphics/images/batch20b-20260925-temporomandibular-joint-disorder-mri-v1.png",
+    "sha256": "fe910d0e663ae49f81b842af399894e41da1f0da71ddd1ee9d6bd6b61c4cd2d6",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-temporomandibular-joint-disorder-mri-v1.md",
+    "asset": "asset-9f1a8f92585f95e5",
+    "source_sha256": "9d8cffc02bbd05e57a68a7625cff0cf786d5cfeea62eb31a641a315138b67932",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "tibial-plateau-fracture-classification",
+    "image": "vault/summary-graphics/images/batch20b-20260925-tibial-plateau-fracture-classification-v1.png",
+    "sha256": "b0968713f592d9306d48d004f5fbd3d6742cd21f86bc6aa9a26da672f1fab886",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-tibial-plateau-fracture-classification-v1.md",
+    "asset": "asset-d0f75a3ac657ceb3",
+    "source_sha256": "85ba3ecbdfa0b9d86d38d980483c92b5d3fa6d5461311a7868435a70f443cb12",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "visceral-artery-aneurysm",
+    "image": "vault/summary-graphics/images/batch20b-20260925-visceral-artery-aneurysm-v1.png",
+    "sha256": "28a3784c444bdde0f8dba038807dee316bab1eac94ac1279f019d9fa9fbfcbb1",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-visceral-artery-aneurysm-v1.md",
+    "asset": "asset-c025aad84ffe8861",
+    "source_sha256": "c367b9ffda7703043ebcc525fe1b3247fa0bc6f7ef0332d5e29863d178ecffcf",
+    "status": "needs-physician-review"
+  },
+  {
+    "id": "wrist-ulnar-variance-carpal-instability",
+    "image": "vault/summary-graphics/images/batch20b-20260925-wrist-ulnar-variance-carpal-instability-v1.png",
+    "sha256": "9a11f3636bc3d9290fe2599e89f3252de87518d70eef49869e8ad7a7d16b968c",
+    "size": [
+      1536,
+      1024
+    ],
+    "brief": "vault/summary-graphics/briefs/batch20b-20260925-wrist-ulnar-variance-carpal-instability-v1.md",
+    "asset": "asset-092f418386f0e2ec",
+    "source_sha256": "4c08177582dc1e2e528e506c4cbb05b200577e37801062915f6fff4ff1c62261",
+    "status": "needs-physician-review"
+  }
+]

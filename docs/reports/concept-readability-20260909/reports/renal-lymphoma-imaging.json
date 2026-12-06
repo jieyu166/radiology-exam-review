@@ -1,0 +1,24 @@
+{
+  "id": "renal-lymphoma-imaging",
+  "source_sha256": "5cce461bb0ce0676a71bf19ff0e643d14a8333f33b7e15a6d41568e44df96c66",
+  "draft": "vault/concept-rewrites/renal-lymphoma-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇來源限制、分類／分期舊稱與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 低回音不一定是液體",
+    "2. 不只有多發圓形腫塊",
+    "3. 與RCC的比較是傾向，不是所有亞型的規則",
+    "4. 正確定性會改變處理方向",
+    "覆核範圍"
+  ]
+}

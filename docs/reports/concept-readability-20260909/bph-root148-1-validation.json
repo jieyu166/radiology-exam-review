@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root148-1",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "female-pelvis-cystic-lesions-location",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "05fd13330d225e5536127a9561481181c0e7d1b3cbcfb144238aad0f52b9188d",
+      "draft_bytes": 5119,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "fibromatosis-colli",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ba6492c80c34c88e7061b109fa5a10fa7fc6427b3542294644574316472a7b15",
+      "draft_bytes": 5329,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fitz-hugh-curtis-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3be8b5264b39be3afb12a26faed28b1a5705394b2b5cb9df18f9a6499771138b",
+      "draft_bytes": 7525,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "fluoroscopy-radiation-safety",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "dbb02731e97df24f81e4c1210b813e2b16c7719df29d8585b6b64b7fdc9d7a33",
+      "draft_bytes": 10880,
+      "questions": 4,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "fluoroscopy-spatial-resolution-calculation",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5a888ef210c08e7e91a52a95c720a7eb0e8a781d4eefcc07208e755782266140",
+      "draft_bytes": 5220,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fnac-vs-core-needle-biopsy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0d1beafd82e7256a13e751685804928017d846c0b7f33105df5bb1700873f65d",
+      "draft_bytes": 5070,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fnh",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9e4715a6fc8dd308f3e01f54a4243059cf8c0721ede127087a3ac8fa42727ffe",
+      "draft_bytes": 5877,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "fournier-gangrene",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d23c2a056ddbe45fae7af19b59d0f9a215cc563fa3198c546de8d883a24a8f8",
+      "draft_bytes": 3384,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gadolinium-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "503cc97e4bd79956ce2e7b9bbe4ced1f3f379036bafd72930f444030b589a95a",
+      "draft_bytes": 14271,
+      "questions": 14,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "gadolinium-reinjection-interval-esur",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8216815c8140046649e551b9783f337c56515079d7b0ece899c9518256548c87",
+      "draft_bytes": 4195,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "gallbladder-adenomyomatosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "34d4e17aa6c7dd709140419cbb3fcd81f3eec7af194e373f3127f7aeaf1d3de6",
+      "draft_bytes": 6394,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "gallbladder-ivc-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6fc1addc9e131d97676e377d90227a38bd05f957468ce993ffc1ca4d8fcb1065",
+      "draft_bytes": 5095,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

@@ -1,0 +1,35 @@
+{
+  "id": "avulsion-fracture-attachments",
+  "source_sha256": "e703d747f1a54a9e9da3c42f9c531e939c2097b3a2ddd81a37b0323bb2980c40",
+  "draft": "vault/concept-rewrites/avulsion-fracture-attachments.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Segond附著與ACL伴隨多處重複整併",
+    "附著配對與臨床5句合併"
+  ],
+  "uncertainties": [
+    "ALL與capsular/ITB候選來源差異",
+    "2021題急性撕脫=Osgood/Pellegrini-Stieda命名",
+    "ASIS sartorius/TFL支持範圍與比例族群"
+  ],
+  "coverage_notes": [
+    "Summary4點+判讀8點所有附著/反向Segond/時序/成人病理性完整重寫",
+    "研究30/26/22.0/22.4/0.4與75/75–100全部保留",
+    "footnote獨有iliac crest/pubis補正文",
+    "兩題/note/圖/Dataview/footnotes保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

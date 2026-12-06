@@ -1,0 +1,48 @@
+{
+  "id": "coronary-vasculitis-complications",
+  "source_sha256": "1f80e86cdb58aa8e2755dd654ca7d68c5e363c2d973c91ace96fac3c6d022001",
+  "draft": "vault/concept-rewrites/coronary-vasculitis-complications.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "coronary-vasculitis-complications",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第二至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "三步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "三種併發與其後果集中，成人血管炎和成人CAA分母明確分開。"
+  ],
+  "uncertainties": [
+    "原成人PAN最常見／受累50%、所有冠脈炎共同途徑加速粥樣硬化及CTA組合等於血管炎需核對族群與特異性；COVID相關Kawasaki樣表現的名稱與條件亦未完整交代。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

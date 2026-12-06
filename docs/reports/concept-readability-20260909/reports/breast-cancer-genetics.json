@@ -1,0 +1,25 @@
+{
+  "id": "breast-cancer-genetics",
+  "source_sha256": "cc0ab3d8ba2a80ce6af450a3fede3eae9d987439cadc437760767ebbdf7c4d16",
+  "draft": "vault/concept-rewrites/breast-cancer-genetics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "p54不存在的泛化不保留為已證實；PALB2原中度標籤需監測脈絡"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33976419/",
+      "scope": "實讀ACMG摘要，僅PALB2乳房監測與個人風險",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "全部基因、染色體、風險/年齡、篩檢、諮詢與原題保留"
+  ]
+}

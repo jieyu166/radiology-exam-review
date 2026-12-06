@@ -1,0 +1,32 @@
+{
+  "id": "avascular-necrosis-knee",
+  "source_sha256": "d95e2f300c4f94073c5e1d7250b744116718fb8cd74a8a0b679ebc03bf7392e1",
+  "draft": "vault/concept-rewrites/avascular-necrosis-knee.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary/陷阱/判讀的脂肪與雙線整併"
+  ],
+  "uncertainties": [
+    "典型水腫保留/脂肪對腫瘤感染鑑別的絕對性",
+    "三型骨壞死與SIFK/SONK及共用治療範圍"
+  ],
+  "coverage_notes": [
+    "MRI4徵、塌陷與DDx全部保留",
+    "臨床5點三型/風險/保守及保留關節/UKATKA完整改寫",
+    "原圖及含quoted dataview的question區塊原樣保留，引用不變"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

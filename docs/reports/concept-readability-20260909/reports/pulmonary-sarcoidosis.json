@@ -1,0 +1,59 @@
+{
+  "id": "pulmonary-sarcoidosis",
+  "source_sha256": "1ee5ca2a538dcdcc3e5a1ae3e66562055e566ba15cfc3d1d22b43de2fc5ee67e",
+  "draft": "vault/concept-rewrites/pulmonary-sarcoidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-sarcoidosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "典型分布與分期"
+    },
+    {
+      "original_section": "病理與分期",
+      "draft_destination": "granuloma與CXR0–IV"
+    },
+    {
+      "original_section": "影像診斷（胸部）",
+      "draft_destination": "淋巴結與實質的結構"
+    },
+    {
+      "original_section": "淋巴結",
+      "draft_destination": "Garland與左paratracheal限制"
+    },
+    {
+      "original_section": "肺實質（HRCT）",
+      "draft_destination": "perilymphatic、融合與fibrosis"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "DDx、活性與非典型限制"
+    },
+    {
+      "original_section": "圖示參考",
+      "draft_destination": "原PDF／圖號原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原noncaseating可直接與TB區分、nodules／GGO皆active可逆的說法過度二分；保留原比較，需病理與時序核對。",
+    "原lambda與Garland需按模態分清；原90%／20%及PDF圖說沿用，非本輪重新讀圖證實。既有PDF缺檔如存在則標inherited。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

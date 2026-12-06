@@ -1,0 +1,60 @@
+{
+  "id": "hcc-tace-collateral",
+  "source_sha256": "e4a224d252bc75f819f6d6aa24bea1ec2980ed9b170008777b000f1013712811",
+  "draft": "vault/concept-rewrites/hcc-tace-collateral.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用腫瘤靠近哪個肝面，推想可能側支",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先用腫瘤靠近哪個肝面，推想可能側支／從 CT 線索走到血管攝影",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從 CT 線索走到血管攝影；將其他候選按肝面排列；辨認來源也為了避免非目標損傷；待核對：單一不完整書目承載多項技術細節；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原來源僅「RadioGraphics 2017;37:964；Defined Imaging Protocol for TACE」，缺完整篇名與具體頁節，尚不足核對每條起源、排序與併發症敘述。原 RIPA「腹腔幹上方發出」及 bare area 與全部 7／8 段等同的語意也需確認。本次沿用位置思路並保留原來源，未新增選管或栓塞步驟。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先用腫瘤靠近哪個肝面，推想可能側支／從 CT 線索走到血管攝影",
+      "從 CT 線索走到血管攝影；將其他候選按肝面排列；辨認來源也為了避免非目標損傷；待核對：單一不完整書目承載多項技術細節；回顧",
+      "辨認來源也為了避免非目標損傷；待核對：單一不完整書目承載多項技術細節；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

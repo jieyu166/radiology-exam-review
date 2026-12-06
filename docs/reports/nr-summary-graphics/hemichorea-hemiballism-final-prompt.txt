@@ -1,0 +1,9 @@
+Use case: scientific-educational. Generate ONE finished 16:9 landscape medical teaching infographic for a SINGLE DISEASE. White background, navy title, teal accents, large Traditional Chinese typography and English terms, ample whitespace. Original simplified schematics, not real patient scans. Title exactly: Diabetic striatopathy
+Print ONLY these facts, verbatim without duplicating:
+- 常與非酮性高血糖相關。
+- 典型為單側紋狀體（尾狀核／殼核）異常。
+- 影像病灶位於不自主運動症狀的對側。
+- 未增強 CT 高密度；T1WI 高訊號。
+Composition: Use one abstract axial striatum illustration, highlight caudate and putamen ONLY on a single side. NO person/body illustration, no left/right labels, no connection arrows that could reverse laterality. Show CT and T1 bright signal schematics.
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+STRICT: This is NOT a DDx chart. No additional disease labels, comparisons, diagnosis rows, facts, sequences, percentages, treatments, sources or citations. No invented leader labels. No empty cards. Do not add medical claims beyond supplied text. No realistic imitation patient image. All five/four facts must remain complete including qualifiers.

@@ -1,0 +1,1 @@
+Edit precisely: remove ALL left-hand anatomical layer labels and their brackets (皮膚,皮下脂肪層,筋膜層 深筋膜,肌肉層,深層結締組織/其他結構). The orange plane is only a conceptual fascial plane; add one simple pointer to orange plane labeled 筋膜平面（概念示意）, never specify deep versus superficial. Preserve four facts and all other text. Keep no added diagnosis or anatomy claims.

@@ -1,0 +1,2174 @@
+{
+  "date": "2026-09-05",
+  "counts": {
+    "本輪暫緩": 80,
+    "需先核實來源": 84,
+    "候選文案完成": 52
+  },
+  "brief_types": {
+    "單一疾病": 42,
+    "DDx": 10
+  },
+  "notes": [
+    {
+      "slug": "2-hydroxyglutarate-idh-mutant-glioma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "MRS／分類多主題；原Summary同時含IDH-wild-type無峰與偽陽性，先釐清適用條件。",
+      "source_sha256": "1605807617b215656831c2c84756710f28a89cedf4e92015694a5b13d230060f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": null
+    },
+    {
+      "slug": "acute-stroke-management",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "eac2c19ff57d97a6d39a733c4f7c3766c7158dba74d74b4223d70e283ed0ce9d",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "adrenoleukodystrophy",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "5d13b260d10b731c9f925dad4df8dec6dc44001cfa78cd4a23d1d42c4cc8ae1e",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": null
+    },
+    {
+      "slug": "aicardi-syndrome",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "7bb5af538ac17eeb1407130af081a4f3dc799e0422e55fb4c6de2ccf5878410d",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/aicardi-syndrome.md"
+    },
+    {
+      "slug": "ajcc-8th-head-neck-n-staging",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "d780b4fda4b93d8d104b82f38d9635e27088dd7743b8b9a165b2c5499f964ca8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "als-imaging",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "63efb5eaddd4a0a74c1b5f56bf6686238ec0455bb053d615f287943be3b4a1c3",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/als-imaging.md"
+    },
+    {
+      "slug": "aneurysm-coiling-recurrence",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "79ea9f25ed20bc2249ca0418bf81d3cbfcae2353a1fab80cf134685bb632ede9",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "angioinvasive-aspergillosis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "bf2143c72cddc1bffe512c38bd52e24d834b7e012a66514c8da7775d0f1d52cf",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/angioinvasive-aspergillosis.md"
+    },
+    {
+      "slug": "anti-nmda-encephalitis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "f95cc8516d90d8c24e611e5412184fa5126f0bb0fe3330737e4f1f5ada81b087",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/anti-nmda-encephalitis.md"
+    },
+    {
+      "slug": "arterial-dissection-mri",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "e2c9713782978f401d7d1acbd2e0b3bb48818e3fea2716a77a26aebaca21eddc",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/arterial-dissection-mri.md"
+    },
+    {
+      "slug": "artery-of-adamkiewicz",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "34d37af11812bffe2cf8c3cab60eaa4b3236bfbf80378c5c88028c9f078fa173",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "aspects-score",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "f51954f0d1d85c31d5222dcf9806080fed8cf984bfe721cad9edd5cf48ac71d5",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "atlantodental-interval",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "1101286742eda9be1dba1e41747fb0bbe3d03e93f697e48e24e8e63d81915b25",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "atypical-teratoid-rhabdoid-tumor",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "ed53acb5d56f1cd84c6573fe9d5c601580483c96d85838f5f4d2e1e766fffbd5",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": "vault/summary-graphics/briefs/atypical-teratoid-rhabdoid-tumor.md"
+    },
+    {
+      "slug": "autoimmune-encephalitis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多抗體與多病因總論；單病已由anti-NMDAR候選呈現。",
+      "source_sha256": "d70a103c30e2e9d7e08da24c47e779f5ada8e5e0b960aa4fa4cc2e74b8c3f106",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": null
+    },
+    {
+      "slug": "basal-ganglia-t1-shortening",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "b8fe954d4c964ef5d4f1dc1643d65677b61edb28e2594e26c7ba2c9252a55f95",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "basilar-artery-occlusion",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "現有Summary重點為取栓族群、試驗與處置；需另做影像限定稿。",
+      "source_sha256": "f3189622206034088290f9b138480fe850d24b12fbf333dfd4b1a0e3288633aa",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-02-disease.json",
+      "brief": null
+    },
+    {
+      "slug": "behcet-disease-neuro",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "1cdbd9e855605720ec9dc62f1cc66d43a3202a829300a3dc831a87c3910c59cc",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": null
+    },
+    {
+      "slug": "bilateral-subcortical-dwi-hyperintensity-ddx",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "4e79788399ec0ee1b6f6e04c0d22dbf2da96b72675e64ae5b3a8d7260e5d6b04",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "brachial-plexus-anatomy",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "a5ad958c88382ca0689a9455a279db1486cbd566d9a2fb267eb8c3d8938eddf1",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "brain-abscess",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "6c235ff8d525148f1335a48fbd46be22c1fd5a2e1ba082a159e5925f699499f8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": null
+    },
+    {
+      "slug": "brain-herniation-syndromes",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "research-needed",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "8971e64c7808885cbdf8d926f1e2ca063b25da32af2bfa97bf441faf3becdaa4",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "brain-metastasis-mri",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "現有Summary偏protocol／劑量與偵測效能，不直接圖像化舊劑量建議。",
+      "source_sha256": "35167dea4757f6d787ce22e1a13137f41b73031e44751e9472b6a6f7ccd3bca6",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": null
+    },
+    {
+      "slug": "brain-tumor-imaging",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多病理、自然史與零散題目混合；缺少同軸的常見DDx比較。",
+      "source_sha256": "4b7672f8065115efa4b875f77d6bccb893c235debbcd08c541a737d146e40743",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "capillary-telangiectasia",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b7f86bbe47f261564f3d2ef01e992ea1b37ded95e81482b88eae2a2f08380bc4",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": "vault/summary-graphics/briefs/capillary-telangiectasia.md"
+    },
+    {
+      "slug": "cardioembolic-stroke",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "心源多病因與血流路徑比較，偏離NR單病影像；原右心絕對排除需留意例外。",
+      "source_sha256": "90a5ac79f05c90e6de7b0852603d4ed8c082066465d98f4d9b2184c26c97a99f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": null
+    },
+    {
+      "slug": "carotid-cavernous-fistula",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "2a81803475a9f92bbc4ce5211af1b280083a262c6df2402925cf8958346a6979",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": "vault/summary-graphics/briefs/carotid-cavernous-fistula.md"
+    },
+    {
+      "slug": "carotid-vertebrobasilar-anastomoses",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "28eb6ca0d68344a7400ca080a468e14873dbd60291371f3600ac86bcf26f561f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "cavernous-sinus-schwannoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "Summary僅兩個濃縮特徵，需補來源支援才能呈現完整單病影像卡。",
+      "source_sha256": "3732f44ad3f8df229fb4aebdbed09ce7434147cd5e2cd05ba2fa93559db8d9dd",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": null
+    },
+    {
+      "slug": "central-neurocytoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "175f8ea86639587981ddf4a2b232541e38b22993e57f6c0304669c6897af4e4d",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": "vault/summary-graphics/briefs/central-neurocytoma.md"
+    },
+    {
+      "slug": "cerebral-amyloid-angiopathy",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "70a879fc00f026a4a2ce93dfe457062425a0a5dfaaebff4165f3c6916bcab240",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "cerebral-border-zone-infarct-arteries",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "700edd7fd809da87a4866653d60fc2d69ce6fd2a98d9e4c978d0c3a1c79d2e8f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-cavernous-malformation",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "45065df19853a9bfabfc60d56c4fdf59fab26e391b1d9d3cc2854a256a752c02",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": "vault/summary-graphics/briefs/cerebral-cavernous-malformation.md"
+    },
+    {
+      "slug": "cerebral-deep-venous-cortex",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "bb2f59524b4881e24777f21ac3c3570ae4f5c95b1f4af1275032efe04047a9fa",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-herniation-types",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "6b2f495cbf9c375bc69f604d54b27a819a429eddcac32fd3b48ad15b33e1a9f1",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-infarction-evolution",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "e761201c0b0177a840724a517f07d982adfa4760c78ca155932d2e1547a9eb50",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-01-anatomy.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-infarction-fogging",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "為時間演變現象，非單病或常見疾病DDx；本輪暫緩。",
+      "source_sha256": "b3cd85a97efc98ae50368a4ea2772d996cfd515b2b2f003b3e5ff940b03b7a5e",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-microbleeds",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "85a91a1a402234368bc11a758a6d5afc1571d21cc64c9cf6259a96adb6d65cc7",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": "vault/summary-graphics/briefs/cerebral-microbleeds.md"
+    },
+    {
+      "slug": "cerebral-proliferative-angiopathy",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "7d33a426145cc96e767f82bf03c858cf0908d445636fd538187fef12716f9cf7",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-01.json",
+      "brief": "vault/summary-graphics/briefs/cerebral-proliferative-angiopathy.md"
+    },
+    {
+      "slug": "cerebral-pseudoaneurysm",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "29a7d4ec4f0b4c3303152ab14b78c4bca65cc705d80f96d0e405904406ff83c2",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebral-venous-system",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "9a4e55799e15691f9cae13c0a2580b703529ef88fb47e9b77f55d7766b3c07f6",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "cerebral-venous-thrombosis-mri",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "79768f9e0807557f152e1b80999f82c9727b0636041ce8c0e0a38dca573e0205",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "cerebrovascular-malformations",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多病種與分流分類混合；部分已有DAVF／CPA比較候選，總表暫緩。",
+      "source_sha256": "9f69bc1ac26bfc838bcc61fc46620796970abbc13481b366e282f25ce6c4fc5c",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "cervical-nerve-root-dermatome",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "df2e8c56640d4438b1fa5d2f8caf39f53e161f498e6f2b051a6473a0e272cce9",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "cervical-radiculopathy",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "86f376cc7555dd51404f449bd582897a00fbc56d4cef5f5456b48a7160b514c9",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "chemical-shift-artifact",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "影像物理／artifact，非本輪單病或常見DDx。",
+      "source_sha256": "5cda01ef897f46ed22b6ca5819610bd1b1c41a3de6154510893c6ee054040fcf",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "chiari-malformation",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "aab4775e96f6b6b03b13a0c1cd4b08224c09a905898f372530a0a15a3900efe5",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "cholesterol-granuloma-petrous-apex",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "0cd386f292208bd3af9bb04b8f850a789e6c74c2fd10f63c06027d797c157fa8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "clippers",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "700382fe8489b7d38bffb855b6fbed57ba612c9ac51bc9459fb52c8505240727",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "cns-germinoma",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "0bce973f41dccf9c4b8fb6a641cca7432c3b8217dda6a5c0b8d09516abb43818",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "cns-opportunistic-infection",
+      "type": "pattern-ddx",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "8db04075686dafab100e774b4dbf3530d27deed6cf1634f87130d73f34d76218",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "colloid-cyst",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "c02e269909995094cff6aa650857a3f746a156b079ac2945c10fdb5b26be533d",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "congenital-aural-atresia",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "3c2295860e3f6b8be256e0166a6f5f8545a8f756818f0b07f3df593639bde36b",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "corpus-callosum-agenesis-signs",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "5722fc7056aaefefc5e518a325d400f0e701d870947600e3bb081d0121cb5157",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": null
+    },
+    {
+      "slug": "corpus-callosum-dysgenesis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "1a59039668813a2d36e7f303fc63e306bd7d9d0dd768246574c4f1281c2f6b80",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-02.json",
+      "brief": "vault/summary-graphics/briefs/corpus-callosum-dysgenesis.md"
+    },
+    {
+      "slug": "covid-19-brain-mri",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "特定入選條件的37例研究；不可畫成所有COVID患者的疾病總結。",
+      "source_sha256": "ae2068588e3112a25eabc7d1dd81490da276ec02398e43533dfdd07a5d0909e4",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "cpa-masses",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "ee335fdbf061864a0c3d65dcec2d7e3615309333a67435f0a9f8aee9e7d989d2",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "cranial-nerve-muscle-atrophy",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "解剖與去神經時序總論；原不可逆絕對句需確認適用情境。",
+      "source_sha256": "171e03f5d952478c272ba718744336ba38d586fcb2b0635f7ef8e2639136823e",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "craniopharyngioma",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "f346a30878febc22f61daf18e8eaaedfc342dd872941d50f9105baf3707e7454",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "craniosynostosis-suture-fusion",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "縫合解剖／多型態分類；需獨立解剖視覺化，不列單病卡。",
+      "source_sha256": "629459ce2356cdb7ff32a5c2cb3ac8b4ee122cd954e1c60644e1f9c55aae609a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "cri-du-chat-syndrome",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "b8d93a0eeb985ba2df477af712c808cbcab6a1cb9df0933de8b2d316fb8d18f1",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "ct-venography",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "2c9ec8af17a55104039447edfedc2ecb80f7f8d89844dda944127505c1b53312",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "dandy-walker-malformation",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "beb654dd5362fe1e5ac478733d00421bfe527880b82ae968601995ee14ba1f8d",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": "vault/summary-graphics/briefs/dandy-walker-malformation.md"
+    },
+    {
+      "slug": "dementia-neuroimaging-overview",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "8f381e4eae3f26e8496391763c560fad4f610611e5562389e98767c63300e17d",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "dural-av-fistula",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "與dural-avf同一疾病，採dural-avf候選避免重複圖。",
+      "source_sha256": "c19510aed2c49feeec01e284de2ab10218311524fe128623e8d8be27cfb0f9b4",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "dural-avf",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "1e71307540b9542d39be01b9cd75aa87abeb1dea1de767e5acff023b53ad637e",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": "vault/summary-graphics/briefs/dural-avf.md"
+    },
+    {
+      "slug": "dural-based-masses-aids",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "現有Summary以疾病名單為主，缺少同軸影像辨識點。",
+      "source_sha256": "5fdf81e1e97aca110d68258b99ac88207b5408beb838370f31bf0e95ce6b0399",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": null
+    },
+    {
+      "slug": "dural-venous-sinus-thrombosis",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "f7d814e504ef7666e2623d66c9ed95857d7fdc01c743b7b273ca973d82d91550",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "eac-exostoses",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "40ef01c49ce928b2576d1fc9fdcfd9a5a33a7eaabebedcaedb7e1ad09e2b2e76",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": "vault/summary-graphics/briefs/eac-exostoses.md"
+    },
+    {
+      "slug": "empty-sella",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "c6811de416916a524b01691c04838c06e8a7c52844ac2f6efdacb839cd369109",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": "vault/summary-graphics/briefs/empty-sella.md"
+    },
+    {
+      "slug": "ependymoma",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "9e0e6215ed286a99385ca215b0bf4f386bdd32e2af11653ca111c4428bd7da0a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-03.json",
+      "brief": null
+    },
+    {
+      "slug": "ev71-cns-complications",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "82b3c9766a2662e37b9189ab1bd99c72bccfd35b9a75de51c4e2e79900d89092",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": "vault/summary-graphics/briefs/ev71-cns-complications.md"
+    },
+    {
+      "slug": "fabry-disease-pulvinar",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "原Summary將pulvinar sign寫成pathognomonic；需先核實特異性與百分比。",
+      "source_sha256": "e230f3e0dc83376a471b693e44a3b6da0997ea190fe373e6734f68dc395911ff",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": null
+    },
+    {
+      "slug": "facial-fracture-complications",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "219011f5cadecc704d415b61791295c59bd5310d6b136559375c13ea885bed7f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": "vault/summary-graphics/briefs/facial-fracture-complications.md"
+    },
+    {
+      "slug": "facial-nerve-schwannoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "f5ca5a08aa9abc4400a805fde705061a1af92eba8aaef640f804fb812e720799",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": "vault/summary-graphics/briefs/facial-nerve-schwannoma.md"
+    },
+    {
+      "slug": "fahr-disease",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "f8852d5c01e5b076f569cb96e58914a7b274a2fa857a827ecd0139d6a230228a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": "vault/summary-graphics/briefs/fahr-disease.md"
+    },
+    {
+      "slug": "fibromuscular-dysplasia",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "65d77fccdea4929b8ce6624323d0e07cb31981e9b551824e68b9bbdc57e6445e",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": null
+    },
+    {
+      "slug": "gbm",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "3a8b439b8ffd151d47040379235654c2ee55c44b1940b9b966c20b09a95fe084",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": null
+    },
+    {
+      "slug": "gbm-vs-pcnsl",
+      "type": "pattern-ddx",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b22d60ead78b9749ffc3c6f1487147801b035905d9c95ccaaaafb9dbe64500c9",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2a/evidence/batch-03-pattern.json",
+      "brief": "vault/summary-graphics/briefs/gbm-vs-pcnsl.md"
+    },
+    {
+      "slug": "glomus-jugulare",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "c02deae747bdb1567c3a85aa6d5910a2207f9ad465931ec5863a49e0077b2d74",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": null
+    },
+    {
+      "slug": "glutaric-aciduria-type1",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "7b0bf3c6c3105f90fca8b3ad09ef8f7d0108fb1308497f6a222fa8f7143fa438",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": "vault/summary-graphics/briefs/glutaric-aciduria-type1.md"
+    },
+    {
+      "slug": "gre-hemorrhage-detection",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "466506d874a0b7da008e4f17c050d15c36cefe5831444fab82cae2138ced46d7",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "guillain-mollaret-triangle",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "a09de031e325cb07146280fba1bf2909c8b835628efb52c4ccbf14a459539253",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "hair-on-end-skull",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "20a1b68c73b36a19ed28d154e8a776307a8262252b48cf35fad3e4f02c19a552",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "head-melanoma-mri-signal",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "e99d6b46a6d05320d79ec5499d3fffacd87473c0d3be4c0d9cf9005f311e71ae",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": "vault/summary-graphics/briefs/head-melanoma-mri-signal.md"
+    },
+    {
+      "slug": "hemangioblastoma",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "c46d3da034c66c381cfeb153280242c7a66feda2a8fd63e6266678a324269b03",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-04.json",
+      "brief": null
+    },
+    {
+      "slug": "hemichorea-hemiballism",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "5f72026d3926efd1b0bf952d08ec44d4969a722805986900cd49af41ef6e88af",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "hemimegalencephaly",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "40c2988feb75c4a004c478b91060579775f35c77ca9ce10dc34e72ad4babbc43",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": "vault/summary-graphics/briefs/hemimegalencephaly.md"
+    },
+    {
+      "slug": "hepatic-encephalopathy-manganese-deposition",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "5b21ee9a184bca0186e1209823f328c6074fbf7c3629e5dabb28e38018c622b2",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": "vault/summary-graphics/briefs/hepatic-encephalopathy-manganese-deposition.md"
+    },
+    {
+      "slug": "herpes-simplex-encephalitis",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "972553eb024d90aaa8898c796f93bb5733edd57ef9a9362ae951b70730ea36e6",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "hypertensive-hemorrhage",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "99e782ce21db6ea804e5f87a4de41830a5f9867b1866f18725750dc393b69a0f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "hypothalamic-anatomy",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "2a6bd0900e954eb9ab6214bf9d9edb50f129510f38c4f44f323755da06cf4e85",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "hypothalamic-hamartoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "25ca046af13d409e98a05f5763cbd0f15507986a442a1ce7f242b6382e01c524",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": "vault/summary-graphics/briefs/hypothalamic-hamartoma.md"
+    },
+    {
+      "slug": "hypoxic-ischemic-encephalopathy",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "6c5adfa6e73d68072f4f04ba2c3edc851a0b5d96c94c6cf5d6b2b9057afb73c8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": "vault/summary-graphics/briefs/hypoxic-ischemic-encephalopathy.md"
+    },
+    {
+      "slug": "ia-thrombectomy-stroke-window",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "d833d0c2525543b2885aa850f59b93059157469f8cbdaeacc2479da0d8e5754e",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "iatrogenic-femoral-pseudoaneurysm",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "屬介入穿刺處血管併發症，非NR神經影像核心；本輪暫緩。",
+      "source_sha256": "0ebed6e14736778f01697a8c4f2db896ecd43d92e7ed863dc6f678b07451c96a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "ica-dissection-sites",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "dff17671a4bf2b9b6382c249ec264643df0e3912c1f6c08d36c0869c3eb8e3ab",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "ich-score",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "19b5afde9d1c35e1fd0d1fa29798a7db1cb8aea654878fde7f09081429045e66",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "idiopathic-intracranial-hypertension",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "原Summary混列venous thrombosis與IIH，需先區分secondary原因。",
+      "source_sha256": "af34e8780aa04683f4b1a26233db47583abe8790f219d82d5cc98875ca313b2f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "incomplete-spinal-cord-syndrome",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多臨床定位症候群混合，非單病；需另做同軸臨床比較。",
+      "source_sha256": "3a96d9ada1b52e341fd74396ee85ebf265c151b103edfaeb98932d9cf4e5ea40",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-05.json",
+      "brief": null
+    },
+    {
+      "slug": "inferolateral-trunk-branches",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "d9e452e6776f97f9044070e4780d4c1c8d4ed2863a977f577b9743b67fa02bd4",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "intra-arterial-thrombectomy",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "90b1b63ccecae29fdaf3b10eb982a9a2fc2347b58c0faa104c5bbf15923143cd",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "intracranial-cystic-lesions",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "2d6f98947c54169dfacc27f9b05125aa8f00d974f9a56e2127c6392d41c4ad7c",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "intracranial-germ-cell-tumors",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "ac553361f2c8c81377d070e83aadbb8010e6ffba0612a3db5acb1bdbc4e698ce",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "intracranial-lipoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "主要為胚胎來源論述；來源措辭需覆核後再抽影像卡。",
+      "source_sha256": "495e8aa773522b29935b54b4d04030922f43d8f78b218c163a9d2bebedbe5a89",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "intramedullary-spinal-tumors",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "50f3fc98d6e6b91e888c90db97561dcfc2a2626d78bb3fafb48192012226b3d4",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "intraventricular-tumors",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "b14f488749f0f9ce9d30f9559fd8eafea1629a41c9ed5e6f00d97cc76c33ed53",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "ischemic-stroke-imaging-timeline",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "a5c41de148d1e0e23d60ec4a218b1303937db4f96be9d8a3cc631a3096adf59f",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "joubert-syndrome",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "4ecd24ecc609fdeacb94062f4b4ddcd0e165cf1d91163cfcc121d76cd61d82ab",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "lacunar-infarction",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "急性RSSI／慢性lacune與舊門檻混合，需獨立時序與定義比較。",
+      "source_sha256": "83ba555c1ac04a2c51ec271aa5f10e5f7dae989573808bbd7e5cf2b0842db1fd",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "large-vestibular-aqueduct",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "92b3577e4aaed7c93740d71fefc763d1c20256d3e159e137543f7c9ca6bd7088",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": "vault/summary-graphics/briefs/large-vestibular-aqueduct.md"
+    },
+    {
+      "slug": "larynx-hypopharynx-subsite-anatomy",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "91f97b44a5a900597aa9e995746984b7c79b241060cd48872b28c130fda9bd36",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "lemierre-syndrome",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "f626d856c010357225ef50fcfbf0a460058882c4f88a1dbb2f01ab2e4ffed051",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": "vault/summary-graphics/briefs/lemierre-syndrome.md"
+    },
+    {
+      "slug": "lenticulostriate-arteries",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "21e3dc877c985f37e1146a75d543a3162da63b29b42e911d86dec0c9329aa5ce",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "lipomyelomeningocele",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "fd1678c1ff7324bfc1018020769d55aebda2ad0058655773b7d9f410a7cde7c8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "lysosomal-storage-disorders-cns",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "b82b135f24f5367b67243b6a71b16344d814b8777339a98c9f3c9d0d12d0d5b5",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "machine-learning-radiomics-basics",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "d08f95b36acca17ecf5bb9e1d097cb54ee24e45056afaa24636b70591756be42",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "masticator-space",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "5fa59aa40d48f6f762617be7ad2d241d1fefc8203649e5eda09dbe94d3686758",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "mcdonald-ms-criteria",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "4d9a60c2f7b9f2d8f4dfa2f084e533b13a8c3459fa8556bcbefcc7b9d5f9b25b",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "medulloblastoma-molecular-subgroups",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "5e1d261e49fe91a0c58a67e56ee98726f0b5e617b3d58ac3fa938a4bce3b4096",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "men1",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "ede59126666bad28e8f066d29e87e043663f1a4ce5d9726b2cbdc6d6fb7fb594",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "meninges-anatomy",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "087fe8802b80c0e3f06d79f3547860596acb5377fb93b8f572e935d9c2a02ecf",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "meningioma-recurrence",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "f8e25307091959a00348c5c99d1ccbf79a26e3fb38d1e0dd5df9d05c8a8bf88b",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "metachromatic-leukodystrophy",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "0f7e4be883ab82a774f8b87aa68d3bfb14c279efc69581c3dfaf37da42828a18",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": "vault/summary-graphics/briefs/metachromatic-leukodystrophy.md"
+    },
+    {
+      "slug": "methanol-toxicity",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "b62befdd4f156157e00fa6173a418ec2a0b5c4c93b67e0e86302fbabdd142e05",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "moyamoya",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "47a079a951ff56038e07b5cdff3f08345df47bc3657274e66f93752012ab5db7",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-06.json",
+      "brief": null
+    },
+    {
+      "slug": "moyamoya-disease",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "2c880f447b6cd68bf137d06fc7839228e66089cefbd4fb035294c137c0d1eadb",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/moyamoya-disease.md"
+    },
+    {
+      "slug": "mr-elastography-brain",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "3592651421e55f330ce74dc17fc54e06245ebb47d38e5395cb10eb709bf91758",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "mr-spectroscopy-brain",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "044004dc42e6a2c14a4a06dbfd780ed2cecb5bd41676c83dfba6ffc556d3b736",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "mri-vessel-wall-imaging",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "bfaadb1c0eb0dd99f8c94b0ad94f03065687763f87e7497f497781d98e6c2209",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "mucopolysaccharidosis-imaging",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "203757dcfb4f058369a74b5c65aba921f684326b0d5a2d07ab1909778b5620a6",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "mucormycosis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "27f6a00353bdc96fbbb2bb573adf990efdd4f3a2f30bc5f6e9b7d1f44e4a72d1",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/mucormycosis.md"
+    },
+    {
+      "slug": "multinodular-vacuolating-neuronal-tumor",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "6dbbf2861a5a2d383a00120574bec2cfb23023349da75acc6e2b041e58962337",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": null
+    },
+    {
+      "slug": "multiple-hypodense-brain-lesions",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "6872c411a3451441c1d47b0bb31666a0d5355b89048be2cb843077d3cc58114d",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "multiple-sclerosis-imaging",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b8da0e4e22f984e7ed1f8d24e8bdac963bb9cfb1697c766bcd9803efa82851cd",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/multiple-sclerosis-imaging.md"
+    },
+    {
+      "slug": "neurocutaneous-melanosis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b1df662fa5dbf624829f8c0a7e6082c981b4f870dda88ace8f3e1ecbf0eb0b07",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/neurocutaneous-melanosis.md"
+    },
+    {
+      "slug": "neurofibromatosis-type-1",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "de2f875eeb3fa7abeb33b442d353664b1e929f8027a1ffd6ebf06bad38ab538a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/neurofibromatosis-type-1.md"
+    },
+    {
+      "slug": "neuromyelitis-optica",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "d00091e06ab976fb8402f66fee54285122e64e10d5afd987ea680e51333f2005",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": null
+    },
+    {
+      "slug": "neuropsychiatric-sle",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "81f5764a0f21d0c671e634035822747e53fe07fdf2cfcb4996499cae46b7afc4",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": null
+    },
+    {
+      "slug": "non-sah-vasospasm",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "850f6811f378289b5dd1d4d620ad8d724f7f25dd3245c74d367e7c9216d7dcab",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "normal-myelination-pattern",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "c9ada2872b7399031fd92b9dc6188f6b8a4fed8ad6e43febbc6b88a23648b83a",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "normal-pressure-hydrocephalus",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "accb63eeae332445ada67274d51771855b4c988ab41f0625814184fcf857a2d3",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": null
+    },
+    {
+      "slug": "npsle-imaging",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "9c8141b98d44d0424ef50ac7b23540bd3e9f7346c1ddad44f2b65ef0aec7d618",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-07.json",
+      "brief": "vault/summary-graphics/briefs/npsle-imaging.md"
+    },
+    {
+      "slug": "odontoid-fracture",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "261bc61e903f45c378bf6ce37bfdd4e2c1549418cc666351d7e424dff1c5542f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "opscc-hpv",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "族群、預後與分期混合且時效性高；需先核對現行分期。",
+      "source_sha256": "622c813d3ffb04eb386b1ffd1145bc53ace74616875875e020cabb27474b802a",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "optic-nerve-meningioma",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "114c8063aac243ca32145d8568c01c30afc26f6a6c02e04ac663912e58b75287",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "optic-nerve-sheath-meningioma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "6b62a12f25c32dc2b90499e0d4632370a04a6ec179fba21ffc999d5fa5f59f7c",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": "vault/summary-graphics/briefs/optic-nerve-sheath-meningioma.md"
+    },
+    {
+      "slug": "oral-cavity-cancer-ajcc-staging",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "4916f34646fd3130ec14346fdc3162be83b74cf6891471f21010b39df51690b3",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "otosclerosis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "93cbf8d02955af3e82434bea6052b2e9e2788d5d2084bda730e700ae05ddb00c",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": "vault/summary-graphics/briefs/otosclerosis.md"
+    },
+    {
+      "slug": "paraneoplastic-syndromes-brain",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "6723769a76e6096434fba43f2a9b699266e41f3b9584ac3bc2ccd1774d0c5f59",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "parathyroid-adenoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b7d20747ad9e36e1592a106b7ad1367f68a694655b2b57b3962244ed17a0c582",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": "vault/summary-graphics/briefs/parathyroid-adenoma.md"
+    },
+    {
+      "slug": "pca-branches",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "bec59bafc538e94824cc6f16fd765c11bd81465519b5b374ed03e67326ad916b",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "pediatric-head-neck-infections",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "cc25186074af4ec86b808cf42018679b066fcfb9c65cf9387da5341231c324fb",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "pediatric-lgg-genetics",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多分子亞型與風險分層；非單病影像卡。",
+      "source_sha256": "7a38d6d6931698862871d58495356c33cbc1b060a4dd25139705dc3d20df6725",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "pediatric-meningitis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多病原與LP前影像指徵混合；避免壓縮成無條件處置建議。",
+      "source_sha256": "9b885e819258844051dfa85c967ff70950c81a9e7d943fd0bb98139840575b11",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "pelizaeus-merzbacher-disease",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "daf109031078837f32d424712f8f2cb0180e7d058b700a77d3af6b5a7bcd8c88",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": "vault/summary-graphics/briefs/pelizaeus-merzbacher-disease.md"
+    },
+    {
+      "slug": "perimesencephalic-sah",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "7b6b4424591d39dfcf4a05e75ee0fa21a4d7ddf65f7958fdea3292966ad9b68f",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-08.json",
+      "brief": null
+    },
+    {
+      "slug": "persistent-stapedial-artery",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "ba4e56abd82ea47bf19bbb2977c6d9c86a7cac308b44a3997f1b4f2d7523722f",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "pilocytic-astrocytoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "e59b894a39af5b7cc4fe90a94cc62cc2106e240423993c2d61fa5d4b0b0e697c",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": "vault/summary-graphics/briefs/pilocytic-astrocytoma.md"
+    },
+    {
+      "slug": "pituicytoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "91e335745dd039df0bc0655a919efa3b0bc55c44fb505583fc9aa7fc06fc0fe2",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": "vault/summary-graphics/briefs/pituicytoma.md"
+    },
+    {
+      "slug": "pituitary-macroadenoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "原Knosp簡化分級與復發／大小定義需先覆核。",
+      "source_sha256": "633847323e0dbe37e334e1afb8769c19c0c6790f864e97fa3aab1600b362987b",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": null
+    },
+    {
+      "slug": "posterior-cerebral-artery-branches",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "568ee087449cb4cd54cd6d275150ff8f501173b1ada63f4b29ecbc34db2a8968",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "posterior-fossa-malformations",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "29e0a267687319cde5ea33920c37604e3db0af3b67e2967e4db4eab206625aaf",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "posterior-fossa-neoplasm-by-age",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "77e279bc9e3decb50dd8529a6b9f76e2116bf0daf94043350bc486d7d8b8babc",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "pres",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "de568fae0931b832e601675f9da1cfeb4d5d4921dde6f2f7e0886a681fc33625",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": null
+    },
+    {
+      "slug": "psp-imaging-signs",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "5b18cf0d4b2a5ae422a32cde4fc8bdc86c36295db225a5d74693536d0b44c4e6",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": "vault/summary-graphics/briefs/psp-imaging-signs.md"
+    },
+    {
+      "slug": "pterygopalatine-fossa",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "df2d8f502a86c9a9037395c9e0578a783364dcac354be7ac0f5f458b152b0bc4",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "ra-cervical-spine",
+      "type": "disease",
+      "evidence_status": "research-needed",
+      "decision": "需先核實來源",
+      "reason": "既有evidence要求research-needed，先補核實。",
+      "source_sha256": "127cec405a7c879f341f0f6e7ee6441f33d5ede53cb253af467a9eeebc6bbc30",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": null
+    },
+    {
+      "slug": "radiation-induced-changes",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "fd3e27f8f1b90877a41dbf49ee2bab412268d30c9a30061463647f6bcc2c98c3",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "radiation-induced-hypopituitarism",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "多內分泌軸、劑量閾值與追蹤處置；資訊過密。",
+      "source_sha256": "3afdc5f0e4d2781504ee9a4ed030c19ed9d11d779c8fe774a8e436415e160144",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": null
+    },
+    {
+      "slug": "radiation-necrosis-vs-tumor-recurrence",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "58f02265abfaf0facfe2b6bfdc6dd029045f28bc44c1ec8639d7f546aacda1a7",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "rapidly-progressive-dementia",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "9f443b383491ce386a2c53acbfd191217da35cf261de431f50a6e3ad38dc3ac1",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "relapsing-remitting-cns",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "749dfbdd0ab36aee2210459a86087839f1588cb118ba7b646691893b773f8085",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "remote-cerebellar-hemorrhage",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "e0590488c3ea606aa81d554eb254cf41d3e5e2460bdfc5b24407e6dce9e606a1",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": "vault/summary-graphics/briefs/remote-cerebellar-hemorrhage.md"
+    },
+    {
+      "slug": "retinoblastoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "488ba5b2646138d25563574a8a8ca34fe3b4926f20e52c4eadbba72109e81eb8",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": "vault/summary-graphics/briefs/retinoblastoma.md"
+    },
+    {
+      "slug": "retropharyngeal-space",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "e46cb9d73cddf71efc908ef4df9c79f77bc61bd0a3766707545a426399a59024",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "rhombencephalosynapsis",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "81c22875ef22dea36b51b79e489cf08ee6f2e86c6b95e8bd48015d0a502c33d0",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-09.json",
+      "brief": null
+    },
+    {
+      "slug": "schwannomatosis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "舊NF2與schwannomatosis定義／命名需更新查證。",
+      "source_sha256": "247e09602bfb73cbedd8e098d5c591505fe584f418c7029dfec16cc4920094f3",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": null
+    },
+    {
+      "slug": "sciwora",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "fa265d380ac0829d9da93ff16a930d1de7549ccc87bd0cb89041a193ce5d0f96",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": null
+    },
+    {
+      "slug": "second-impact-syndrome",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "1c1d63f7262259ed48b85cd8c80b8d2f3a2735d18da56593d8b8bbba9a98fc62",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/second-impact-syndrome.md"
+    },
+    {
+      "slug": "sellar-parasellar-lesions",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "822a135316c0a3021bc67f4f7c3cfcd6a1a87bc7095a573b319fd46870e58596",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "skull-base-osteomyelitis",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "b24fcd32ac5581a8bc90743a1597ac4ec0befce8443b00e58207776f955fe7c7",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/skull-base-osteomyelitis.md"
+    },
+    {
+      "slug": "solitary-fibrous-tumor-hemangiopericytoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "3e8d06e7b79a224de81011c3f9faee90c2e1b0b11424f5a766d93a205f6703f3",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/solitary-fibrous-tumor-hemangiopericytoma.md"
+    },
+    {
+      "slug": "spetzler-martin-avm",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "a7dd928f3c0ca4e4ebdf58e16968f436abd7cf23bd304a7be07dd63323c6b229",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "sphenoparietal-sinus",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "3f0481f2ba372bc98cf2edad49c073af1eafa6f0c092b137dad4eeb00407ad29",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "spinal-avm",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "88df01fbb7e14196431b955eb26a161e4f93f974ce997ab5c366325ba575fd9a",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "spinal-cord-astrocytoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "fa417e5704a697ebc708b7dc85ebfa20471ab834dc338264571c3d0188552933",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/spinal-cord-astrocytoma.md"
+    },
+    {
+      "slug": "spinal-ewing-sarcoma",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "4158c7611f9bc6f5f2214b0083bea4d3874b1145c431ee27fa8d9018cae5d579",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/spinal-ewing-sarcoma.md"
+    },
+    {
+      "slug": "spinal-intramedullary-tumors",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "64bf6a6b5addad8653df22057e9a44b1e4930e38df1eb038220afa4cfe2142cf",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "spinal-metastasis-pathways",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "a3e7300a637052721de6093d0de635f261968470f7d5f39893995e98a39a62e6",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "spondylodiscitis",
+      "type": "disease",
+      "evidence_status": "manual-review",
+      "decision": "需先核實來源",
+      "reason": "既有evidence尚有manual-review事實，不能直接作成肯定圖。",
+      "source_sha256": "8fef1a6f1ac060ab8939ed4cc025dc00f383de1d7151b37460cddbbdd2aac0fc",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": null
+    },
+    {
+      "slug": "spontaneous-ich-young-adults",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "0084aa71f9e34b209de1b0689e7804993e2829b5dbccaf398d540c1ee558f645",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "spontaneous-intracranial-hypotension",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "本輪暫緩",
+      "reason": "原文明示治療反應推論待覆核；核心圖仍需獨立查證篩句。",
+      "source_sha256": "de54cb93a4cfb56ad26d6159bf11d4c037aa8f687f5d0fbe56feb49e1eaf24bd",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": null
+    },
+    {
+      "slug": "spontaneous-skull-base-cephalocele",
+      "type": "disease",
+      "evidence_status": "verified",
+      "decision": "候選文案完成",
+      "reason": "單病／同軸比較可濃縮；生成前仍需核對原始來源，生成後需逐字與醫師覆核。",
+      "source_sha256": "3b9e8d3fb754dfb6fc31c2af32235c7e7bb46f3309e16e972930abae585a1e0d",
+      "evidence_path": "docs/reports/nr-summary-rewrite/phase2b/evidence/scheduled-disease-10.json",
+      "brief": "vault/summary-graphics/briefs/spontaneous-skull-base-cephalocele.md"
+    },
+    {
+      "slug": "sturge-weber-syndrome",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "93b74058b4277396547a66d9c28e09d5b81ae1c60f874d1daa840d550705da71",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "subacute-combined-degeneration",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "173d7b2d44dca47f1e448789f2817056870a41e4ee58aada41988a2459b172c1",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "subdural-empyema",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "20a1a2ec3b097c85088af20bcc7abdd3b396fb6e9f114ed804127094a0c03dd2",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "subependymoma",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "651514bc21bd5cdf0441246f97dad252606e5ab46613ce316e2cd29377ded6a1",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "superficial-siderosis",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "feda5b7002add2cc9f88406bc75f3bf0ac796d14c706411b7b97a868e5fdd79a",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "superior-orbital-fissure",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "d9ce4f82827a95fd106ba97945532345812179c6de1a25bd743f5cd3e74f87e5",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "takayasu-arteritis",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "8f886a26e628c99083d4010ca532ec52c3684365160912d8d9da00c44f527d16",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "temporal-bone-fracture",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "3dbea90af317a29b85ade1827f522dd5e1b0f97ebe59626353c2e4635e4bdd91",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "temporal-bone-inflammatory",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "33f76fec838802a25dbf80c35f8ef7f64bf1138ad998d81534313d67ca12d69f",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "temporal-bone-trauma-ossicular",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "b1b144d336f99f8c15189c0c7c51a5da7a6caac215c519c7d225588d68fe8295",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "temporomandibular-joint-disorder-mri",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "9d8cffc02bbd05e57a68a7625cff0cf786d5cfeea62eb31a641a315138b67932",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "thyroid-cancer-tnm-staging",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "e1c1f7a8cdda33ac8543c5f3b598319870d8ce3d6cca090ed5651799391caaf7",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "thyroid-rfa",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "899bde421ac46dab1aaed7befaa4d976ca0babbdbd738a434d3683ca9ce99b9a",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "toxic-metabolic-brain-imaging",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "8590854c58c920f1b8a0eabbf9e65787428980272d9389c6470fc429fbe09f6e",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "toxic-metabolic-leukoencephalopathy",
+      "type": "pattern-ddx",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "6c464759f1ac146bdb26b7c071608e7b769ea2b2de0da67c370c5b44b5b1bfd3",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "trigeminal-neuralgia-neurovascular-compression",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "baef83b6b44a32339f9756748f7e84e1d45dce7bfdda86d4bc6d36ebd2eb3f62",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "tuberous-sclerosis",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "4ed2885a7f2a54a2c183ee183f8f436303ee4cb3ad6f20563fdf6a6c66fad9eb",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "tumefactive-demyelinating-lesion",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "df2dc1728db5331b1e219c6728f8722e89b45623bc8d9cf2dc1c622469ea8dda",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "vertebrobasilar-dolichoectasia",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "3bd00ec9e56078bf87311a1ad9eb6d551e94371d9218b0cbe291e2e49f6e52d4",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "who-cns-tumor-grading",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "86e4e62f7dfce2c028d3d69a83ced601c714fcab0c18fc59c157becfc35bbef8",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "wyburn-mason-syndrome",
+      "type": "disease",
+      "evidence_status": "no-evidence",
+      "decision": "需先核實來源",
+      "reason": "沒有同層級phase2逐項evidence；不是不適合，而是尚無足夠查證紀錄支持直接生成。",
+      "source_sha256": "6d421e6d68f479d17783a948355f0eadfd263a5bee12ba592e79947f3c8b3e3b",
+      "evidence_path": null,
+      "brief": null
+    },
+    {
+      "slug": "xenon-ct-perfusion",
+      "type": "anatomy-measurement-management",
+      "evidence_status": "no-evidence",
+      "decision": "本輪暫緩",
+      "reason": "解剖、量測、分類或處置型概念，不納入本輪單一疾病／常見DDx圖。",
+      "source_sha256": "b6db5104d0127d9c16558bf444c2d877b34b7b6aa7e247306076f3ce971d21ec",
+      "evidence_path": null,
+      "brief": null
+    }
+  ]
+}

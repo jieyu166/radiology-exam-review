@@ -1,0 +1,70 @@
+{
+  "id": "mammography-dose-limits",
+  "source_sha256": "ca3d9f159e21b54e0c33cc29bde96dc2cff8b6a38f566a764970f9c26eed481f",
+  "draft": "vault/concept-rewrites/mammography-dose-limits.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問這個劑量是哪一種測量",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問這個劑量是哪一種測量／原研究數值要連同檢查組合保留",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "原研究數值要連同檢查組合保留；為什麼壓迫與技術參數會影響讀值；待核對：MGD 定義與法規比較有重大疑義；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "劑量規範與量測（技術判讀）",
+      "destination": "原研究數值要連同檢查組合保留；為什麼壓迫與技術參數會影響讀值；待核對：MGD 定義與法規比較有重大疑義；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "陷阱",
+      "destination": "原研究數值要連同檢查組合保留；為什麼壓迫與技術參數會影響讀值；待核對：MGD 定義與法規比較有重大疑義；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原把 MGD 稱為「等效吸收劑量、非器官劑量」混合劑量概念；需核正確量定義，不能只用名稱判斷。3 mGy 的法規機關、標準假體條件及每 view／每 acquisition 的適用，亦不能由 2013 篩檢研究直接認證。2.0–2.23 mGy 是否為 combined 總量或單模態、2-view 分母為何，必須查原表；本文保留原主張但不提供合規結論。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問這個劑量是哪一種測量／原研究數值要連同檢查組合保留",
+      "原研究數值要連同檢查組合保留；為什麼壓迫與技術參數會影響讀值；待核對：MGD 定義與法規比較有重大疑義；回顧",
+      "為什麼壓迫與技術參數會影響讀值；待核對：MGD 定義與法規比較有重大疑義；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

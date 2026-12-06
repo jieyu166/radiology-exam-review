@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Typhlitis：嗜中性球低下性腸炎
+Layout: Single simplified ileocecal segment isolated without a whole abdomen orientation. The cecum is blind pouch below ileal entry; colon extends superiorly; terminal ileum enters medially. Thicken cecal wall and adjacent short ileum/ascending colon with surrounding edema. Small cross-section inset with gas dots INSIDE bowel wall clearly separated from luminal contents. Captions include all qualifiers.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 嗜中性球低下，合併發燒與腹痛時需考慮。
+2. 常以盲腸為主，可延伸至升結腸與末端迴腸。
+3. 腸壁增厚、水腫，伴周圍發炎變化。
+4. 注意腸壁氣腫、壞死或穿孔等併發症。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

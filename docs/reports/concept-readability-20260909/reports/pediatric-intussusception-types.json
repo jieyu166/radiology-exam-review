@@ -1,0 +1,74 @@
+{
+  "id": "pediatric-intussusception-types",
+  "source_sha256": "9451bd81d255469c5ace80fe0f337259494910481120ba90c9576757876a42d5",
+  "draft": "vault/concept-rewrites/pediatric-intussusception-types.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "同心圓之外，先問哪段腸套進哪段",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "臨床情境與各套疊型態",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "US平面、脂肪/淋巴結、血流、coil spring模態",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "復位/禁忌/復發及研究比例；引用範圍待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波 vs 鋇劑灌腸典型徵象區分",
+      "destination": "US平面、脂肪/淋巴結、血流、coil spring模態",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿把脂肪、淋巴結、血流合併解釋為存活與利於復位，並把小腸型的「無脂肪核心／淋巴結」寫得絕對；需核對各特徵的研究判準。[^3] 主要為復發 meta-analysis，未必逐項支持所有 US 存活與禁忌句；這些引用範圍仍需核實。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 1,
+  "footnote_count": 6,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "臨床情境與各套疊型態",
+      "US平面、脂肪/淋巴結、血流、coil spring模態",
+      "復位/禁忌/復發及研究比例；引用範圍待核對"
+    ],
+    "clinical_approval": false
+  }
+}

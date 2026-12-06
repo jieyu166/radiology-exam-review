@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Perimesencephalic SAH pattern
+Print ONLY these facts verbatim:
+- 早期 CT：出血中心在 interpeduncular／prepontine 池。
+- 可延伸至 ambient、quadrigeminal 或近端 Sylvian 腦池。
+- 大量 IVH 或遠端 Sylvian／前縱裂填滿偏非典型。
+- 須考慮 CT 時點；72 小時內再分布不一定改變分型。
+- 型態不能單獨確診良性，須以血管影像排除動脈瘤。
+Composition: Use a central small axial MIDBRAIN-LEVEL schematic, not whole brain base. Clearly label 中腦 and show RED BLOOD mainly in interpeduncular cistern immediately ANTERIOR to midbrain with small lateral ambient extension. NO cerebellum/pons mixed into this slice. All five fact cards including warning retained. Never depict blood diffusely filling all convexity sulci. No extra diagnostic claims.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

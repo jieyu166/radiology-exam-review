@@ -1,0 +1,57 @@
+{
+  "id": "coronary-artery-aneurysm",
+  "source_sha256": "84a4c655ca3a321726547393491f4d9c71697fe39be3c584e80e57973fc90431",
+  "draft": "vault/concept-rewrites/coronary-artery-aneurysm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "coronary-artery-aneurysm",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "CAE 與 CAA 的關係（判讀分水嶺）",
+      "draft_destination": "導讀"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "三步與回顧"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留所有定義分歧與來源內流病數字，以CAA／CAE各自分母呈現。"
+  ],
+  "uncertainties": [
+    "成人giant >5cm、>20mm、>2–15cm原來源明顯不一；兒童>8mm及>=1.5倍／>1.5倍、CAE50%邊界也需核對，不能用本稿直接分級。",
+    "原全球Kawasaki最多／LM最常、真性瘤CT確認三層與saccular橫>縱的充分性均待核對；[^5]「達鄰近正常≥50%」語意疑漏「增加」，原footnote保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

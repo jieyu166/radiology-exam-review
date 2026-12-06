@@ -1,0 +1,58 @@
+{
+  "id": "acute-chest-pain-ct",
+  "source_sha256": "47ff8539bbac6f228f7e83233a88043950f4f310e443fd537ccc8c3307747e15",
+  "draft": "vault/concept-rewrites/acute-chest-pain-ct.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "acute-chest-pain-ct",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第一至三步"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "CT（急性胸痛主力）",
+      "draft_destination": "第一、二步"
+    },
+    {
+      "original_section": "對照：慢性病程（非急性胸痛）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "第一、二步病因比較及第三步考題病程"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "Summary、CT 段與鑑別表重複病因合併為三血管表及非血管清單；慢性病程集中說明考題。"
+  ],
+  "uncertainties": [
+    "原稿直接寫「ILD／肺纖維化非急性胸痛病因」；此處依原考題保留為選項間的最不可能。原句若被理解成所有患者永不相關，超過題目症狀列表的支持範圍，需核對。",
+    "原稿把氣胸「深溝徵」列在 CT 段，需醫師核對模態與教學用法；同時原稿的纖維化 HRCT 所見引用 [^3] 症狀來源，影像來源對應不足。",
+    "TRO 的「雙期或高螺距雙源採集」與低至中風險適用範圍沿用原稿，尚未重新核對技術、選人條件或 ACS 排除能力，不能當成所有急性胸痛的通用掃描方案。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

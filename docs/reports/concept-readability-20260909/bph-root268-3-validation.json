@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root268-3",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "peripheral-avm-classification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "747e0e4932b481f580df8f214546425b45883f394310cd9a1909c66a5f6513c2",
+      "draft_bytes": 3742,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "periprocedural-coagulopathy-correction",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "54cdcdca97b65c1f5ddb66460aa8b3ec2c211d2591421ffe55f5aeadb69c3a7e",
+      "draft_bytes": 5538,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "peritoneal-fluid-watershed-areas",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "91a8fb497f566ce92301f85776577b1e59c49d48f6c272d60ab8c2603a749a7a",
+      "draft_bytes": 2567,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "peritoneal-inclusion-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d3c978760408aee8940578d9532e9fd0b37fdfd72b00b4523050532ecb22ea21",
+      "draft_bytes": 6376,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "peritoneal-ligaments-and-spaces",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "15dd16d5fea2a9d5e8ea2c1d9f27eb996ac47512e5fe53d5e9f13f197e6c25a1",
+      "draft_bytes": 7511,
+      "questions": 6,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "peritoneal-lymphoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "240d0a0f4bccfc52c66a613e8cc56a0b0946b5e28dfbb6e09c047cde7382d527",
+      "draft_bytes": 2934,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "pet-prostate-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c510f01a9ef9bf45b8d9282ac7940a6e8291551c624e95606d8427e0c38af155",
+      "draft_bytes": 4147,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "photoelectric-effect-conditions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b24c48e3283122da14638a9e28448d353809a8decdcf3a60ad15f82f4bce150a",
+      "draft_bytes": 5996,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "phyllodes-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4beaee4a9ca359fbcb01ca797c7b85673b8f8ffd38ccfc58e19f3e9c37c58fad",
+      "draft_bytes": 8949,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "pi-rads",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "42fa019832711108693e2d8a599c73c25f48554cb6682315ac05aa9b6ed1cca4",
+      "draft_bytes": 8646,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "pid-mimics-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9f924495356c280ac5feee751abe125ad96902961b1e7d007baee0fc89e2e8b8",
+      "draft_bytes": 6242,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "pinch-off-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4497b714c97f1bfb5f16acbe5583caec3ad61c6674a11e741a84717b6c132b94",
+      "draft_bytes": 3370,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

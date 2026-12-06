@@ -1,0 +1,497 @@
+{
+  "batch": "bph-root148-all48",
+  "count": 48,
+  "errors": [],
+  "questions": 88,
+  "images": 23,
+  "footnotes": 160,
+  "dataview": 48,
+  "status_counts": {
+    "needs-source-verification": 48
+  },
+  "original_sha_unchanged": 48,
+  "clinical_approval": false,
+  "source_reverification": false,
+  "results": [
+    {
+      "id": "female-pelvis-cystic-lesions-location",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "05fd13330d225e5536127a9561481181c0e7d1b3cbcfb144238aad0f52b9188d",
+      "draft_bytes": 5119,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "fibromatosis-colli",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ba6492c80c34c88e7061b109fa5a10fa7fc6427b3542294644574316472a7b15",
+      "draft_bytes": 5329,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fitz-hugh-curtis-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3be8b5264b39be3afb12a26faed28b1a5705394b2b5cb9df18f9a6499771138b",
+      "draft_bytes": 7525,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "fluoroscopy-radiation-safety",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "dbb02731e97df24f81e4c1210b813e2b16c7719df29d8585b6b64b7fdc9d7a33",
+      "draft_bytes": 10880,
+      "questions": 4,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "fluoroscopy-spatial-resolution-calculation",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5a888ef210c08e7e91a52a95c720a7eb0e8a781d4eefcc07208e755782266140",
+      "draft_bytes": 5220,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fnac-vs-core-needle-biopsy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0d1beafd82e7256a13e751685804928017d846c0b7f33105df5bb1700873f65d",
+      "draft_bytes": 5070,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "fnh",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9e4715a6fc8dd308f3e01f54a4243059cf8c0721ede127087a3ac8fa42727ffe",
+      "draft_bytes": 5877,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "fournier-gangrene",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d23c2a056ddbe45fae7af19b59d0f9a215cc563fa3198c546de8d883a24a8f8",
+      "draft_bytes": 3384,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gadolinium-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "503cc97e4bd79956ce2e7b9bbe4ced1f3f379036bafd72930f444030b589a95a",
+      "draft_bytes": 14271,
+      "questions": 14,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "gadolinium-reinjection-interval-esur",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8216815c8140046649e551b9783f337c56515079d7b0ece899c9518256548c87",
+      "draft_bytes": 4195,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "gallbladder-adenomyomatosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "34d4e17aa6c7dd709140419cbb3fcd81f3eec7af194e373f3127f7aeaf1d3de6",
+      "draft_bytes": 6394,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "gallbladder-ivc-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6fc1addc9e131d97676e377d90227a38bd05f957468ce993ffc1ca4d8fcb1065",
+      "draft_bytes": 5095,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "gastric-adenocarcinoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "890b959e5a4b3c47f726c8c15bef944c5de2777963b52876dcd439c42a15fae0",
+      "draft_bytes": 4939,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "gastric-carcinoid-tumor-classification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "097748e094e5c9c28b24c04cf70c8536bff42f662835407c68c1c054cadff080",
+      "draft_bytes": 4665,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "gastric-target-lesions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3d5da1c8d542b81ec722d4e56969b04c81481a31d7a6ef67846ad4f4a9f25843",
+      "draft_bytes": 6725,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "gastrocolic-fistula",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "186eec66735de94e7927970c313a150b93ee2ceec8b25aae95c411f5fcc08ac3",
+      "draft_bytes": 4995,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gestational-trophoblastic-disease",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "98dcb6dfa192eb9d95e302333c12c5b1d7ed36cc4aec5624dcd56075c092fc4a",
+      "draft_bytes": 5001,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gi-contrast-media-adverse-reactions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8a60d47a10a1d67c08e7b4bd867c9725bee8e87f75ebe7d4f1dbbb5c44bf98f0",
+      "draft_bytes": 4030,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "gi-infection-location-pattern",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c05b5bbe6b42ad1e6b51c7cdb192aa4439008c517dc1991956246704d91dfef6",
+      "draft_bytes": 11073,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "gi-villous-lesions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cf6dce2f8d25bfe5d2a669b8417903ce6df98dec6ba5486fa514fb18ef2f366e",
+      "draft_bytes": 8628,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "giant-gastric-folds",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "49b45438baa262bc5520e8f210fb7a0a673f19eac317e2da28135daf60e3a264",
+      "draft_bytes": 7275,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "gist-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e57d932a88fa70cae530006e2b23d4376060ea49cf592d7a2842d56d38b28330",
+      "draft_bytes": 8537,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "groin-hernia",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7da8293732364077eedb672ce0ebab03915d37db2364b44cc932d9ed43b522b1",
+      "draft_bytes": 8824,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 8
+    },
+    {
+      "id": "gynecomastia-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "398785e7ca5d9f48cd6a63a6c10a8ba331b5d65d17fc959cea37403bdeb6a7b0",
+      "draft_bytes": 7317,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "half-value-layer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3770944e21aa5be21de8550e074c162590426178b3c837999f1f352e8018a82a",
+      "draft_bytes": 4976,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hcc-imaging-diagnosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5fb3901a9612a0003f7dd436878f70bd98e6a168719f1e8b319fdfe7894cd770",
+      "draft_bytes": 16749,
+      "questions": 8,
+      "images": 0,
+      "footnotes": 12
+    },
+    {
+      "id": "hcc-tace-collateral",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4a224d252bc75f819f6d6aa24bea1ec2980ed9b170008777b000f1013712811",
+      "draft_bytes": 3101,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hemochromatosis-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6792dda7003f39a212d611a018150bf4e93452485456e2905fe676ad9de00016",
+      "draft_bytes": 6890,
+      "questions": 4,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "hemodialysis-access",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ab4a355b6ccc15c788ce1da007dc0c49de35986a7711f62860ecc43c09693f52",
+      "draft_bytes": 7759,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "hepatic-carcinoid-tumor",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cea4f38cfd5a15fea5f28baec67f6c939a4463368f1de431b9b3c6d1e4384db2",
+      "draft_bytes": 4379,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-hemangioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "27efe49ecc25da92b3f8b4c3aafc1e08453e53493c08f62fc814c88a3178a901",
+      "draft_bytes": 9170,
+      "questions": 3,
+      "images": 1,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatic-hilum-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "398dbd1f6bbc575684c7a2569017573054abb376e56a66d98448dd228b4a0a12",
+      "draft_bytes": 4434,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-hydatid-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fb164f9de3ee3196d58d345db20d1166708ce683bee39a518d6ce0b1c5166060",
+      "draft_bytes": 8466,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-iron-overload-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "abe5578c263943843cbf05b181136cedf5ec5537b45e5e197c3204d89c1e3e13",
+      "draft_bytes": 5283,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-ligaments-fetal-remnants",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a960a7f883971848d7525a2d373ddf13e5954c1d8485d359a6bc758dd1162288",
+      "draft_bytes": 5242,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hepatic-lymphatic-drainage",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b8a71f5f1a7a07caf9bf2d6232dfff765e4c575bd0926571a09ecbdaffec3e4e",
+      "draft_bytes": 5804,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "hepatic-lymphoma-myeloma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c7d32db0494982b5cc21fd29501eeb3779cf303685fc83f87d75444c2625db76",
+      "draft_bytes": 4421,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hepatic-metastasis-vascularity",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "10d89b18f506f09708a8505734202240900626a6cb18ac09529cb06d991d03e0",
+      "draft_bytes": 4213,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-schistosomiasis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "487b2b7b922c9666d2c0bef63e50d4367c7fe23d85128e0f69b807f28e949910",
+      "draft_bytes": 5236,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-tumor-blood-supply-embolization",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "eba517d7c1565849cb449ef83817f9f878a48d505023ba5ba34987b8427f106a",
+      "draft_bytes": 5572,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hepatic-vein-variants",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "35874fcd3441e2af6b5a353220294aa7e93b95e593c31750a09a4046659b695b",
+      "draft_bytes": 6916,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatobiliary-mri-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "43080fbba7a476bf4f2a4b87bd673117cf60ceabcbd1b74a251d811f6646e9ce",
+      "draft_bytes": 11181,
+      "questions": 5,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatoblastoma-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "618cc1aa257359f0c18b5b8967773eac7d7c6338c6c361fef5092d9eb9ce9db3",
+      "draft_bytes": 8042,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "hepatocellular-adenoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2c005d6bbf7312906258dde74f48830de533e2d46ee11d69a799b67c72591ac2",
+      "draft_bytes": 7235,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hereditary-gi-cancer-syndromes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e8916b04bb2d890a3c86990df3b5126d167295b4b2c4216d474006411ad168c9",
+      "draft_bytes": 6849,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hereditary-renal-cystic-disorders",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "15e151102093c9d5d5395bcff565f2b3b92e4201e4c1a488dc81fde62eddb1d5",
+      "draft_bytes": 5439,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hernia-incarceration-risk",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "03740cf5c4e830791cb1328dc1e31d372fa6a936a195e9fb0398dded02bf65f2",
+      "draft_bytes": 4935,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "heterotopic-pancreas",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6a36f99fa0f5664f75e249ec3e040a679e94ae3b670292e2f8274b68cbeb65c3",
+      "draft_bytes": 4475,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    }
+  ]
+}

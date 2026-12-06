@@ -1,0 +1,25 @@
+{
+  "id": "acute-pancreatitis-ultrasound",
+  "source_sha256": "9fb109ef48a72bbb7170ad9dabea6516b2c81d3e0fefb3e84ee567f1e1284103",
+  "draft": "vault/concept-rewrites/acute-pancreatitis-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片若有",
+    "全部原footnotes",
+    "原題目及Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀與臨床句整併"
+  ],
+  "uncertainties": [
+    "來源全文/原表未核讀；見文內列明疑義"
+  ],
+  "new_sources": [
+    "PubMed PMID31685100 abstract 日期2026-09-09"
+  ],
+  "coverage_notes": [
+    "全原主體逐節重寫",
+    "原DDx/臨床重點與限制皆有去向",
+    "臨床病程時點不與影像時機混用"
+  ]
+}

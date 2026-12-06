@@ -1,0 +1,22 @@
+{
+  "id": "breast-sarcoidosis",
+  "source_sha256": "b0e66179861b202c81893a2e50db16eaabbbf4bbb49354cb4b1c3c2137009552",
+  "draft": "vault/concept-rewrites/breast-sarcoidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複整併"
+  ],
+  "uncertainties": [
+    "正文已分別記錄絕對句、舊研究範圍及引用涵蓋問題"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Summary→疾病背景",
+    "全部模態→部位對照表",
+    "原DDx四組/病理排除→第三節",
+    "臨床警訊→第四節"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "renal-aml",
+  "source_sha256": "5dceb4093a9dbb7a8982500d044dd26e8d5d3656c97763ea27fba8636981d5f8",
+  "draft": "vault/concept-rewrites/renal-aml.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原數字分母、量測物件、傳統介入門檻與絕對句已標示"
+  ],
+  "new_sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/31171501/"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 典型AML的脂肪怎麼證明？",
+    "2. 鈣化與脂肪都要留下例外",
+    "3. 看不見脂肪時，處理重疊而不是硬猜",
+    "4. 4cm是原考點，不是單一治療開關",
+    "5. TSC與題目疑義保留",
+    "本輪來源與覆核範圍"
+  ]
+}

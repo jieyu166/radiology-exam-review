@@ -1,0 +1,24 @@
+{
+  "id": "renal-donor-vascular-evaluation",
+  "source_sha256": "0bf35a75099d32e4aca199bf5f53fbe2c8cbd5d2a3278bbab8a0e3a1bce7aa7d",
+  "draft": "vault/concept-rewrites/renal-donor-vascular-evaluation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇來源限制、分類／分期舊稱與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 術前影像要補足腹腔鏡受限的視野",
+    "2. 動脈先數目，再量可用長度與口徑",
+    "3. 變異與病變要分開報告",
+    "4. 靜脈與非血管構造影響選邊",
+    "覆核範圍"
+  ]
+}

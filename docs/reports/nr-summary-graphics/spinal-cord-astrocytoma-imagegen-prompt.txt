@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: 髓內腫瘤：Astrocytoma vs ependymoma
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- Astrocytoma：兒童最常見髓內腫瘤；成人ependymoma較常見。
+- Astrocytoma：偏心性、脊髓膨大、界線不清。
+- Astrocytoma：強化程度可變，出血相對少見。
+- Ependymoma：相對較常出血，可有hemosiderin cap。
+Layout guidance: 兩欄脊髓示意，突出兒童/成人與偏心浸潤/含鐵血黃素帽。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

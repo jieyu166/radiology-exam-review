@@ -1,0 +1,1348 @@
+[
+  {
+    "slug": "ac-joint-injury",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ac-joint-injury.md",
+    "image": "vault/summary-graphics/images/msk-ac-joint-injury-v2.png",
+    "image_sha256": "527ef56d3d6e574bd97442cd72628ac59a42ae39fbabf8a0e8f807642cc3f65e",
+    "qa": "v1額外錯誤 Zanca 軸位說明已移除；v2 AC 水平間隙、CC 垂直距離與韌帶附著讀回通過。"
+  },
+  {
+    "slug": "accessory-ossicles-foot",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-accessory-ossicles-foot.md",
+    "image": "vault/summary-graphics/images/msk-accessory-ossicles-foot-v2.png",
+    "image_sha256": "f76092a97dfe6d454cdc0f4326a5fefe9d73478bbc63e7a466afd67fdb7a1abb",
+    "qa": "v1舟狀骨誤標距骨未選用；v2隔離舟狀骨與內侧副骨，四點及os peroneum肌腱內位置已讀回。"
+  },
+  {
+    "slug": "achondroplasia",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-achondroplasia.md",
+    "image": "vault/summary-graphics/images/msk-achondroplasia-v2.png",
+    "image_sha256": "ee73159ca8a490e20f26651b79e2d94e978e79732a49c5f94e173aa5c2641251",
+    "qa": "v1比例不明確未選用；v2已讀回近端肱骨明顯短、方形髂骨及水平髖臼頂，椎弓根距向下縮小。"
+  },
+  {
+    "slug": "acl-reconstruction-tunnel-mri",
+    "status": "hold",
+    "reason": "核心為術後骨隧道量測、切面與多種重建技術，非單一疾病摘要；需先分開技術位置與併發症再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-acl-reconstruction-tunnel-mri.md",
+    "image": null
+  },
+  {
+    "slug": "acro-osteolysis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-acro-osteolysis.md",
+    "image": "vault/summary-graphics/images/msk-acro-osteolysis-v1.png",
+    "image_sha256": "67ebdc2b1e1ce3ddefe9719a273cc98c32cada58f92d65425180cad9c3ebffda",
+    "qa": "已逐字讀回四點；末端吸收、軟組織鈣化、DIP侵蝕增生及皮質側吸收箭頭符合示意。"
+  },
+  {
+    "slug": "adc-msk-imaging",
+    "status": "hold",
+    "reason": "ADC 原理與骨／軟組織腫瘤的方向不一致，受脂肪、壞死及序列影響；不宜用單一閾值或良惡性二分圖。",
+    "brief": "vault/summary-graphics/briefs/msk-adc-msk-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "aneurysmal-bone-cyst",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-aneurysmal-bone-cyst.md",
+    "image": "vault/summary-graphics/images/msk-aneurysmal-bone-cyst-v1.png",
+    "image_sha256": "69ea05426c0ebfe1e05bb51d1ed2740f0f833a7cffd5d4e51286368a845db012",
+    "qa": "四點逐字讀回；偏心幹骺端、水平液液層、薄緣與厚結節示意對應，保留非專屬與惡性鑑別。"
+  },
+  {
+    "slug": "ankle-mortise-view",
+    "status": "hold",
+    "reason": "攝影擺位與投射量測技術，非單病／常見 DDx；角度與正常值需校對標準攝影流程。",
+    "brief": "vault/summary-graphics/briefs/msk-ankle-mortise-view.md",
+    "image": null
+  },
+  {
+    "slug": "ankylosing-spondylitis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ankylosing-spondylitis.md",
+    "image": "vault/summary-graphics/images/msk-ankylosing-spondylitis-v2.png",
+    "image_sha256": "ffcbc01efa5395ed70bb2897b8e52c44aa8e9d9dffb6bbcaf963a08370940c2d",
+    "qa": "v1脊椎骨橋不明確未選用；v2方形椎體與跨椎間盤細骨橋、bamboo spine和骨折提醒已讀回。"
+  },
+  {
+    "slug": "atlantodental-interval",
+    "status": "hold",
+    "reason": "純量測筆記且混合成人兒童、動態、CT 與介入門檻；不能壓成通用數字圖。",
+    "brief": "vault/summary-graphics/briefs/msk-atlantodental-interval.md",
+    "image": null
+  },
+  {
+    "slug": "avascular-necrosis-knee",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-avascular-necrosis-knee.md",
+    "image": "vault/summary-graphics/images/msk-avascular-necrosis-knee-v1.png",
+    "image_sha256": "a5cea6f88487a057baeb36a625284943ea3a5ac250f0b085eb79096560a90cf0",
+    "qa": "已讀回蛇行邊界、早期T1脂肪保留及T2外暗內亮；圖面明列AVN不等同SIFK。"
+  },
+  {
+    "slug": "avulsion-fracture-attachments",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-avulsion-fracture-attachments.md",
+    "image": "vault/summary-graphics/images/msk-avulsion-fracture-attachments-v2.png",
+    "image_sha256": "2db1b83ce3fa86237d832da4d9028f1d961adcc805d3607da946bc2e84e62f07",
+    "qa": "v2已更正骨片與母骨間裂隙、肌腱附著骨片外側；三個附著點及文字讀回。"
+  },
+  {
+    "slug": "baker-cyst",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-baker-cyst.md",
+    "image": "vault/summary-graphics/images/msk-baker-cyst-v1.png",
+    "image_sha256": "72bc1f9c916a79617af68b5244deb4463fe4fc39f29bff06d8885e02e6f7c356",
+    "qa": "已讀回頸部位於两結構間、T1低T2高、分隔碎屑、破裂小腿延伸；未宣稱排除DVT。"
+  },
+  {
+    "slug": "bone-age-assessment",
+    "status": "hold",
+    "reason": "手部骨齡圖譜與方法學，需要年齡性別校準及標準參照，非適合四點疾病示意。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-age-assessment.md",
+    "image": null
+  },
+  {
+    "slug": "bone-lesion-sclerotic-border",
+    "status": "hold",
+    "reason": "跨多種腫瘤、感染與骨齡的邊界判讀框架；硬化緣不能等同良性，需先拆主題。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-lesion-sclerotic-border.md",
+    "image": null
+  },
+  {
+    "slug": "bone-marrow",
+    "status": "hold",
+    "reason": "包含正常轉換、再轉換、浸潤、多種序列與全身分布；範圍過廣，單圖易把正常變異與疾病混淆。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-marrow.md",
+    "image": null
+  },
+  {
+    "slug": "bowed-legs-children-ddx",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-bowed-legs-children-ddx.md",
+    "image": "vault/summary-graphics/images/msk-bowed-legs-children-ddx-v3.png",
+    "image_sha256": "4930e83613bc60db3dfabfab8a578a23679017fc3b8761891afd9a36c63b72e2",
+    "qa": "v3改隔離近端脛骨與生長板，內側幹骺端beaking清楚；Rickets另為寬杯狀毛刷狀幹骺端，三類文字讀回。"
+  },
+  {
+    "slug": "brachial-plexus-anatomy",
+    "status": "hold",
+    "reason": "神經叢根幹束支及多肌肉去神經支配時序，屬廣泛解剖圖，非單病／常見DDx。",
+    "brief": "vault/summary-graphics/briefs/msk-brachial-plexus-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "brodie-abscess",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-brodie-abscess.md",
+    "image": "vault/summary-graphics/images/msk-brodie-abscess-v1.png",
+    "image_sha256": "d75947a9e8771576804fd7f6c62e6641551b5cb0875de82901fd38c278a5bd11",
+    "qa": "已逐字讀回；幹骺端與硬化緣位置、T1較亮肉芽層/較暗中心示意及非專屬提醒相符。"
+  },
+  {
+    "slug": "brown-tumor",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-brown-tumor.md",
+    "image": "vault/summary-graphics/images/msk-brown-tumor-v1.png",
+    "image_sha256": "c57092a5f294590e6bd29079ead2b83745cead4451883fcee1d450a8487657fb",
+    "qa": "四點已讀回，保留單多發/混合性與實驗室整合；無鈣磷固定方向箭頭。"
+  },
+  {
+    "slug": "buford-complex",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-buford-complex.md",
+    "image": "vault/summary-graphics/images/msk-buford-complex-v1.png",
+    "image_sha256": "cf16198f1aaa9cfd75be562a7f9394de0364a55840927e4a046325d337a45c3b",
+    "qa": "前上方缺如與粗厚MGHL皆呈現；上下前後已標，保留可合併SLAP及勿誤判提醒。"
+  },
+  {
+    "slug": "calcific-tendinitis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-calcific-tendinitis.md",
+    "image": "vault/summary-graphics/images/msk-calcific-tendinitis-v2.png",
+    "image_sha256": "849a1d66969bc891fa06eef2c54f52fe608afc7200e46fec394a1f38360d1617",
+    "qa": "v1末欄錯誤骨內鈣化縮圖已刪除；v2設備圖示對照、肌腱鈣化及水腫四點讀回通過。"
+  },
+  {
+    "slug": "carpal-arcs-lunate-dislocation",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-carpal-arcs-lunate-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-carpal-arcs-lunate-dislocation-v2.png",
+    "image_sha256": "150612d3043ec20dee5b7b452508925ddc88a4e07d38a4d2b37c696d51664098",
+    "qa": "v2加大脫位位移，月骨掌側翻轉與capitate背側分別對應；三骨對位及掌背方向逐字讀回。"
+  },
+  {
+    "slug": "carpal-instability",
+    "status": "hold",
+    "reason": "混合舟狀骨骨折、韌帶不穩定、角度與治療；先用另一篇月狀骨／月狀骨周圍脫位比較，完整本篇暫緩。",
+    "brief": "vault/summary-graphics/briefs/msk-carpal-instability.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-nerve-root-dermatome",
+    "status": "hold",
+    "reason": "純皮節與肌節對照；個體重疊且缺單一病灶影像特徵，不以固定體表邊界圖取代臨床定位。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-nerve-root-dermatome.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-radiculopathy",
+    "status": "hold",
+    "reason": "原稿主要為神經根／皮節定位及椎間盤節段映射，影像病因尚未聚焦；待拆單一狹窄或壓迫主題。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-radiculopathy.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-spine-fracture-stability",
+    "status": "hold",
+    "reason": "原稿將 Jefferson 與 Hangman 概括為不穩定，需依骨折亞型、TAL／椎間盤韌帶校對；涉及臨床穩定性，不宜直接製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-spine-fracture-stability.md",
+    "image": null
+  },
+  {
+    "slug": "charcot-arthropathy-foot",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-charcot-arthropathy-foot.md",
+    "image": "vault/summary-graphics/images/msk-charcot-arthropathy-foot-v2.png",
+    "image_sha256": "b88ed66b33cd02d4845abe14cfe4e26dd0843e81886e6953ee58a83b0a5a29d0",
+    "qa": "v1誤畫六趾已修為五趾；v2逐字及關節周围水腫、塌陷、潰瘍竇道連骨讀回通過。"
+  },
+  {
+    "slug": "chemical-shift-mri",
+    "status": "hold",
+    "reason": "序列物理與多器官脂肪判讀技術，非單病／常見DDx；訊號下降需控制TE與混合脂水比例。",
+    "brief": "vault/summary-graphics/briefs/msk-chemical-shift-mri.md",
+    "image": null
+  },
+  {
+    "slug": "chest-wall-malignancy",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chest-wall-malignancy.md",
+    "image": "vault/summary-graphics/images/msk-chest-wall-malignancy-v1.png",
+    "image_sha256": "b93f224914a1dbbadf1c98777be485961bc8eaf4ba3a80a7d3e1aeb52bd09e2c",
+    "qa": "四點讀回；肋骨肋軟骨交界、分葉環弧鈣化、皮質破壞及骨外延伸對應。限 chondrosarcoma。"
+  },
+  {
+    "slug": "chest-wall-tumors",
+    "status": "hold",
+    "reason": "涵蓋大量良惡性、神經、骨軟骨與軟組織實體；來源書目及頻率仍須醫師校對，完整清單不適合單圖。",
+    "brief": "vault/summary-graphics/briefs/msk-chest-wall-tumors.md",
+    "image": null
+  },
+  {
+    "slug": "child-abuse-skeletal-survey",
+    "status": "hold",
+    "reason": "兒虐全骨骼攝影涉及年齡、投照組合、追加追蹤與鑑別脈絡；屬完整檢查流程，不壓成少量診斷徵象。",
+    "brief": "vault/summary-graphics/briefs/msk-child-abuse-skeletal-survey.md",
+    "image": null
+  },
+  {
+    "slug": "chondroblastoma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chondroblastoma.md",
+    "image": "vault/summary-graphics/images/msk-chondroblastoma-v2.png",
+    "image_sha256": "612ce61c66487a7d5db36fc106f6cdbf2e99d8040196803aa8d2fab672829340",
+    "qa": "v1病灶誤置生長板上方已棄用；v2病灶位於骨骺，四點及液液層、薄硬化緣逐字讀回通過。"
+  },
+  {
+    "slug": "chordoma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chordoma.md",
+    "image": "vault/summary-graphics/images/msk-chordoma-v1.png",
+    "image_sha256": "fb53abb024103cf71fa7e1c6727b5253d6ba3666cf69fe71289e668f8caca683",
+    "qa": "已讀回四點及典型限定；中軸位置為概略圖，薦骨中線破壞/軟組織與T2分隔相符。"
+  },
+  {
+    "slug": "cleidocranial-dysplasia",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-cleidocranial-dysplasia.md",
+    "image": "vault/summary-graphics/images/msk-cleidocranial-dysplasia-v1.png",
+    "image_sha256": "2f95ffeb7eb141b315fc72e2e28439fd4313535f9cf7ab4f8688b092d9cb609c",
+    "qa": "四點文字清晰；鎖骨缺損、縫間骨、多生/阻生齒與恥骨聯合增寬示意讀回通過。"
+  },
+  {
+    "slug": "compartment-syndrome-imaging",
+    "status": "hold",
+    "reason": "混合急性／慢性運動型、筋膜疝、壓力與手術門檻；急性診斷不能等待MRI，先分拆再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-compartment-syndrome-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "coracoid-process-bone-tumors",
+    "status": "hold",
+    "reason": "侷限罕見解剖部位的多腫瘤清單；18例研究比例不可當普遍惡性機率，需更完整病例選樣與來源查核。",
+    "brief": "vault/summary-graphics/briefs/msk-coracoid-process-bone-tumors.md",
+    "image": null
+  },
+  {
+    "slug": "coracoid-process",
+    "status": "hold",
+    "reason": "核心為多條肌肉及韌帶附著，另混合罕見腫瘤頻率；應拆解剖與疾病筆記，非單一概念摘要。",
+    "brief": "vault/summary-graphics/briefs/msk-coracoid-process.md",
+    "image": null
+  },
+  {
+    "slug": "cppd-chondrocalcinosis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-cppd-chondrocalcinosis.md",
+    "image": "vault/summary-graphics/images/msk-cppd-chondrocalcinosis-v2.png",
+    "image_sha256": "33678591e25076939c3a19b033744df8111ba96523a7bc13ec74680cfef90993",
+    "qa": "v2軟骨變薄箭頭已移至髕股間；鈣化位於軟骨內，保留非必有非專屬，四點讀回。"
+  },
+  {
+    "slug": "crmo",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-crmo.md",
+    "image": "vault/summary-graphics/images/msk-crmo-v1.png",
+    "image_sha256": "e65f4a7013e877ad064551e340b403bdf958c83bb908219e2fbb913efde58fc5",
+    "qa": "四點讀回；幹骺端、內側鎖骨、椎體病灶與WB-MRI概念相符，感染惡性排除保留。"
+  },
+  {
+    "slug": "crps",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-crps.md",
+    "image": "vault/summary-graphics/images/msk-crps-v2.png",
+    "image_sha256": "a1545232c9ee24b532b6fcf9c252a81797b5e2deab09b56331dfd91078c13346",
+    "qa": "v2已移除模擬骨掃描；四點保留臨床核心、影像非專屬及正常不排除，讀回通過。"
+  },
+  {
+    "slug": "ddh-hip-lines",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ddh-hip-lines.md",
+    "image": "vault/summary-graphics/images/msk-ddh-hip-lines-v2.png",
+    "image_sha256": "3aecd9cb87e553157cf56a5057e34c259fb09330453f5e01762888fa74bff1c9",
+    "qa": "v2明確標示 triradiate cartilage，H 穿過兩側Y交會；P與股骨頭象限、Shenton中斷示例讀回。"
+  },
+  {
+    "slug": "desmoid-tumor",
+    "status": "shared",
+    "reason": "同一疾病既有 ABD 圖可直接共用，來源與圖面本輪重新讀回",
+    "brief": "vault/summary-graphics/briefs/msk-desmoid-tumor.md",
+    "image": "vault/summary-graphics/images/abd-desmoid-tumor-v1.png",
+    "image_sha256": "7d08c1797f62d8127a457f2919f3d99dc7e7eae572c36bc0192923f6966c99ba",
+    "qa": "重新讀回四點與來源；旧 ABD 檔案未變更。"
+  },
+  {
+    "slug": "developmental-dysplasia-hip",
+    "status": "shared",
+    "reason": "共用 DDH 正位定位圖；不宣稱涵蓋原稿超音波分型與治療",
+    "brief": "vault/summary-graphics/briefs/msk-developmental-dysplasia-hip.md",
+    "image": "vault/summary-graphics/images/msk-ddh-hip-lines-v2.png",
+    "image_sha256": "3aecd9cb87e553157cf56a5057e34c259fb09330453f5e01762888fa74bff1c9",
+    "qa": "共用已讀回 ddh-hip-lines v2，限定正位定位範圍。"
+  },
+  {
+    "slug": "discoid-meniscus",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-discoid-meniscus.md",
+    "image": "vault/summary-graphics/images/msk-discoid-meniscus-v1.png"
+  },
+  {
+    "slug": "dish",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-dish.md",
+    "image": "vault/summary-graphics/images/msk-dish-v1.png"
+  },
+  {
+    "slug": "do-not-touch-bone-lesions",
+    "status": "hold",
+    "reason": "涵蓋多種骨病灶與處置條件，不能把 do-not-touch 標籤直接套用全部表現；保留分疾病筆記覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-do-not-touch-bone-lesions.md",
+    "image": null
+  },
+  {
+    "slug": "elbow-ossification-centers",
+    "status": "hold",
+    "reason": "骨化中心時序與年齡變異的解剖教材，非單一疾病／常見 DDx；需多年齡正常圖譜。",
+    "brief": "vault/summary-graphics/briefs/msk-elbow-ossification-centers.md",
+    "image": null
+  },
+  {
+    "slug": "elbow-us-anatomy",
+    "status": "hold",
+    "reason": "多區域超音波定位與探頭切面，需真實標準切面對照，不適合單張疾病圖。",
+    "brief": "vault/summary-graphics/briefs/msk-elbow-us-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "enchondromatosis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-enchondromatosis.md",
+    "image": "vault/summary-graphics/images/msk-enchondromatosis-v1.png"
+  },
+  {
+    "slug": "epiphyseal-bone-tumors",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-epiphyseal-bone-tumors.md",
+    "image": "vault/summary-graphics/images/msk-epiphyseal-bone-tumors-v1.png"
+  },
+  {
+    "slug": "erosive-osteoarthritis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-erosive-osteoarthritis.md",
+    "image": "vault/summary-graphics/images/msk-erosive-osteoarthritis-v2.png"
+  },
+  {
+    "slug": "ewing-sarcoma-family",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ewing-sarcoma-family.md",
+    "image": "vault/summary-graphics/images/msk-ewing-sarcoma-family-v1.png"
+  },
+  {
+    "slug": "facet-joint-osteoarthritis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-facet-joint-osteoarthritis.md",
+    "image": "vault/summary-graphics/images/msk-facet-joint-osteoarthritis-v1.png"
+  },
+  {
+    "slug": "femoroacetabular-impingement",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-femoroacetabular-impingement.md",
+    "image": "vault/summary-graphics/images/msk-femoroacetabular-impingement-v1.png",
+    "qa": "股骨頭頸凸起與髖臼過度覆蓋分別畫於股骨側／髖臼側；4段形態與syndrome限制已讀回。"
+  },
+  {
+    "slug": "fibrous-dysplasia",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-fibrous-dysplasia.md",
+    "image": "vault/summary-graphics/images/msk-fibrous-dysplasia-v1.png"
+  },
+  {
+    "slug": "foot-ankle-soft-tissue-masses",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-foot-ankle-soft-tissue-masses.md",
+    "image": "vault/summary-graphics/images/msk-foot-ankle-soft-tissue-masses-v1.png"
+  },
+  {
+    "slug": "forearm-fracture-dislocation-eponyms",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-forearm-fracture-dislocation-eponyms.md",
+    "image": "vault/summary-graphics/images/msk-forearm-fracture-dislocation-eponyms-v1.png"
+  },
+  {
+    "slug": "forearm-fracture-dislocation",
+    "status": "shared",
+    "reason": "與 eponyms 原稿重複的 Monteggia／Galeazzi／Essex-Lopresti 核心比較；共用成品，各保留題目連結。",
+    "brief": "vault/summary-graphics/briefs/msk-forearm-fracture-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-forearm-fracture-dislocation-eponyms-v1.png"
+  },
+  {
+    "slug": "fracture-terminology",
+    "status": "hold",
+    "reason": "跨形態、機轉、開放性等不同分類軸的名詞總論，單張易混淆分類層級。",
+    "brief": "vault/summary-graphics/briefs/msk-fracture-terminology.md",
+    "image": null
+  },
+  {
+    "slug": "gamekeeper-thumb",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-gamekeeper-thumb.md",
+    "image": "vault/summary-graphics/images/msk-gamekeeper-thumb-v2.png"
+  },
+  {
+    "slug": "giant-cell-tumor-tendon-sheath",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-giant-cell-tumor-tendon-sheath.md",
+    "image": "vault/summary-graphics/images/msk-giant-cell-tumor-tendon-sheath-v1.png"
+  },
+  {
+    "slug": "giant-cell-tumor",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-giant-cell-tumor.md",
+    "image": "vault/summary-graphics/images/msk-giant-cell-tumor-v2.png"
+  },
+  {
+    "slug": "glenoid-labral-lesions",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-glenoid-labral-lesions.md",
+    "image": "vault/summary-graphics/images/msk-glenoid-labral-lesions-v2.png",
+    "qa": "v1 en-face混入內外側標籤，v2移除並補Perthes裂隙示意；骨膜破裂／完整與ALPSA內移、Buford前上缺如及MGHL已讀回。"
+  },
+  {
+    "slug": "gout-imaging",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-gout-imaging.md",
+    "image": "vault/summary-graphics/images/msk-gout-imaging-v1.png"
+  },
+  {
+    "slug": "hand-bone-tumors",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hand-bone-tumors.md",
+    "image": "vault/summary-graphics/images/msk-hand-bone-tumors-v1.png"
+  },
+  {
+    "slug": "hand-wrist-soft-tissue-masses",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-hand-wrist-soft-tissue-masses.md",
+    "image": "vault/summary-graphics/images/msk-hand-wrist-soft-tissue-masses-v1.png",
+    "qa": "囊性／腱鞘旁實質／皮下角質／脂肪四種局部示意與5段限定文字已讀回；未畫成MRI真實病例。"
+  },
+  {
+    "slug": "hcc-bone-metastasis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hcc-bone-metastasis.md",
+    "image": "vault/summary-graphics/images/msk-hcc-bone-metastasis-v2.png"
+  },
+  {
+    "slug": "hemophilic-arthropathy",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hemophilic-arthropathy.md",
+    "image": "vault/summary-graphics/images/msk-hemophilic-arthropathy-v1.png"
+  },
+  {
+    "slug": "hemorrhagic-mass-vs-hematoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hemorrhagic-mass-vs-hematoma.md",
+    "image": "vault/summary-graphics/images/msk-hemorrhagic-mass-vs-hematoma-v1.png"
+  },
+  {
+    "slug": "hereditary-multiple-exostoses",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hereditary-multiple-exostoses.md",
+    "image": "vault/summary-graphics/images/msk-hereditary-multiple-exostoses-v2.png"
+  },
+  {
+    "slug": "hip-labral-tear",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hip-labral-tear.md",
+    "image": "vault/summary-graphics/images/msk-hip-labral-tear-v1.png"
+  },
+  {
+    "slug": "hypertrophic-osteoarthropathy",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hypertrophic-osteoarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-hypertrophic-osteoarthropathy-v1.png"
+  },
+  {
+    "slug": "infectious-myositis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-infectious-myositis.md",
+    "image": "vault/summary-graphics/images/msk-infectious-myositis-v1.png"
+  },
+  {
+    "slug": "intramuscular-myxoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-intramuscular-myxoma.md",
+    "image": "vault/summary-graphics/images/msk-intramuscular-myxoma-v1.png"
+  },
+  {
+    "slug": "kienbock-disease",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-kienbock-disease.md",
+    "image": "vault/summary-graphics/images/msk-kienbock-disease-v1.png"
+  },
+  {
+    "slug": "knee-bone-contusion-patterns",
+    "status": "hold",
+    "reason": "原稿外翻／內翻、過伸與內外側挫傷分布對應有疑義，須先逐題核對受力方向後再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-knee-bone-contusion-patterns.md",
+    "image": null
+  },
+  {
+    "slug": "kummell-disease",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-kummell-disease.md",
+    "image": "vault/summary-graphics/images/msk-kummell-disease-v1.png"
+  },
+  {
+    "slug": "langerhans-cell-histiocytosis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-langerhans-cell-histiocytosis.md",
+    "image": "vault/summary-graphics/images/msk-langerhans-cell-histiocytosis-v1.png"
+  },
+  {
+    "slug": "lateral-ankle-ligaments",
+    "status": "hold",
+    "reason": "多韌帶三維走行與損傷順位的解剖筆記，需與實際切面核對；本輪暫緩。",
+    "brief": "vault/summary-graphics/briefs/msk-lateral-ankle-ligaments.md",
+    "image": null
+  },
+  {
+    "slug": "leukemia-skeletal-manifestations",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-leukemia-skeletal-manifestations.md",
+    "image": "vault/summary-graphics/images/msk-leukemia-skeletal-manifestations-v1.png"
+  },
+  {
+    "slug": "lisfranc-injury",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-lisfranc-injury.md",
+    "image": "vault/summary-graphics/images/msk-lisfranc-injury-v1.png"
+  },
+  {
+    "slug": "maisonneuve-fracture",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-maisonneuve-fracture.md",
+    "image": "vault/summary-graphics/images/msk-maisonneuve-fracture-v1.png",
+    "qa": "粗脛骨在內側、細腓骨在外側；骨折確在近端腓骨，遠端聯合與內側三角韌帶及全長片提醒讀回。"
+  },
+  {
+    "slug": "marfan-syndrome",
+    "status": "hold",
+    "reason": "原稿混用 1996 major/minor 與 2010 revised Ghent、手術門檻亦需更新；須先釐清診斷版本與跨器官範圍。",
+    "brief": "vault/summary-graphics/briefs/msk-marfan-syndrome.md",
+    "image": null
+  },
+  {
+    "slug": "mccune-albright",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-mccune-albright.md",
+    "image": "vault/summary-graphics/images/msk-mccune-albright-v2.png"
+  },
+  {
+    "slug": "medial-epicondyle-avulsion",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-medial-epicondyle-avulsion.md",
+    "image": "vault/summary-graphics/images/msk-medial-epicondyle-avulsion-v2.png",
+    "qa": "v1漏外側capitellum，v2補其與橈骨頭對位，滑車移至尺骨側；內上髁原位空缺與肱尺間碎片、4段文字讀回。"
+  },
+  {
+    "slug": "medial-meniscus-attachment",
+    "status": "hold",
+    "reason": "深淺層 MCL、root、meniscotibial 與三聯徵混合；需分切面解剖教材，且原稿簡化活動度／受傷關係待覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-medial-meniscus-attachment.md",
+    "image": null
+  },
+  {
+    "slug": "meniscal-tear-mri-signs",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-mri-signs.md",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-mri-signs-v1.png",
+    "qa": "桶柄中央移位與兩端連續示意、矢狀面碎片在PCL前下方，方向前左後右及ACL限制已讀回。"
+  },
+  {
+    "slug": "meniscal-tear-patterns",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-patterns.md",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-patterns-v3.png"
+  },
+  {
+    "slug": "metabolic-bone-disease-imaging",
+    "status": "hold",
+    "reason": "跨骨量、礦化、內分泌與腎性病變，包含多組非典型選項；須拆成 rickets、hyperparathyroidism 等獨立子題後才能保留必要判讀條件，整篇不壓成單張。",
+    "brief": "vault/summary-graphics/briefs/msk-metabolic-bone-disease-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "milwaukee-shoulder",
+    "status": "generated",
+    "reason": "實際讀回v2通過：v1長棒結晶已換為抽象團塊，避免誤導結晶形態；五卡內容與關節液臨床提示可讀，示意／待醫師覆核保留。",
+    "brief": "vault/summary-graphics/briefs/msk-milwaukee-shoulder.md",
+    "image": "vault/summary-graphics/images/msk-milwaukee-shoulder-v2.png",
+    "sha256": "f0dfef3f2d11d6647c29e9b0164c1b412e6e4e73cfb303f6573f4862ec57353a",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "msk-mri-fat-suppression-magic-angle",
+    "status": "hold",
+    "reason": "物理與序列技術綜合題，非單一疾病；原稿同反相位訊號抵消與脂肪抑制說法前後不一致，須先完成物理文案覆核再畫。",
+    "brief": "vault/summary-graphics/briefs/msk-msk-mri-fat-suppression-magic-angle.md",
+    "image": null
+  },
+  {
+    "slug": "multiple-myeloma-vs-bone-metastasis",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-multiple-myeloma-vs-bone-metastasis.md",
+    "image": "vault/summary-graphics/images/msk-multiple-myeloma-vs-bone-metastasis-v1.png",
+    "qa": "已讀回 MM 溶骨／骨髓浸潤與轉移溶骨／硬化／混合示意、骨掃描限制及椎弓根非排除條件；圖文皆保留診斷限定詞。"
+  },
+  {
+    "slug": "muscle-degloving-injury",
+    "status": "generated",
+    "reason": "實際讀圖：四卡雙層肌肉、分離面液體與中央腱回縮示意可辨；未畫假 MRI，四條文案與來源一致。",
+    "brief": "vault/summary-graphics/briefs/msk-muscle-degloving-injury.md",
+    "image": "vault/summary-graphics/images/msk-muscle-degloving-injury-v1.png",
+    "sha256": "b77525845bc4dae34faf3f327d23fcb35fa989c0a320442050979ce2bd1435d6",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "musculoskeletal-amyloidosis",
+    "status": "generated",
+    "reason": "實際讀圖：結節滑膜、鄰關節囊狀缺損與低中訊號色票清楚；未把 T2 低或無鈣化當成必備條件，保留病史及非確診提醒。",
+    "brief": "vault/summary-graphics/briefs/msk-musculoskeletal-amyloidosis.md",
+    "image": "vault/summary-graphics/images/msk-musculoskeletal-amyloidosis-v1.png",
+    "sha256": "8d28e66be2e4cfdba4fce9c739e04e51c420df48af6533383e91403a27083a45",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "musculoskeletal-ultrasound-intervention",
+    "status": "hold",
+    "reason": "多入路注射、抽吸與針尖監測的介入技術；需要指定關節、入路與實際超音波標準圖，不能以簡化疾病卡取代。",
+    "brief": "vault/summary-graphics/briefs/msk-musculoskeletal-ultrasound-intervention.md",
+    "image": null
+  },
+  {
+    "slug": "myositis-ossificans",
+    "status": "generated",
+    "reason": "已實際讀圖：周邊成熟骨殼與中央未成熟組織標線正確，無成熟方向矛盾；CT/MRI 為繪製示意、頁腳待覆核，文字可讀。",
+    "brief": "vault/summary-graphics/briefs/msk-myositis-ossificans.md",
+    "image": "vault/summary-graphics/images/msk-myositis-ossificans-v1.png",
+    "sha256": "e88200a3982b1eaf28c688521574e02623e2b3e9d88488d679aded3edc62f02e",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "necrotizing-fasciitis-imaging",
+    "status": "generated",
+    "reason": "實際讀圖：皮膚/脂肪/深筋膜/肌肉層序正確，氣液沿深筋膜，無氣體仍不可排除與勿延誤處置清楚；不強化僅寫可提示。",
+    "brief": "vault/summary-graphics/briefs/msk-necrotizing-fasciitis-imaging.md",
+    "image": "vault/summary-graphics/images/msk-necrotizing-fasciitis-imaging-v1.png",
+    "sha256": "404622609aa690120d55f0a9d3afbe7a0c92171fa6ad11aa8160d9aeabf1e59c",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "nerve-entrapment-syndromes",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-nerve-entrapment-syndromes.md",
+    "image": "vault/summary-graphics/images/msk-nerve-entrapment-syndromes-v1.png"
+  },
+  {
+    "slug": "nf1-dystrophic-scoliosis",
+    "status": "generated",
+    "reason": "實際讀圖：v2 移除錯誤軸位椎骨孔洞，椎間孔改文字符號；側彎、楔形旋轉、scalloping 與肋骨變細皆為形態示意，不供量測。",
+    "brief": "vault/summary-graphics/briefs/msk-nf1-dystrophic-scoliosis.md",
+    "image": "vault/summary-graphics/images/msk-nf1-dystrophic-scoliosis-v2.png",
+    "sha256": "c72867275ed94980aad1dd00867815e420bc96de6da258414d9d7ca39d6f9a2a",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "nonossifying-fibroma",
+    "status": "generated",
+    "reason": "已實際讀圖：病灶偏心、位於骨骺板近端幹骺端，分葉硬化緣與無軟組織延伸一致；成熟硬化對照方向正確。第3卡局部箭頭為邊界示意，非量測。",
+    "brief": "vault/summary-graphics/briefs/msk-nonossifying-fibroma.md",
+    "image": "vault/summary-graphics/images/msk-nonossifying-fibroma-v1.png",
+    "sha256": "e0e066a0cb6a9f88b7f8cece103590268a6bf965446b93e759a2423b1299c4f4",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "odontoid-fracture",
+    "status": "generated",
+    "reason": "實際讀圖：三型紅線分別在尖端、基部及進入 C2 體；未標示必然穩定或直接治療決策。",
+    "brief": "vault/summary-graphics/briefs/msk-odontoid-fracture.md",
+    "image": "vault/summary-graphics/images/msk-odontoid-fracture-v1.png",
+    "sha256": "fe68070df58491087edc1bf44ab167f4067570d7e8c9762de13916785d6e175b",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osgood-schlatter-disease",
+    "status": "generated",
+    "reason": "已實際讀圖：髕骨下端髕腱連至脛骨粗隆，紅色病灶集中遠端附著處，未誤畫股四頭肌腱；碎片、水腫與症狀骨齡提示完整。",
+    "brief": "vault/summary-graphics/briefs/msk-osgood-schlatter-disease.md",
+    "image": "vault/summary-graphics/images/msk-osgood-schlatter-disease-v1.png",
+    "sha256": "8f828bb1ee2893993311c4b1c19b8e169e5a67ffd5e74fb43df11f59ee397f36",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osteochondral-lesion-talus",
+    "status": "generated",
+    "reason": "實際讀圖：內側深杯狀與外側淺片狀分開示意；缺損、囊變與移位圖示可辨，保留 atraumatic 可能性。",
+    "brief": "vault/summary-graphics/briefs/msk-osteochondral-lesion-talus.md",
+    "image": "vault/summary-graphics/images/msk-osteochondral-lesion-talus-v1.png",
+    "sha256": "373162d60cb700530be9f966c091d53c3d190856ae8df4e8d78107831b73c59b",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osteochondritis-dissecans",
+    "status": "generated",
+    "reason": "實際讀圖：v2 移除錯誤骨板深部線與關節面成熟度箭頭，改文字符號；保留兒童 T2 rim 特異性限制。",
+    "brief": "vault/summary-graphics/briefs/msk-osteochondritis-dissecans.md",
+    "image": "vault/summary-graphics/images/msk-osteochondritis-dissecans-v2.png",
+    "sha256": "d3dc094ceed5557d252a4de3fe38c08df0a28f9d511f5e12097e425d020041b0",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osteochondroma",
+    "status": "generated",
+    "reason": "v3讀回通過：母骨與骨柄髓腔直接連續、皮質連續、軟骨帽在表面；v1/v2左下中文錯字已改為英文Metaphysis，未改臨床內容。",
+    "brief": "vault/summary-graphics/briefs/msk-osteochondroma.md",
+    "image": "vault/summary-graphics/images/msk-osteochondroma-v3.png",
+    "sha256": "cfe50253157bfa64af69ede94ad245b93a00d1af3162a65e9abb33fe774bc980",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osteochondroses",
+    "status": "hold",
+    "reason": "包含多部位、多年齡與不同病因的 eponym 清單，不能統一成所有皆 AVN 的一張病理圖；宜分 Panner、Freiberg、Kohler 等單病種。",
+    "brief": "vault/summary-graphics/briefs/msk-osteochondroses.md",
+    "image": null
+  },
+  {
+    "slug": "osteopetrosis",
+    "status": "generated",
+    "reason": "已實際讀圖：sandwich上下硬化且中央相對灰、骨中骨符號、幹骺端外擴及骨折警示皆方向正確；圖非真實掃描。",
+    "brief": "vault/summary-graphics/briefs/msk-osteopetrosis.md",
+    "image": "vault/summary-graphics/images/msk-osteopetrosis-v1.png",
+    "sha256": "83a1124d70cbc71bc937d9de95b779b92e3c8eb8c3b2e5ff64bc1901f0f12ee8",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "osteosarcoma",
+    "status": "generated",
+    "reason": "實際讀圖：v2 移除錯置的 Metaphysis 圖標，主病灶改至長骨遠端過渡區，skip 與主病灶分開；骨膜反應與皮質穿破可辨，非假 MRI。",
+    "brief": "vault/summary-graphics/briefs/msk-osteosarcoma.md",
+    "image": "vault/summary-graphics/images/msk-osteosarcoma-v2.png",
+    "sha256": "a9ef299c1b6b60c563ec01cd670818c6ee4d05dcd75164e4e0c3307373156a9e",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "paget-disease-bone",
+    "status": "generated",
+    "reason": "實際讀圖通過：溶骨與混合硬化期分開，厚皮質、粗骨小樑、膨大彎曲及模態角色清楚；未延用原稿blade-of-grass錯置期別。",
+    "brief": "vault/summary-graphics/briefs/msk-paget-disease-bone.md",
+    "image": "vault/summary-graphics/images/msk-paget-disease-bone-v1.png",
+    "sha256": "55ecdbbc1addb0adc03fc1f52961d3b359aaa67ab9db000cd1ca3199568582e6",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "parosteal-osteosarcoma",
+    "status": "generated",
+    "reason": "實際讀圖：分葉骨化腫塊寬基底附骨，中央緻密、部分分隔而非整顆漂浮；末卡提示髓內延伸需檢查。位置為符號示意，非標準投照。",
+    "brief": "vault/summary-graphics/briefs/msk-parosteal-osteosarcoma.md",
+    "image": "vault/summary-graphics/images/msk-parosteal-osteosarcoma-v1.png",
+    "sha256": "277c119aefccaaf4e143754f14467bf9962665cdfab48639e72383a729d8cb62",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "patellar-dislocation",
+    "status": "generated",
+    "reason": "v2實際讀回通過：兩處骨挫傷位置文字清楚，第3卡改為韌帶符號，消除v1內側支持帶標線落在髕腱的錯誤；骨軟骨傷與已復位提示保留。",
+    "brief": "vault/summary-graphics/briefs/msk-patellar-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-patellar-dislocation-v2.png",
+    "sha256": "ccdcde46805682a738e13930f3bed3c24a0695b258517d385113070e53b27588",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "pectoralis-major-injury",
+    "status": "generated",
+    "reason": "v2實際讀回：sternal head拼字正確，移除v1胸骨起點傷口避免好發部位誤導；回縮/血腫與涵蓋肱骨附著處圖示清楚。",
+    "brief": "vault/summary-graphics/briefs/msk-pectoralis-major-injury.md",
+    "image": "vault/summary-graphics/images/msk-pectoralis-major-injury-v2.png",
+    "sha256": "54db22586647c06c8350c01d2c3c41ea3ec9c68ac7e308b81ad1bd8cb434a2b4",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "pediatric-ankle-ossification-mri",
+    "status": "hold",
+    "reason": "正常骨化中心與紅黃骨髓訊號隨年齡、部位而變，需真實年齡對照 MRI 才能呈現 preossification 與 starry-sky 變異，簡化圖易被當病理診斷規則。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-ankle-ossification-mri.md",
+    "image": null
+  },
+  {
+    "slug": "pediatric-athlete-upper-extremity-injury",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-athlete-upper-extremity-injury.md",
+    "image": "vault/summary-graphics/images/msk-pediatric-athlete-upper-extremity-injury-v1.png"
+  },
+  {
+    "slug": "pediatric-bone-graft-posttreatment",
+    "status": "hold",
+    "reason": "術後材料、重建方式與追蹤時間主導透亮帶解讀；單張不能把所有邊緣透亮都當復發，需指定材料與序列追蹤圖。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-bone-graft-posttreatment.md",
+    "image": null
+  },
+  {
+    "slug": "pediatric-cervical-spine-trauma-imaging",
+    "status": "hold",
+    "reason": "跨年齡創傷與正常變異，含 Swischuk 量測、SCIWORA 與 synchondrosis；須可靠解剖定位及臨床清除流程，單張對照易造成錯誤排除。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-cervical-spine-trauma-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "pediatric-hindfoot-alignment",
+    "status": "hold",
+    "reason": "後足三維對位與 AP/側位量測綜合，須依負重、骨化成熟度、前後足分段呈現；文字 varus/valgus 不足支持整篇解剖圖。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-hindfoot-alignment.md",
+    "image": null
+  },
+  {
+    "slug": "pediatric-soft-tissue-tumors",
+    "status": "hold",
+    "reason": "跨良惡性、血管病變與多種肉瘤之年齡譜；原稿年輕族群與 Kaposi 互斥用語需重新覆核，不能用年齡卡片排除惡性。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-soft-tissue-tumors.md",
+    "image": null
+  },
+  {
+    "slug": "pediatric-sports-injury-imaging",
+    "status": "hold",
+    "reason": "全身發育骨骼與多模態檢查原則，非單一疾病；已另製上肢常見過度使用圖供限定範圍參考，不宣稱整篇覆蓋。",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-sports-injury-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "pelvic-fracture-hemorrhage-management",
+    "status": "hold",
+    "reason": "血流動力狀態、復甦反應、腹部合併傷及在地資源決定 CT/packing/栓塞先後；原稿固定先 CT 的流程需醫師重新覆核，暫不產可能誤導急救的摘要圖。",
+    "brief": "vault/summary-graphics/briefs/msk-pelvic-fracture-hemorrhage-management.md",
+    "image": null
+  },
+  {
+    "slug": "perilunate-injury",
+    "status": "generated",
+    "reason": "實際讀圖：v3 兩月骨皆簡化橢圓，移除 v2 錯誤杯面方向；左月骨掌移、右頭狀骨背移且橈月對位保留，兩欄新增位置關係示意。不表達旋轉或真實骨形。",
+    "brief": "vault/summary-graphics/briefs/msk-perilunate-injury.md",
+    "image": "vault/summary-graphics/images/msk-perilunate-injury-v3.png",
+    "sha256": "8de2308a335971fbba29f212605ceb733bb17e1f9fd483a5b51c64fdb45faaf8",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "peripheral-nerve-sheath-tumor-mri-signs",
+    "status": "shared",
+    "reason": "同一 concept，直接重用既有 ABD 圖並再讀回；split-fat 圖為示意，精確定義見 brief。",
+    "brief": "vault/summary-graphics/briefs/msk-peripheral-nerve-sheath-tumor-mri-signs.md",
+    "image": "vault/summary-graphics/images/abd-peripheral-nerve-sheath-tumor-mri-signs-v1.png",
+    "sha256": "8a298958ef9eb292bcfb5208b3e5859eee2edabc1bd902dcd3240aa9dafe32f8"
+  },
+  {
+    "slug": "pip-soft-tissue-swelling-ddx",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-pip-soft-tissue-swelling-ddx.md",
+    "image": "vault/summary-graphics/images/msk-pip-soft-tissue-swelling-ddx-v4.png",
+    "qa": "v1 關節面凹凸顛倒，v2 修正為上方中節骨基底凹面／下方近節骨頭凸面。v3 關節腔指線仍落軟骨，v4 移除不準確的關節腔標示；已讀回滑膜腫脹位於關節囊內、皮下增厚位於其外，以及不能以無侵蝕排除早期 RA／JIA 的限定文字。"
+  },
+  {
+    "slug": "plantar-fibroma",
+    "status": "generated",
+    "reason": "已實際讀圖：結節位足底腱膜而非骨內；T1等低與T2成熟低/早期可高色塊一致，未將T2高一概判惡性。",
+    "brief": "vault/summary-graphics/briefs/msk-plantar-fibroma.md",
+    "image": "vault/summary-graphics/images/msk-plantar-fibroma-v1.png",
+    "sha256": "7066d9e1088d30d4fb8fa4482a55dc53e3ee420291a1abd025cc8f5982ade8b9",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "popliteal-artery-entrapment",
+    "status": "generated",
+    "reason": "實際讀圖：v2 去除擬真掃描改圖示；靜息與誘發血管差異及血栓/動脈瘤可辨，陽性仍需症狀配合。",
+    "brief": "vault/summary-graphics/briefs/msk-popliteal-artery-entrapment.md",
+    "image": "vault/summary-graphics/images/msk-popliteal-artery-entrapment-v2.png",
+    "sha256": "3922a12bf8692a643556dcb4ff235ee95a7c40831ae7a0d89098a083cd617d12",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "primary-bone-lymphoma",
+    "status": "generated",
+    "reason": "實際讀圖：較大骨外腫塊與大部分保留皮質的反差正確，髓內病灶標線正確，病理及全身評估提示完整；未宣稱影像單獨確診。",
+    "brief": "vault/summary-graphics/briefs/msk-primary-bone-lymphoma.md",
+    "image": "vault/summary-graphics/images/msk-primary-bone-lymphoma-v1.png",
+    "sha256": "44ae029a397fcd3fa3df9e6a6326539b5cf46930ad19b37cdfd29a27f95ddb19",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "pronator-syndrome",
+    "status": "generated",
+    "reason": "實際讀圖：四壓迫層級、骨刺提示、占位與水腫/脂肪圖標及 AIN 純運動區分清楚；骨刺僅定位提示，不用於實際手術路徑。",
+    "brief": "vault/summary-graphics/briefs/msk-pronator-syndrome.md",
+    "image": "vault/summary-graphics/images/msk-pronator-syndrome-v1.png",
+    "sha256": "7fc07c936daa15423605de63a006bd8f1cca7dc3ce82e6959f2ea4d32d3ff7e1",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "psoriatic-arthritis",
+    "status": "generated",
+    "reason": "實際讀圖：DIP 指線在最遠端關節，侵蝕/新骨、骨膜增生、pencil-in-cup與整指腫脹五卡一致；限定周邊病變。",
+    "brief": "vault/summary-graphics/briefs/msk-psoriatic-arthritis.md",
+    "image": "vault/summary-graphics/images/msk-psoriatic-arthritis-v1.png",
+    "sha256": "e200fe4b31a7b9145841f41b16d9be1b867cfd155710003e41b1d9c532091335",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "quadrilateral-space",
+    "status": "generated",
+    "reason": "實際讀圖：腋神經/PCHA、teres minor/deltoid、水腫與脂肪、占位提示及孤立萎縮非確診皆清楚，肌肉僅通用符號。",
+    "brief": "vault/summary-graphics/briefs/msk-quadrilateral-space.md",
+    "image": "vault/summary-graphics/images/msk-quadrilateral-space-v1.png",
+    "sha256": "82e48f1a7147a26c0f94a98de7d7c43a93153bbb99e8344e2f1fc27be5e4f029",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "ra-cervical-spine",
+    "status": "generated",
+    "reason": "實際讀圖：v2 移除錯誤精細顱頸解剖，改 C1/C2、齒突頭側箭頭、C3–C7 階梯方塊及 CT/MRI 檢核圖示；五條文案與來源一致，不供量測。",
+    "brief": "vault/summary-graphics/briefs/msk-ra-cervical-spine.md",
+    "image": "vault/summary-graphics/images/msk-ra-cervical-spine-v2.png",
+    "sha256": "d8a80705b11007c1b66f8fb39866596dacee6666dd1c6b6feda39be8ebb06643",
+    "physician_review": "pending"
+  },
+  {
+    "slug": "rheumatoid-arthritis-imaging",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-rheumatoid-arthritis-imaging.md",
+    "image": "vault/summary-graphics/images/msk-rheumatoid-arthritis-imaging-v2.png",
+    "qa": "v1 將整個關節間隙畫成軟骨，v2 改為兩側骨面的薄軟骨層與中央間隙。已讀回 MCP／PIP／腕分布、bare area 侵蝕、滑膜炎、MRI 骨髓水腫非專屬及風險用語。"
+  },
+  {
+    "slug": "rib-congenital-anomalies",
+    "status": "hold",
+    "reason": "先天變異與多種分叉亞型分類，並非單一疾病；適合保留原解剖筆記及實例影像，暫不濃縮成疾病圖。",
+    "brief": "vault/summary-graphics/briefs/msk-rib-congenital-anomalies.md",
+    "image": null
+  },
+  {
+    "slug": "rib-tumor",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-rib-tumor.md",
+    "image": "vault/summary-graphics/images/msk-rib-tumor-v1.png"
+  },
+  {
+    "slug": "rotator-cuff-interval",
+    "status": "hold",
+    "reason": "多平面滑車解剖、韌帶束與損傷分型、沾黏性關節囊炎門檻混合；需分成解剖與病變專題。",
+    "brief": "vault/summary-graphics/briefs/msk-rotator-cuff-interval.md",
+    "image": null
+  },
+  {
+    "slug": "rotator-cuff-muscles",
+    "status": "hold",
+    "reason": "主要為 SITS 肌肉與功能解剖列表，非單一疾病或常見影像 DDx。",
+    "brief": "vault/summary-graphics/briefs/msk-rotator-cuff-muscles.md",
+    "image": null
+  },
+  {
+    "slug": "sacral-chordoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-sacral-chordoma.md",
+    "image": "vault/summary-graphics/images/msk-chordoma-v1.png"
+  },
+  {
+    "slug": "sacroiliitis-spondyloarthropathy",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sacroiliitis-spondyloarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-sacroiliitis-spondyloarthropathy-v1.png"
+  },
+  {
+    "slug": "salter-harris",
+    "status": "hold",
+    "reason": "完整生長板分類與預後、延伸分型及多部位陷阱；依本次疾病／DDx範圍暫緩，需專門骨折分類圖。",
+    "brief": "vault/summary-graphics/briefs/msk-salter-harris.md",
+    "image": null
+  },
+  {
+    "slug": "sarcoidosis-msk",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sarcoidosis-msk.md",
+    "image": "vault/summary-graphics/images/msk-sarcoidosis-msk-v1.png"
+  },
+  {
+    "slug": "scaphoid-fracture",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scaphoid-fracture.md",
+    "image": "vault/summary-graphics/images/msk-scaphoid-fracture-v2.png"
+  },
+  {
+    "slug": "scfe-imaging",
+    "status": "shared",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scfe-imaging.md",
+    "image": "vault/summary-graphics/images/msk-slipped-capital-femoral-epiphysis-v2.png"
+  },
+  {
+    "slug": "scheuermann-disease",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scheuermann-disease.md",
+    "image": "vault/summary-graphics/images/msk-scheuermann-disease-v1.png"
+  },
+  {
+    "slug": "sclerosing-bone-dysplasias",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sclerosing-bone-dysplasias.md",
+    "image": "vault/summary-graphics/images/msk-sclerosing-bone-dysplasias-v1.png"
+  },
+  {
+    "slug": "scoliosis-cobb-angle-management",
+    "status": "hold",
+    "reason": "角度量測與年齡、骨骼成熟度及處置門檻混合；需依現行處置指引另行醫師確認，不能以單一角度自動決定治療。",
+    "brief": "vault/summary-graphics/briefs/msk-scoliosis-cobb-angle-management.md",
+    "image": null
+  },
+  {
+    "slug": "scurvy-skeletal",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-scurvy-skeletal.md",
+    "image": "vault/summary-graphics/images/msk-scurvy-skeletal-v2.png"
+  },
+  {
+    "slug": "seronegative-spondyloarthropathy",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-seronegative-spondyloarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-seronegative-spondyloarthropathy-v1.png"
+  },
+  {
+    "slug": "shoulder-dislocation",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-shoulder-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-shoulder-dislocation-v1.png"
+  },
+  {
+    "slug": "skeletal-sarcoidosis",
+    "status": "shared",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-skeletal-sarcoidosis.md",
+    "image": "vault/summary-graphics/images/msk-sarcoidosis-msk-v1.png"
+  },
+  {
+    "slug": "slipped-capital-femoral-epiphysis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-slipped-capital-femoral-epiphysis.md",
+    "image": "vault/summary-graphics/images/msk-slipped-capital-femoral-epiphysis-v2.png"
+  },
+  {
+    "slug": "spinal-cord-astrocytoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-cord-astrocytoma.md",
+    "image": "vault/summary-graphics/images/spinal-cord-astrocytoma-v1.png"
+  },
+  {
+    "slug": "spinal-ewing-sarcoma",
+    "status": "shared",
+    "reason": "共用既有相同疾病圖，新增 MSK 覆核入口及考題連結，保留原圖檔與舊筆記。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-ewing-sarcoma.md",
+    "image": "vault/summary-graphics/images/spinal-ewing-sarcoma-v1.png"
+  },
+  {
+    "slug": "spinal-metastasis-pathways",
+    "status": "hold",
+    "reason": "骨轉移、軟腦膜播散與多種解剖路徑混合，不宜一張圖概括；原文淋巴與血行的絕對排序亦需覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-metastasis-pathways.md",
+    "image": null
+  },
+  {
+    "slug": "spinal-osteoblastoma",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spinal-osteoblastoma.md",
+    "image": "vault/summary-graphics/images/msk-spinal-osteoblastoma-v2.png"
+  },
+  {
+    "slug": "spondylodiscitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spondylodiscitis.md",
+    "image": "vault/summary-graphics/images/msk-spondylodiscitis-v1.png"
+  },
+  {
+    "slug": "spondylolysis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spondylolysis.md",
+    "image": "vault/summary-graphics/images/msk-spondylolysis-v2.png"
+  },
+  {
+    "slug": "spontaneous-osteonecrosis-knee",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-spontaneous-osteonecrosis-knee.md",
+    "image": "vault/summary-graphics/images/msk-spontaneous-osteonecrosis-knee-v1.png"
+  },
+  {
+    "slug": "subtle-fracture-radiographic-signs",
+    "status": "hold",
+    "reason": "跨部位間接徵象與投影／癒合時間混合；原文脂肪液平「只要看到就代表骨折」過於絕對，需另做實際病例教學。",
+    "brief": "vault/summary-graphics/briefs/msk-subtle-fracture-radiographic-signs.md",
+    "image": null
+  },
+  {
+    "slug": "sufe-vs-perthes-disease",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-sufe-vs-perthes-disease.md",
+    "image": "vault/summary-graphics/images/msk-sufe-vs-perthes-disease-v2.png"
+  },
+  {
+    "slug": "synovial-bursa-communication",
+    "status": "hold",
+    "reason": "肩、髖、膝、肘正常變異與病理相通路徑混合，需依關節拆圖，非本次單病範圍。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-bursa-communication.md",
+    "image": null
+  },
+  {
+    "slug": "synovial-osteochondromatosis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-osteochondromatosis.md",
+    "image": "vault/summary-graphics/images/msk-synovial-osteochondromatosis-v2.png"
+  },
+  {
+    "slug": "synovial-sarcoma",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-synovial-sarcoma.md",
+    "image": "vault/summary-graphics/images/msk-synovial-sarcoma-v1.png"
+  },
+  {
+    "slug": "talus-anatomy",
+    "status": "hold",
+    "reason": "距骨表面與多來源供血解剖；需經醫師核對的專門解剖圖，避免把分區血供簡化成互不重疊。",
+    "brief": "vault/summary-graphics/briefs/msk-talus-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "tarsal-coalition-signs",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tarsal-coalition-signs.md",
+    "image": "vault/summary-graphics/images/msk-tarsal-coalition-signs-v2.png"
+  },
+  {
+    "slug": "tarsal-tunnel-syndromes",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tarsal-tunnel-syndromes.md",
+    "image": "vault/summary-graphics/images/msk-tarsal-tunnel-syndromes-v1.png"
+  },
+  {
+    "slug": "tb-spondylitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tb-spondylitis.md",
+    "image": "vault/summary-graphics/images/msk-tb-spondylitis-v1.png"
+  },
+  {
+    "slug": "tfcc-palmer-classification",
+    "status": "hold",
+    "reason": "TFCC 細部解剖、創傷及退化九型與 DRUJ 穩定度混合，需獨立多圖分類教材。",
+    "brief": "vault/summary-graphics/briefs/msk-tfcc-palmer-classification.md",
+    "image": null
+  },
+  {
+    "slug": "thalassemia-skeletal-survey",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-thalassemia-skeletal-survey.md",
+    "image": "vault/summary-graphics/images/msk-thalassemia-skeletal-survey-v1.png"
+  },
+  {
+    "slug": "tibial-plateau-fracture-classification",
+    "status": "hold",
+    "reason": "CT 三柱、Schatzker 對應、骨塊數及固定策略混合，原分類對應應先醫師覆核後製作。",
+    "brief": "vault/summary-graphics/briefs/msk-tibial-plateau-fracture-classification.md",
+    "image": null
+  },
+  {
+    "slug": "tmj-internal-derangement",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tmj-internal-derangement.md",
+    "image": "vault/summary-graphics/images/msk-tmj-internal-derangement-v3.png"
+  },
+  {
+    "slug": "trauma-injury-mechanism-patterns",
+    "status": "hold",
+    "reason": "全身多器官碰撞機轉與伴隨損傷清單，不能當成單病或局限 DDx 摘要。",
+    "brief": "vault/summary-graphics/briefs/msk-trauma-injury-mechanism-patterns.md",
+    "image": null
+  },
+  {
+    "slug": "tuberculous-osteomyelitis",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-tuberculous-osteomyelitis.md",
+    "image": "vault/summary-graphics/images/msk-tuberculous-osteomyelitis-v1.png"
+  },
+  {
+    "slug": "ulnar-collateral-ligament-injury",
+    "status": "generated",
+    "reason": "已完成來源段落核對與 AI 圖面讀回，內容待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-ulnar-collateral-ligament-injury.md",
+    "image": "vault/summary-graphics/images/msk-ulnar-collateral-ligament-injury-v1.png"
+  },
+  {
+    "slug": "upper-extremity-nerve-entrapment-syndromes",
+    "status": "hold",
+    "reason": "跨肩、肘、腕的神經層級與多種肌肉去神經分布；本輪優先單一部位概念，不以總覽取代完整定位。",
+    "brief": "vault/summary-graphics/briefs/msk-upper-extremity-nerve-entrapment-syndromes.md",
+    "image": null
+  },
+  {
+    "slug": "weber-ankle-fracture-classification",
+    "status": "hold",
+    "reason": "骨折高度分類與韌帶穩定度／處置混合，需專門分類圖；不可由 A/B/C 字母單獨判斷穩定度。",
+    "brief": "vault/summary-graphics/briefs/msk-weber-ankle-fracture-classification.md",
+    "image": null
+  },
+  {
+    "slug": "wrist-ulnar-variance-carpal-instability",
+    "status": "hold",
+    "reason": "尺骨變異、撞擊、兩種腕骨壞死、DISI/VISI 與 TFCC 正常變異混合，並有原考題答案爭議，應拆成主題再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-wrist-ulnar-variance-carpal-instability.md",
+    "image": null
+  }
+]

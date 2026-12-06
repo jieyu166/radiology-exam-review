@@ -1,0 +1,51 @@
+{
+  "id": "svc-syndrome",
+  "source_sha256": "402b0ed0fe2f12062752c49cd4c3b0f5e51610f7de5ad17d9b76bd10c0587ab4",
+  "draft": "vault/concept-rewrites/svc-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "svc-syndrome",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "病因、阻塞與旁路路線"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CECT範圍、azygos及mixing假影"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "症狀、惡性／benign原因與治療"
+    },
+    {
+      "original_section": "惡性 SVC 症候群標準治療（2018-148）",
+      "draft_destination": "支架快速減壓與適用條件"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原benign裝置相關阻塞增加是既有來源趨勢，未核對本輪年代比例。",
+    "原惡性SVC「標準治療」需按緊急程度與腫瘤情況界定，不能推為所有病例都相同；單靠azygos上下位置也不能決定症狀嚴重度。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

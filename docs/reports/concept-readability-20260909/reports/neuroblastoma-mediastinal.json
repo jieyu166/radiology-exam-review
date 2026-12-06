@@ -1,0 +1,47 @@
+{
+  "id": "neuroblastoma-mediastinal",
+  "source_sha256": "a629359204d4c13685d2e33b95b5c5be0b395867ed245387c547a4c0641e6ff1",
+  "draft": "vault/concept-rewrites/neuroblastoma-mediastinal.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "neuroblastoma-mediastinal",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "定位與鈣化鑑別"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CT/MRI與MIBG分期"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "病程、風險與治療方向"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿「透過機轉導致缺鐵性貧血」未給具體機轉／來源，僅保留原題的同時存在，不自行建立因果。",
+    "鈣化85–90%、MIBG90%及兒癌死亡15%的分母、病例類型與年代需核對；「新興治療反應可期」不是本輪更新證据。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

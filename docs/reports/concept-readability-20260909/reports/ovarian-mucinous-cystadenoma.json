@@ -1,0 +1,26 @@
+{
+  "id": "ovarian-mucinous-cystadenoma",
+  "source_sha256": "47ec698ffa50014340850c4023e0bf9c0a3397abdbecb102e229185e68268c27",
+  "draft": "vault/concept-rewrites/ovarian-mucinous-cystadenoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/32904568/"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 同一腫塊的不同囊房，可以有不同訊號",
+    "2. 形態之外，還要找真正的實質",
+    "3. Spider web的考點在病灶與卵巢的關係",
+    "4. 腹膜假性黏液瘤不能只由卵巢腫塊決定原發",
+    "本輪來源與覆核範圍"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "acute-appendicitis-imaging",
+  "source_sha256": "b368dc5efba7ecf9c952812260ddd6f9f91e2ef4636989fdd1f58437110d7f8b",
+  "draft": "vault/concept-rewrites/acute-appendicitis-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原 footnotes、原題目與 Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary 與影像主體重複敘述整併"
+  ],
+  "uncertainties": [
+    "原文門檻及來源未逐項重新查證，疑義另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節改寫原影像表現、鑑別及臨床限制",
+    "保留原文不同門檻，不自行選定統一數字"
+  ]
+}

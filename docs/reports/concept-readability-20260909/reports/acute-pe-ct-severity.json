@@ -1,0 +1,51 @@
+{
+  "id": "acute-pe-ct-severity",
+  "source_sha256": "74763631b1c9a1fef2aecd36a50ceff139894fd7aa30ab8d4b9bb0d9f307df3b",
+  "draft": "vault/concept-rewrites/acute-pe-ct-severity.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "acute-pe-ct-severity",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、二步與待核對區"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "量測方式與閾值集中第一步；再現性、預後相關、臨床分層拆開講，保留各自數字及文獻限制。"
+  ],
+  "uncertainties": [
+    "原導讀／Summary 稱「RV／LV >1.0 是最準確高風險指標、最可靠預測早期死亡 CT 徵象」，但同稿 PROTECT 段明列正常血壓患者未能獨立預測 30 天死亡。原主張保留於此，需區分影像 RVD、相關性與臨床 high-risk 定義。",
+    "原稿寫右室游離壁增厚「>4 mm，正常應 <5 mm」，兩門檻重疊，需核對測量條件與原始數值，未自行選定或修正。",
+    "原稿 OR 約 2.5 的 meta 分析與「IVC 逆流而非 RV／LV 與死亡相關」掛 [^2][^3]，但 [^2] 是 PROTECT、[^3] 是再現性研究，來源對應不足；保留分歧但暫不當已確認的統合分析結論。",
+    "原[^4] 明列僅取得 Radiopaedia snippet／403，正文未讀；原題目另含血氧 <90% 與 30 天死亡、CTA／echo septal bowing 預後敘述而未直接掛引用。本輪原樣保留題目，需補足逐項來源；2014 指引亦未重新更新。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

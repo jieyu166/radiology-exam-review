@@ -1,0 +1,26 @@
+{
+  "id": "bosniak-classification",
+  "source_sha256": "e134c273b8a0ebab3f480a2b98c79cad60e3cc1b6a972cd5a05c6b9ace0e217f",
+  "draft": "vault/concept-rewrites/bosniak-classification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "主體重複整併"
+  ],
+  "uncertainties": [
+    "III/IV必手術的舊概括已另加CUA2023條件；原影像切點與歷史版本未全重查"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/37310905/",
+      "scope": "實讀CUA2023建議段，僅補管理條件",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "形態五級、HU/MRI條件、鑑別及原題完整保留"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bone-marrow",
+  "source_sha256": "0db56c8ef52ef7645f3e6c2cab05efd2d33638c4352f2c05c7ae140f138dc7df",
+  "draft": "vault/concept-rewrites/bone-marrow.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "判讀骨架/Summary/第二影像段完整去重重組",
+    "conversion/reconversion及化學位移門檻集中"
+  ],
+  "uncertainties": [
+    "T1≥/>、腫瘤一定不掉與ADC低=惡性絕對性",
+    "reconversion不對稱/對稱矛盾",
+    "bullseye/SIR/35歲增強統計方法範圍"
+  ],
+  "coverage_notes": [
+    "成分40/40/20及80/15/5、25–30轉換與全部誘因/分布保留",
+    "化學位移20/25、0.82/83.3/87、etching與DWI/bullseye95/99.5全部保留",
+    "瀰漫/局灶所有病名及variegated保留",
+    "原兩題/note/Dataview/7footnotes原樣保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

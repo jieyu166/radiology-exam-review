@@ -1,0 +1,95 @@
+{
+  "id": "pancreatic-neuroendocrine-tumors",
+  "source_sha256": "4370fbdfd7942630e525c77c95a625013193314f11575287ce053710c69c7cd1",
+  "draft": "vault/concept-rewrites/pancreatic-neuroendocrine-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "從功能、形態到分級，分三層理解 PanNET",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "從功能、形態到分級，分三層理解 PanNET／第一層：先弄清楚「哪個母群最常見」",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像判讀",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "分型與功能",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "典型表現：動脈期高強化",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "非典型表現（提示惡性度高）",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "功能影像與分級",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷（DDx）",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文「高 grade 才 FDG 陽性」比後文「較常陽性」更絕對，需查原研究；insulinoma 受體 type 3 解釋及限定 CT/MRI 優先的範圍也待核。Gadoxetate 20 分鐘低訊號原稱「洗出」，需核對是否把肝膽期對比誤稱 washout。非功能性轉移率、症候群比例、gastrinoma 惡性率、各工具效能與排序皆為舊研究摘要；不能當成現行全族群定值。WHO 分級與未展開的 glucagonoma 4D 口訣沿用原稿，尚未新增查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "從功能、形態到分級，分三層理解 PanNET／第一層：先弄清楚「哪個母群最常見」",
+      "第一層：先弄清楚「哪個母群最常見」；第二層：逐期找腫瘤，再辨認例外；看到囊變或低強化，仍要保留 PanNET；第三層：功能影像與病理分級互補；鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧",
+      "鑑別時抓住各自的對照物；待核對：不要讓功能影像與統計变成絕對規則；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: Carotid–cavernous fistula
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- Direct type A：ICA海綿竇段直接連通海綿竇，通常高流量。
+- Indirect type B／C／D：硬腦膜AVF，通常低流量。
+- 前向引流：經眼靜脈，可見眼球突出、結膜水腫。
+- CN VI：緊鄰ICA、常受累，可引起複視。
+Composition instructions: ICA與海綿竇關係＋SOV前向引流示意。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

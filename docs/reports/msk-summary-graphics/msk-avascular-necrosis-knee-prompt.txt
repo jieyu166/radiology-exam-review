@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: 膝部 AVN｜Avascular necrosis
+Print these exact fact sentences with their qualifiers:
+MRI：蛇行邊界包圍骨壞死區
+早期中央脂肪骨髓訊號可保留：T1 高訊號
+T2 double-line sign：外暗、內亮
+AVN 與 subchondral insufficiency fracture（SIFK）須區分
+Composition: Four simple color diagrams. Use only one distal femur cutout for geographic serpiginous marrow boundary. T1 concept diagram shows bright central fat with dark rim. T2 isolated magnified ring uses OUTER dark ring INNER bright ring with explicit outside/inside labels. Last card just AVN and SIFK separate boxes with not-equal symbol; no detailed SIFK anatomy. Do not draw pseudo MRI. No unverified mechanism labels or claims all AVN doubleline.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

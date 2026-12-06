@@ -1,0 +1,24 @@
+Use case: scientific-educational. Create a high-resolution 16:9 landscape radiology DDx summary infographic in Traditional Chinese with English medical terms. White background, navy/blue typography, lower teal field, four equal columns, crisp rounded white cards with coral, gold, green, blue borders. Educational original vector-like axial brain schematics above each column, NOT photographic MRI. Exact anatomical schematic brain slices showing (1) thin smooth complete ring, (2) thick irregular complete ring, (3) clearly incomplete ring with gap toward cortex, (4) several small peripheral lesions at gray-white junction. Same slice scale, lesions easy to compare. This is a comparison of common diagnostic clues, NOT exhaustive DDx and NOT a diagnosis algorithm.
+Exact display text:
+Title: Ring-enhancing lesion
+Subtitle: 常見 DDx：看環形態，再看 DWI 與分布
+Column 1 header: 薄、平滑環
+Column 1 diagnosis: Pyogenic abscess
+Column 1 card: 中央 DWI 高／ADC 低
+Column 1 card: SWI 可見 dual rim sign
+Column 2 header: 厚、不規則環
+Column 2 diagnosis: Glioblastoma
+Column 2 card: 壞死＋不規則強化實質
+Column 2 card: 瘤周浸潤可使 rCBV 升高
+Column 3 header: Open ring
+Column 3 diagnosis: Tumefactive demyelination
+Column 3 card: 開口常朝灰質側
+Column 3 card: 周邊可擴散受限；灌注偏低
+Column 4 header: 多發／周邊分布
+Column 4 diagnosis: Metastases
+Column 4 card: 灰白質交界＋血管源性水腫
+Column 4 card: 也可單發；中央擴散受限有例外
+Bottom caution bar: 型態會重疊：薄環≠必為膿瘍；開環≠排除腫瘤；多發≠必為轉移
+Footer: 示意圖・常見鑑別非完整清單・醫師覆核前草稿
+Small source footer: AJNR 2012 A2986 · AJNR 2018 A5775 · PLoS ONE 2018 0191341 · SNO 2022 noac118
+Keep all qualifiers. No toxoplasmosis/tuberculosis/cysticercosis added. No unsupported universal ADC or rCBV cutoffs. Do not imply ring shape by itself proves diagnosis. No arrow diagnostic tree. Large readable typography and meaningful diagrams instead of dense text table.

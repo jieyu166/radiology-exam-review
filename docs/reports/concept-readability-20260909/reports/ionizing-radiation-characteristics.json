@@ -1,0 +1,24 @@
+{
+  "id": "ionizing-radiation-characteristics",
+  "source_sha256": "5ec935e904051006986942570d8a813f9bc3d89c15f2583e186fc00c6ef67ec2",
+  "draft": "vault/concept-rewrites/ionizing-radiation-characteristics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview；醫師既有裁決"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文數字版本、來源範圍及絕對句逐項標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 游離是在物質中移除電子",
+    "2. 診斷曝露不能用熱感當偵測器",
+    "3. 兩組防護原則不要混在一起",
+    "4. 2020-337 原答案爭議保持可見",
+    "覆核範圍"
+  ]
+}

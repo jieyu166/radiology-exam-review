@@ -1,0 +1,37 @@
+{
+  "id": "femoroacetabular-impingement",
+  "source_sha256": "cd6ac6adf1215e942491b6879a5d4a67aa7cdc54785b336c483e9f2bb4f1536e",
+  "draft": "vault/concept-rewrites/femoroacetabular-impingement.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三套Summary/判讀重複集中一次完整教學"
+  ],
+  "uncertainties": [
+    "COS等同pincer及25界線泛化",
+    "PWS手術決定範圍",
+    "MRA普遍優越與技術年代",
+    "研究比例與臨床mixed不同分母"
+  ],
+  "coverage_notes": [
+    "所有型態機轉 → 開頭",
+    "全角度/性能/相關係數 → 第一節",
+    "全部覆蓋門檻四徵象使用率COS樣本比例 → 第二節",
+    "3mm與CT → 第三節",
+    "50人全部性別年齡8位置66/34及傷分布 → 第四節",
+    "37/67/68.1全部無症狀及全DDx → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

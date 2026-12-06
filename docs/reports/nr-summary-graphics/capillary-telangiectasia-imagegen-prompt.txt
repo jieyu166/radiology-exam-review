@@ -1,0 +1,11 @@
+Use case: scientific-educational. Create one polished high resolution 16:9 landscape radiology summary infographic for Taiwan radiology residents. White background, navy title, teal accent, thin coral/gold/blue borders on rounded white cards. Use original clear vector-like anatomical teaching schematics, no photorealistic fake MRI. Large Traditional Chinese and English medical terms. One meaningful anatomical diagram taking 40% of image, information hierarchy taking 60%; for DDx use two comparable anatomy drawings above two comparison columns. Focus on the key discriminators, never decorative generic body icon. Layout specifics: 橋腦位置小圖＋淡強化與SWI低訊號的並列示意。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Exact title: CNS capillary telangiectasia
+Render only these medical points (strip leading markdown list dashes but keep all wording/qualifiers):
+- 部位：以橋腦最常見。
+- 組織：擴張微血管間夾雜正常腦實質。
+- 臨床：多為無症狀、偶然發現。
+- 對比後 T1：淡淡點狀／花邊狀強化。
+- SWI／GRE：磁敏感訊號降低；SWI較敏感。
+Footer exact: 示意圖・教學摘要・醫師覆核前草稿
+Footer small: 來源與逐項引用見同名 Markdown 圖稿
+Do not invent medical facts, statistics, age ranges, therapeutic advice, anatomical labels beyond necessary diagram labels. Do not repeat title words as empty decoration. No text truncation or misleading arrows.

@@ -1,0 +1,66 @@
+{
+  "id": "contrast-enhanced-mra",
+  "source_sha256": "a6d7eca671106cb97258730c1adfec485aa6222181503677ce479df97e57d479",
+  "draft": "vault/concept-rewrites/contrast-enhanced-mra.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "contrast-enhanced-mra",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀"
+    },
+    {
+      "original_section": "判讀骨架（CE-MRA 技術與閱片）",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "原理：釓縮短 T1，靠 timing 而非流動",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "Timing：閱片純淨度的命門",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "假象與陷阱（閱片必辨）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "CE-MRA vs 非對比（選擇與判讀差異）",
+      "draft_destination": "第三至四步"
+    },
+    {
+      "original_section": "安全：NSF 與釓沉積（CKD）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "應用部位",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "timing重複敘述整成採集與假影因果，完整保留非對比比較及NSF原主張。"
+  ],
+  "uncertainties": [
+    "原減影稱「以打藥前mask減去打藥後」可能方向倒置；原「不受流動假象」過絕對，CE較少依賴流入不等同無流動影響。",
+    "所有time-resolved需釓／自動涵蓋免測時、0.1 mmol/kg等同15–20mL與8–12秒均需限定協定；Maki與Gibbs機轉不得因同稱ringing而合併。",
+    "原group II風險可忽略、不強制eGFR與釓沉積無證實後果須核對製劑分類、機構流程與個別條件；未重讀指引不作掃描放行依據。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

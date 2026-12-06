@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "ewing-sarcoma-family",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4592,
+      "draft_characters": 3853,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "fabry-disease-pulvinar",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3531,
+      "draft_characters": 3270,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "facet-joint-osteoarthritis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3179,
+      "draft_characters": 2737,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "facial-fracture-complications",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2731,
+      "draft_characters": 1848,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "facial-nerve-schwannoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2714,
+      "draft_characters": 2835,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "fahr-disease",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2174,
+      "draft_characters": 2008,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "femoroacetabular-impingement",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 8971,
+      "draft_characters": 6265,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "fibromuscular-dysplasia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3118,
+      "draft_characters": 2953,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "fibrous-dysplasia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4368,
+      "draft_characters": 3292,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "foot-ankle-soft-tissue-masses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4083,
+      "draft_characters": 3683,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "forearm-fracture-dislocation-eponyms",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4309,
+      "draft_characters": 3627,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "forearm-fracture-dislocation",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2556,
+      "draft_characters": 2459,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

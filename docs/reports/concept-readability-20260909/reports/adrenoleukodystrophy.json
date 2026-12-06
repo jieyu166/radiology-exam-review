@@ -1,0 +1,38 @@
+{
+  "id": "adrenoleukodystrophy",
+  "source_sha256": "cd9315e1eb0a6dbe5d5b6b40733756561e1e30a9ae498eab6cc3166c3b53623d",
+  "draft": "vault/concept-rewrites/adrenoleukodystrophy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "19項Summary按代謝/分布/三區帶/Loes/AMN/腎上腺/DDx重組",
+    "opening與考點及2016題情境合併"
+  ],
+  "uncertainties": [
+    "最先侵犯與早期累及不等義",
+    "中間帶/周邊帶/病灶周邊強化術語需統一",
+    "DWI與anisotropy推論、AMN軸突/脫髓鞘機轉待核對",
+    "86%/Loes與HSCT/女性5%族群時效待核對",
+    "2021題VLCFA synthetase機轉及Lorenzo oil治療敘述疑義"
+  ],
+  "coverage_notes": [
+    "Summary所有19點皆按四步與DDx完整重寫",
+    "三區帶每個病理細胞種類、DWI/ADC/shine-through均保留",
+    "Loes所有區域與數字、AMN各症狀/脊段、PAI數字完整保留",
+    "原題與圖區塊完全保留，醫師圖不修改",
+    "11個footnotes及Dataview逐字保留；原來源未取全文/403聲明保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

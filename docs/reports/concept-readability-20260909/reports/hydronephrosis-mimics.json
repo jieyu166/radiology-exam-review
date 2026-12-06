@@ -1,0 +1,24 @@
+{
+  "id": "hydronephrosis-mimics",
+  "source_sha256": "8fb654db6e6af4a0d7099904d96339bef696c38daae16335228b44d880f5c341",
+  "draft": "vault/concept-rewrites/hydronephrosis-mimics.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 腎竇囊腫與集尿系統：看相通及排泄性充填",
+    "2. 有血流就回到血管的路徑",
+    "3. 脂肪與腫瘤也能改變腎竇形狀",
+    "4. 原題另外兩個關聯，不能背成必然",
+    "覆核範圍"
+  ]
+}

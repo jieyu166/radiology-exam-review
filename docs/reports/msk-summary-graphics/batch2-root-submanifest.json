@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "femoroacetabular-impingement",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-femoroacetabular-impingement.md",
+    "image": "vault/summary-graphics/images/msk-femoroacetabular-impingement-v1.png",
+    "qa": "股骨頭頸凸起與髖臼過度覆蓋分別畫於股骨側／髖臼側；4段形態與syndrome限制已讀回。"
+  },
+  {
+    "slug": "glenoid-labral-lesions",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-glenoid-labral-lesions.md",
+    "image": "vault/summary-graphics/images/msk-glenoid-labral-lesions-v2.png",
+    "qa": "v1 en-face混入內外側標籤，v2移除並補Perthes裂隙示意；骨膜破裂／完整與ALPSA內移、Buford前上缺如及MGHL已讀回。"
+  },
+  {
+    "slug": "hand-wrist-soft-tissue-masses",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-hand-wrist-soft-tissue-masses.md",
+    "image": "vault/summary-graphics/images/msk-hand-wrist-soft-tissue-masses-v1.png",
+    "qa": "囊性／腱鞘旁實質／皮下角質／脂肪四種局部示意與5段限定文字已讀回；未畫成MRI真實病例。"
+  },
+  {
+    "slug": "maisonneuve-fracture",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-maisonneuve-fracture.md",
+    "image": "vault/summary-graphics/images/msk-maisonneuve-fracture-v1.png",
+    "qa": "粗脛骨在內側、細腓骨在外側；骨折確在近端腓骨，遠端聯合與內側三角韌帶及全長片提醒讀回。"
+  },
+  {
+    "slug": "medial-epicondyle-avulsion",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-medial-epicondyle-avulsion.md",
+    "image": "vault/summary-graphics/images/msk-medial-epicondyle-avulsion-v2.png",
+    "qa": "v1漏外側capitellum，v2補其與橈骨頭對位，滑車移至尺骨側；內上髁原位空缺與肱尺間碎片、4段文字讀回。"
+  },
+  {
+    "slug": "meniscal-tear-mri-signs",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-mri-signs.md",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-mri-signs-v1.png",
+    "qa": "桶柄中央移位與兩端連續示意、矢狀面碎片在PCL前下方，方向前左後右及ACL限制已讀回。"
+  }
+]

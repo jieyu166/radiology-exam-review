@@ -1,0 +1,35 @@
+{
+  "id": "bone-lesion-sclerotic-border",
+  "source_sha256": "6d74bda6f6c7dfd7a3f39c6d6581971f94be018b0bb51c39e8395fa1ef741f69",
+  "draft": "vault/concept-rewrites/bone-lesion-sclerotic-border.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary/臨床/影像有無硬化名單整併",
+    "GCT重複特徵與所有比例來源差異併列"
+  ],
+  "uncertainties": [
+    "硬化=良性、type1=非侵襲過度通則",
+    "題目未限定periostitis被當interrupted",
+    "GCT比例分母與brown tumor osteoclastoma術語"
+  ],
+  "coverage_notes": [
+    "原所有缺/有硬化病名含footnote額外8項全部保留",
+    "Lodwick1A/B/C/2/3、骨膜所有形態與良性侵襲病因全保留",
+    "全部位置年齡/1cm/84–99/80–90/<5/<10完整保留",
+    "原兩題含PDF57未匯入提醒、note/Dataview/footnotes原樣"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "contrast-media-safety",
+  "source_sha256": "3efb63ffc5275d02d6302d21e8d0cba1a16c7c41e9bdbdb8eaee80bdc0de75b8",
+  "draft": "vault/concept-rewrites/contrast-media-safety.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先定位安全問題：局部外滲、急性反應，還是特定族群用藥",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先定位安全問題：局部外滲、急性反應，還是特定族群用藥／第一站：外滲先看症狀進展及神經血管狀態",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "第一站：外滲先看症狀進展及神經血管狀態；第二站：急性反應看時點和嚴重度，不套外滲處理；第三站：腎功能低下時，區別 NSF 與其他腎事件；第四站：Metformin 用藥決策保留年代；第五站：哺乳先問嬰兒實際吸收多少；第六站：孕婦 GBCA 的必要性與劑量是兩個問題；待核對：風險分組、原題選項及跨版措辭",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第五站：哺乳先問嬰兒實際吸收多少；第六站：孕婦 GBCA 的必要性與劑量是兩個問題；待核對：風險分組、原題選項及跨版措辭",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿 eGFR<30「避免含釓」及 NSF 1–7% 缺少製劑分組／年代限制；急性喉水腫被簡列中度亦缺呼吸條件。外滲原文的「玻尿酸」藥名需與實際手冊核對，不自行猜換。[^1][^2][^3]\n\n2018-370 原表 C 寫低劑量，答案欄卻說標準劑量，且 2017／2020 本來用詞不同，需醫師對原卷；原題加拿大研究的胎兒類 NSF／死胎關聯不等於因果，亦不能延伸為所有 MRI 同樣風險。本輪未重讀指引，不宣稱以上是已更新的 2026 規則。[^3][^7][^8]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 8,
+  "legacy_original_block_links": [
+    "2016-078"
+  ],
+  "original_reference_links_preserved": [
+    "2016-078",
+    "2016-079",
+    "2016-081",
+    "2016-117",
+    "2016-118",
+    "2017 中華民國放射線醫學會對比劑手册.pdf",
+    "2023 中華民國放射線醫學會對比劑手冊.pdf"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先定位安全問題：局部外滲、急性反應，還是特定族群用藥／第一站：外滲先看症狀進展及神經血管狀態",
+      "第一站：外滲先看症狀進展及神經血管狀態；第二站：急性反應看時點和嚴重度，不套外滲處理；第三站：腎功能低下時，區別 NSF 與其他腎事件；第四站：Metformin 用藥決策保留年代；第五站：哺乳先問嬰兒實際吸收多少；第六站：孕婦 GBCA 的必要性與劑量是兩個問題；待核對：風險分組、原題選項及跨版措辭",
+      "第五站：哺乳先問嬰兒實際吸收多少；第六站：孕婦 GBCA 的必要性與劑量是兩個問題；待核對：風險分組、原題選項及跨版措辭"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Takayasu arteritis
+Print ONLY these facts verbatim:
+- 肉芽腫性大血管炎，好發年輕女性。
+- 侵犯主動脈及主要分支，亦可累及肺動脈。
+- 纖維化可形成狹窄或閉塞。
+- 血管壁破壞可形成動脈瘤。
+Composition: Aortic arch with three standard branches, neutral red vessel illustration; separate pulmonary artery icon explicitly labeled 肺動脈, not incorrectly branched off aorta. Separate simple vessel cross sections for narrowing/occlusion and wall outpouching aneurysm. No extra vessels or Hata type labels. Four exact fact cards.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

@@ -1,0 +1,20 @@
+{
+  "id": "adrenal-imaging",
+  "source_sha256": "7155e0a76cf1f1a4b300ef88bbb6ac4fdca5c5cd308b71e008fd419a6dfdaf92",
+  "draft": "vault/concept-rewrites/adrenal-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、考題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/鑑別/臨床內容合併"
+  ],
+  "uncertainties": [
+    "原稿混用族群、數值、protocol及處置規則均明列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "原內容逐節重寫；獨特數字與鑑別完整保留",
+    "成人/兒童及不同病理證據分開，未杜撰更新門檻"
+  ]
+}

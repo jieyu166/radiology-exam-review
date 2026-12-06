@@ -1,0 +1,266 @@
+[
+  {
+    "id": "chemical-shift-artifact",
+    "title": "化學位移假影：位移或抵消",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「化學位移假影：位移或抵消」. Two columns. Type 1:「沿頻率編碼方向」「黑白成對邊帶」 draw circle with white crescent on one side black on opposite and frequency direction arrow. Type 2:「反相位脂水介面」「India ink 黑色勾邊」 draw circle with continuous thin dark outline. Bottom「先看方向，再看序列；假影不等於病灶。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 1,
+    "source_sha256": "5cda01ef897f46ed22b6ca5819610bd1b1c41a3de6154510893c6ee054040fcf",
+    "references": [
+      "[^7]: 官方 2017 詳解；Adrenal Masses: MR Imaging Features with Pathologic Correlation. RadioGraphics 2004;24:S73-S86：GRE T1化學位移in/out-of-phase成像有助鑑別腎上腺皮質腺瘤(微觀脂肪致反相位訊號下降);pheochromocytoma不含脂肪故反相位無訊號掉落，僅呈顯著對比強化;adrenal cysts屍檢盛行率罕見(約0.064-0.018%，非3-5%)。",
+      "[^1]: MRI 化學位移假影經實際查證（accessed 2026-06-17，Radiopaedia *chemical shift artifact*）：脂水頻率差；type1 頻率編碼方向位移(各序列)、type2 反相位抵消(需脂+水)；India ink 環繞器官；hemosiderosis out-of-phase 較亮(in-phase T2*)。",
+      "[^2]: Tier 1。Merkle EM 等，*Chemical Shift MR Imaging of the Adrenal Gland: Principles, Pitfalls, and Applications*，RadioGraphics 2016;36(2):414-432（DOI 10.1148/rg.2016150139；PubMed 26849154）＋脂水 3.5 ppm／1.5T 約 220 Hz、頻寬-像素位移換算（accessed 2026-06-29，mrimaster/mri-q chemical shift 教學頁）：化學位移成像原理、微觀脂肪反相位訊號掉落（腎上腺腺瘤、脂肪肝）、輕微掉落與早採反相位 TE 以減 T2* 等判讀陷阱。",
+      "[^3]: **Tier 1（全文已讀，via 個人訂閱 pubs.rsna.org，accessed 2026-07-01）** Hood MN 等／*In-Phase and Opposed-Phase Imaging: Applications of Chemical Shift and Magnetic Susceptibility in the Chest and Abdomen*，RadioGraphics 2019;39(4)。DOI 10.1148/rg.2019180043。重點：第一型沿頻率編碼方向呈黑白帶、隨高場強與低接收頻寬加重、脂水介面（腎/腎上腺/後腹腔）標示；第二型 opposed-phase 沿脂水介面對稱黑線勾邊；化學位移頻率差 **1.5T 約 225 Hz、3T 約 450 Hz**；**Teaching Point：無反相位訊號掉落不代表無脂肪（可能是純脂肪缺水，如 adrenal myelolipoma、Modic type 2、放療後脂肪骨髓），須合併脂肪抑制與非脂肪抑制影像判讀**；Dixon 法脂肪抑制可有 fat-water swap 陷阱，三點法可改善。",
+      "[^4]: Tier 2。Radiopaedia *black boundary artifact*（type 2 chemical shift / India ink artifact，accessed 2026-06-29）：反相位梯度迴訊、沿所有脂水介面 voxel 之黑線（不限頻率編碼方向）、與脂肪量無關、對稱環繞器官；與第一型區分。",
+      "[^5]: Tier 2。mriquestions.com *Chemical Shift 2nd Kind* 與 radiologykey.com *Chemical Shift Type 2 Artifact*（accessed 2026-06-29）：邊界 voxel 脂水相位相反相消產生黑線、各方向對稱、用以辨識器官邊界與確認反相位影像、回到 in-phase TE 即消失、與第一型及其他黑線偽影區分。",
+      "[^6]: *RadioGraphics*, Vol. 26, No. 5（2018 交換考題詳解 p.41 引用；Tier 1）。Dual gradient-echo IP/OOP 可顯示 T2* 效應偵測血鐵沉積症；磁化率偽影大小 ∝ TE，TE 越長偽影越大；縮小方法含改變編碼方向、縮短 TE、改用 FSE、增加梯度強度、避免窄頻寬、變薄層、平行成像。"
+    ],
+    "source": "vault/concepts/chemical-shift-artifact.md"
+  },
+  {
+    "id": "chemical-shift-mri",
+    "title": "反相位訊號下降：需要脂與水",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「反相位訊號下降：需要脂與水」. Three voxel diagrams.「同一體素：脂＋水」 show IP parallel arrows and OOP opposing unequal arrows producing smaller net signal.「純脂肪」 single arrow, text「缺乏水，不能用脂水抵消解釋變暗」. Bottom「反相位沒有下降，不代表沒有脂肪。」 No iron comparison, no numerical TE. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 2,
+    "source_sha256": "a90ab166e7d96235826c4535966c94f99dee14c8cdf0c0e70385cd60dc31af35",
+    "references": [
+      "[^1]: *In-phase and out-of-phase sequences*. Radiopaedia.org, rID-42534, DOI 10.53347/rID-42534（輔助來源）——IP/OOP＝同 TR、兩 TE 之成對 GRE；主用途為以 **OOP 相對 IP 掉訊號偵測微觀（細胞內）脂**（脂肪肝、focal fatty sparing、腎上腺腺瘤、lipid-poor AML、RCC、胸腺增生、骨髓）；**hemochromatosis 之鐵於 in-phase（TE 較長）掉訊號**；反相位脂-水界面 India ink artifact。",
+      "[^2]: **Tier 1** Outwater EK, Blasbalg R, Siegelman ES, Vala M. *Detection of lipid in abdominal tissues with opposed-phase gradient-echo images at 1.5 T: techniques and diagnostic importance*. RadioGraphics 1998;18(6):1465-1480（據 PubMed，DOI [10.1148/radiographics.18.6.9821195](https://doi.org/10.1148/radiographics.18.6.9821195)，實際查證 accessed 2026-07-03）——**OOP 相對 IP 之相對訊號流失可定性評估組織內少量脂質**；**須與 in-phase 以相似參數比對以控制 T1 與 T2\\* 效應、方能確認脂質**；frequency-selective fat-sat 主用於辨識以脂肪為主之腫塊（如 AML）；OOP 可鑑別含脂之腎上腺腺瘤 vs 無脂之轉移；適用譜含脂肪肝、肝細胞性腫瘤、myelolipoma、腎上腺皮質癌、AML、RCC；**肝內脂質幾乎僅見於原發肝細胞性腫瘤**、腎/腎上腺可為局部脂或瀰漫脂。原「官方 2019 詳解／MRI physics」弱來源已由本次 Tier 1 RadioGraphics 查核升級。"
+    ],
+    "source": "vault/concepts/chemical-shift-mri.md"
+  },
+  {
+    "id": "gre-hemorrhage-detection",
+    "title": "GRE：為何容易看見磁化率效應",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「GRE：為何容易看見磁化率效應」. Left sequence conceptual flow「GRE 無 180° RF 重聚」→「局部磁場不均」→「訊號減損與 blooming」. Right two simple dark dots normal size versus expanded apparent dark blooming, explicitly「外觀放大示意」. Bottom「低訊號不只來自血產物；需結合其他序列判讀。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 3,
+    "source_sha256": "466506d874a0b7da008e4f17c050d15c36cefe5831444fab82cae2138ced46d7",
+    "references": [
+      "[^1]: 官方 2020 詳解；Ref: MRI in Practice, Ch.2, p.34（題目所引）——GRE 波序無 180° 重聚脈衝、對磁場不均勻（出血之順磁性代謝物）較敏感，偵測顱內出血優於 SE/TSE。此物理原理與下述一手來源一致。",
+      "[^2]: *Susceptibility weighted imaging*. Radiopaedia.org, rID-13858, DOI 10.53347/rID-13858（輔助來源）——SWI 為對「扭曲局部磁場之化合物」特別敏感之 MRI 序列，利於偵測**血產物、鈣化**；為 **3D 高解析、velocity-corrected gradient-echo** 序列，利用**相位 + 強度** + 後處理；順磁性化合物含 **deoxyhemoglobin、ferritin、hemosiderin**。",
+      "[^3]: **Tier 1（開放取用）** Chavhan GB, Babyn PS, Thomas B, Shroff MM, Haacke EM. *Principles, techniques, and applications of T2\\*-based MR imaging and its special applications*. RadioGraphics 2009;29(5):1433-1449（據 PubMed，DOI [10.1148/rg.295095034](https://doi.org/10.1148/rg.295095034)，PMC2799958，實際查證 accessed 2026-07-03）——**T2\\* relaxation ＝自旋-自旋弛豫＋磁場不均勻所致橫向磁化衰減，「僅見於 GRE」，因 SE 之 180° 脈衝消除磁場不均勻造成的橫向弛豫**；GRE 以低翻轉角/長 TE/長 TR 使影像偏 T2\\* 加權；**T2\\*-weighted GRE 用以顯示出血、鈣化、鐵沉積**；**SWI 利用相位＋T2\\* 對比開發血/鐵/鈣之磁化率差異**；T2\\* 基礎另用於灌注 MR、BOLD 功能性 MR、鐵過載影像。原「官方 2020 詳解（題目所引）」弱來源已由本 Tier 1 RadioGraphics 全文查核升級。"
+    ],
+    "source": "vault/concepts/gre-hemorrhage-detection.md"
+  },
+  {
+    "id": "msk-mri-fat-suppression-magic-angle",
+    "title": "Magic angle：肌腱亮了不一定撕裂",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「Magic angle：肌腱亮了不一定撕裂」. B0 upward arrow and tendon fibers at 55 degrees to vertical with arc. Labels「纖維與 B0 約 55°」「短 TE 可出現假性高訊號」. Two conceptual same tendon gray images: short TE bright intact fibers, longer TE diminished brightness intact fibers. Bottom「對照較長 TE 與肌腱形態，避免只憑亮度判斷撕裂。」 Only magic angle focus. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 4,
+    "source_sha256": "eb8abe3e01554c7e9dc0ffec3b6c80d9e4668c6851dcce77f5d0879d9c9ba74a",
+    "references": [
+      "[^1]: *Fat-suppressed imaging sequences / short tau inversion recovery (STIR)*. Radiopaedia.org（實際查證 accessed 2026-07-05）——脂肪抑制常用法含 frequency-selective（化學位移飽和）、STIR（依脂肪短 T1，非選擇性、對磁場不均與金屬較穩健）與同反相位法；frequency-selective 與 opposed-phase 抑制脂肪／脂-水界面而非水本身。",
+      "[^2]: *Magic angle effect (MRI artifact)*. Radiopaedia.org（實際查證 accessed 2026-07-05）——魔術角為短 TE（<32 ms；T1WI/PD/GRE）序列假影，見於緊密膠原於 **54.74°** 於 B0 時 T2 延長、呈偽高訊號，可誤判為 tendinopathy。",
+      "[^3]: **Tier 1** Richardson ML, Amini B, Richards TL. *Some new angles on the magic angle: what MSK radiologists know and don't know about this phenomenon.* Skeletal Radiol. 2018;47(12):1673–1681（DOI [10.1007/s00256-018-3011-8](https://doi.org/10.1007/s00256-018-3011-8)，PubMed 查證 accessed 2026-07-05）——魔術角於 55°、強烈 TE 依存（短 TE 最顯，TE>37 ms 可消除）；除肌腱、韌帶外，**軟骨、enthesis、周邊神經、椎間盤亦受影響**，故 GRE（短 TE）評估關節軟骨仍會遇魔術角。基礎 TE 閾值另見 Erickson SJ 等 *Radiology* 1991;181:389–392（DOI [10.1148/radiology.181.2.1924777](https://doi.org/10.1148/radiology.181.2.1924777)）。"
+    ],
+    "source": "vault/concepts/msk-mri-fat-suppression-magic-angle.md"
+  },
+  {
+    "id": "bone-lesion-sclerotic-border",
+    "title": "骨病灶硬化緣：線索不是定論",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「骨病灶硬化緣：線索不是定論」. Two stylized bone longitudinal sections: eccentric lucent lesion narrow sclerotic rim labelled「可有硬化緣：NOF、Brodie 膿瘍」; metaepiphyseal lucent lesion reaching articular subchondral region no rim labelled「常缺硬化緣：巨細胞瘤」. Bottom checklist「合看年齡、位置、過渡帶與其他侵襲性徵象」. Do not label rim benign or malignant. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 5,
+    "source_sha256": "6d74bda6f6c7dfd7a3f39c6d6581971f94be018b0bb51c39e8395fa1ef741f69",
+    "references": [
+      "[^1]: 官方 2020 詳解（題目所引，Systematic Approach to Musculoskeletal Benign Tumors, 2017）——通常缺硬化緣（短管骨內生軟骨瘤、GCT、棕色瘤、Paget 溶骨期、急性骨髓炎）；通常有硬化緣（ABC、良性 FHT、骨膿瘍、軟骨母細胞瘤、CMF、表皮樣囊腫、FCD、纖維性發育不良、骨內神經節、髓內骨梗塞、NOF、骨母細胞瘤、骨纖維性發育不良、骨膜軟骨瘤、單純骨囊腫）。與 [^3] STATdx 一致。",
+      "[^2]: *Giant cell tumor of bone*. Radiopaedia.org, rID-1385, DOI 10.53347/rID-1385（輔助來源）——GCT 溶骨、偏心、well-defined non-sclerotic margin（<5% 可有些許硬化）、narrow zone of transition、usually no surrounding sclerosis 80-85%；epiphysis 延伸至 subchondral（84-99% 距關節面 1 cm 內）、生長板閉合、皮質變薄/膨脹/穿破。",
+      "[^3]: **Tier 1** Petersilge CA, Bernard SA, Roberts CC. *Solitary Geographic Lytic Lesion*（Musculoskeletal, DDx）. STATdx, Elsevier, updated 09/10/24（實際查證 accessed 2026-07-03）——地圖狀溶骨病灶鑑別要素＝年齡、位置（骨骺/幹骺/骨幹、中央/偏心）、**硬化 vs 非硬化緣**；**GCT＝metaepiphyseal 偏心達 subchondral、缺硬化緣為關鍵特徵（90%）、無內部鈣化**；缺硬化緣（enchondroma 中央、plasmacytoma、chondrosarcoma、LCH、brown tumor、conventional osteosarcoma、Paget V 形非硬化緣、hemophilia pseudotumor）vs 有（薄）硬化緣（NOF、ABC、chondroblastoma、單純骨囊腫、纖維性發育不良、Brodie 膿瘍、CMF、amyloid、adamantinoma 部分）。原「官方/Radiopaedia」弱來源已由本次 STATdx Tier 1 查核升級。",
+      "[^4]: *Lodwick classification of lytic bone lesions*. Radiopaedia.org, rID-33206, DOI [10.53347/rID-33206](https://doi.org/10.53347/rID-33206)（accessed 2026-07-10）——描述溶骨病灶邊界之系統，數字愈高愈侵襲：**type 1 geographic（1A 薄硬化緣、1B 清楚非硬化、1C 模糊邊界）、type 2 moth-eaten、type 3 permeative**；type 1A 為惰性緩生（如單純骨囊腫）；佐證窄／地圖狀邊界＝非侵襲、moth-eaten／permeative＝侵襲。",
+      "[^5]: *Periosteal reaction*. Radiopaedia.org（Henry Knipe 等，last revised 2024-12-21；accessed 2026-07-10）——**periosteal reaction 為建議正式名，periostitis/periosteitis 同義**；分 **benign（低度慢性刺激→皮質厚而波浪狀/均勻，見骨折癒合、緩生腫瘤）** 與 **aggressive（快速刺激→lamellated、amorphous、sunburst 樣；亦見感染、LCH、ABC、骨樣骨瘤、外傷）**。佐證侵襲型骨膜反應為侵襲性徵象、實心均勻型為非侵襲。"
+    ],
+    "source": "vault/concepts/bone-lesion-sclerotic-border.md"
+  },
+  {
+    "id": "ankle-mortise-view",
+    "title": "踝 Mortise view：打開關節間隙",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「踝 Mortise view：打開關節間隙」. Simple positioning top view foot inward rotation arrow「下肢內轉約 15–20°」. Separate schematic ankle mortise frontal showing tibia medial fibula lateral talus below with joint spaces labelled「同時評估內、外側關節間隙」. Bottom「擺位示意；旋轉不足會影響間隙判讀。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 6,
+    "source_sha256": "8a02e8b3710e0aa4fdd32dd78bd120ffce914af3627808f5a5952373f5f9c2d7",
+    "references": [
+      "[^1]: 官方 2017 詳解附圖：AP/15-20度oblique(Mortise)/45度oblique三種踝關節攝影角度比較圖，Mortise view為足部內轉15-20度使內外髁等高、可同時顯示內外側關節間隙;標準AP view距骨遮蔽部分外髁。",
+      "[^2]: Bell D, et al. *Ankle (mortise view)*. Radiopaedia, rID-40730, DOI 10.53347/rID-40730（輔助來源）——**踝三視角系列之一，最適評估 tibial plafond 與兩髁對 talar dome 之 mortise 關節**；技術為**下肢內轉 15°–20°，使 intermalleolar line 平行偵測器**；適應症含疑似骨折/脫位、osteochondral injury、骨關節炎——佐證角度與用途。",
+      "[^3]: **Tier 1** Okanobo H, Khurana B, Sheehan S, et al. *Simplified diagnostic algorithm for Lauge-Hansen classification of ankle injuries*. RadioGraphics 2012;32(2):E71-84（據 PubMed，DOI [10.1148/rg.322115017](https://doi.org/10.1148/rg.322115017)；Review；實際查證 accessed 2026-07-04）——**以 AP、mortise、lateral 三張踝 X 光及『受傷時足位＋變形力方向』兩準則，依 Lauge-Hansen 系統將踝損傷分型並指導治療**；踝損傷依機轉呈可預測之韌帶斷裂/骨折序列。佐證 mortise view 為三視角必要組合、榫關節對稱性判讀與機轉導向分類。原「官方/Radiopaedia」弱來源已由本次 RadioGraphics DOI Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/ankle-mortise-view.md"
+  },
+  {
+    "id": "atlantodental-interval",
+    "title": "AADI 與 PADI：量的位置不同",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「AADI 與 PADI：量的位置不同」. Clean sagittal diagram C1 anterior arch anterior to dens, posterior arch posterior to canal. Explicit left anterior right posterior. AADI arrow ONLY from posterior cortex anterior arch to anterior dens cortex. PADI arrow ONLY from posterior dens cortex to anterior cortex posterior arch. Labels「AADI：前弓後緣 ↔ 齒突前緣」「PADI：齒突後緣 ↔ 後弓前緣」. No numeric thresholds. Footerextra「參考值需區分年齡、姿勢與檢查方式。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 7,
+    "source_sha256": "1101286742eda9be1dba1e41747fb0bbe3d03e93f697e48e24e8e63d81915b25",
+    "references": [
+      "[^1]: *Atlantodental interval*. Radiopaedia.org（實際查證 accessed 2026-06-17）：前 ADI（AADI）X 光正常 成人男 <3 mm／女 <2.5 mm／**兒童 <5 mm**；CT 成人 <2 mm／兒童 <2.6 mm；後 ADI（PADI）正常 >15 mm。增大見於 RA/Down/創傷/Grisel。",
+      "[^2]: Morimoto LR, Kase DT, Esmanhotto PG, et al. *Imaging Assessment of Nontraumatic Pathologic Conditions at the Craniovertebral Junction: A Comprehensive Review*. RadioGraphics. 2024;44(5):e230137. https://doi.org/10.1148/rg.230137 （**全文實際查證 accessed 2026-06-17**）：寰齒間隙（前弓↔齒突）正常 **X 光 成人 ≤3 mm、兒童 ≤5 mm**；**CT 成人 ≤2 mm**（參考值小於 X 光）；強調 **dynamic／lateral view** 評估外傷與非外傷性脫位/不穩；非外傷病因含先天韌帶鬆弛、Grisel、RA/AS/crystal deposition 致寰樞不穩與脊髓壓迫。（Based on articles retrieved from PubMed）",
+      "[^3]: Boden 標準（PADI／SAC）— 經 emedicine（Medscape, *Rheumatoid Arthritis of the Cervical Spine*；*Atlantoaxial Instability Workup*）及 PMC 回顧（*Cervical spine instability in the course of rheumatoid arthritis – imaging methods*, PMC5647537；*Radiological assessment and surgical management of cervical spine involvement in RA*, PMC9898347）交叉查證，**依摘要/回顧層級、未讀 Boden 1993 原文**（accessed 2026-06-29）：PADI＝齒突後緣↔C1 後弓，等同 SAC，正常約 19–27 mm；**PADI <14 mm 對神經缺損敏感度 97%**，>14 mm 對無缺損陰性預測值約 94%；<14 mm 建議 MRI、常為手術固定指標；術前 PADI <10 mm 神經恢復不佳。原始：Boden SD, et al. *J Bone Joint Surg Am*. 1993;75(9):1282-1297. https://doi.org/10.2106/00004623-199309000-00004",
+      "[^4]: 橫韌帶量化閾值與 rule of Spence — 經 emedicine（Medscape, *Atlantoaxial Instability Workup: Plain Radiography*）與 Fiester P, et al. *Utility of Anterior Atlantodens Interval Widening on Cervical Spine CT for Assessing Transverse Atlantal Ligament Injury*. Clin Spine Surg/Global Spine J 系列, 2023, https://doi.org/10.1177/21925682221081211 （**依摘要層級、未讀全文**，accessed 2026-06-29）：AADI **≥5 mm** 提示橫韌帶鬆弛/斷裂或齒突畸形；**≥7 mm** 提示橫韌帶完全斷裂；Jefferson 骨折側塊外突總和 **>6.9 mm**（rule of Spence）提示橫韌帶斷裂。",
+      "[^5]: os odontoideum／Down 症動態評估 — Radiopaedia *Os odontoideum* 與 emedicine（Medscape, *Atlantoaxial Instability in Down Syndrome*）、PMC 回顧（*A Review of the Diagnosis and Treatment of Atlantoaxial Dislocations*, PMC4111952）交叉查證（**開放全文/摘要層級已讀**，accessed 2026-06-29）：Down 症寰樞不穩源於韌帶鬆弛＋齒突發育異常，盛行率約 10–20%；診斷須**屈伸動態側位**，僅屈曲位顯現之 AADI 增寬／PADI 縮小；os odontoideum 為游離齒突小骨、皮質緣光滑圓鈍，須與急性齒突骨折鑑別。"
+    ],
+    "source": "vault/concepts/atlantodental-interval.md"
+  },
+  {
+    "id": "elbow-ossification-centers",
+    "title": "兒童肘骨化中心：CRITOE",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「兒童肘骨化中心：CRITOE」. Six numbered horizontal cards with LARGE sequence C R I T O E and names Capitellum, Radial head, Internal epicondyle, Trochlea, Olecranon, External epicondyle. Below names ages「約 1、3、5、7、9、11 歲」 matched onepercard. Draw tiny generic bone development icons not incorrect anatomical map. Bottom「年齡為記憶近似值；依序檢查骨化中心的位置與完整性。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 8,
+    "source_sha256": "6de590b4622a5b6887272b6b3682a04a0b52723e03f8330d7ebf8b4fbb3a34f3",
+    "references": [
+      "[^1]: 2019 交換考詳解；Dahnert Radiology Review Manual 7th ed., p. 35。",
+      "[^2]: **Tier 1** Goodwin SJ, Irwin LJ, Irwin GJ. *Gender differences in the order of appearance of elbow ossification centres*. Scott Med J 2019;64(1):2-9（據 PubMed，DOI [10.1177/0036933018812000](https://doi.org/10.1177/0036933018812000)；實際查證 accessed 2026-07-04）——回顧 421 例兒童肘部 X 光，證實多數符合 CRITOL 順序，但約四分之一（兩中心可見時）至三分之一（四中心可見時）出現例外，女童變異顯著較多；強調順序判讀優先且須認識正常變異以免誤判。原「官方/教科書」弱來源已由本次 DOI Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/elbow-ossification-centers.md"
+  },
+  {
+    "id": "fracture-terminology",
+    "title": "骨折機轉：骨質與負荷一起看",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「骨折機轉：骨質與負荷一起看」. Three columns simple bone-load schematics.「Fatigue」 normalbone many repeated arrows text「正常骨＋過度反覆負荷」.「Insufficiency」 porousbone ordinary arrow text「弱化骨＋正常負荷」.「Pathologic」 bone focal lesion ordinary arrow text「局部病灶弱化骨」. Bottom「用骨質背景與受力方式釐清用語。」 No treatment. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 9,
+    "source_sha256": "9b6cb9ea1ce9b52e98eba581c9c96f9c90a56cf83e5a55deb0f6e799939ead40",
+    "references": [
+      "[^1]: 官方 2020 詳解（題目所引，Emergency Radiology: The Requisites, 7th ed., Ch.4, Box 4-2）——開放性骨折與外界相通；蝴蝶狀骨片為近/遠端骨折片間之三角/楔形骨片、非撕脫性骨折。與 [^3] STATdx 一致。",
+      "[^2]: Gaillard F, et al. *Stress fracture*. Radiopaedia, rID-7542, DOI 10.53347/rID-7542（輔助來源）——fatigue fracture＝abnormal stresses on normal bone（運動員/跑者/新兵）；insufficiency fracture＝normal stresses on abnormal bone（女性/老人）；pathological fracture 保留給局部骨病灶處骨折。",
+      "[^3]: **Tier 1** Cheung KK, Griffith JF. *Bone Fracture*（Ultrasound, Dx）. STATdx, Elsevier, updated 12/12/24（6 refs；實際查證 accessed 2026-07-03）——定義：fracture＝皮質＋小樑之外傷性不連續；**stress fx＝正常骨受過度反覆 submaximal 負荷；insufficiency fx＝瀰漫弱化骨受正常負荷（骨鬆/腎骨病/雙磷酸鹽）；pathologic fx＝局部弱化骨（腫瘤/感染/放射）受正常負荷**；trabecular micro-fx/stress reaction＝MR 骨髓水腫無明確骨折線；X 光漏診率（肋 85%/鼻 50%/舟狀 15%/兒童肘 25%/軟骨 100%/骨鬆股橈 <5%）、**MR 為偵測金標準**、US 對淺表骨與 stress fx 有角色；癒合級聯（血腫→軟/硬骨痂→重塑）。原「官方/Radiopaedia」弱來源已由本次 STATdx Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/fracture-terminology.md"
+  },
+  {
+    "id": "salter-harris",
+    "title": "Salter–Harris：沿骨折線找層次",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「Salter–Harris：沿骨折線找層次」. Five identical distal longbone diagrams epiphysis bottom metaphysis top horizontal physis teal. I fracture along physis only; II physis then exits metaphysis wedge; III physis exits epiphysis articular surface; IV vertical crossing metaphysis physis epiphysis; V compressed physis inward arrows no fake fractureline. Labels「I 生長板」「II 生長板＋幹骺端」「III 生長板＋骨骺」「IV 貫穿三者」「V 壓砸」. Bottom「I／V 初期平片可能不明顯；分型不是唯一預後指標。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 10,
+    "source_sha256": "12cfc47baa8468a068f3b5dd214255cc1feb7a174f9bd380c47079fe767ebf2d",
+    "references": [
+      "[^1]: Cepela DJ, et al. *Classifications In Brief: Salter-Harris Classification of Pediatric Physeal Fractures.* Clin Orthop Relat Res. 2016;474(11):2531-2537（PMC 開放全文 PMC5052189，實際查證 accessed 2026-06-29）。本文層級：peer-reviewed review。Type II「most common type, accounting for **74%**」帶 Thurston-Holland fragment;Type I 經生長板、好發較年幼厚生長板;Type III 關節內經骺端、較 II 少見;Type IV 貫穿三層、可形成 transphyseal bony bar 與完全生長停滯;Type V crush、rare;分型本身「not an independent predictor of prognosis」，**初始移位與復位準確度為最重要預後指標**;MRI 可判定累及之生長板帶;平片對移位「consistently underappreciated」;Peterson 加 Type I/VI、Ogden 九型。DOI: https://doi.org/10.1007/s11999-016-4891-3 （資料來源 PubMed/PMC）",
+      "[^2]: Little JT, et al. *Pediatric distal forearm and wrist injury: an imaging review.* RadioGraphics. 2014;34(2):472-490（abstract 查證 accessed 2026-06-29;全文付費，僅依摘要）。RG（RSNA）review。摘要明載：Salter-Harris 分型依影像分級且**有預後意義——較高分級代表較高生長障礙可能**;骨挫傷可用流體敏感壓脂 MRI 診斷且可改變預後;distal radial physis 早閉會致正 ulnar variance 與尺骨撞擊。DOI: https://doi.org/10.1148/rg.342135073 （資料來源 PubMed）",
+      "[^3]: *Salter-Harris classification* 及 *Salter-Harris type V fracture*. Radiopaedia.org（輔助來源，accessed 2026-06-29）：SALTR 記憶法（S slipped / A above / L lower / T through / R crush）;**type V 幾乎都 occult，常於追蹤出現臨床畸形或生長停滯時回溯診斷**;type I 多可見但無移位時平片可近乎正常。",
+      "[^4]: Kallini JR, et al. *Growth Disturbance Following Intra-articular Distal Radius Fractures in the Skeletally Immature Patient.* J Pediatr Orthop. 2020;40(10):e910-e915（abstract 查證 accessed 2026-06-29）。case series。28 例關節內 distal radius 骨折（SH-III 9 例、SH-IV 19 例），**生長停滯發生率 43%**（含 3 例 SH-III、9 例 SH-IV），顯著高於關節外生長板骨折。DOI: https://doi.org/10.1097/BPO.0000000000001626 （資料來源 PubMed）"
+    ],
+    "source": "vault/concepts/salter-harris.md"
+  },
+  {
+    "id": "weber-ankle-fracture-classification",
+    "title": "Weber：看腓骨骨折與聯合的高度",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「Weber：看腓骨骨折與聯合的高度」. Three frontal ankle diagram sameposition fibula lateral tibia medial talusbottom. Mark syndesmosis horizontal shaded narrow band. A fracture BELOW band B AT band C ABOVE band. Labels「A 聯合下方」「B 聯合平面」「C 聯合上方」. Bottom「還要評估內側與韌帶損傷，不能只憑 A／B／C 判斷穩定度。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 11,
+    "source_sha256": "f4be596f4a4af25727fa9854ffc1c75ef640b743c0a389b935776f968857e30b",
+    "references": [
+      "[^1]: **Tier 1** Malleolus Fracture. STATdx（Musculoskeletal, Dx），last updated 2026-01-28. Elsevier（實際查證 accessed 2026-07-03，28 references）：Weber（AO-Danis-Weber）依腓骨骨折於脛骨 plafond 之高度分型——A 下方(橫向, supination-adduction, 內踝完整時穩定)、B 平面(螺旋, SER, 最常見)、C 上方(常伴韌帶聯合傷; C1 pronation-abduction／C2 更高 PER)；Weber 不描述內/後踝、不預測韌帶傷；mortise view 優於 AP、孤立內/後踝骨折須疑 Maisonneuve、部分 LM/PM 僅側位可見；CT 用於後踝/三踝/骨折脫位/韌帶聯合。",
+      "[^2]: **Tier 1/2** *Weber classification of ankle fractures*. Radiopaedia.org（實際查證 accessed 2026-07-03）：依外踝骨折相對遠端脛腓骨韌帶聯合之高度分 A（infrasyndesmotic, supination-adduction, 內踝完整多穩定→護具負重 6 週）／B（trans-syndesmotic, SER）／C（suprasyndesmotic, PER）；有指導治療之角色。",
+      "[^3]: 官方 2020 詳解（題目所引）；原引 Emergency Radiology: The Requisites, 7th ed., Ch.4, pp.115-164——已由上述 [^1][^2] 一手來源查核取代並補強。"
+    ],
+    "source": "vault/concepts/weber-ankle-fracture-classification.md"
+  },
+  {
+    "id": "rotator-cuff-muscles",
+    "title": "旋轉肌袖：SITS 四肌",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「旋轉肌袖：SITS 四肌」. Four large cards S Supraspinatus「棘上肌｜外展起始」 I Infraspinatus「棘下肌｜外轉」 T Teres minor「小圓肌｜外轉」 S Subscapularis「肩胛下肌｜內轉」. Simple shoulder motion icons not anatomical attachment depiction. Bottom「小圓肌屬旋轉肌袖；大圓肌不屬於旋轉肌袖。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 12,
+    "source_sha256": "23e6b03aaa0e77fe494b9eae18f6aadeaf39628e9150c95355786b6c623655d9",
+    "references": [
+      "[^1]: University of Michigan Medical School, musculoskeletal quiz（2018 交換考題詳解 p.268 引用；Tier 2/3 教學資源）。旋轉肌袖由supraspinatus、infraspinatus、teres minor、subscapularis(SITS)組成；deltoid、latissimus dorsi、pectoralis minor、teres major非旋轉肌袖成員。",
+      "[^2]: **Tier 1** Harrison AK, Flatow EL. *Subacromial Impingement Syndrome*. J Am Acad Orthop Surg 2011;19(11):701-708（據 PubMed，DOI [10.5435/00124635-201111000-00006](https://doi.org/10.5435/00124635-201111000-00006)；實際查證 accessed 2026-07-04）——旋轉肌袖病變為自肩峰下滑囊炎、肌腱病變至全層撕裂之連續光譜；肩峰下夾擠涉及外在壓迫與內在退化機轉；影像（X光、超音波、MRI）用於分層評估撕裂厚度與相關結構。原「University of Michigan quiz（Tier 2/3 教學資源）」弱來源已由本次 DOI Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/rotator-cuff-muscles.md"
+  },
+  {
+    "id": "medial-meniscus-attachment",
+    "title": "半月板附著：內外側不同",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「半月板附著：內外側不同」. Two simplified coronal knee insets magnified attachment relationship. Medial shows meniscus edge linked to deep MCL, superficial MCL separate external band. labels「內側：深層 MCL 關聯」「勿混同淺層 MCL 主體」. Lateral shows lateral meniscus separated from FCL labelled「外側：不直接附著 FCL」. Bottom「關係示意；相鄰不等於直接附著。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 13,
+    "source_sha256": "36a30aa29804357d85102cf2bda8987dc1153c881389c78bae1f4fae9e6348f3",
+    "references": [
+      "[^1]: University of Michigan Medical School, musculoskeletal quiz（2018 交換考題詳解 p.266 引用；Tier 2/3 教學資源）。內側半月板牢固附著於脛側副韌帶(TCL/MCL)，故活動度低、受外力時易撕裂；外側半月板不附著於腓側副韌帶，活動度較大。",
+      "[^2]: **Tier 1** Bhatia S, LaPrade CM, Ellman MB, LaPrade RF. *Meniscal root tears: significance, diagnosis, and treatment*. Am J Sports Med 2014;42(12):3016-30（據 PubMed，DOI [10.1177/0363546514524162](https://doi.org/10.1177/0363546514524162)；實際查證 accessed 2026-07-04）——回顧半月板 root 附著之解剖、生物力學與功能：root 附著使半月板固定並維持環狀（hoop）應力傳遞，root 撕裂造成半月板外突、接觸壓力上升，生物力學上近似全半月板切除，MRI 與關節鏡進步使早期診斷與修補成為可能。原「University of Michigan 教學資源（Tier 2/3）」弱來源已由本次 DOI Tier 1 查核升級。",
+      "[^3]: **Radiopaedia（全文實讀）** *Meniscotibial ligaments*. Radiopaedia.org, rID 78522, DOI [10.53347/rID-78522](https://doi.org/10.53347/rID-78522)（accessed 2026-07-12）——meniscotibial ligaments＝coronary ligaments；內側半月板中段經**深層內側副韌帶的 meniscotibial 成分**附著脛骨、後角經 posterior meniscotibial ligament；外側 lateral meniscotibial 斜行於腓側副韌帶正下方（相鄰非附著）。",
+      "[^4]: **Radiopaedia（全文實讀）** *Knee menisci*. Radiopaedia.org, rID 26810, DOI [10.53347/rID-26810](https://doi.org/10.53347/rID-26810)（accessed 2026-07-12）——內側半月板 C 形較大、內側面附著於**深層（第三層）內側副韌帶**；外側較小、**不附著腓側副韌帶**、因 popliteus tendon 通過 popliteal hiatus 而部分不連關節囊；meniscofemoral ligament（後方 Wrisberg 較常見、前方 Humphry）連外側後角至股骨內髁外側面。",
+      "[^5]: **Tier 1（全文，RSNA 登入）** Tomsan H, Gorbachova T, Fritz RC, et al. *Knee MRI: Meniscus Roots, Ramps, Repairs, and Repercussions.* RadioGraphics 2023（DOI [10.1148/rg.220208](https://doi.org/10.1148/rg.220208)；全文 accessed 2026-07-12）——環狀膠原束傳遞 hoop stress；meniscotibial 破壞＋外突增 root 應力；外側 popliteomeniscal fascicle 破壞可致 hypermobile lateral meniscus。",
+      "[^6]: **Tier 1（全文，RSNA 登入）** Lundquist RB, Matcuk GR, Schein AJ, et al. *Posteromedial Corner of the Knee: The Neglected Corner.* RadioGraphics 2015;35(4):1123-1137（DOI [10.1148/rg.2015140166](https://doi.org/10.1148/rg.2015140166)；全文 accessed 2026-07-12）——深層 MCL（layer III）含 meniscotibial 與 meniscofemoral 成分，meniscotibial ligament 錨定內側半月板於脛骨。"
+    ],
+    "source": "vault/concepts/medial-meniscus-attachment.md"
+  },
+  {
+    "id": "lateral-ankle-ligaments",
+    "title": "外側踝韌帶：ATFL、CFL、PTFL",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「外側踝韌帶：ATFL、CFL、PTFL」. Three simple labeled bone-pair link diagrams not complex 3D ankle: fibula-to-talus anterior ATFL「最常受傷」; fibula-to-calcaneus CFL; fibula-to-talus posterior PTFL「最強，較少受傷」. Include full English ligament names. Bottom「Spring ligament 屬內側足底支撐，非外側三韌帶。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 14,
+    "source_sha256": "16b836d65b539d02a22e9a2fd25fd86a4c073a84adb9a453cf602c36707a356f",
+    "references": [
+      "[^1]: *Lateral collateral ligament of the ankle*／*Anterior talofibular ligament*／*Posterior talofibular ligament*. Radiopaedia.org（實際查證 accessed 2026-07-05）：外側副韌帶由 ATFL、CFL、PTFL 三條組成、抵抗內翻；ATFL 為「最弱」且「最常受傷」之外側韌帶；PTFL 為「最少受傷」之外側韌帶（次要穩定角色）；PTFL MRI 常呈條紋狀。Spring ligament 為跟舟足底韌帶，屬內側／足底結構。",
+      "[^2]: **Tier 1** 原題引用 *Magn Reson Imaging Clin N Am* 16 (2008):1–18（p.2；Elsevier MRI Clinics 踝韌帶 MRI 章節，Tier 1）：外側副韌帶中 PTFL 最強最厚、ATFL 最弱最常撕裂，CFL 居中；與 STATdx *Ankle and Subtalar Instability*（MSK）所述外側不穩以 ATFL±CFL 受累為主一致。"
+    ],
+    "source": "vault/concepts/lateral-ankle-ligaments.md"
+  },
+  {
+    "id": "adnexal-tumor-claw-sign",
+    "title": "骨盆腫塊：從交界找來源",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「骨盆腫塊：從交界找來源」. Two clean nonrealistic organmass interface diagrams. Left uterine myometrium wraps adjacent mass with two tapering claws labelled「Claw sign」「子宮肌層爪狀延伸：提示子宮來源」. Right ovarian tissue with smallfollicles tapers around mass as beak labelled「Beak sign」「卵巢組織喙狀包覆：提示卵巢來源」. Bottom「來源徵象需與完整影像合併判讀。」 No patient or genital imagery. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 15,
+    "source_sha256": "98861e54a2db309a39f671b3aec220bce19fa1dda0fa35ee7f37235db82833b2",
+    "references": [
+      "[^1]: *Problem Solving in Abdominal Imaging*, Chapter 21, p.599-635（2018 交換考題詳解 p.211 引用；Tier 2 教科書）。沿圓韌帶自子宮角追蹤可指向卵巢；爪徵有助判斷子宮來源(肌瘤)；喙徵提示卵巢來源(如畸胎瘤)；帶蒂子宮肌瘤應可見血管蒂；卵巢濾泡不可見時可沿卵巢靜脈追蹤定位。",
+      "[^2]: **Tier 1** Shetty M. *Nonovarian Mimics of Ovarian Malignancy*. Semin Ultrasound CT MR 2019;40(4):319-331（據 PubMed，DOI [10.1053/j.sult.2019.04.003](https://doi.org/10.1053/j.sult.2019.04.003)；Journal Article, Review；實際查證 accessed 2026-07-04）——闡述辨識正常卵巢為鑑別卵巢/卵巢外來源之關鍵，並列舉帶蒂肌瘤等偽卵巢惡性病灶，佐證爪徵/橋接血管徵指向子宮來源之考點。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/adnexal-tumor-claw-sign.md"
+  },
+  {
+    "id": "bowel-wall-us-gut-signature",
+    "title": "Gut signature：腸壁五層交替回音",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「Gut signature：腸壁五層交替回音」. Large schematic bowel crosssection zoom and flat five horizontal layers from lumenoutward alternating bright dark bright dark bright, numbered1to5 and label「高、低、高、低、高」. Heading「由腸腔向外觀察」 with arrow. Do NOT assign histologic layer names. Bottom「看層次是否保留；不能把腸壁簡化成單一高回音環。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 16,
+    "source_sha256": "57530c7e255c62f141aa982c567191852f9e7afb99fe6cd8891b114431d7a473",
+    "references": [
+      "[^1]: 官方 2020 詳解；Ref: *Nongynecologic Findings Seen at Pelvic US*. RadioGraphics 2017;37(7):2045-2062, DOI 10.1148/rg.2017170053（題目所引；accessed 2026-07-03）——正常腸壁呈交替高低回音同心圓環（gut signature）；小腸壁 ≤3 mm、大腸壁 ≤4 mm；經腹超音波視野較廣優於經陰道；膿瘍內可見漂浮回音。",
+      "[^2]: Gaillard F, et al. *Gut signature sign*. Radiopaedia, rID-25173, DOI 10.53347/rID-25173——腸壁 **5 層交替高/低回音**（淺層黏膜 echogenic / 黏膜肌層 hypoechoic / **submucosa echogenic 最厚** / 固有肌層 hypoechoic / 漿膜 echogenic）；intussusception 之配置與正常 5 層不同。"
+    ],
+    "source": "vault/concepts/bowel-wall-us-gut-signature.md"
+  },
+  {
+    "id": "true-diverticulum",
+    "title": "真憩室與假憩室：壁層不同",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「真憩室與假憩室：壁層不同」. Two bowelwall crosssection cutaway pouches. True all layers continuously extend around pouch labelled「真憩室：腸壁全層外突」「典型例：Meckel 憩室」. False mucosa/submucosa herniate through gap in muscularis with no muscularcoat around pouch labelled「假憩室：黏膜與黏膜下層疝出」「經肌層薄弱處」. Bottom「Meckel 典型位於遠端迴腸腸繫膜對側。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 17,
+    "source_sha256": "aa51a89182f90bf4932d8c7ebae23a41a41e8fe97db87de3a2f8119984d4bf5f",
+    "references": [
+      "[^1]: **Tier 1** Zaheer A, Federle MP. *Meckel Diverticulum*（Gastrointestinal, Dx）. STATdx，last updated 2025-04-01. Elsevier（實際查證 accessed 2026-07-03，25 references）：Meckel 為**消化道最常見先天異常、true diverticulum（含所有層）**、卵黃管殘留、遠端迴腸腸繫膜對側緣、距迴盲瓣 50–60 cm；Rule of 2s；50% 含異位胃黏膜（出血者 90%）；兒童 <2 歲 GI 出血、成人憩室炎 20%/阻塞 40%；Tc-99m pertechnetate 敏 90%/特 97%；enteroclysis 最佳、inverted MD 20% 可為套疊 lead point；M:F 4:1、一生 4% 症狀、~5% 併腫瘤；無症狀不治療、有症狀手術。",
+      "[^2]: 官方 2019 詳解（題目所引）；原引 Gore RM, Levine MS. *Textbook of Gastrointestinal Radiology*. 4th ed.——true diverticulum 含腸壁全層、false/pseudo 僅黏膜黏膜下經肌層薄弱處疝出；Meckel 為小腸唯一常見真憩室，十二指腸/空腸/結腸憩室多為假憩室——已由 [^1] STATdx 一手來源查核並補強影像判讀與臨床。"
+    ],
+    "source": "vault/concepts/true-diverticulum.md"
+  },
+  {
+    "id": "ureter-stricture-signs",
+    "title": "輸尿管徵象：先定位再看形態",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「輸尿管徵象：先定位再看形態」. Left stylized renal pelvis dilated to UPJ with narrow NONDILATED ureterbelow, arrowatjunction label「Balloon on a string」「典型定位：UPJ」. Right 3 schematic tubular profiles labelled「Sawtooth 鋸齒」「Pipe-stem 僵直」「Beaded 串珠」, grouplabel「可見於泌尿道結核」. Bottom「形態提示不能取代病原學或組織學確認。」 No progression arrows. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 18,
+    "source_sha256": "f5b824f559a15d97e37d7a69a4095094d2409ee5405af24542912fb0fda06dfa",
+    "references": [
+      "[^1]: 據 PubMed，Nakai H, et al. Imaging of Upper Tract Urothelial Carcinoma. RadioGraphics. 2024;44(11):e240056. [10.1148/rg.240056](https://doi.org/10.1148/rg.240056)（上泌尿道解剖、UPJ/輸尿管狹窄與充盈缺損之影像判讀）；並參 2019 交換考詳解（balloon on a string 定位於 UPJ）。",
+      "[^2]: 據 PubMed，Gaudiano C, et al. Multidetector CT urography in urogenital tuberculosis: use of reformatted images. Abdom Radiol (NY). 2017;42(9):2314-2324. [10.1007/s00261-017-1129-0](https://doi.org/10.1007/s00261-017-1129-0)。"
+    ],
+    "source": "vault/concepts/ureter-stricture-signs.md"
+  },
+  {
+    "id": "hair-on-end-skull",
+    "title": "Hair-on-end skull：板障擴張",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「Hair-on-end skull：板障擴張」. Left normal curved skull layers and right widened diploicspace vertical trabeculae between tables, outertablethin. Labels「骨髓增生」「板障增寬」「垂直骨小梁」. Three disease smallcards「Thalassemia」「Sickle cell disease」「Hereditary spherocytosis」. Bottom「顱骨板障變化，勿與長骨腫瘤的放射狀骨膜反應混為一談。」 Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 19,
+    "source_sha256": "20a1b68c73b36a19ed28d154e8a776307a8262252b48cf35fad3e4f02c19a552",
+    "references": [
+      "[^1]: 2019 交換考詳解。",
+      "[^2]: **Tier 1** Hajimoradi M, Haseli S, Abadi A, Chalian M. *Musculoskeletal imaging manifestations of beta-thalassemia*. Skeletal Radiol 2021;50(9):1749-1762（據 PubMed，DOI [10.1007/s00256-021-03732-9](https://doi.org/10.1007/s00256-021-03732-9)；實際查證 accessed 2026-07-04）——回顧文獻詳述慢性貧血代償性骨髓增生造成板障擴張、粗大骨小梁、骨質疏鬆與hair-on-end顱骨外觀，並說明鐵過載之MRI表現。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。"
+    ],
+    "source": "vault/concepts/hair-on-end-skull.md"
+  },
+  {
+    "id": "normal-myelination-pattern",
+    "title": "髓鞘化：先看方向，再對照年齡",
+    "prompt": "Use case scientific-educational. Generate ONE polished Traditional Chinese radiology summary infographic, landscape 16:9, white background navy title teal accent, spacious readable text. All images pedagogical schematics not patient scans. Title「髓鞘化：先看方向，再對照年齡」. Three paired simple arrows withoutpreciseanatomical map:「尾側 → 頭側」「中心 → 周邊」「背側 → 腹側」. Two signalchips「成熟髓鞘：T1 趨亮」「成熟髓鞘：T2 趨暗」. Bottom「依年齡與解剖區域比對；不能用單一亮暗判定髓鞘化延遲。」 No ages or newborn HIE findings. Use ONLY the specified claims and labels, no invented findings thresholds therapy recommendations sources or logos. All Chinese Traditional. Footer exactly「教學示意圖｜待醫師覆核」. Ensure scientifically correct relationships and legible labels.",
+    "order": 20,
+    "source_sha256": "c9ada2872b7399031fd92b9dc6188f6b8a4fed8ad6e43febbc6b88a23648b83a",
+    "references": [
+      "[^1]: 2019 交換考詳解；Diagnostic Imaging: Brain, 1st ed (Elsevier)。",
+      "[^2]: **Tier 1** Mukherjee P, McKinstry RC. *Diffusion tensor imaging and tractography of human brain development*. Neuroimaging Clin N Am 2006;16(1):19-43（據 PubMed，DOI [10.1016/j.nic.2005.11.004](https://doi.org/10.1016/j.nic.2005.11.004)；實際查證 accessed 2026-07-04）——回顧人腦發育之 DTI／tractography：常規 T1/T2 對髓鞘化前白質微結構不敏感，DTI 之 fractional anisotropy 與 mean diffusivity 可在髓鞘化前即反映灰白質微結構成熟，作為評估異常腦成熟之發育里程碑，補充常規序列偵測先天、代謝與神經發育疾病。原「2019 交換考詳解／教科書」弱來源已由本次 DOI Tier 1 查核升級。",
+      "[^3]: **Tier-1 RadioGraphics** — Ghei SK, Zan E, Nathan JE, et al. *MR Imaging of Hypoxic-Ischemic Injury in Term Neonates: Pearls and Pitfalls*. RadioGraphics. 2014;34(4):1047-1061. DOI [10.1148/rg.344130080](https://doi.org/10.1148/rg.344130080)（RSNA 正文，實際查證 accessed 2026-07-10）：健康足月新生兒 T2WI 上，**PLIC 與 ventrolateral thalami「應總是」呈低訊號、far lateral putamina 與 claustra「幾乎總是」呈曲線狀低訊號**，而 **globus pallidus（尤其 medial aspect）與其餘 putamen 訊號較高**（尚未髓鞘化）；PLIC 約 36 週妊娠始髓鞘化；HIE basal ganglia–thalamus pattern（重度短時間）＝posterolateral putamen 與 ventrolateral thalamus 異常 T1 高/T2 低訊號並可伴 PLIC 正常訊號消失，peripheral pattern（輕度長時間）以皮質/皮質下分水嶺為主。",
+      "[^4]: **Radiopaedia（公開）** — *Normal myelination*. Radiopaedia.org, rID **5776**, DOI [10.53347/rID-5776](https://doi.org/10.53347/rID-5776)（實際查證 accessed 2026-07-10）：髓鞘化順序（central→peripheral、caudal→rostral、dorsal→ventral、sensory→motor）；**T2 term birth 已髓鞘化：dorsal brainstem、partial posterior limb internal capsule、perirolandic gyri**；PLIC 之 T2 低訊號至 3–4 個月完成、內囊前肢/splenium 約 6 個月。"
+    ],
+    "source": "vault/concepts/normal-myelination-pattern.md"
+  }
+]

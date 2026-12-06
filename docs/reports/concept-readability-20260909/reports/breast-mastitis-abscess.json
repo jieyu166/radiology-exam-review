@@ -1,0 +1,19 @@
+{
+  "id": "breast-mastitis-abscess",
+  "source_sha256": "44e4cf74fd962e36554ec146d568626598ebd054382b7f29fbb73e264d504ec2",
+  "draft": "vault/concept-rewrites/breast-mastitis-abscess.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "5–11%分母不一致、MRSA地區/ADC與療程通用化待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部模態/尺寸/臨床比例/病因/DDx/原療程與題目保留"
+  ]
+}

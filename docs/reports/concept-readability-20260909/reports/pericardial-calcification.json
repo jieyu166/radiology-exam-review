@@ -1,0 +1,72 @@
+{
+  "id": "pericardial-calcification",
+  "source_sha256": "689656dfa2eb99efb0203d76feccb4cbacc8040ebbff367d8e59294d9e81f378",
+  "draft": "vault/concept-rewrites/pericardial-calcification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pericardial-calcification",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "鈣化與縮窄導讀"
+    },
+    {
+      "original_section": "病因（凡致心包發炎或積血者皆可）",
+      "draft_destination": "病史清單與原題推論"
+    },
+    {
+      "original_section": "影像特徵",
+      "draft_destination": "定位與模態"
+    },
+    {
+      "original_section": "臨床意義",
+      "draft_destination": "生理及手術限制"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "各模態整合"
+    },
+    {
+      "original_section": "X 光",
+      "draft_destination": "CXR段"
+    },
+    {
+      "original_section": "CT",
+      "draft_destination": "CT段"
+    },
+    {
+      "original_section": "MRI",
+      "draft_destination": "MRI段"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "縮窄與限制型比較"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原dermatomyositis「非發炎性肌炎」及絕不致心包鈣化無正面來源；清單未包含不能作不存在證明，原答案E僅保留待核對。",
+    "Methysergide個案與鈣化因果未實讀；TB最厚、手術／放療現代最多需限定來源年代／族群。",
+    "LA相對大機轉、>4 mm及gated CT生理評估條件需核對；鈣化或增厚均不等同constriction。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

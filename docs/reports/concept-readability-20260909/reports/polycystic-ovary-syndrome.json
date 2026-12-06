@@ -1,0 +1,90 @@
+{
+  "id": "polycystic-ovary-syndrome",
+  "source_sha256": "f73a370b10075a2d6383965389500103459f52c1d4446d4c09fd5d98d24616ed",
+  "draft": "vault/concept-rewrites/polycystic-ovary-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先把 PCOM 與 PCOS 分開",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先把 PCOM 與 PCOS 分開／形態有提示力，沒有專一性",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "PCOM 超音波準則（濾泡數／體積）",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "形態特徵",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Rotterdam 準則中影像扮演的角色",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文混用 >20／≥20、>10／≥10，不將其偷偷统一；8 MHz頻寬、FNPS替代、成人AMH與初經8年限制須查精確指引條件。2018/2023稱現行不代表本次已更新。掃查第2–7天及年齡研究切點、91／30%比例、間質回音解釋皆沿原來源，不能把周邊或雙側形態當必要條件。相关 [[concepts/pcos-mri]] 仍用 ≥12 的舊標準，應由醫師一併覆核。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先把 PCOM 與 PCOS 分開／形態有提示力，沒有專一性",
+      "形態有提示力，沒有專一性；數量或體積：不必兩項、也不必兩側同時達標；掃查要記條件，才知道數字能不能用；回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧",
+      "回到臨床三選二與鑑別；待核對：文章內的閾值邊界與「現行」；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

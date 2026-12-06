@@ -1,0 +1,51 @@
+{
+  "id": "aortic-stenosis",
+  "source_sha256": "3a92b0c7e7122a86e430784dce7818708ea13fc3907e4e47f437239ea0ab99b1",
+  "draft": "vault/concept-rewrites/aortic-stenosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "aortic-stenosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第一、五、六步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第五、六步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "收縮期量測只深入解釋一次；GOA/EOA、AVCS與TAVI用途分開，原各門檻和指引差異集中表格。"
+  ],
+  "uncertainties": [
+    "原稿 severe／critical 的 >40與>80mmHg未交代平均或峰值梯度，且 GOA／EOA 不同；保留全部原數字，不能不分方法和flow狀態直接套用。",
+    "NTG／beta-blocker「severe AS皆禁忌」來自2021官方題解，需核對藥物、血壓、目的與當前術前方案；原題解不改，但不當成所有治療情境通則。",
+    "原稿多項CT技術／指引用同一2019登錄[^2]支持，性別門檻另掛meta分析[^5]；逐項指引與直接技術來源需核對。本輪未把歷史「最新」或「現行」改標為已更新。",
+    "男性4：1、Heyde關聯引自[^4]明示snippet／403、未實讀全文；族群與細節待核對，原引用狀態完整保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

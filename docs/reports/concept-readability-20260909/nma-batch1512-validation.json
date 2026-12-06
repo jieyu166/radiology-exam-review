@@ -1,0 +1,104 @@
+{
+  "checked": 12,
+  "errors": [],
+  "inherited_link_warnings": [],
+  "checks": [
+    {
+      "id": "incomplete-spinal-cord-syndrome",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2266,
+      "draft_characters": 2263,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "infectious-myositis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2211,
+      "draft_characters": 2347,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "inferolateral-trunk-branches",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4645,
+      "draft_characters": 3871,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "intra-arterial-thrombectomy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4437,
+      "draft_characters": 4774,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "intracranial-cystic-lesions",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4586,
+      "draft_characters": 3992,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "intracranial-germ-cell-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2628,
+      "draft_characters": 2959,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "intracranial-lipoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2479,
+      "draft_characters": 2386,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "intramedullary-spinal-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6771,
+      "draft_characters": 5735,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "intramuscular-myxoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2768,
+      "draft_characters": 2740,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "intraventricular-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5862,
+      "draft_characters": 5393,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "ischemic-stroke-imaging-timeline",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2916,
+      "draft_characters": 2815,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "joubert-syndrome",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2502,
+      "draft_characters": 2490,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cns-germinoma",
+  "source_sha256": "63fa8f2d53dc66f558b0dcd94845c71aa9490eb801fa470c89c4a1a959d57c72",
+  "draft": "vault/concept-rewrites/cns-germinoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "男性及engulf重複集中"
+  ],
+  "uncertainties": [
+    "NGGCT中文與nongermcell混淆",
+    "最常見分母/中線基底節例外",
+    "bifocal播散與全軸適應症範圍"
+  ],
+  "coverage_notes": [
+    "全部年齡性別比例 → 開頭",
+    "三位置比例與全症狀萎縮1/3 → 表",
+    "CT/MRI及PPV → 模態",
+    "AFP/HCG成分治療 → 標記",
+    "三部位所有DDx → 後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

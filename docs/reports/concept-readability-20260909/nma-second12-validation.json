@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "aneurysm-coiling-recurrence",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2236,
+      "draft_characters": 2395,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "aneurysmal-bone-cyst",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4043,
+      "draft_characters": 4060,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "angioinvasive-aspergillosis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2951,
+      "draft_characters": 3170,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "ankle-mortise-view",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3128,
+      "draft_characters": 3235,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "ankylosing-spondylitis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 8006,
+      "draft_characters": 7020,
+      "footnote_definitions": 10
+    },
+    {
+      "id": "anti-nmda-encephalitis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6493,
+      "draft_characters": 5012,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "arterial-dissection-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5010,
+      "draft_characters": 5423,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "artery-of-adamkiewicz",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6655,
+      "draft_characters": 5600,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "aspects-score",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 7044,
+      "draft_characters": 5977,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "atlantodental-interval",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4992,
+      "draft_characters": 4695,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "atypical-teratoid-rhabdoid-tumor",
+      "source_hash_unchanged": true,
+      "status": "needs-physician-review",
+      "original_characters": 2588,
+      "draft_characters": 3074,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "autoimmune-encephalitis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2933,
+      "draft_characters": 3219,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

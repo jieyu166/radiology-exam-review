@@ -1,0 +1,13 @@
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:13510:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ensureUmd (C:\Users\jai16\OneDrive\00 放射科\radiology-exam-review\tmp\portal-hypertension-us-publish-20261203\scripts\test_review_view.js:19:15)
+    at async C:\Users\jai16\OneDrive\00 放射科\radiology-exam-review\tmp\portal-hypertension-us-publish-20261203\scripts\test_review_view.js:28:13 {
+  [cause]: Error: getaddrinfo ENOTFOUND cdn.jsdelivr.net
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'cdn.jsdelivr.net'
+  }
+}

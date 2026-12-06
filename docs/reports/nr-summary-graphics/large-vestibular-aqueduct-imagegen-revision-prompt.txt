@@ -1,0 +1,11 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Large vestibular aqueduct
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 臨床：兒童感音性聽損的常見CT發現。
+- Cincinnati：midpoint ≥1.0 mm或operculum ≥2.0 mm。
+- 舊Valvassori：midpoint >1.5 mm；勿混用門檻。
+- 合併異常：常伴其他內耳異常，如IP-II／Mondini。
+- 遺傳：部分與SLC26A4／Pendred syndrome相關。
+Layout guidance: 顳骨示意標midpoint與operculum兩個量測位置；保留不同標準。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.
+CRITICAL QA revision: DO NOT draw a detailed ear or inner ear anatomy. Main graphic should be a simple conceptual CONTINUOUS widening tapered tube representing vestibular aqueduct, labeled schematically midpoint and operculum only, with transverse double headed width arrows. Do not connect tube to jugular bulb, do not add jugular bulb, do not depict actual anatomy you cannot accurately draw. Operculum is continuous with tube not separate circle. Other panels use hearing and DNA icons.

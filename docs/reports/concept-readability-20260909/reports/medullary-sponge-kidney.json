@@ -1,0 +1,72 @@
+{
+  "id": "medullary-sponge-kidney",
+  "source_sha256": "346e0edc6cf014db802169984d7d8ec8c0c445e7e65e0ecbb686b9dd80d3c481",
+  "draft": "vault/concept-rewrites/medullary-sponge-kidney.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "海綿腎先看擴張的是哪一段小管",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "海綿腎先看擴張的是哪一段小管／排泄性與逆行性造影不是同一條路",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "排泄性與逆行性造影不是同一條路；形態與鈣化分布補充定位；症狀多來自結石與感染；待核對：來源本身記錄逆行顯影案例；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "症狀多來自結石與感染；待核對：來源本身記錄逆行顯影案例；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 [^1] 明寫另引 Chonnam Med J 2014;50:21–22「海綿腎逆行顯影 firework／bouquet 個案」，與正文「非逆行」矛盾。需核原圖、注射路徑及題意，不能靠保留答案就宣稱排除所有逆行顯影。Antegrade 與 excretory 是否等義、典型雙側對稱的範圍，也需保留造影與疾病差異。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "papillary-necrosis"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "海綿腎先看擴張的是哪一段小管／排泄性與逆行性造影不是同一條路",
+      "排泄性與逆行性造影不是同一條路；形態與鈣化分布補充定位；症狀多來自結石與感染；待核對：來源本身記錄逆行顯影案例；回顧",
+      "症狀多來自結石與感染；待核對：來源本身記錄逆行顯影案例；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

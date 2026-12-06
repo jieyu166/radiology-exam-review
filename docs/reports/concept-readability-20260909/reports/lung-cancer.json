@@ -1,0 +1,72 @@
+{
+  "id": "lung-cancer",
+  "source_sha256": "8a806bce31312a5010144259bc6dcde3390592261f4ee6ab761d20346a54ef4e",
+  "draft": "vault/concept-rewrites/lung-cancer.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lung-cancer",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "分類範圍與病理路線"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CT尺寸與變化"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "分類、預後與限制"
+    },
+    {
+      "original_section": "2011 分類詞語與 CT 對應",
+      "draft_destination": "前驅到侵犯癌三段"
+    },
+    {
+      "original_section": "Preinvasive",
+      "draft_destination": "前驅病變段"
+    },
+    {
+      "original_section": "Minimally Invasive",
+      "draft_destination": "MIA段"
+    },
+    {
+      "original_section": "Invasive adenocarcinoma（侵犯 >5 mm）",
+      "draft_destination": "侵犯型態段"
+    },
+    {
+      "original_section": "Variants",
+      "draft_destination": "Variants段"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "CT與感染出血比較"
+    },
+    {
+      "original_section": "圖示參考",
+      "draft_destination": "原圖示參考原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿將純GGO等同無侵犯、實心等同侵犯，這種一對一對照需限定；CT不能取代完整病理。",
+    "AAH<5 mm與同庫另一篇≤5 mm不同；MIA病理≤5 mm與CT中央<5 mm亦需核對來源測量條件。",
+    "原PDF wikilink若失效屬原稿既有連結，仍原樣保留，未下載或補造檔案。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "gastric-adenocarcinoma",
+  "source_sha256": "890b959e5a4b3c47f726c8c15bef944c5de2777963b52876dcd439c42a15fae0",
+  "draft": "vault/concept-rewrites/gastric-adenocarcinoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分清胃惡性腫瘤與間葉腫瘤的分母",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分清胃惡性腫瘤與間葉腫瘤的分母／從壁增厚到組織型態",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從壁增厚到組織型態；分期時分開局部深度與全身範圍；背景、症狀與治療資訊保留其範圍；待核對：分期工具與存活數字的適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "背景、症狀與治療資訊保留其範圍；待核對：分期工具與存活數字的適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文「腹膜與遠端評估需 PET/CT」與其腹膜／signet-ring 敏感度限制需一起核對，不能無條件列為必做。早期／進展期存活與 H. pylori >60% 的族群、年代和分期定義未充分呈現；ERBB2 治療適應條件也未重查。胃壁增厚先想腺癌是考題比例線索，不是所有增厚即腺癌。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分清胃惡性腫瘤與間葉腫瘤的分母／從壁增厚到組織型態",
+      "從壁增厚到組織型態；分期時分開局部深度與全身範圍；背景、症狀與治療資訊保留其範圍；待核對：分期工具與存活數字的適用性；回顧",
+      "背景、症狀與治療資訊保留其範圍；待核對：分期工具與存活數字的適用性；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

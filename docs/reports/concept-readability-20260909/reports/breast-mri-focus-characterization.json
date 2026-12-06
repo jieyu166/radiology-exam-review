@@ -1,0 +1,21 @@
+{
+  "id": "breast-mri-focus-characterization",
+  "source_sha256": "fb759356cee13b6c9a81cc59c6663e52907a6867bf7d163665734a2f33ebdddd",
+  "draft": "vault/concept-rewrites/breast-mri-focus-characterization.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註定義、題目及Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary、判讀及考點重複敘述整併"
+  ],
+  "uncertainties": [
+    "舊版術語與統計適用條件、原稿矛盾及來源涵蓋範圍已在正文分別標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Summary與判讀重點→定義及四軸表",
+    "US/T2/脂肪門陷阱→三個誤解",
+    "原分級機率→情境與待查範圍"
+  ]
+}

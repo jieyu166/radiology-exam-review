@@ -1,0 +1,50 @@
+{
+  "id": "cardiac-hemodynamic-pressures",
+  "source_sha256": "f585aebf0ed59966b89d9c3c1a13b12a17dc4753e9a7293e3762875b777db07a",
+  "draft": "vault/concept-rewrites/cardiac-hemodynamic-pressures.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-hemodynamic-pressures",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary（單位 mmHg）",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "放射科醫師判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "正常值與重複2022門檻集中成兩表；影像與病因治療另分層。"
+  ],
+  "uncertainties": [
+    "原稿前言／考點／題目為mPAP≥20，正文為>20，需回到所引2022指引核對；保留原題而不替其改答案。",
+    "原稿「運動壓已不再納入定義」出現在多處，可能混淆靜息PH定義與運動相關血流動力概念；未重新讀指引前不教成全面排除運動評估。",
+    "PASP約40對應mPAP>25、CT直徑與正常腔室範圍均非無條件一一對應；PCWP兩組區間及直接稱肺靜脈壓的用詞也待核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

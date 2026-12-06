@@ -1,0 +1,34 @@
+{
+  "id": "joubert-syndrome",
+  "source_sha256": "4ecd24ecc609fdeacb94062f4b4ddcd0e165cf1d91163cfcc121d76cd61d82ab",
+  "draft": "vault/concept-rewrites/joubert-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三部件與第四腦室考點合併成定位步驟，伴隨症候群獨立整理。"
+  ],
+  "uncertainties": [
+    "常染色體隱性遺傳及DTI無交叉的概括範圍待核實。",
+    "6–20%/6–10%研究分母未明；原題非囊性擴大不應延伸為絕對排除。"
+  ],
+  "coverage_notes": [
+    "中腦後腦/ciliopathy/蚓部變異及molar tooth三部件→前言與第一步。",
+    "DTI上小腦腳/錐體交叉→第一步。",
+    "batwing/triangle/umbrella非cyst→第二步。",
+    "小腦核/下橄欖/側腦室與callosal比例、所有臨床及JSRD→第三步。",
+    "相關concept重新定址，原note題目引用Dataview保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

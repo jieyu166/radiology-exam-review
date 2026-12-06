@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Gastrocolic fistula：異常胃結腸交通
+Print EXACTLY these facts, preserve qualifiers:
+常連接胃大彎與橫結腸。
+對比劑跨越廔管進入另一腸腔，可顯示交通。
+CT 協助評估廔管走向、病因及疾病範圍。
+病因包括惡性腫瘤與潰瘍；仍須排除胃／結腸癌。
+Composition: Very simple separated stomach atupperleft and short horizontal haustrated transverse colon below, short orange fistula directlyconnecting stomach greatercurvature bottom edge to colon upperwall. Contrastblueflowarrow throughfistula ONLY. No smallbowel branches no fullbody. Fourfactcards.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

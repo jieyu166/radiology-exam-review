@@ -1,0 +1,33 @@
+{
+  "id": "intracranial-lipoma",
+  "source_sha256": "495e8aa773522b29935b54b4d04030922f43d8f78b218c163a9d2bebedbe5a89",
+  "draft": "vault/concept-rewrites/intracranial-lipoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "脂肪訊號與5句臨床整併，胚胎理論独立。"
+  ],
+  "uncertainties": [
+    "全腦膜主要中胚/軟膜內層神經外胚來源過度簡化待核對。",
+    "短T2不直接等T2影像低訊號，24人關聯比例不可泛化。"
+  ],
+  "coverage_notes": [
+    "CT-50至-100/脂抑血腫/兩型鈣化→第一步。",
+    "20/40–50/兩部位Sylvian/24例/中線血管與保守切片→第二步。",
+    "meninx持續異分化/哺乳鳥/硬軟蛛來源與3胚題→第三步。",
+    "原題note引用查詢保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

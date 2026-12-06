@@ -1,0 +1,102 @@
+{
+  "honeycombing-interstitial-lung-disease": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-2c7939d7-03c2-4c97-9dbc-2dbd1140ae62.png",
+    "qa": "已讀回蜂巢囊、肺底分布與 IPF 限制文字；中央管狀連續性為示意，請覆核是否足以區分囊狀與管狀結構。",
+    "edit_prompt": ""
+  },
+  "calcified-pulmonary-metastases": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-4c5c3c14-7c51-406c-9e2a-e12c2e107c74.png",
+    "qa": "已移除模型自行延伸的段落，保留四類來源與兩種 calcium 名稱區別；非病理切片。",
+    "edit_prompt": "Keep illustrations and title. Replace ALL prose paragraphs in the four cards with ONLY their headings: 骨／軟骨肉瘤：腫瘤基質鈣化; 黏液性腺癌; 甲狀腺癌; 治療後轉移灶. Remove the subtitle paragraph. Bottom boxes retain ONLY headings Calcified metastases：腫瘤轉移 and Metastatic pulmonary calcification：代謝性鈣沉積，非腫瘤轉移. No additional paragraphs. Preserve pending review footer."
+  },
+  "cavitary-lung-nodule": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-18f2701e-915c-4e9a-bbba-c890f03830b2.png",
+    "qa": "四類鑑別與壁厚限制文字可讀；模型有延伸臨床描述，請連同原筆記覆核，不能視為排他診斷。",
+    "edit_prompt": ""
+  },
+  "innominate-artery-compression": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-d1b222e2-66c8-4435-9e0a-58d6debc3dea.png",
+    "qa": "前壁壓迫與病人右側方向已標示；請優先覆核弓分支與氣管相對位置。",
+    "edit_prompt": ""
+  },
+  "breast-implant-rupture-imaging": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-247924d5-7dd7-4133-bc31-0e09a1b77285.png",
+    "qa": "囊內／囊外標示已讀回，仿真灰階圖已改繪圖；snowstorm 小圖為矽膠散落概念，不是實際聲學紋理。",
+    "edit_prompt": "Keep layout and main implant illustrations. REMOVE all four circular grayscale imaging panels entirely; replace with simple colorful line diagrams on white backgrounds showing collapsed wavy shell, parallel shell lines, scattered silicone droplets, and extracapsular droplets respectively. They must be unmistakably drawn diagrams, not scans. Keep labels and footer."
+  },
+  "chronic-pulmonary-thromboembolism": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-90d19890-26a6-4b5b-a45d-f7983041bac8.png",
+    "qa": "貼壁血栓、web/band 與灌注區塊已讀回；側枝的精確起源及周邊線狀陰影位置仍需覆核。",
+    "edit_prompt": ""
+  },
+  "cirrhosis-ultrasound": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-a528cce6-99f7-4445-b428-9de9480b119b.png",
+    "qa": "尾葉與結節輪廓已標示；肝臟旋轉與尾葉精確解剖請優先覆核。",
+    "edit_prompt": ""
+  },
+  "craniosynostosis-suture-fusion": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-61ef49c6-c799-479d-b82d-9a4d51e83e42.png",
+    "qa": "已修正左圖將額縫誤塗為矢狀縫的上色。頭型變形幅度及前部斜頭形態仍需醫師覆核。",
+    "edit_prompt": "Correct ONLY leftmost skull highlight: sagittal suture orange must start at bregma where coronal suture intersects center, and end at lambda posteriorly. Its current orange extension anterior to coronal suture is metopic and MUST be gray. Make second skull forehead more triangular and third skull asymmetric anterior flattening ipsilateral fused coronal. Preserve all text."
+  },
+  "knee-bone-contusion-patterns": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-84757044-6646-4361-9d0f-d8c7b981e1d3.png",
+    "qa": "三種機轉文字可讀；優先覆核 pivot-shift 脛骨後側挫傷與外側股骨髁的精確位置。",
+    "edit_prompt": ""
+  },
+  "le-fort-fracture": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-65ab0af9-5009-4ce5-a230-b162e5763201.png",
+    "qa": "已修正 II 型下眶緣路徑；三型為正面簡化圖，請優先檢查骨折線範圍及翼突板。",
+    "edit_prompt": "Correct middle Le Fort II fracture path: the orange line from nasal bridge must run inferolaterally THROUGH MEDIAL ORBITAL WALL then ACROSS INFERIOR ORBITAL RIM beneath each eye and then down maxilla, not directly down alongside nose medial to infraorbital rim. Preserve title, other panels and footer. Clearly depict pyramidal fracture includes both inferior orbital rims."
+  },
+  "liver-transplant-doppler": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-3f16f228-5931-4b3f-ad4a-df6f9cd631f3.png",
+    "qa": "局部編輯未能正確移除箭頭，已棄用血管插圖，改為全新定性波形版。無數值軸，不能用於測量；波形生理精確性待覆核。",
+    "edit_prompt": "Keep three rows and footer. Reverse white arrow on middle-row portal vein to point UP INTO LIVER and intrahepatic branches. Replace ALL six dark sonographic panels with white backgrounds and clean single teal illustrative lines with zero grain/no simulated scans. Normal hepatic artery rapid upstroke and continuous diastolic flow, tardus parvus blunted slow upstroke. Portal normal smooth nearly flat continuous flow; stenosis simple narrowed tube color aliasing icon only. Hepatic vein normal cardiac multiphasic line, abnormal flattened phasic line. Change hepatic vein normal caption to「正常：心動週期多相波形（示意）」. No numbers or addedtext.\nRemove ONLY the white flow arrow on the portal vein in the middle-row liver illustration. Leave plain blue vessel there, no arrow anywhere on it. Preserve everything else.\n重新生成：Create a brand NEW landscape Traditional Chinese medical infographic white background navy/teal, title「肝移植 Doppler｜三條血流路徑」. NO liver illustrations, NO anatomical blood vessel illustrations, NO flow arrows, NO photographs or simulated ultrasound. Three rows of clear teaching waveform line drawings on white backgrounds, captioned「定性波形示意，非實測」. Row1「肝動脈」 two simple waveforms rapid systolic rise continuous diastole vs blunted delayed systolic peak, labels「快速收縮上升」「下游 tardus-parvus」; note「吻合處局部流速升高：注意狹窄」. Row2「門靜脈」 smooth near-continuous mild undulation waveform; text「向肝血流」「局部流速升高與 aliasing：注意吻合處」. Row3「肝靜脈」 multiphasic cardiac waveform vs flattened low-amplitude waveform; text「觀察心動週期波形與流出道」. Bottom「單一異常波形需結合術後時序與其他徵象」. Footer「AI 教學示意｜待醫師覆核」. No numerical cutoffs, no extra text."
+  },
+  "nonspecific-interstitial-pneumonia": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-95ad53b4-39f1-4b23-b0dd-af1031d21f87.png",
+    "qa": "分布、subpleural sparing 與 pattern 限制已讀回；蜂巢示意不要誤解成典型大量蜂巢肺。",
+    "edit_prompt": ""
+  },
+  "pediatric-lateral-condyle-fracture": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-8dea905b-a74b-4fef-a134-f96523f49c79.png",
+    "qa": "軟骨圖例、橈尺骨與小骨片已讀回；骨折延伸與軟骨比例仍需覆核。",
+    "edit_prompt": ""
+  },
+  "persistent-stapedial-artery": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-d6854a23-e8d6-4d23-8ff3-a21ce3d2121d.png",
+    "qa": "已修正 PSA 在鐙骨窗附近路徑，仍為簡化圖；請優先覆核完整血管連續性、鐙骨及顏面神經管關係。",
+    "edit_prompt": "Correct the red PSA vessel at stapes: it must pass THROUGH THE CENTRAL OPEN SPACE BETWEEN THE TWO STAPES CRURA, not across the top/head of stapes. Stapes label remains on bone. Red artery then continues toward facial canal and MMA. Make the stapes open space slightly larger to visibly show the artery through it. Preserve all text and other content."
+  },
+  "pulmonary-fibrosis-signs": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-491c276b-4487-4e7c-a7c5-247ede296f42.png",
+    "qa": "四項徵象與限制文字可讀；容積減少與裂移位為示意，不是同一病人時間比較。",
+    "edit_prompt": ""
+  },
+  "temporal-bone-trauma-ossicular": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-ee16b964-8cff-46c5-9ee5-b0e214e15749.png",
+    "qa": "仿 CT 已移除；ice-cream cone 改為切面圓形槌骨頭及砧骨體。請覆核砧鐙關節與聽小骨比例。",
+    "edit_prompt": "Remove the three synthetic CT images at bottom right entirely; replace with a single teal line drawing of three perpendicular planes and label「多平面觀察示意」. Change middle two ice cream cone illustrations to true axial sectional outlines: malleus head as circle, incus body as triangular cone adjacent, no long bone handles. Normal touching, abnormal separated. Preserve other labels, title, warning footer."
+  },
+  "temporomandibular-joint-disorder-mri": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-46591638-4931-4f01-a74d-a2b8a11674e4.png",
+    "qa": "四格已改為簡化示意，開口時髁突向前移及盤復位差異更清楚；關節盤薄區與髁突位置仍需醫師覆核。",
+    "edit_prompt": "\nRedraw all four joint pictures as simple flat schematic diagrams, no muscles no ear canal. Keep text and 2x2 table. Anterior LEFT. Each cell identical fixed temporal bone socket upper right and articular eminence upper left. CLOSED left column: mandibular condyle round head below right socket; blue biconcave disc displaced anterior LEFT of head. OPEN top right: condyle translated LEFT and DOWN to articular eminence; blue disc intermediate thin zone directly between condylar head and eminence, restored articulation. OPEN bottom right: condyle also LEFT/down, blue disc still farther LEFT anterior to condyle, NOT covering condylar top, not reduced. Exaggerate differences, clear teaching diagram. Footer pending review unchanged."
+  },
+  "tibial-plateau-fracture-classification": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-86ad4141-1ae0-4b01-85c1-ca2c30590f81.png",
+    "qa": "已標示分區概念示意；三柱分界與 2／3 柱骨塊僅概念，請對照 CT 定義覆核。",
+    "edit_prompt": ""
+  },
+  "visceral-artery-aneurysm": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-2545d7b7-7d71-434f-b9e4-60b7c2018379.png",
+    "qa": "真與假性管壁、脾動脈位置已讀回；未包含處置大小門檻。",
+    "edit_prompt": ""
+  },
+  "wrist-ulnar-variance-carpal-instability": {
+    "file": "C:\\Users\\jai16\\.codex\\generated_images\\01a070e0-2eec-7a51-84f6-597781b58072\\exec-8a0620c4-228c-4434-96de-dde29ebd088e.png",
+    "qa": "右兩格已改為掌背方向示意，保留 DISI／SL、VISI／LT 文字配對；月狀骨傾斜輪廓與尺骨測量參考線請覆核。",
+    "edit_prompt": "\nKeep left two panels and all headings. Replace right two detailed anatomical illustrations with SIMPLE schematic lateral diagrams: distal radius at BOTTOM, a crescent lunate above radius, a round capitate above lunate. Palm LEFT dorsal RIGHT. DISI lunate distal concavity tilts RIGHT/dorsally. VISI distal concavity tilts LEFT/palmarly. orange direction arrows. No extra ligaments drawn or leader lines locating ligaments; retain SL and LT association only in existing headings. Label new diagrams「側位方向示意」. Do not add extra bones above capitate. Keep footer."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chemical-shift-artifact",
+  "source_sha256": "5cda01ef897f46ed22b6ca5819610bd1b1c41a3de6154510893c6ee054040fcf",
+  "draft": "vault/concept-rewrites/chemical-shift-artifact.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "兩型與臨床判讀重複合併",
+    "純脂/無drop/鐵方向集中"
+  ],
+  "uncertainties": [
+    "並存即抵消為零及與量無關不精確",
+    "IP鐵drop依TE先後",
+    "pheochromocytoma絕對不含脂及cyst倒序比例待核對",
+    "磁化率近似式及完全排脂措辭範圍"
+  ],
+  "coverage_notes": [
+    "3.5ppm220/225/450與32k/256/125/1.8 → 開頭表",
+    "兩型外觀調整/SE方向 → 表",
+    "微脂小腺瘤partialvolume與全部純脂例 → 中段",
+    "Dixon兩失效與三點 → 後半",
+    "腎上腺所有原數字及susceptibility全部方法公式 → 應用",
+    "題尾已重寫之臨床段移除重複；原問題、參考定義與Dataview逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

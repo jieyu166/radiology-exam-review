@@ -1,0 +1,43 @@
+{
+  "id": "sinus-venosus-atrial-septal-defect",
+  "source_sha256": "25f82f598ef6ea07bdcd7e303556216df8d2d883a1500d9e7899775fa2cd948c",
+  "draft": "vault/concept-rewrites/sinus-venosus-atrial-septal-defect.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "sinus-venosus-atrial-septal-defect",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "SVC／IVC定位、PAPVR與右心"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "ASD對照、模態與shunt量化"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原CT／cine MR可定量Qp：Qs並列易誤解兩者相同測法；fallen contrast sign的LA位置與機轉需回來源核實。",
+    "原2022-399選項被合併長字串，僅可保留既有C與解釋，不能聲稱完整選項已查核；ASD比例為原來源。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

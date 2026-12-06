@@ -1,0 +1,99 @@
+{
+  "selected_count": 13,
+  "hold_count": 0,
+  "checks": [
+    {
+      "slug": "adrenoleukodystrophy",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "cerebral-amyloid-angiopathy",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "clippers",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "cns-germinoma",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 1
+    },
+    {
+      "slug": "corpus-callosum-agenesis-signs",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "ependymoma",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "gbm",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "glomus-jugulare",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "hemangioblastoma",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 3
+    },
+    {
+      "slug": "lipomyelomeningocele",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "methanol-toxicity",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "mucopolysaccharidosis-imaging",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 2
+    },
+    {
+      "slug": "pres",
+      "selected_image_hash": true,
+      "source_concept_hash_unchanged": true,
+      "embed_and_review_status": true,
+      "readback_references": 3
+    }
+  ],
+  "physician_review": "pending",
+  "cloud_upload": "not performed by this agent"
+}

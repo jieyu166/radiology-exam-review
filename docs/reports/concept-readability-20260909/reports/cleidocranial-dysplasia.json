@@ -1,0 +1,35 @@
+{
+  "id": "cleidocranial-dysplasia",
+  "source_sha256": "2babe11ca7a4949ae325b1f2423c13036ef2b1d640174d75cb1c367d4267df75",
+  "draft": "vault/concept-rewrites/cleidocranial-dysplasia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "各部位Summary與X光詳細段整合",
+    "三聯與pyknodysostosis重複集中"
+  ],
+  "uncertainties": [
+    "正常密度無acroosteolysis絕對範圍",
+    "82%clivus與10/80等彙整來源需核對",
+    "PORKCHOPS僅摘要限制"
+  ],
+  "coverage_notes": [
+    "AD基因座35–40 → 開頭",
+    "全六部位每項及120° → 表",
+    "全部五DDx與完整PORKCHOPS → 鑑別",
+    "智力身高壽命牙科骨科 → 臨床"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

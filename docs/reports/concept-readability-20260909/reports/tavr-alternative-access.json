@@ -1,0 +1,47 @@
+{
+  "id": "tavr-alternative-access",
+  "source_sha256": "fa9fae549ecfee06bb1081dccdfa29be6c6b3118081b7a390498f6b97cb4fd66",
+  "draft": "vault/concept-rewrites/tavr-alternative-access.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "tavr-alternative-access",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "替代路徑框架與heart team"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "subclavian、direct aortic及apical量測"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "EF、胸腔條件及介入風險"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原途徑優先順序及≥6 mm、≥5.5 cm、EF<20%屬特定年代／器材框架，未實讀更新，不能當現行所有TAVR唯一選擇。",
+    "原gated Ao-iliofemoral簡述未區分心臟與周邊掃描需求，不宜推成全範圍必須ECG gating。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

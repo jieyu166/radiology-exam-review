@@ -1,0 +1,19 @@
+{
+  "id": "breast-imaging-modality-by-age",
+  "source_sha256": "231c22091c37bf5215583756d85f69e103f21c0f24339d186915c10bfe185f97",
+  "draft": "vault/concept-rewrites/breast-imaging-modality-by-age.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "30歲≠未滿30歲，原孕哺合併避輻射與新分流待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "年齡/模態/陰性仍可疑/孕哺原主張全保留"
+  ]
+}

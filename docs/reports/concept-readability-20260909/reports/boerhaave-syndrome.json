@@ -1,0 +1,44 @@
+{
+  "id": "boerhaave-syndrome",
+  "source_sha256": "7fd066bfcc6e62217d86b97b5382d770c3ffb8fc711a12ecff9b7dfd10a65a23",
+  "draft": "vault/concept-rewrites/boerhaave-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第一、二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三、四步"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "開頭及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "反覆Mackler第三項集中開頭，檢查用途與陰性限制整理同表。"
+  ],
+  "uncertainties": [
+    "水溶性陰性續稀鋇、CT主力與真空治療等細節沿用既有兩來源，未逐項本輪重讀；需核對病人條件和檢查方案。原稿將機械通氣等統稱良性成因亦非個案嚴重度保證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

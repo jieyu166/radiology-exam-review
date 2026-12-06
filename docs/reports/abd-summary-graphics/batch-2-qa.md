@@ -1,0 +1,69 @@
+# ABD 第 2 批 QA（2026-09-07 完成）
+
+- duplex-collecting-system：v1雙側解剖錯置，v2/v3下極連線錯，改抽象雙欄v4；五點文字與方向正確
+- ectopic-pregnancy：囊位於輸卵管且卵巢分離，五條文字正確
+- ectopic-ureter：異位終點抽象概念示意、非假解剖，五條文字正確
+- endometrial-cancer-mri：v1多餘圖例與T2對比不正確；v2改灰階T2腫瘤亮與增強後暗，DWI亮ADC暗，無分期閾值
+- endometrioma：T1與抑脂後亮、T2暗，血塊及強化結節分開，孕期例外保留
+- endometriosis-extragenital-sites：原概念同時涵蓋全身與 GI 分布、深部骨盆病灶、腹壁及胸腔表現；需多部位專用構圖且全身／GI 分母不可混用，本輪保留完整概念，不壓縮成單圖。
+- endometriosis-malignant-transformation：已讀回共用圖與限定範圍；保留原概念及本概念題目連結
+- enteric-nervous-system-plexuses：純腸神經叢解剖與生理，非單一影像疾病或 DDx。
+- epiploic-appendagitis：腸外脂肪垂與高密度環/中心點正確；缺如不能排除保留
+- esophageal-atresia：盲端捲管與獨立胃氣示意；文字保留遠端TEF限定，無捏造瘻管路徑
+- esophageal-cancer-staging：完整 TNM 涉及版本差異與治療後評估，單圖易混淆 AJCC 7/8 定義。
+- esophageal-diverticula：v1後方向與traction斷接錯誤；v2去除人體側影並接回三角囊袋，四欄文字正確
+- esophageal-stricture-etiology：三型形態比較正確，EoE攝影正常例外保留，無最少病因宣稱
+- extraadrenal-paraganglioma：主動脈旁示意，T2與強化標為概念，四點文字無多加症候群
+- extratesticular-scrotal-mass-ddx：三欄示意連續脂肪、獨立脂肪瘤與異質血流腫塊；術語陷阱保留且未宣稱動態可單獨排除惡性
+- fatty-liver：來源與圖面已讀回，待醫師覆核。
+- female-pelvis-cystic-lesions-location：上下三位置與四條文字正確；非完整骨盆解剖圖，Gartner通常限定保留
+- fibromuscular-dysplasia：交替狹窄擴張與三類常見血管正確；無侵襲處置或盛行率
+- fitz-hugh-curtis-syndrome：四點文字正確，包膜線位於右肝表面，骨盆獨立示意，未加入實質絕對排除句
+- fnh：來源與圖面已讀回，待醫師覆核。
+- fournier-gangrene：v1多加深筋膜限定，v2已改概念筋膜平面；四點保留無氣不能排除與CT感染來源角色
+- gallbladder-adenomyomatosis：v1組織分層括號錯，v2已刪；壁內小囊與五點文字正確，未混入腔內結石
+- gallbladder-ivc-anatomy：純肝葉裂及膽囊血管空間解剖，非疾病圖。
+- gastric-adenocarcinoma：四點已讀回，局部增厚腫塊潰瘍與革囊胃示意對應；轉移癌例外保留
+- gastric-carcinoid-tumor-classification：以臨床分型、胃泌素、預後比例為主；壓成圖需另核現行分類，非核心影像辨識。
+- gastric-target-lesions：中央潰瘍隆起與三個DDx正確；非專一限定保留，無把GIST列良性
+- gastrocolic-fistula：胃大彎至橫結腸上緣交通正確；四點未外推1993年NSAID病因順位
+- gestational-trophoblastic-disease：完全與部分葡萄胎示意及五點正確；胎兒例外保留，無加入染色體或侵襲分期
+- gi-contrast-media-adverse-reactions：對比劑安全／藥理主題，須版本化指引，非疾病辨識。
+- gi-infection-location-pattern：多病原多腸段分布相互重疊，原文同時含腹膜結核；單圖易造成病原定位過度確定。
+- gi-villous-lesions：v1印出英文製圖指示而淘汰；v2已移除，四點文字完整且絨毛腫塊血管柄為示意
+- giant-gastric-folds：v1粗皺襞延伸胃竇而淘汰；v2整個遠端水平胃竇平滑細皺襞，上方胃底體保留粗皺襞，三欄與非排他警語讀回通過
+- gist-imaging：四點已讀回；主示意腔外腫塊連續胃壁且中央壞死，兒童型結節轉移例外保留
+- groin-hernia：三型相對血管與韌帶定位正確；保留風險與缺血限定，無未查證數值
+- gynecologic-thoracic-metastases：多種婦癌跨胸腔轉移型態，與本次腹部單病圖範圍不符。
+- hcc-bone-metastasis：來源與圖面已讀回，待醫師覆核。
+- hcc-imaging-diagnosis：完整 LI-RADS 高危適用族群、主要特徵與閾值有版本相依，不以單圖壓縮整套診斷演算法。
+- hcc-tace-collateral：介入術前側支血管定位，屬技術／血管路徑規劃。
+- hemochromatosis-mri：來源與圖面已讀回，待醫師覆核。
+- henoch-schonlein-purpura：環周水腫示意與四點正確；未宣稱影像專一或診斷性
+- hepatic-carcinoid-tumor：原發／轉移、NET／NEC 與舊分級研究族群需拆開，暫緩全概念圖。
+- hepatic-hemangioma：來源與圖面已讀回，待醫師覆核。
+- hepatic-hilum-anatomy：純肝門三管空間解剖。
+- hepatic-hydatid-cyst：來源與圖面已讀回，待醫師覆核。
+- hepatic-iron-overload-mri：來源與圖面已讀回，待醫師覆核。
+- hepatic-ligaments-fetal-remnants：純韌帶與胚胎殘跡解剖。
+- hepatic-lymphatic-drainage：多路淋巴引流解剖，非單病或常見 DDx。
+- hepatic-lymphoma-myeloma：PHL、secondary lymphoma 與 myeloma 混合，族群與發生率分母需拆開補來源。
+- hepatic-metastasis-vascularity：來源與圖面已讀回，待醫師覆核。
+- hepatic-neoplasm-pediatric：來源與圖面已讀回，待醫師覆核。
+- hepatic-schistosomiasis：來源與圖面已讀回，待醫師覆核。
+- hepatic-tumor-blood-supply-embolization：動門脈交通與栓塞治療機轉，內容具處置依賴，非影像辨識。
+- hepatic-vein-variants：肝靜脈變異與手術引流規劃，屬解剖。
+- hepatobiliary-mri-contrast：多種藥劑與轉運子機轉／序列時相，屬技術而非單病。
+- hepatoblastoma-imaging：已讀回共用圖與限定範圍；保留原概念及本概念題目連結
+- hepatocellular-adenoma：來源與圖面已讀回，待醫師覆核。
+- hernia-incarceration-risk：已讀回共用圖與限定範圍；保留原概念及本概念題目連結
+- heterotopic-pancreas：v1組織括號範圍不準，v2已刪；黏膜下病灶中央導管開口與四點正確
+- hydronephrosis-mimics：左側分枝相通、右側囊腫與白色集尿系統分離，四點正確
+- hypervascular-liver-metastases：來源與圖面已讀回，待醫師覆核。
+- hypervascular-liver-tumor-mr：原概念為多實體、多對比劑與多時相的 MRI 鑑別演算法，含舊 Gd-BOPTA 時序與 washout 絕對化速記；單張會省略慢性肝病適用條件及例外。已有血管瘤、FNH、HCA、肝轉移個別圖，本文保留為完整文字覆核。
+- igg4-related-disease：多器官 IgG4-RD 與多個非 IgG4 頭頸疾病混合，完整圖過廣；適合另以 AIP 等單一器官概念處理。
+- infiltrative-hcc：來源與圖面已讀回，待醫師覆核。
+
+## 驗證與限制
+
+逐篇 metadata、題目 wikilinks、選用圖 embed 與原 concept SHA-256 查核見 batch-2-audit.json。圖稿保留精確 prompt 及修圖紀錄；共用圖限於 brief 明示範圍。來源存取層級逐篇保留，部分為搜尋索引全文讀回，不宣稱五平台全文皆已核實。仍待醫師覆核，未上傳或發布。

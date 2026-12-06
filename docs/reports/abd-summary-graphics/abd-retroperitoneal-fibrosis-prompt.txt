@@ -1,0 +1,11 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 後腹膜纖維化 vs 淋巴瘤
+Layout: Two columns. RPF coronal simplified aorta with smooth surrounding plaque and bilateral ureters bowing medially. Lymphoma single axial simple diagram, vertebra at bottom posterior, aorta displaced upward anterior by lobulated mass. Explicit top 前 bottom 後 on axial inset. Caption as possible patterns, not deterministic diagnosis.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. RPF：主動脈周圍軟組織包覆。
+2. RPF：輸尿管常向內側偏移，可合併腎積水。
+3. Lymphoma：可呈較結節狀、厚大的腫塊。
+4. Lymphoma：可將主動脈向前推離脊椎。
+5. 上述徵象有重疊，不能單獨確診。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

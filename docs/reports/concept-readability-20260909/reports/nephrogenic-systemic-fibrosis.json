@@ -1,0 +1,26 @@
+{
+  "id": "nephrogenic-systemic-fibrosis",
+  "source_sha256": "74a862bd526b440f2373efee2b91dd919551d25f41777e1703bd6250f86e41f5",
+  "draft": "vault/concept-rewrites/nephrogenic-systemic-fibrosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/33170103/"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. NSF 的核心是腎功能不全背景下的全身纖維化",
+    "2. 病人背景與製劑分開列",
+    "3. 降風險的方向與透析建議要分開",
+    "4. 劑量與沉積不是同一個問題",
+    "本輪補充來源與範圍"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "juvenile-nasopharyngeal-angiofibroma",
+  "source_sha256": "099c201ee99c0bc480409e8abe42b96339c5e86a828fe8532cdfe0b14fc9744a",
+  "draft": "vault/concept-rewrites/juvenile-nasopharyngeal-angiofibroma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "青少年鼻出血，先確認腫塊中心與血流",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "青少年鼻出血，先確認腫塊中心與血流／從蝶顎孔追蹤擴展方向",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從蝶顎孔追蹤擴展方向；供血由常見到可能的額外來源逐一看；診斷與術前規劃為什麼不走一般切片思路；待核對：次要供血與特殊族群的來源；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "診斷與術前規劃為什麼不走一般切片思路；待核對：次要供血與特殊族群的來源；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原腳註把 ascending pharyngeal／ICA 分支補充歸於「標準教材」，未列完整章節；vidian 與雙側供血的實際連接仍須以個案 DSA 確認。女性需「基因檢測」的具體條件亦未展開，本次不改寫成通用檢驗要求。原切片警示完整保留，並非本次重新查證或臨床核准。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "青少年鼻出血，先確認腫塊中心與血流／從蝶顎孔追蹤擴展方向",
+      "從蝶顎孔追蹤擴展方向；供血由常見到可能的額外來源逐一看；診斷與術前規劃為什麼不走一般切片思路；待核對：次要供血與特殊族群的來源；回顧",
+      "診斷與術前規劃為什麼不走一般切片思路；待核對：次要供血與特殊族群的來源；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

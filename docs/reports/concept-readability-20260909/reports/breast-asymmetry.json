@@ -1,0 +1,19 @@
+{
+  "id": "breast-asymmetry",
+  "source_sha256": "323846d40c667a2d177e8855a1fd8ed5318f979c02de1fbd7b2d9f1b47cad9b0",
+  "draft": "vault/concept-rewrites/breast-asymmetry.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "palpable global與正文排序矛盾、研究分母與處置絕對語待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "四型、流程、全部風險/原題/US nonmass完整保留"
+  ]
+}

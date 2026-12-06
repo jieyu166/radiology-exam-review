@@ -1,0 +1,1 @@
+只修改右上角US卡片中兩條帶橫紋的聲影，移除所有平行橫條紋，改成從鈣化亮點下方往遠場延伸的均勻深青灰色半透明窄柱狀陰影，表示posterior acoustic shadow，不是reverberation。其餘全部保持。

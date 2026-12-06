@@ -1,0 +1,17 @@
+{
+  "concepts": 252,
+  "statuses": {
+    "hold": 98,
+    "generated": 141,
+    "shared": 13
+  },
+  "selected_images": 141,
+  "asset_local_versions_checked": 144,
+  "markdown_files_checked": 257,
+  "wikilinks_checked": 2408,
+  "source_concepts_checked": 252,
+  "preexisting_review_files_checked": 172,
+  "changed_preexisting_paths": [],
+  "errors": [],
+  "complete_dispositions": true
+}

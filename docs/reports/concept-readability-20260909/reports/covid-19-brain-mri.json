@@ -1,0 +1,33 @@
+{
+  "id": "covid-19-brain-mri",
+  "source_sha256": "ae2068588e3112a25eabc7d1dd81490da276ec02398e43533dfdd07a5d0909e4",
+  "draft": "vault/concept-rewrites/covid-19-brain-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三型重複集中於研究表"
+  ],
+  "uncertainties": [
+    "CSF陽性分母與全數ICU/ARDS定義需回查",
+    "小系列不能外推所有COVID病人"
+  ],
+  "coverage_notes": [
+    "16院37人納排條件 → 開頭",
+    "三型全部分子比例CI與序列 → 表",
+    "全部DDx及報告點 → 第二節",
+    "20/37 54%100%1例CSF → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

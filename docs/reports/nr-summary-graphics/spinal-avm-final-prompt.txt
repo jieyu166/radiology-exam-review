@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Spinal dural AVF：MRI 線索
+Print ONLY these facts verbatim:
+- 年長男性、進行性脊髓症狀是常見背景。
+- 靜脈高壓造成長節段中央 T2 高訊號與脊髓腫脹。
+- 常累及下胸髓與圓錐。
+- 脊髓表面迂曲 flow voids 提示擴張引流靜脈。
+- Flow void 缺如不能排除；選擇性脊髓 DSA 用於確認與定位。
+Composition: One straight vertical spinal cord schematic showing LONG central blue-white T2 signal patch, slightly swollen cord, ending in conus; thin dark coiled perimedullary vessels along outer surface. Caption 脊髓與表面靜脈示意. Do NOT draw a fistula nidus or detailed arterial shunt because the supplied facts are MRI clues only. Five exact fact cards, emphasize absence of flow void does not exclude.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

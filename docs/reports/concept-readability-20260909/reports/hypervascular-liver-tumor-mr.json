@@ -1,0 +1,29 @@
+{
+  "id": "hypervascular-liver-tumor-mr",
+  "source_sha256": "0fdd13b5524dd670050bf4932416092d6843eb3016c28cd5a0c24c9c24966a87",
+  "draft": "vault/concept-rewrites/hypervascular-liver-tumor-mr.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 背景先決定鑑別起點",
+    "2. 先讀清這份舊版技術條件",
+    "3. Hemangioma：T2 與血池填充一起看",
+    "4. FNH：動脈期亮、後續回到接近肝臟",
+    "5. Adenoma：脂肪、出血與強化異質性",
+    "6. HCC：把強化、脂肪與背景放在一起",
+    "7. NRH：多顆相近小結節與血流背景",
+    "8. 富血管轉移：多發病灶也要追蹤後續行為",
+    "9. 最後檢查兩個會打破簡單口訣的情境",
+    "原考點與覆核範圍"
+  ]
+}

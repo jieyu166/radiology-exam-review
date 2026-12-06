@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root208-2",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "liver-living-donor-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "96cce6972bef8fa4592f31cfa380740386e7404a21322842e34771847dade6f9",
+      "draft_bytes": 5223,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-peritoneal-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "99ff83d4ac7b306e8798d92a2b6f88cd8d7d76b419350fef3893314eefe14e43",
+      "draft_bytes": 5258,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "liver-transplant-doppler",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "373b35c7e307a3da4a4eb2218beabbf3aef0ea2c29e9ab343bdce54a7d07ade9",
+      "draft_bytes": 5145,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "liver-ultrasound-findings",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "867e7b62826c6bc63dc41f2a425a50df90ec6945cd282bafee3a751d2d07adcc",
+      "draft_bytes": 5505,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "lower-gi-bleeding-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9d5bfbcab2f664f1ce9b6f394700f981d092e9dc4673e9835db1f43ae86fb426",
+      "draft_bytes": 3124,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "male-breast-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "41ef6f6e991955694d664cb76b76d1c85a939614c328eceabc035d5f4fea8fdb",
+      "draft_bytes": 7293,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "male-urethra-anatomy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "15fe1d2e3626f90fae9cfcdf43762c38b14331b931fc6cfc4856670797260a54",
+      "draft_bytes": 4391,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mammographic-signs-malignancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "76f3f8a830ad2fccdbcf68251b4b9082488a2d8913b578e4ed8fc8b28cf0853a",
+      "draft_bytes": 5346,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mammography-artifact",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "5d557621c7ebc00b01ad0ccbcf00ecf91713fd39b09381dfd5ed67f22a8762c6",
+      "draft_bytes": 3225,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mammography-dose-limits",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ca3d9f159e21b54e0c33cc29bde96dc2cff8b6a38f566a764970f9c26eed481f",
+      "draft_bytes": 2630,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mammography-dose-reduction-techniques",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "31a551f4cb3a71e1937524d40dda45731146619bac12024208c013d5dbbcd6c7",
+      "draft_bytes": 2898,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mammography-medical-audit-ppv",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef58166a42d5a23318f0b3aa3aa3f95da81517de783ab9b88bb608ed87cbe0c2",
+      "draft_bytes": 7331,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 6
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

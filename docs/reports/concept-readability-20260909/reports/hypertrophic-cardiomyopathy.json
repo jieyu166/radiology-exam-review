@@ -1,0 +1,49 @@
+{
+  "id": "hypertrophic-cardiomyopathy",
+  "source_sha256": "45a12c0e9c93ce35cb88c26c1e985f7678208407d492e9966c54bcba48a7eaa5",
+  "draft": "vault/concept-rewrites/hypertrophic-cardiomyopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "hypertrophic-cardiomyopathy",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "診斷量測・LVOT・SCD・處置（整理自醫師 [[HCM]] 筆記）[^2]",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "原參考來源後臨床區逐字保留，主體第二及四步重整"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "全部形態及數字、血流公式、兒童閾值、少見後葉SAM完整保留，風險另標歷史。"
+  ],
+  "uncertainties": [
+    "原LVOT>30、壁>30與常用邊界、Class I/II究竟風險分類或介入推薦、LGE非established均需逐版核對；年輕運動員排名、形態60–70/42/2及HCM crypts<5%不可普遍化。",
+    "Apical年事件10%、1/3嚴重併發及>5%LGE需原族群/事件定義；舊PDF與HCM筆記連結按原稿保留，不下載補檔。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

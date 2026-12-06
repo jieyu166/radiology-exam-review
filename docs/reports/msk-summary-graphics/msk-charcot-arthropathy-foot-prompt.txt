@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Charcot foot｜神經病變性關節病
+Print these exact fact sentences with their qualifiers:
+周邊神經病變背景；常涉及足部多個關節
+早期 MRI：關節周圍骨髓水腫，X 光可正常
+進展可見碎裂、半脫位與足弓塌陷
+潰瘍或竇道連到異常骨：留意合併 osteomyelitis
+Composition: Four local schematic cards. Multi-joint midfoot highlight on simplified block-bone layout; two adjacent small bones red edema near joint not entire arbitrary foot; lateral low arch with fragmented midfoot as a clear simple schematic; close-up skin ulcer with sinus tract reaching cortex and marrow, arrows track connectivity. No pseudo MRI and no absolute discrimination infection versus noninfection.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

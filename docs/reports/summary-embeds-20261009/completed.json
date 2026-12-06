@@ -1,0 +1,2718 @@
+{
+  "summary": {
+    "changed_concepts": 338,
+    "unique_local_images_validated": 298,
+    "existing_bowel_image_preserved": true,
+    "all_body_preserved": true,
+    "local_links": "passed",
+    "ABPA": "v2",
+    "status": "needs-physician-review",
+    "publication": "not-uploaded-not-deployed"
+  },
+  "changes": [
+    {
+      "concept": "concepts/acaos",
+      "brief": "summary-graphics/briefs/remaining-transfer-acaos",
+      "image": "summary-graphics/images/remaining-transfer-acaos-v1.png",
+      "before_sha256": "4f24eb051716cfdf96ba4a87f807ed87c55a64bd0096451c3ba9f3e3cdf2486c",
+      "after_sha256": "8c31cb7e8880db6ab35fcec176a28bacc2ee304406eb5cbd3eec934fae34ec0d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/accessory-breast-tissue",
+      "brief": "summary-graphics/briefs/remaining-bph-accessory-breast-tissue",
+      "image": "summary-graphics/images/remaining-bph-accessory-breast-tissue-v1.png",
+      "before_sha256": "f51b237169afdddee1266927654ebd31f33255d11aa2ab92b5317f484821ae3e",
+      "after_sha256": "7a31ae219c4d4e7367a50650501b938afb62dfe8b8d08517050b9f43921b3c2f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/accessory-cardiac-bronchus",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-bronchus",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png",
+      "before_sha256": "c06c966913ea099b4c9d3fa2b3edb68768e6e724694c927ce8540a7fbb54906c",
+      "after_sha256": "978e3f129e879bc4e16259b7b6edd08069fd94336ffa6b1f7431d10ba3eafaa7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/acute-aortic-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-aortic-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-acute-aortic-syndrome-v1.png",
+      "before_sha256": "5f84f8e68ef25920036751b57cd64b71ce692dad69d9725cbeae3b36ae97892d",
+      "after_sha256": "0f1eb894a8a57625ff181efbdcaf86636bc06a838b04c74e9e85733cd6f44a69",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/acute-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-interstitial-pneumonia",
+      "image": "summary-graphics/images/remaining-chcv-acute-interstitial-pneumonia-v1.png",
+      "before_sha256": "c93eeafd5930c0678598ccd5179a10bf64553dc43bf97b39bc6455435165a0e9",
+      "after_sha256": "8353ac8f06a7d79ef6a8a270c9d9f65cd87c7c59b01c762fa39d167bdbbf054d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/acute-papillary-muscle-rupture",
+      "brief": "summary-graphics/briefs/remaining-transfer-acute-papillary-muscle-rupture",
+      "image": "summary-graphics/images/remaining-transfer-acute-papillary-muscle-rupture-v2.png",
+      "before_sha256": "8c00fc9060117aaf992134257239b4e9ae5753c11ce8ba490b1c0e0902a6fbfb",
+      "after_sha256": "ca685a37c446326dc4b7a4b28a2852f8d9875573486d4ba3eabfb14d8e538806",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/acute-pe-ct-severity",
+      "brief": "summary-graphics/briefs/remaining-chcv-acute-pe-ct-severity",
+      "image": "summary-graphics/images/remaining-chcv-acute-pe-ct-severity-v1.png",
+      "before_sha256": "74763631b1c9a1fef2aecd36a50ceff139894fd7aa30ab8d4b9bb0d9f307df3b",
+      "after_sha256": "fce0206afd939017e5bd408c905ba8c5d231bda08f9709536b5e22b9a82a0b0f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/air-bronchogram",
+      "brief": "summary-graphics/briefs/remaining-chcv-air-bronchogram",
+      "image": "summary-graphics/images/remaining-chcv-air-bronchogram-v1.png",
+      "before_sha256": "f70a4f28e7145fadd73525dbe076587cada908a648966262a8894c4a8150d59f",
+      "after_sha256": "cdadbe82321af942197501685b0c4c21923f2f5b89b2e13f26c28f865323b953",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/air-trapping",
+      "brief": "summary-graphics/briefs/remaining-chcv-mosaic-attenuation",
+      "image": "summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png",
+      "before_sha256": "b102a70e53e1e093b4bee3c60de3f3719223580f326c8c861b0fc2fe7a31a161",
+      "after_sha256": "eeeb5cbba4383c95d58f24cd3abcaa8de34cf936a67330209e1fde5973810a8c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/alara-principle",
+      "brief": "summary-graphics/briefs/remaining-other-alara-principle",
+      "image": "summary-graphics/images/remaining-other-alara-principle-v1.png",
+      "before_sha256": "9d3994e24f548cfa142cfaeb7fbf648a527c60f91e287e030f224cdc973ac214",
+      "after_sha256": "40a7e560a06525e26e47e205adb5467e22f2fbe40d2ed5909febb8ddb59b6d1a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/alcapa-bland-white-garland",
+      "brief": "summary-graphics/briefs/remaining-transfer-alcapa-bland-white-garland",
+      "image": "summary-graphics/images/remaining-transfer-alcapa-bland-white-garland-v1.png",
+      "before_sha256": "7e3c16f990529c30ddb3ba8b61ba4f94f101878e32653c0f8ccf7038dd71e2c0",
+      "after_sha256": "db1633b9075b1bd06225104b3b26986cf31af667028dee40dd203ba2bd91bcf0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/allergic-bronchopulmonary-aspergillosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-allergic-bronchopulmonary-aspergillosis",
+      "image": "summary-graphics/images/remaining-chcv-allergic-bronchopulmonary-aspergillosis-v2.png",
+      "before_sha256": "cf8375c4fa05e0e1101707b1d2033ceb4230fef148262dd352ed6190a23c4ab7",
+      "after_sha256": "cc98edfd3defee2b6ff282375f4b9dc038cda32be802c21872f7bd4b5ebb57e6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ameloblastoma",
+      "brief": "summary-graphics/briefs/remaining-bph-ameloblastoma",
+      "image": "summary-graphics/images/remaining-bph-ameloblastoma-v1.png",
+      "before_sha256": "35acbb17a9271ac277255bf145eb1732701c5144430e2552ba68647b4371d188",
+      "after_sha256": "2669c7af02300ffc18293cdab52491af1c5bc1f047b1ad2fb225eb96a80e63cc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/angiography-standing-wave",
+      "brief": "summary-graphics/briefs/remaining-other-angiography-standing-wave",
+      "image": "summary-graphics/images/remaining-other-angiography-standing-wave-v1.png",
+      "before_sha256": "ba98c1967ecb769393e8b56614142a01813f7f612573ac039ffaf9b9eeb370ad",
+      "after_sha256": "ffec8e596111a111be667f4d840e713223856345d76f6adfffb1a471c00170da",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/annuloaortic-ectasia",
+      "brief": "summary-graphics/briefs/remaining-transfer-annuloaortic-ectasia",
+      "image": "summary-graphics/images/remaining-transfer-annuloaortic-ectasia-v1.png",
+      "before_sha256": "65e2557ed036d5f443602cb97ef207b6d4bc120af5a88722e846c85b06dcf794",
+      "after_sha256": "a323ce4f9f88e6d399430b7749762ed06e43665d0df1f52603de8981fb4c3ee5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/anomalous-pulmonary-venous-return",
+      "brief": "summary-graphics/briefs/remaining-transfer-anomalous-pulmonary-venous-return",
+      "image": "summary-graphics/images/remaining-transfer-anomalous-pulmonary-venous-return-v1.png",
+      "before_sha256": "299c2dfb47ba82d947a0bb9306df20b41265ad444ec9ee617885743db0594e7c",
+      "after_sha256": "8e636d53081a46908504131ea648af79b7e8c55526440c2e757463c0711b89c7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/anterior-mediastinal-masses",
+      "brief": "summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses",
+      "image": "summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png",
+      "before_sha256": "082cc06b5efa1ef9855a86bcfba7fc4a1d873748bb1a122f9b7ea37f6ca20180",
+      "after_sha256": "be8ba42d98733d7fa774a960952649dbe7ebb859e4bd4d696ec2ec88d66b1e3d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/anterior-mediastinum-masses",
+      "brief": "summary-graphics/briefs/remaining-chcv-anterior-mediastinal-masses",
+      "image": "summary-graphics/images/remaining-chcv-anterior-mediastinal-masses-v1.png",
+      "before_sha256": "531fe937c0ab04420649a383209ade348b5afacf7a7ee8931e06d1d4e2e0a653",
+      "after_sha256": "4576fe3b3e625a3e93e6b79eb82c4db98c140a02c3cae5a557ba07ba44c2b56c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-aneurysm-rupture",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-aneurysm-rupture",
+      "image": "summary-graphics/images/remaining-transfer-aortic-aneurysm-rupture-v1.png",
+      "before_sha256": "acbca56a16979d67b82bf2edd6f1867ea1a07535aa7f4091cecc05f74eae7259",
+      "after_sha256": "02a09d9579628143f4cbe8c9fede8a4b447beca12f06baa7f6770cd9f8a6444c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-coarctation",
+      "brief": "summary-graphics/briefs/remaining-bph-aortic-coarctation",
+      "image": "summary-graphics/images/remaining-bph-aortic-coarctation-v1.png",
+      "before_sha256": "77436044445b92f828680a2b989a1dd48e4247dca51a30925caeb08633fbb46f",
+      "after_sha256": "642a000634eb33b6aa01b93c0789d798ff621cc583c12575f7bd8d765fdd50b5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-dissection",
+      "brief": "summary-graphics/briefs/remaining-chcv-aortic-dissection",
+      "image": "summary-graphics/images/remaining-chcv-aortic-dissection-v1.png",
+      "before_sha256": "146124854091fcb6558c94601e2d084cd4f1e3bed6ad345368eee3501e6dba6d",
+      "after_sha256": "d82cfd7e2f1dd6c4ebfec174f6eea916bdb27e38aad212ea607ab80fa0cb94fc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-intramural-hematoma-ibp",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-intramural-hematoma-ibp",
+      "image": "summary-graphics/images/remaining-transfer-aortic-intramural-hematoma-ibp-v1.png",
+      "before_sha256": "48b3373e5b4216929b983d633ce45bee5ad060ed2355de2b7903e1aea827e97c",
+      "after_sha256": "e64a641a69696673ac9025745e7b3e7980edcdbe130be467ffd9be802c5b0f4d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-nipple",
+      "brief": "summary-graphics/briefs/remaining-root2-aortic-nipple",
+      "image": "summary-graphics/images/remaining-root2-aortic-nipple-v1.png",
+      "before_sha256": "95710a640353c52953175825a4fa451997d9c0aee01166fd1ffb17c4d8b0bca4",
+      "after_sha256": "27d4c99f182074c3c38eb1999e47d40f9bfc1243f7a64963ddf23a99a1503f8d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/aortic-stenosis",
+      "brief": "summary-graphics/briefs/remaining-transfer-aortic-stenosis",
+      "image": "summary-graphics/images/remaining-transfer-aortic-stenosis-v2.png",
+      "before_sha256": "3a92b0c7e7122a86e430784dce7818708ea13fc3907e4e47f437239ea0ab99b1",
+      "after_sha256": "e43553c34b9bb5524f76424d814264e4dc8580ee8532fd5c925b1c92190362a4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ards-pulmonary-edema-differential",
+      "brief": "summary-graphics/briefs/remaining-chcv-ards-pulmonary-edema-differential",
+      "image": "summary-graphics/images/remaining-chcv-ards-pulmonary-edema-differential-v1.png",
+      "before_sha256": "89a988f6a9b27699c93fdd1354fc1d6f09a1862c7d3280cf0d920f0fe8303da6",
+      "after_sha256": "4325fa687473660fbbc7a32ce1c63584c10c9298cc28e973cef85f4f332c35bb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/arrhythmogenic-rv-dysplasia",
+      "brief": "summary-graphics/briefs/remaining-transfer-arrhythmogenic-rv-dysplasia",
+      "image": "summary-graphics/images/remaining-transfer-arrhythmogenic-rv-dysplasia-v1.png",
+      "before_sha256": "96e5cd49b58dbbe7b1d1b6285b88cbd019cca79c01bd2d559db31a9807d48389",
+      "after_sha256": "a400002c60af858314e2b09485e5363275615d609e93d9ccf51396b9a42adb36",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ascending-aortic-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-ascending-aortic-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-ascending-aortic-aneurysm-v1.png",
+      "before_sha256": "1961652c68c999d9cec8a2ebc25c134771680377895b1242342e6e91a748b118",
+      "after_sha256": "c7a800d2de381bed0d63b9b55fc6c701e7e9ea232cede419444472e8327ed0b3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/axillary-lymph-node-levels",
+      "brief": "summary-graphics/briefs/remaining-bph-axillary-lymph-node-levels",
+      "image": "summary-graphics/images/remaining-bph-axillary-lymph-node-levels-v1.png",
+      "before_sha256": "195f98278de357148900997dd42548372226bbeed6565ee97acf34598ea8c0a6",
+      "after_sha256": "4256fbf737fb8793024ca330af7218dcaf70e64ac04c1c99fd36f7fe53afa23f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/axillary-web-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-axillary-web-syndrome",
+      "image": "summary-graphics/images/remaining-bph-axillary-web-syndrome-v1.png",
+      "before_sha256": "f6b65a028a02cefddf7172ad567ef46957617c64ab425a9fe82afb848bd86a8d",
+      "after_sha256": "3b50d7cd053b0704bec593be28420886325e2131750fa4a949e53e414cea51b2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/balloon-catheter-compliance",
+      "brief": "summary-graphics/briefs/remaining-other-balloon-catheter-compliance",
+      "image": "summary-graphics/images/remaining-other-balloon-catheter-compliance-v1.png",
+      "before_sha256": "44b9c0f0fee0f05a217c3c787a07a07ae2fc3cf3f8edf81b288514fc5d550382",
+      "after_sha256": "9dd58f1527a3d2c0b39e4eb605a0afe8bbc8a8a60cb67d0cc0fad92601dd8f85",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/behcet-disease-neuro",
+      "brief": "summary-graphics/briefs/remaining-nma-behcet-disease-neuro",
+      "image": "summary-graphics/images/remaining-nma-behcet-disease-neuro-v1.png",
+      "before_sha256": "1cdbd9e855605720ec9dc62f1cc66d43a3202a829300a3dc831a87c3910c59cc",
+      "after_sha256": "833103c6e9edb30f4a18e9d9e8ba6c23c7ff88ca708dd753dc78eebd2a8a7bcb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/biliary-tree-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-biliary-tree-ultrasound",
+      "image": "summary-graphics/images/remaining-other-biliary-tree-ultrasound-v1.png",
+      "before_sha256": "b9fd4ac87523e7c8938c56fbccc34121744d03b94c8a0a06bf18fad3b1c5e512",
+      "after_sha256": "f66888dc4971938c9dac02c0a243259f80f8e1243168787f8276e50895ec908f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/boerhaave-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-boerhaave-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-boerhaave-syndrome-v1.png",
+      "before_sha256": "7fd066bfcc6e62217d86b97b5382d770c3ffb8fc711a12ecff9b7dfd10a65a23",
+      "after_sha256": "7debfe77f34e84d48dce648e67e8ad7829d2f3599ce6b60d3217636e25034f7c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/branchial-cleft-cyst",
+      "brief": "summary-graphics/briefs/remaining-bph-branchial-cleft-cyst",
+      "image": "summary-graphics/images/remaining-bph-branchial-cleft-cyst-v1.png",
+      "before_sha256": "2cf43d8ab03d8f76a6d35b7baf7a36e46d5767995c88fd022544c68d788b770f",
+      "after_sha256": "ebd0f1d82115c21377cb2bc04da116c2712420937f2713d19e1df8bd38aa61b2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-bpe",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-bpe",
+      "image": "summary-graphics/images/remaining-bph-breast-bpe-v1.png",
+      "before_sha256": "c3cce0dd494c90fcfe2f843452b506b2e6f783bb4e45e1854b851830c61e4914",
+      "after_sha256": "7f11fd154c24423d87dc9c0a1774cd768e0da89f564feea7c3f52fbb89124e42",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-cystic-lesions",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-cystic-lesions",
+      "image": "summary-graphics/images/remaining-bph-breast-cystic-lesions-v1.png",
+      "before_sha256": "fbec52a14303ab473a1de16682e5ee560f7cb271816879c6db46ab76a1094ab0",
+      "after_sha256": "5bdc649ae20fb502877d06d160e57468179233866c6393b39074eeeffa33255b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-dcis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-dcis",
+      "image": "summary-graphics/images/remaining-bph-breast-dcis-v1.png",
+      "before_sha256": "100436f33e652a5b236ca60517bea13df1c1a44dfa6ca562b1465dff002f7294",
+      "after_sha256": "be9556afbb4986df0aad34244bd8d6b51c62d8f762fa6fbbd6f1ce47d9a0aa77",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-fibromatosis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-fibromatosis",
+      "image": "summary-graphics/images/remaining-bph-breast-fibromatosis-v1.png",
+      "before_sha256": "7ea63ec043a573061cb81c2b806d0ee57cf5dbe4bbfb62b4ea82a982e1275f80",
+      "after_sha256": "db35844b3f9b6baa66c7f2ea54e561da111102bcb62b60b0be1b38651cd64c53",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-hamartoma",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-hamartoma",
+      "image": "summary-graphics/images/remaining-bph-breast-hamartoma-v1.png",
+      "before_sha256": "24c3f95d914e1ba0438c4dc408ee085e59646e784c9e02ea2b1afdd57af5d848",
+      "after_sha256": "638276ad57237b61e183c8f220b0cd42d05976f53eac28e8792ff06f5da34875",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-implant-rupture",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-implant-rupture",
+      "image": "summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png",
+      "before_sha256": "366e3bda2f915aa9dfc0313fb00a0121df8422a1fc61d06b427f091ec1d4ba9d",
+      "after_sha256": "65a05aaffe55493c1571093ac5f2e10a32a0fee6e8ca00411c880e0a61e29528",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-implant-rupture-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-implant-rupture",
+      "image": "summary-graphics/images/remaining-bph-breast-implant-rupture-v1.png",
+      "before_sha256": "19e14b09baefe09f72155f1bdb20d086e22245c825bb48b665482708b0bdfaa1",
+      "after_sha256": "0503d5a75b06d2b0a4c7b57b4ebf1d201a637d3d9a8b4b606724cb57e4732dd7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-mastitis-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mastitis-abscess",
+      "image": "summary-graphics/images/remaining-bph-breast-mastitis-abscess-v1.png",
+      "before_sha256": "44e4cf74fd962e36554ec146d568626598ebd054382b7f29fbb73e264d504ec2",
+      "after_sha256": "5c45f0168e3cccfe7ac5657c7e4ea6b22c22d82957bce37c148d860d441a763f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-mri-bpe",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-bpe",
+      "image": "summary-graphics/images/remaining-bph-breast-bpe-v1.png",
+      "before_sha256": "aa94703405c8b01e5e4476f31188d32f6714e055412168492550a617d24331ea",
+      "after_sha256": "259b5dceb5ecbf82788fec46f8caacb66a50d057641cf1df1b0e78639669073b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-mri-kinetics",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mri-kinetics",
+      "image": "summary-graphics/images/remaining-bph-breast-mri-kinetics-v1.png",
+      "before_sha256": "6fa5db55b76841d352cf5ecac8188f62bb2de399aaaedec69c2ae26e64f73621",
+      "after_sha256": "b3f568aa30b1590c04c3c1843cf50a0af0b20cac2f52d7662214b0902594fa1f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-mri-mass-morphology",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-mri-mass-morphology",
+      "image": "summary-graphics/images/remaining-bph-breast-mri-mass-morphology-v1.png",
+      "before_sha256": "1bdae823ea5e9d5ebd1459c4af2bcee8b45cf9f9ad6d860946201fdcab8d259f",
+      "after_sha256": "04ca105943627b33d417d9ae9a989b6b0bd493bb8556e14db2191cf384a9b0af",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-sarcoidosis",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-sarcoidosis",
+      "image": "summary-graphics/images/remaining-bph-breast-sarcoidosis-v1.png",
+      "before_sha256": "b0e66179861b202c81893a2e50db16eaabbbf4bbb49354cb4b1c3c2137009552",
+      "after_sha256": "707800e7422a808ac33c8b62740b4376bce1237ad90fcd78f724a562a20b265e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-spiculated-mass",
+      "brief": "summary-graphics/briefs/remaining-bph-breast-spiculated-mass",
+      "image": "summary-graphics/images/remaining-bph-breast-spiculated-mass-v1.png",
+      "before_sha256": "e737f3f178131b6f62227f6c3e7f7841118f6698914cb0fd391d10ef8fcaee35",
+      "after_sha256": "f685f6d43c8b7d52da0a5e7590fa1c69332fe26113869812aa8b940402849571",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/breast-tissue-echogenicity",
+      "brief": "summary-graphics/briefs/remaining-other-breast-tissue-echogenicity",
+      "image": "summary-graphics/images/remaining-other-breast-tissue-echogenicity-v1.png",
+      "before_sha256": "5c2ba90d116b5feea980c9a57baa29305e302aeed16c0d9540832da034c9883c",
+      "after_sha256": "e03493b8b539c1e85d59ccb67b3820c760fa16384049953186bc97904b034ce3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/bronchial-atresia",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchial-atresia",
+      "image": "summary-graphics/images/remaining-chcv-bronchial-atresia-v1.png",
+      "before_sha256": "55d6fd3120dc6096ff6d50dc451c221b6abc6156bbffea74c608bb3d41df437e",
+      "after_sha256": "5d17c3252de04c1ab6e9163cb9411918d22dc54dd33e96c923cf45e3958d8947",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/bronchiectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiectasis",
+      "image": "summary-graphics/images/remaining-chcv-bronchiectasis-v1.png",
+      "before_sha256": "b5d6c518143a26e19976818b810bed9b42a462b0b1329585db5033364a035f6a",
+      "after_sha256": "4920fe8d46d006decbea310e8050e911a399fce09428556831d607e6828f6efb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/bronchiolitis-classification",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png",
+      "before_sha256": "8d8eb4b36036595821d123c18caa48e25e1a2af22b51c90be78e508e4033d8d9",
+      "after_sha256": "0710bf2d664d0aaec409a4b035d9f92cbb951b8200ae14b70a99b919b785f22d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/bronchiolitis-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png",
+      "before_sha256": "75f7e574d954f00035a07b07aa70504ccf499a124c3b1d6cda056d70ecfa3e77",
+      "after_sha256": "3384059867b4973f13f91691e350da0af23f694f8783069bc8d62bee4f7c241e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/buerger-disease",
+      "brief": "summary-graphics/briefs/remaining-transfer-buerger-disease",
+      "image": "summary-graphics/images/remaining-transfer-buerger-disease-v1.png",
+      "before_sha256": "56ad8dafb93df216b636d9d1a454762205d5c36587dbff9907a8d859b7125719",
+      "after_sha256": "b4676e63b46fc6abd6944b726526179534d0643f3d7c7096ceec788eb00ef8f5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/calcified-pulmonary-metastases",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png",
+      "before_sha256": "3fd40cd057b4cf21ac2263ffc8c06d2c121273cd514a2ff12c7950011d2421c1",
+      "after_sha256": "05be2bd0cb80085cf183255cdf754527bb87d3e748a61632eb0fa86ef7ccbfd4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-amyloidosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-amyloidosis",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-amyloidosis-v1.png",
+      "before_sha256": "63491f84219e726644a1574c2dda95c50439cfa5c9563443aa0fc5a824db0a9b",
+      "after_sha256": "ceb2b980a8707702f2638e56abde3683922c3efbcd00350524b2308657e11a7c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-mediastinal-contours-cxr",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png",
+      "before_sha256": "c87c6b8a954ba10b5abe45512b090a67aa669ce8870c3e665b88ec8a64945952",
+      "after_sha256": "5760ee40000222b6df15859da58c65c6720de36a9493f4263569d335bb6f4824",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-mri-delayed-enhancement",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-lge",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png",
+      "before_sha256": "c24c09cda87d643e54af1ba1b3aea1827e59c50da4f6b65596ed12c312d83d3c",
+      "after_sha256": "a86df45463a1182065a24cfae784c036fdbd3e5af57b8e86152e77f29568c43b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-mri-iron-overload",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-iron-overload",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-iron-overload-v1.png",
+      "before_sha256": "635e8d79018b709c5f8f126908a33803a5edf90b281414d6856baa2cca1eceb9",
+      "after_sha256": "a252f1ded113802a5b60c26f9f0e37746a4d376bbffd98379231339a9ababe6d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-mri-lge",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mri-lge",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mri-lge-v1.png",
+      "before_sha256": "2fa6f76b1fb292de4dbb2e554d3661f3ce5e09bc7412fa7a5e280db0567bd181",
+      "after_sha256": "cad40ea92118b63a8830a80155ac41f741aad0a7e4fa9ba2fb9b273f5317a5c6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-tamponade",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-tamponade",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-tamponade-v1.png",
+      "before_sha256": "01e715f772ab0e6db6c0a86b3490cbb6241f8502083e0dfa13ace117e6b4352d",
+      "after_sha256": "144bfbcbaf6c6811242e207dec2cfeb005199c1126d7bd1244514976ae7e830d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-thrombus",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-thrombus",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-thrombus-v1.png",
+      "before_sha256": "942c0fddfc940d6aaa1ccd0e0f5226fcead0f45366727c0a57f039da1b445778",
+      "after_sha256": "ee5edc454706817d52e38e38215dc0adf47451b8e9a108022a62ac968bc36373",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cardiac-tumors",
+      "brief": "summary-graphics/briefs/remaining-transfer-cardiac-tumors",
+      "image": "summary-graphics/images/remaining-transfer-cardiac-tumors-v1.png",
+      "before_sha256": "6b6e5ef60342de5db2ba6285cfaab38af0989795d5214694d767248f1f7eadfa",
+      "after_sha256": "b1828b28759a18806870d561820f83010296ab0f0907aad6be50f7385b429a92",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cavernous-sinus-schwannoma",
+      "brief": "summary-graphics/briefs/remaining-nma-cavernous-sinus-schwannoma",
+      "image": "summary-graphics/images/remaining-nma-cavernous-sinus-schwannoma-v1.png",
+      "before_sha256": "3732f44ad3f8df229fb4aebdbed09ce7434147cd5e2cd05ba2fa93559db8d9dd",
+      "after_sha256": "4e8637137962c6b5519ab190d1ad481ce1bc716ea66360b726a26c73c98491f1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cavitary-lung-lesions",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png",
+      "before_sha256": "7a025f885212bf95f69e166f1141f8824f97ab9c52794a8142d3a83b7b3ed357",
+      "after_sha256": "cb06aaab612dab7798b7f8f292730e2681e8bba459d26af83cdc546868601221",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cavitary-lung-nodule",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png",
+      "before_sha256": "01fda5d751b32f10f4c2ce9d391a82b0208029c4b27e98599ad6ef6bde1312f3",
+      "after_sha256": "6c30c020f3a8dd9aacaf7e52d788042582570c2f40442077895edd639dd478ac",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cavitating-lung-nodule",
+      "brief": "summary-graphics/briefs/remaining-chcv-cavitary-lung-lesions",
+      "image": "summary-graphics/images/remaining-chcv-cavitary-lung-lesions-v1.png",
+      "before_sha256": "7cc84a765fcf52fb475b7214940d06eafb1cca93d28ec6ab2960e425b86d5ec4",
+      "after_sha256": "9fce50c6337573c6631036bf3327eadd79ecb19eaeeca2140a33b8628dba4622",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cbct-vs-mdct",
+      "brief": "summary-graphics/briefs/remaining-other-cbct-vs-mdct",
+      "image": "summary-graphics/images/remaining-other-cbct-vs-mdct-v1.png",
+      "before_sha256": "796dd7f886d12bf60f276eeb252174319867a673359a0110b4e78387b18426b3",
+      "after_sha256": "7713e1dff6d49c72a6d8ec60b7e13e5b45b028ef9116a60da3c7b0d136d0f6a5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ccam",
+      "brief": "summary-graphics/briefs/remaining-bph-ccam",
+      "image": "summary-graphics/images/remaining-bph-ccam-v1.png",
+      "before_sha256": "5de7536832af6d3c43cb68b209a9e7b064f874d4daa266b472346c7fb5cf34d5",
+      "after_sha256": "fb952e1a5f4b9900d602da70a42e35ff23d49323164b9390932cf31297079365",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cerebral-infarction-evolution",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging",
+      "image": "summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png",
+      "before_sha256": "e761201c0b0177a840724a517f07d982adfa4760c78ca155932d2e1547a9eb50",
+      "after_sha256": "01ae76bc2d3873b7d8852a979128167679459e5d8e7c09c9322cce00b00a1854",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cerebral-infarction-fogging",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-infarction-fogging",
+      "image": "summary-graphics/images/remaining-nma-cerebral-infarction-fogging-v1.png",
+      "before_sha256": "b3cd85a97efc98ae50368a4ea2772d996cfd515b2b2f003b3e5ff940b03b7a5e",
+      "after_sha256": "971646bafc03929208a6128efb595ddc2f818686169ab48d8da867d1b894f126",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cerebral-pseudoaneurysm",
+      "brief": "summary-graphics/briefs/remaining-nma-cerebral-pseudoaneurysm",
+      "image": "summary-graphics/images/remaining-nma-cerebral-pseudoaneurysm-v1.png",
+      "before_sha256": "29a7d4ec4f0b4c3303152ab14b78c4bca65cc705d80f96d0e405904406ff83c2",
+      "after_sha256": "f01bac8512a2e6158ee824b859484905128fc5ade1ad87a08d37d577613c61d5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cerebral-venous-thrombosis-mri",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png",
+      "before_sha256": "79768f9e0807557f152e1b80999f82c9727b0636041ce8c0e0a38dca573e0205",
+      "after_sha256": "e9bdd829b27b75f97f1b0862aac2baf29cfc08c3bff6fa9d3f45e14a8e914ce5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ceus-microbubble-agents",
+      "brief": "summary-graphics/briefs/remaining-other-ceus-microbubble-agents",
+      "image": "summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png",
+      "before_sha256": "7678b08326e1fd0b3d5cc344ed3294a5e2800ecace5f02b1fe54082bbdd080f1",
+      "after_sha256": "6655feb8d3b72441370911a38bdd5a0645cd0b24d5e9ff6abf88afd1dec586d8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/characteristic-xray-physics",
+      "brief": "summary-graphics/briefs/remaining-other-characteristic-xray-physics",
+      "image": "summary-graphics/images/remaining-other-characteristic-xray-physics-v1.png",
+      "before_sha256": "ba6688530aae42a89cdf88bafbebed6bded46f34eafdbdede6606d2fd061e353",
+      "after_sha256": "7bff64fee14709084d72904f1e49c738b98fa2e709f93ec6a0a51f43e3cdc038",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cholelithiasis-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-cholelithiasis-ultrasound",
+      "image": "summary-graphics/images/remaining-other-cholelithiasis-ultrasound-v1.png",
+      "before_sha256": "03483cd742165d8db1dad8af1d03cbee090c0b70aeac2ceb67cd554b98edb476",
+      "after_sha256": "67591023f72bf8df47edf860bbc92b222e2a6f7f1dd118731d01b59cc672396f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/chronic-pulmonary-thromboembolism",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png",
+      "before_sha256": "7234eb8f64e7e555f6ba4c8b56d5dbb1fa187c3222163bd494583557ce9cba64",
+      "after_sha256": "c004fd42196057d90c0652c0c44f97b0a1d40eb96e2ae99c01efe8536972b8ee",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/chronic-venous-insufficiency",
+      "brief": "summary-graphics/briefs/remaining-transfer-chronic-venous-insufficiency",
+      "image": "summary-graphics/images/remaining-transfer-chronic-venous-insufficiency-v1.png",
+      "before_sha256": "ffc176636012af3569a7696c284b2f67d840db535b0d79f428e32b10ff4af950",
+      "after_sha256": "0624dfa86250168fe6d7c5e4773437cb5f10a96accb4b6ca48295072180c3ee6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/closed-loop-obstruction",
+      "brief": "summary-graphics/briefs/remaining-nma-closed-loop-obstruction",
+      "image": "summary-graphics/images/remaining-nma-closed-loop-obstruction-v1.png",
+      "before_sha256": "d5752480e5c01220827fa746ed12caca73f422246275b111586148d62ac5056f",
+      "after_sha256": "646f38da04770f5313a638f157f35efd42e66c09185a33dd9128d321693538e7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/colloid-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-colloid-cyst",
+      "image": "summary-graphics/images/remaining-nma-colloid-cyst-v1.png",
+      "before_sha256": "c02e269909995094cff6aa650857a3f746a156b079ac2945c10fdb5b26be533d",
+      "after_sha256": "b98710a5c5c3f70a52b1906739276582efe76bc07e97c42a435f7cc254c4edca",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/color-vs-power-doppler",
+      "brief": "summary-graphics/briefs/remaining-other-color-vs-power-doppler",
+      "image": "summary-graphics/images/remaining-other-color-vs-power-doppler-v1.png",
+      "before_sha256": "cf6a5dcd7e1c4c10ee35d22b228b0671daf890ff25dd3ee729b9efe1edbeab3c",
+      "after_sha256": "31b024fd19a467254d8623d4f7b54046ce448fd0dc130252b219c53542a461bb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/congenital-aural-atresia",
+      "brief": "summary-graphics/briefs/remaining-nma-congenital-aural-atresia",
+      "image": "summary-graphics/images/remaining-nma-congenital-aural-atresia-v1.png",
+      "before_sha256": "3c2295860e3f6b8be256e0166a6f5f8545a8f756818f0b07f3df593639bde36b",
+      "after_sha256": "c96d5d62cb81ed967c7a6fd382c3ae4df4e019d987e55952c290b8b237f40b7f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/congenital-diaphragmatic-hernia",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-diaphragmatic-hernia",
+      "image": "summary-graphics/images/remaining-bph-congenital-diaphragmatic-hernia-v1.png",
+      "before_sha256": "b06f40222e3dfb7277d640b302ac23176bf78c4c5ade354c175b0d34216464e1",
+      "after_sha256": "f72b85269f4fc1d610557c8e934506890ba3d4bd8a0469ec1a4289726d045d1c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/congenital-syphilis-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-syphilis-skeletal",
+      "image": "summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png",
+      "before_sha256": "044a9ce439850d38e9b208424e2816b42e2b31b0ae991defd4059fcca11be6ad",
+      "after_sha256": "b86d7c4ee05c46c4ffa0d666e97f7aa0f7d9e843dcfd3104f4f02916e8ec808e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/congenital-syphilis-skeletal",
+      "brief": "summary-graphics/briefs/remaining-bph-congenital-syphilis-skeletal",
+      "image": "summary-graphics/images/remaining-bph-congenital-syphilis-skeletal-v1.png",
+      "before_sha256": "118e0bf5347554beea0eea4bd73e36dcd778a4a7360d2b66e995aa6a4169bf5c",
+      "after_sha256": "1c86a29bf99d7ac03451896e3366a31db44a0bbb13499e7603cfe4f2ef5ed72b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/consolidation-vs-atelectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-consolidation-vs-atelectasis",
+      "image": "summary-graphics/images/remaining-chcv-consolidation-vs-atelectasis-v1.png",
+      "before_sha256": "5a10e4da6161b16fcc5579fba1fcec8cd9c0de84530fe8a6f26524d31a866c05",
+      "after_sha256": "cc6654222cf3f637e4956da51db7ea1334110aad9170d8adbe83ab8137c72e4d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cor-triatriatum",
+      "brief": "summary-graphics/briefs/remaining-transfer-cor-triatriatum",
+      "image": "summary-graphics/images/remaining-transfer-cor-triatriatum-v1.png",
+      "before_sha256": "7f53c6e465f8f5b566bc2c1ba49e61d90716dcaa263dc0b29ead0edb54022070",
+      "after_sha256": "335a911c895f1c707b73c8af1d7834d5f6e985138e33c8f5e7f7e8a4707182bc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/corona-mortis",
+      "brief": "summary-graphics/briefs/remaining-other-corona-mortis",
+      "image": "summary-graphics/images/remaining-other-corona-mortis-v1.png",
+      "before_sha256": "830f34907bf8f5edcb1011ed1b0f68f9afb48777d81e45969685c0ff73dc6d2f",
+      "after_sha256": "9d5ecb1b29d684fface16fed466fbb73b1ca1481c792af69ba14d56b398def5c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/coronary-allograft-vasculopathy",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-allograft-vasculopathy",
+      "image": "summary-graphics/images/remaining-transfer-coronary-allograft-vasculopathy-v1.png",
+      "before_sha256": "68521209160f303485e64d2d2003763cdbe2ef7b9cdee5b561ee0798034dab9b",
+      "after_sha256": "517535632d010c8e863c33363f9062fb050b65cf072dc767c4c47b3464423c18",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/coronary-artery-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-artery-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-coronary-artery-aneurysm-v1.png",
+      "before_sha256": "84a4c655ca3a321726547393491f4d9c71697fe39be3c584e80e57973fc90431",
+      "after_sha256": "bd7926467fe60bb23acd7dc0ca1d41b2b29ebc0a1dce07f99392d35698619693",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/coronary-av-fistula",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-fistula",
+      "image": "summary-graphics/images/remaining-transfer-coronary-fistula-v1.png",
+      "before_sha256": "1bd0a5e3362a8c971ac75c2752994e3ca8e1891ec2edf2e2a37bdf55008f33b4",
+      "after_sha256": "1d3253a1b8048ba620eb92da7859109f975a409dbd90fe26da0da3df95dd8978",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/coronary-fistula",
+      "brief": "summary-graphics/briefs/remaining-transfer-coronary-fistula",
+      "image": "summary-graphics/images/remaining-transfer-coronary-fistula-v1.png",
+      "before_sha256": "74ea92677631504f38d5b87b4d62236da29f9a1c385bf3abe8fab29b512cba9a",
+      "after_sha256": "1acccdc128273854bd2fb863b0e98dea6a90c2a44e0d0cb6abeb8a21dedfc91d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/covid19-chest-ct",
+      "brief": "summary-graphics/briefs/remaining-chcv-covid19-chest-ct",
+      "image": "summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png",
+      "before_sha256": "bab622e518e6dc8d733bf991c09729b2f8665627883ab13c1aa526a35bdc288b",
+      "after_sha256": "7b5f49e317eb7ba7278f2894c487b7f68c401f5f6869c06c849f5e406a9f19b2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cpam-congenital-pulmonary",
+      "brief": "summary-graphics/briefs/remaining-chcv-cpam-congenital-pulmonary",
+      "image": "summary-graphics/images/remaining-chcv-cpam-congenital-pulmonary-v1.png",
+      "before_sha256": "1235e4df4d37b543dfd92585ccbe11d3b4ac1111a44d1621aa87491101d84e8d",
+      "after_sha256": "76289c54901364a0dcca4c6162c11b46b38cdf6532c22cf73550903bc5104916",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cpfe-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-cpfe-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-cpfe-syndrome-v1.png",
+      "before_sha256": "a1195f6c74cf7520a8943d89c0ba5bdf6316fd3df7d1d5d6d1e311356b9a4326",
+      "after_sha256": "6a63f32d644b8d2784f2fd517ae01300079ba424bf2ff606a7e27f08891cc0f8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/craniopharyngioma",
+      "brief": "summary-graphics/briefs/remaining-nma-craniopharyngioma",
+      "image": "summary-graphics/images/remaining-nma-craniopharyngioma-v1.png",
+      "before_sha256": "f346a30878febc22f61daf18e8eaaedfc342dd872941d50f9105baf3707e7454",
+      "after_sha256": "3cfd762592f9216986c032e205b0c5ed734bedce8fdebc82c567023ef9620dab",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/crazy-paving",
+      "brief": "summary-graphics/briefs/remaining-chcv-crazy-paving",
+      "image": "summary-graphics/images/remaining-chcv-crazy-paving-v1.png",
+      "before_sha256": "2e63c0e01bd493e39451de665373b33c5af888004f114ba5b1bf0c20dfbb57fc",
+      "after_sha256": "2bad10d279c9bf51a6ed6949e7fecc7653eee5954929c8ef527edf7491c81731",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/croup-steeple-sign",
+      "brief": "summary-graphics/briefs/remaining-bph-croup-steeple-sign",
+      "image": "summary-graphics/images/remaining-bph-croup-steeple-sign-v1.png",
+      "before_sha256": "14240e1f4fcfb0563f5126a6c5532bb92cdd83b929d2ec69f5e30c551e62453a",
+      "after_sha256": "f237c7b9e3ac833b313a910f14e0c71bd11067c0657e2278ad689fd7fcf7bec1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ct-attenuation-hounsfield-units",
+      "brief": "summary-graphics/briefs/remaining-other-ct-attenuation-hounsfield-units",
+      "image": "summary-graphics/images/remaining-other-ct-attenuation-hounsfield-units-v1.png",
+      "before_sha256": "69504b648d634ea4407594e05326fb9c4e4e6433f5d9b9b4fb7e3ff724bd4b60",
+      "after_sha256": "1216b705d70771dc01a06010c2cfbdf459e90bd4bb6f7045ec19ae8198101878",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ct-image-quality-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-ct-image-quality-parameters",
+      "image": "summary-graphics/images/remaining-other-ct-image-quality-parameters-v1.png",
+      "before_sha256": "ad03f65187099db805a79191f3abca4e472d5a0b246206e72b0dd7b102f3c06e",
+      "after_sha256": "b2f83e2dd98cfec053bc3e2dd23e689ebc2159a27f475769c4ddf5e825f144e8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ct-scan-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-ct-scan-parameters",
+      "image": "summary-graphics/images/remaining-other-ct-scan-parameters-v1.png",
+      "before_sha256": "bae801d1f9434497bb5a74e1564769603a2fa42ec3a316b4c62c070e374441d4",
+      "after_sha256": "f3ef5edc5ec068f5065fe49929e73ef42a27c65834e17d82d243b4b40175634e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cytotoxic-lesions-corpus-callosum",
+      "brief": "summary-graphics/briefs/remaining-nma-cytotoxic-lesions-corpus-callosum",
+      "image": "summary-graphics/images/remaining-nma-cytotoxic-lesions-corpus-callosum-v1.png",
+      "before_sha256": "1631065b48c5658f220155dca7703d27efc675ea920c4a83cbf4d29d2991d9bc",
+      "after_sha256": "32211529276ec5ecd8064a95ae42a256e0d643059b89c83ca2321c94fbe82e26",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/d-tga",
+      "brief": "summary-graphics/briefs/remaining-transfer-d-tga",
+      "image": "summary-graphics/images/remaining-transfer-d-tga-v1.png",
+      "before_sha256": "fd02da159f97b8e9b26f2ed1fef99e46f3baf430266cc74f0a9c7ab4270715f4",
+      "after_sha256": "4ea34ae5ec100b478a812613d709ad624bc71eccb86f5b4b62fe269fc4efe68c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/dce-mri-perfusion",
+      "brief": "summary-graphics/briefs/remaining-other-dce-mri-perfusion",
+      "image": "summary-graphics/images/remaining-other-dce-mri-perfusion-v1.png",
+      "before_sha256": "c53fc555b17d7ec1a98c78fc8a0ab5dea6203419dbb5dffed0669e5cfc8d92a7",
+      "after_sha256": "52a10b09a4b1dddd9237d45043772f77353e9ac6fd576fc311cd6a8b651b3c7f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/decidualized-endometriotic-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-decidualized-endometriotic-cyst",
+      "image": "summary-graphics/images/remaining-other-decidualized-endometriotic-cyst-v1.png",
+      "before_sha256": "8094f75f32cbdff9d7a6a089cbeca7bdcc435f4c9b43da2c0dc54dec5b1acc54",
+      "after_sha256": "d6971062ef1f89c42d54039ec28ae4237e25fdd9d5ea3f3fa4bb332bc344a2c3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/desmoplastic-small-round-cell-tumor",
+      "brief": "summary-graphics/briefs/remaining-bph-desmoplastic-small-round-cell-tumor",
+      "image": "summary-graphics/images/remaining-bph-desmoplastic-small-round-cell-tumor-v1.png",
+      "before_sha256": "7261bcfa1aca1fd65cffd3f1cec0e4a2f7c637aac185fea5a7df7a7cb0025457",
+      "after_sha256": "9bf9fd5ad83e47999e943d2cb0f9092b8acfa59d7d7e9192bee937fe9dbb5238",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/diabetic-mastopathy",
+      "brief": "summary-graphics/briefs/remaining-bph-diabetic-mastopathy",
+      "image": "summary-graphics/images/remaining-bph-diabetic-mastopathy-v1.png",
+      "before_sha256": "a345676125f39c55597155e9f6631063ea8f64ff7b1fcdf5a5c9ba9fdfe2eb94",
+      "after_sha256": "3c476561a99ebe8cfec6c3e8e6df80c1c9b6ed002e77e96741aeca5a8f2373f8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/diastematomyelia",
+      "brief": "summary-graphics/briefs/remaining-bph-diastematomyelia",
+      "image": "summary-graphics/images/remaining-bph-diastematomyelia-v1.png",
+      "before_sha256": "1671c19bd5ba637a84abfaab9dda42647c39f38cc6e2d841e6f34f752f0dbe84",
+      "after_sha256": "f3e4108a322784fe63fdf0357cd7d4bbcfb390ca81291b33a0f185149de4dcf6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/digital-radiography-detectors",
+      "brief": "summary-graphics/briefs/remaining-other-digital-radiography-detectors",
+      "image": "summary-graphics/images/remaining-other-digital-radiography-detectors-v1.png",
+      "before_sha256": "5de4b951febed2756fe3761bab2af4ee8ed61fd8e3562e8d561c022a1e736c5b",
+      "after_sha256": "da1f2facde4cf32fb34f34b8401b51e09cea3aee726302f23b009acad0d1d3fc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/doppler-optimization",
+      "brief": "summary-graphics/briefs/remaining-other-doppler-optimization",
+      "image": "summary-graphics/images/remaining-other-doppler-optimization-v1.png",
+      "before_sha256": "65e064020b0c017a95629b2a84a10164d0b6615dd62029e9d6222fdfa2c4bee5",
+      "after_sha256": "f6dd3f90dce518f8dd8e876b9f52a025dc4e9235352f6fb7cfa7e14ba566a45f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/doppler-ultrasound-physics",
+      "brief": "summary-graphics/briefs/remaining-other-doppler-ultrasound-physics",
+      "image": "summary-graphics/images/remaining-other-doppler-ultrasound-physics-v1.png",
+      "before_sha256": "78eb7d681040a4e471dfa678264bbf4e1300df722ff9737980aef5ec2fbdbbf5",
+      "after_sha256": "24e0911b14626eae897691aff2b772b0e58699bcdbb4f6a4cbdd453fb7b130c3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/dorsal-dermal-sinus",
+      "brief": "summary-graphics/briefs/remaining-bph-dorsal-dermal-sinus",
+      "image": "summary-graphics/images/remaining-bph-dorsal-dermal-sinus-v1.png",
+      "before_sha256": "7ae23fe16767a902f21225068f8602a866e5b4d1f1db7bed6b7d86b9062faf32",
+      "after_sha256": "f400e332fd7533531b8f3c4eab3d1d0404599129c6dd5095ef3b026d3f819ada",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/dural-venous-sinus-thrombosis",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-venous-sinus-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-dural-venous-sinus-thrombosis-v1.png",
+      "before_sha256": "f7d814e504ef7666e2623d66c9ed95857d7fdc01c743b7b273ca973d82d91550",
+      "after_sha256": "bcdaa46251ec6981b556a0fe46eae37e5b78a0d9ed52f42e7a6168738fa80096",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/dvt-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-dvt-ultrasound",
+      "image": "summary-graphics/images/remaining-other-dvt-ultrasound-v1.png",
+      "before_sha256": "51653bd8d82d2ff8e7d6175be68a3db06c9950a916b6983c724cf12fe3c11d15",
+      "after_sha256": "4622b29c641e2c29a472c8f54fa69fdaa3aeae5c190bcbb9729be9602eedeba8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/egpa-churg-strauss",
+      "brief": "summary-graphics/briefs/remaining-rootch-egpa-churg-strauss",
+      "image": "summary-graphics/images/remaining-rootch-egpa-churg-strauss-v1.png",
+      "before_sha256": "0a31cfb82f4c56565927358226176f851b0538d09e89141fcfd927556c1c32af",
+      "after_sha256": "c6176ef08f2a1f84d78a52425384016fda858c1311f710b397f5d9871a0b4688",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/embolic-materials",
+      "brief": "summary-graphics/briefs/remaining-other-embolic-materials",
+      "image": "summary-graphics/images/remaining-other-embolic-materials-v1.png",
+      "before_sha256": "e4d712b2723c0c7f69cd1d8254a72e30af04b59f2ccb50c192760a83ac199486",
+      "after_sha256": "a6fcb1a7d8ed6b5547d8ae905a2965f741b1b8dc18e136e05012f4f310250020",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/empyema-necessitans",
+      "brief": "summary-graphics/briefs/remaining-chcv-empyema-necessitans",
+      "image": "summary-graphics/images/remaining-chcv-empyema-necessitans-v1.png",
+      "before_sha256": "6f7c2664bbbd30ce952f693398938b6429874b506f25fda7020f8581fa6eb1e4",
+      "after_sha256": "db72e454589c6e58d84badd07c8506e4be9343670b6d73d2f9b619ba9fbb60e9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/endoleak",
+      "brief": "summary-graphics/briefs/remaining-transfer-endoleak",
+      "image": "summary-graphics/images/remaining-transfer-endoleak-v1.png",
+      "before_sha256": "49e204c9cdd414654de2a945b3f27216328b6c0eab14c9c3eec7c3df317b6256",
+      "after_sha256": "d73de60e294d05494b48be4dbf3cc7df0544a9041c6a4688e05e1512fe3aa758",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/enlarged-coronary-sinus",
+      "brief": "summary-graphics/briefs/remaining-transfer-enlarged-coronary-sinus",
+      "image": "summary-graphics/images/remaining-transfer-enlarged-coronary-sinus-v1.png",
+      "before_sha256": "f671a906622fdbffbb0d7d639422be48154bd01cb23717d30ea213da79335765",
+      "after_sha256": "5efaef44a220a59fce38b9821ec6e31b555d2a0068232e4907cd8db7fad93ee8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/esophageal-rings",
+      "brief": "summary-graphics/briefs/remaining-nma-esophageal-rings",
+      "image": "summary-graphics/images/remaining-nma-esophageal-rings-v1.png",
+      "before_sha256": "456882ba3420bfbe79984d529e1258ced56de63ed26d160ee5d139a78072966a",
+      "after_sha256": "903dbb267242c29fba02c019bfb5749ce4e11cfd82f5fdf5b59d4bd1614580b2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/evali-vaping-lung-injury",
+      "brief": "summary-graphics/briefs/remaining-chcv-evali-vaping-lung-injury",
+      "image": "summary-graphics/images/remaining-chcv-evali-vaping-lung-injury-v1.png",
+      "before_sha256": "2d1fbe8f744afe536d5a345edbae06f62a68ffdb0db6c7768950aac0b2bac560",
+      "after_sha256": "dd4011c9770ddd0908b6bb55a0449f2240dd98a9294b398b831bd878a4070498",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/extrapulmonary-lesion-signs",
+      "brief": "summary-graphics/briefs/remaining-root2-extrapulmonary-lesion-signs",
+      "image": "summary-graphics/images/remaining-root2-extrapulmonary-lesion-signs-v1.png",
+      "before_sha256": "2968c9cfc0a2a580adfcf30ea0fb7eddd01572e8b206ecb2cbec6e7f74fbf167",
+      "after_sha256": "e7a41924853c0811772e3e6b5fb9701aaf18c746c437383c5f0553dbdabeb3df",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fabry-disease-pulvinar",
+      "brief": "summary-graphics/briefs/remaining-nma-fabry-disease-pulvinar",
+      "image": "summary-graphics/images/remaining-nma-fabry-disease-pulvinar-v1.png",
+      "before_sha256": "e230f3e0dc83376a471b693e44a3b6da0997ea190fe373e6734f68dc395911ff",
+      "after_sha256": "498733e090dc628dad40a13b3da7e005da79ecf86d84e3ddea5d891993e83df9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/falciform-ligament-artery",
+      "brief": "summary-graphics/briefs/remaining-other-falciform-ligament-artery",
+      "image": "summary-graphics/images/remaining-other-falciform-ligament-artery-v1.png",
+      "before_sha256": "d4c66586f9925a4ed6bce868bb59b41fbf2ab068eae3c1f251ae64af30837ee6",
+      "after_sha256": "cc84af8021e9c8a3d7af62c79aff14379c21c89868115128a6de93eb0dc2c042",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fast-exam",
+      "brief": "summary-graphics/briefs/remaining-other-fast-exam",
+      "image": "summary-graphics/images/remaining-other-fast-exam-v1.png",
+      "before_sha256": "7bea1faeb3c06bacaca85c2b131ffb7a0f7f4580ea51f543d55f3e2ff278b3d3",
+      "after_sha256": "24857227edcbdf40f253a943bf6ea6afedaaeab1dbefe85bf2cd0079b05a39ac",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fibromatosis-colli",
+      "brief": "summary-graphics/briefs/remaining-bph-fibromatosis-colli",
+      "image": "summary-graphics/images/remaining-bph-fibromatosis-colli-v1.png",
+      "before_sha256": "ba6492c80c34c88e7061b109fa5a10fa7fc6427b3542294644574316472a7b15",
+      "after_sha256": "c1709e8a6ec28ff2ae33a0a6095d308db1754007bd39325f8134bfdc285784a7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fibrosing-mediastinitis",
+      "brief": "summary-graphics/briefs/remaining-rootch-fibrosing-mediastinitis",
+      "image": "summary-graphics/images/remaining-rootch-fibrosing-mediastinitis-v1.png",
+      "before_sha256": "7a5f731e3b5303341190cfdab38175cd50f0150dce5883c163d51f10d4dd9772",
+      "after_sha256": "371979b2f06a53202699704822263a59a7bc7e00760f4858f86d6088b65197e1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fluoroscopy-radiation-safety",
+      "brief": "summary-graphics/briefs/remaining-other-fluoroscopy-radiation-safety",
+      "image": "summary-graphics/images/remaining-other-fluoroscopy-radiation-safety-v1.png",
+      "before_sha256": "dbb02731e97df24f81e4c1210b813e2b16c7719df29d8585b6b64b7fdc9d7a33",
+      "after_sha256": "0c4926e0a5357503f41b7d428cce5ebbc12fb131c65e864f44f125e648a4f08b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/fluoroscopy-spatial-resolution-calculation",
+      "brief": "summary-graphics/briefs/remaining-other-fluoroscopy-spatial-resolution-calculation",
+      "image": "summary-graphics/images/remaining-other-fluoroscopy-spatial-resolution-calculation-v1.png",
+      "before_sha256": "5a888ef210c08e7e91a52a95c720a7eb0e8a781d4eefcc07208e755782266140",
+      "after_sha256": "b4bcac566b98404ba419235f497b39d2054d30c12982aabd39b8f8811fda6d45",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/gallbladder-ivc-anatomy",
+      "brief": "summary-graphics/briefs/remaining-other-gallbladder-ivc-anatomy",
+      "image": "summary-graphics/images/remaining-other-gallbladder-ivc-anatomy-v1.png",
+      "before_sha256": "6fc1addc9e131d97676e377d90227a38bd05f957468ce993ffc1ca4d8fcb1065",
+      "after_sha256": "29e1255bcfc657a6b9792dd9c78f74159ee6e5726cfc7b867b3db8fff1c581e0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/gynecomastia-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-gynecomastia-imaging",
+      "image": "summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png",
+      "before_sha256": "398785e7ca5d9f48cd6a63a6c10a8ba331b5d65d17fc959cea37403bdeb6a7b0",
+      "after_sha256": "ca353a3635b318ff8cca00551bb36767cfa193396c244f50dd8e56a7d9b7e737",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/half-value-layer",
+      "brief": "summary-graphics/briefs/remaining-other-half-value-layer",
+      "image": "summary-graphics/images/remaining-other-half-value-layer-v1.png",
+      "before_sha256": "3770944e21aa5be21de8550e074c162590426178b3c837999f1f352e8018a82a",
+      "after_sha256": "0fda77e9b23db1dfbebc1ae614fa332a880fa0608418d8cc3eef3198e0a9c69f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/herpes-simplex-encephalitis",
+      "brief": "summary-graphics/briefs/remaining-nma-herpes-simplex-encephalitis",
+      "image": "summary-graphics/images/remaining-nma-herpes-simplex-encephalitis-v1.png",
+      "before_sha256": "972553eb024d90aaa8898c796f93bb5733edd57ef9a9362ae951b70730ea36e6",
+      "after_sha256": "129086d89b3afa13da12fc171daa8a6fdd887fde24cb8663c875e21030d606bb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/hht-liver",
+      "brief": "summary-graphics/briefs/remaining-nma-hht-liver",
+      "image": "summary-graphics/images/remaining-nma-hht-liver-v1.png",
+      "before_sha256": "bf15da4745c57b8d3d7db1ccedfa57813f64fa0e583c30a02a9b65eeeed098d3",
+      "after_sha256": "f054296781420601b800251bc3a9531240e105a0849797aa6d103380cfa63c65",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/honeycombing-interstitial-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png",
+      "before_sha256": "1ddd5f71179ae2aefc85cd9400f4432b7c65d8f4e04fbfa7b15b90948a6aad42",
+      "after_sha256": "5cf80a77d203808a031e5a2e77c257f8c6e6b314f05525900065a45358cad4da",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/honeycombing-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png",
+      "before_sha256": "4a7a7f302737d688cc9601336b42f90f7a074e41227e8cf66f5c87dc3a7a8aaf",
+      "after_sha256": "dfa6113122c25bad39aab95b20c46b0ecbc0eea39d1014d3a66e8cee3f44547b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/hypersensitivity-pneumonitis",
+      "brief": "summary-graphics/briefs/remaining-chcv-hypersensitivity-pneumonitis",
+      "image": "summary-graphics/images/remaining-chcv-hypersensitivity-pneumonitis-v1.png",
+      "before_sha256": "03e5fe2e387e07be5ba5d23100ea5af1bd6b593ae30b86a27cfe1ae591ecbf0f",
+      "after_sha256": "ed7248dae7e7b3debf4c451c606e1a1ab696eec0b7ff9704fb9d198beb74db1f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/hypertrophic-cardiomyopathy",
+      "brief": "summary-graphics/briefs/remaining-chcv-hypertrophic-cardiomyopathy",
+      "image": "summary-graphics/images/remaining-chcv-hypertrophic-cardiomyopathy-v1.png",
+      "before_sha256": "45a12c0e9c93ce35cb88c26c1e985f7678208407d492e9966c54bcba48a7eaa5",
+      "after_sha256": "54031a8d79f167e28cc21986609346ec764af1630273152324381e2fa452a925",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/idiopathic-intracranial-hypertension",
+      "brief": "summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension",
+      "image": "summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png",
+      "before_sha256": "af34e8780aa04683f4b1a26233db47583abe8790f219d82d5cc98875ca313b2f",
+      "after_sha256": "33fd32b897d9966ee88d1441c472d4941095998836d59d7fa65bc1d101f923f2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ild-distribution-patterns",
+      "brief": "summary-graphics/briefs/remaining-chcv-ild-distribution-patterns",
+      "image": "summary-graphics/images/remaining-chcv-ild-distribution-patterns-v1.png",
+      "before_sha256": "5efe2c193eb1dfd54ae0d5743ceb0f14003fa0f07b994f0a4b3ed65f1575c4a4",
+      "after_sha256": "64c7fb7268aa27cba4b89bf31d0447478a52f327a00fba12c79d37f329ba44b4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/influenza-pneumonia-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-covid19-chest-ct",
+      "image": "summary-graphics/images/remaining-chcv-covid19-chest-ct-v1.png",
+      "before_sha256": "f98bbb0d792ff784e64adac94a92d1109672f37c6d9b74fffc6962c8286e7822",
+      "after_sha256": "fa4ae56a127d5abe162b206356013fc3c9c7cd04e87e6303d6d2b629002b7410",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/innominate-artery-compression",
+      "brief": "summary-graphics/briefs/remaining-chcv-vascular-rings-slings",
+      "image": "summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png",
+      "before_sha256": "5b6238079d89fbe569d5e54d0f943e67a21c69c3872e7d32bf0ca947dee7112c",
+      "after_sha256": "b1dc6ea39cbb313cdd995654d01fe17f02d7f7a8cb2e25aef7ebd23db9336190",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/interlobular-septal-thickening",
+      "brief": "summary-graphics/briefs/remaining-chcv-interlobular-septal-thickening",
+      "image": "summary-graphics/images/remaining-chcv-interlobular-septal-thickening-v1.png",
+      "before_sha256": "f0fa65a4b7105039d302b1fa776713db11e78b129c20880e07f5f59589fc5bdb",
+      "after_sha256": "59c8b6a5c135b8e1eada68e1436bce55749d39286be123130374d0bf438d7f55",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/intracranial-lipoma",
+      "brief": "summary-graphics/briefs/remaining-nma-intracranial-lipoma",
+      "image": "summary-graphics/images/remaining-nma-intracranial-lipoma-v1.png",
+      "before_sha256": "495e8aa773522b29935b54b4d04030922f43d8f78b218c163a9d2bebedbe5a89",
+      "after_sha256": "64556c871139f846ee77542f13fbbfce19843aea7b820a5c755315a4ab5481c6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/invasive-lobular-carcinoma",
+      "brief": "summary-graphics/briefs/remaining-bph-invasive-lobular-carcinoma",
+      "image": "summary-graphics/images/remaining-bph-invasive-lobular-carcinoma-v1.png",
+      "before_sha256": "0ad5be0f9075dbeddd1cb115f7a26e5ec6f65a024b84e8c2c8052718b7b7cb00",
+      "after_sha256": "7e342b9a97ff49097c1e3b9d3c7744f225b3c8239096ea99edc20fede7c7db9f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/iodinated-contrast-media",
+      "brief": "summary-graphics/briefs/remaining-other-iodinated-contrast-media",
+      "image": "summary-graphics/images/remaining-other-iodinated-contrast-media-v1.png",
+      "before_sha256": "6b923fa41a5830acfb92d32cc78f5b432c9d66ee9fdcca40b9794bf3a4056ac8",
+      "after_sha256": "a5f19b26e2b804473c62dc6ce3ec925db326d8e4e1f4bb3a9209d9c3eb11e6e9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ionizing-radiation-type-classification",
+      "brief": "summary-graphics/briefs/remaining-other-ionizing-radiation-type-classification",
+      "image": "summary-graphics/images/remaining-other-ionizing-radiation-type-classification-v1.png",
+      "before_sha256": "56da9acc2fc93829722aefac3b6a332c49d320086d4b65e3096fd4359a79fb2f",
+      "after_sha256": "14dd1c640a7904e2546acde141b715c7016b12392bb7cd28dbd9ccec7fbd2cb0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ipf",
+      "brief": "summary-graphics/briefs/remaining-chcv-ipf",
+      "image": "summary-graphics/images/remaining-chcv-ipf-v1.png",
+      "before_sha256": "235f391ea4de92d5a67611fdb3a9a84cd128639c0ce9c0044b6d43068cf8270c",
+      "after_sha256": "25f649e59dce00d40afb172543253790d046d52c5b383290ad9465115668e791",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/joubert-syndrome",
+      "brief": "summary-graphics/briefs/remaining-nma-joubert-syndrome",
+      "image": "summary-graphics/images/remaining-nma-joubert-syndrome-v1.png",
+      "before_sha256": "4ecd24ecc609fdeacb94062f4b4ddcd0e165cf1d91163cfcc121d76cd61d82ab",
+      "after_sha256": "7bde5dd09dcb022f8eaacf6c286e159f1704cfd4b5725acc276b48e23fa30866",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/juvenile-nasopharyngeal-angiofibroma",
+      "brief": "summary-graphics/briefs/remaining-bph-juvenile-nasopharyngeal-angiofibroma",
+      "image": "summary-graphics/images/remaining-bph-juvenile-nasopharyngeal-angiofibroma-v1.png",
+      "before_sha256": "099c201ee99c0bc480409e8abe42b96339c5e86a828fe8532cdfe0b14fc9744a",
+      "after_sha256": "389fd7402f6158b9a8c52db4c884dc521544fe810b47cf4056e83b13052bc6fc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/kartagener-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-kartagener-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-kartagener-syndrome-v1.png",
+      "before_sha256": "6fa4ba180bb40288f282fa30c3e193a3157722f0aaa205606c8bf4af1d8c68e3",
+      "after_sha256": "10c10f2d9728a360b1192b922ff829e3f83c368e98f7a683df819d3de0e3c2ea",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/kawasaki-disease-imaging",
+      "brief": "summary-graphics/briefs/remaining-bph-kawasaki-disease-imaging",
+      "image": "summary-graphics/images/remaining-bph-kawasaki-disease-imaging-v1.png",
+      "before_sha256": "e3ae63fe7905c99124dab3a733733259541d0ce91690e94398990db5191014d5",
+      "after_sha256": "861ce048b7196d954aee8687077eb3863c01c2d70b2149593b94047d34edf7f0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lacunar-infarction",
+      "brief": "summary-graphics/briefs/remaining-nma-lacunar-infarction",
+      "image": "summary-graphics/images/remaining-nma-lacunar-infarction-v1.png",
+      "before_sha256": "83ba555c1ac04a2c51ec271aa5f10e5f7dae989573808bbd7e5cf2b0842db1fd",
+      "after_sha256": "a486f2ef2102f9b02dcf1f844db7a946be509b483779dbb4147775f7f6039ad4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lam",
+      "brief": "summary-graphics/briefs/remaining-chcv-lam-plch",
+      "image": "summary-graphics/images/remaining-chcv-lam-plch-v1.png",
+      "before_sha256": "adc42ab65c264c5cd6bd0b649ce49b6dc5401feb9d9168f9a6d15dc34bab56dd",
+      "after_sha256": "17b13c4bfe907b303714045ff6ce76adb21ab44531b551092b86454b7ae39d0b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/left-ventricular-aneurysm-vs-pseudoaneurysm",
+      "brief": "summary-graphics/briefs/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm",
+      "image": "summary-graphics/images/remaining-chcv-left-ventricular-aneurysm-vs-pseudoaneurysm-v1.png",
+      "before_sha256": "2538cdf4a0958d86f14b846fa2aa1cc145408f1660971b88af3f564cf1ae5093",
+      "after_sha256": "babe9a458598aac77ee4b83fb7eb23cdedecee502e2b08b2d32d70f33f271c67",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lobar-atelectasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-lobar-atelectasis",
+      "image": "summary-graphics/images/remaining-chcv-lobar-atelectasis-v1.png",
+      "before_sha256": "569be8869cd1c875e4402331b03310d085281d01da02faca186e124a03febfa9",
+      "after_sha256": "2cd4ec10c69cb5671d4338a158ed999a77912f84a64b4a43b4e89ac6fc37e3cd",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lung-cystic-airspace-malignancy",
+      "brief": "summary-graphics/briefs/remaining-root2-lung-cystic-airspace-malignancy",
+      "image": "summary-graphics/images/remaining-root2-lung-cystic-airspace-malignancy-v1.png",
+      "before_sha256": "61583aa18a8bda05bc18d132528b7e951a0e5c5c154fa4f5f61db0d57d21cbb5",
+      "after_sha256": "cb2c8022b798b40e87290ed1d1d62345fc1bc9785ea51b501f4846cc753f659c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lung-nodule-margins",
+      "brief": "summary-graphics/briefs/remaining-root2-lung-nodule-margins",
+      "image": "summary-graphics/images/remaining-root2-lung-nodule-margins-v1.png",
+      "before_sha256": "2f5cf786bd1b914073b17185e6c71b19b97fccae215121858f6d2d03332b8bd8",
+      "after_sha256": "3d21d99467192624b721ce86a2520670bfdd39a975ffb7042ac860b7ea6c7e56",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lv-hypertrophy-ddx",
+      "brief": "summary-graphics/briefs/remaining-chcv-lv-hypertrophy-ddx",
+      "image": "summary-graphics/images/remaining-chcv-lv-hypertrophy-ddx-v1.png",
+      "before_sha256": "6731eb1a3b25e91261c215ea10187fbf40286bb90af3ab20406b982d3206d3a1",
+      "after_sha256": "e078a202bf1a9e46bd7eaec6d3310189c3b8f2f961e548da32752fe5ea64e9da",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lymphangitic-carcinomatosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-lymphangitic-carcinomatosis",
+      "image": "summary-graphics/images/remaining-rootch-lymphangitic-carcinomatosis-v1.png",
+      "before_sha256": "0ff910b54724e7ed209d928fcc2a4f1188996b1bd95e4e948deb5d1542270bfb",
+      "after_sha256": "ed50d425f75352c2adc5e56dae2caedf941fbdb062218bcf73c7ebc042fa387e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/lymphoid-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-rootch-lymphoid-interstitial-pneumonia",
+      "image": "summary-graphics/images/remaining-rootch-lymphoid-interstitial-pneumonia-v1.png",
+      "before_sha256": "0b1e1bc2642da623583254471e96fb5b97ddbb738ba3e36b8ffd2ad3452cb9ce",
+      "after_sha256": "8c45e4a33bdc7f9a2c4bd4ecdc952e8494c3198d42729f9b839eb10e99e6c2d1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/male-breast-cancer",
+      "brief": "summary-graphics/briefs/remaining-bph-gynecomastia-imaging",
+      "image": "summary-graphics/images/remaining-bph-gynecomastia-imaging-v1.png",
+      "before_sha256": "41ef6f6e991955694d664cb76b76d1c85a939614c328eceabc035d5f4fea8fdb",
+      "after_sha256": "dc03ec34cf280f35df830c1516817225518d822c77a428f89e759785810cdef8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/marfan-syndrome",
+      "brief": "summary-graphics/briefs/remaining-root3-marfan-syndrome",
+      "image": "summary-graphics/images/remaining-root3-marfan-syndrome-v1.png",
+      "before_sha256": "5731baba226e8936174318b5a08e374c0f95a5dd91cec2b1732c80558caa8ff4",
+      "after_sha256": "db7ef5dc7401f663bec0b23049e4248673232fbd69419b18a488cfc02f8851d9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/may-thurner",
+      "brief": "summary-graphics/briefs/remaining-chcv-may-thurner",
+      "image": "summary-graphics/images/remaining-chcv-may-thurner-v1.png",
+      "before_sha256": "a00f6bb6a83a0cc884d3ff45956e69561c2312615aac2d33277ae1ed9b5c5b6c",
+      "after_sha256": "3865f5b32cd709faba4c9cd3b8265a624e597c680bcdeb6591d28d3f885e788b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/meconium-peritonitis",
+      "brief": "summary-graphics/briefs/remaining-bph-meconium-peritonitis",
+      "image": "summary-graphics/images/remaining-bph-meconium-peritonitis-v1.png",
+      "before_sha256": "82227907b788115a442a6576b912181e6d2e8349af3472ce69ae186bd10d4dcd",
+      "after_sha256": "0ae1656b5c00291cec950dfbfacaca032f6d795fbf1f81de3f81936a0ac66f02",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mediastinal-mass-teratoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-mediastinal-mass-teratoma",
+      "image": "summary-graphics/images/remaining-rootch-mediastinal-mass-teratoma-v1.png",
+      "before_sha256": "82522e2185e808bafe71c51687bfc83adb2bb2a0611daa8a21c30b3fb566845e",
+      "after_sha256": "bed4712425463f0129b745b9eeba75bd019eab0fb04661701e02bfae70e44942",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/medullary-sponge-kidney",
+      "brief": "summary-graphics/briefs/remaining-nma-medullary-sponge-kidney",
+      "image": "summary-graphics/images/remaining-nma-medullary-sponge-kidney-v1.png",
+      "before_sha256": "346e0edc6cf014db802169984d7d8ec8c0c445e7e65e0ecbb686b9dd80d3c481",
+      "after_sha256": "f578d3417fbcba365f7d3f9f3fb86cb776b93d46aa1b4ef117699f32c1569b4b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mosaic-attenuation",
+      "brief": "summary-graphics/briefs/remaining-chcv-mosaic-attenuation",
+      "image": "summary-graphics/images/remaining-chcv-mosaic-attenuation-v1.png",
+      "before_sha256": "41c603d4d26d7044ddd62dfca4b162d04a3ebf59a7ba1b1699d6ad3c9116de5c",
+      "after_sha256": "87445394486cc4bd5417dbb00628ae2b011f9d150071b510227cdcaa02f6492e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mounier-kuhn-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-mounier-kuhn-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-mounier-kuhn-syndrome-v1.png",
+      "before_sha256": "e89465bb563c97d9da84662373f70a8ca86fc954e0c5c86163fc50ec648b1a25",
+      "after_sha256": "feab05985f040d9ea41086e99587be50074945f7854adb333044140997b2e342",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-bowel-contrast",
+      "brief": "summary-graphics/briefs/remaining-other-mri-bowel-contrast",
+      "image": "summary-graphics/images/remaining-other-mri-bowel-contrast-v1.png",
+      "before_sha256": "ef63c78ddcdea462f5ceeef30547b4fd4130faff325f4c3262d0125ccd6f3ff7",
+      "after_sha256": "54e2e3c86d89f8e60618044b8380092adb8ed72b615ac7d3b09f4bfcc46258f2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-larmor-precession",
+      "brief": "summary-graphics/briefs/remaining-other-mri-larmor-precession",
+      "image": "summary-graphics/images/remaining-other-mri-larmor-precession-v1.png",
+      "before_sha256": "2b5d40e8a4bb2d32bc0e7eadcf1fa74a2284dc4a42f96e1be3a8a45b448720e6",
+      "after_sha256": "a2a3b339dd8a02f74b946ad1644757d65212a8a446229df1a49c5b50cbe0309a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-pulse-sequence-identification",
+      "brief": "summary-graphics/briefs/remaining-other-mri-pulse-sequence-identification",
+      "image": "summary-graphics/images/remaining-other-mri-pulse-sequence-identification-v1.png",
+      "before_sha256": "ae22d32142fbf29a6f35f42d1e75912cb607e02759eb33e8d3ad18fc3ff9b12b",
+      "after_sha256": "583faba34de3e0df1e96991a82bc09a493736f7a423652747b3c044669570374",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-scan-time-parameters",
+      "brief": "summary-graphics/briefs/remaining-other-mri-scan-time-parameters",
+      "image": "summary-graphics/images/remaining-other-mri-scan-time-parameters-v1.png",
+      "before_sha256": "92901a0b811484bf2af83cfb8776d48de521fd424f8b48a0c9882bbdde01a01f",
+      "after_sha256": "e651aca5713c4c0e6e63d7920826f510b80555522690e10f1d12252b274762ab",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-snr",
+      "brief": "summary-graphics/briefs/remaining-other-mri-snr",
+      "image": "summary-graphics/images/remaining-other-mri-snr-v1.png",
+      "before_sha256": "fc031e65b5ec758b502ccef02e6f070b758a900e0bae506184e7458e3d11e2d9",
+      "after_sha256": "602fdc62c114b1c65481ae4d99184be9b461c7e45a656ad8498224eb82b86ff8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mri-tissue-signal-t1-t2-basics",
+      "brief": "summary-graphics/briefs/remaining-other-mri-tissue-signal-t1-t2-basics",
+      "image": "summary-graphics/images/remaining-other-mri-tissue-signal-t1-t2-basics-v1.png",
+      "before_sha256": "c50e830c71abc5bd16a28b2b2c09110ab1c33a0752346ee7947dcfed53be4d71",
+      "after_sha256": "f87b7bcd945469e7d140e94e1bef217a5b2a74925d73fa6c8d4a125e7276bbb2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/multicystic-dysplastic-kidney",
+      "brief": "summary-graphics/briefs/remaining-bph-multicystic-dysplastic-kidney",
+      "image": "summary-graphics/images/remaining-bph-multicystic-dysplastic-kidney-v1.png",
+      "before_sha256": "f34373f2a7ba152354df3cea46f9b565809cb255a4a9b60c95ed516433c9dc3a",
+      "after_sha256": "0b6971d98aaf1111250a90b457d61116524b9fd9ea310ef6a8e2780bb2347335",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/mycotic-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-transfer-mycotic-aneurysm",
+      "image": "summary-graphics/images/remaining-transfer-mycotic-aneurysm-v1.png",
+      "before_sha256": "32ce9b9bc42b86976e8ea2ee2fce8c704b77516b608a3cea8cbbcad2a8724163",
+      "after_sha256": "f1205954df683718cc36bb5230162ac6481c97e93ceefd40a7b3fd48a56cdbae",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/myocardial-infarction-imaging",
+      "brief": "summary-graphics/briefs/remaining-transfer-myocardial-infarction-imaging",
+      "image": "summary-graphics/images/remaining-transfer-myocardial-infarction-imaging-v1.png",
+      "before_sha256": "815ac667603b62958af92ff401c429a90b07459bd6b3b969966ba8b67148b0ca",
+      "after_sha256": "7aaa826bef2db77a896489fd1bc743a9954b66b1cf2ef0d5b7626a75830023d8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/myocarditis-mri",
+      "brief": "summary-graphics/briefs/remaining-chcv-myocarditis-mri",
+      "image": "summary-graphics/images/remaining-chcv-myocarditis-mri-v1.png",
+      "before_sha256": "8f4aca9ecb60da412cad32bd59203a499b0eebb1feff39daad22b27af24b79da",
+      "after_sha256": "bcd22456b32366c13855ecf3aa6ccb789d0ed290f2a36da10d31d7de4a11d3af",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neonatal-chest-disease",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-lung-disease",
+      "image": "summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png",
+      "before_sha256": "eea8bb07e61a37dfb0a580336f5c1b5977f366da8b23ba2f11d94c8d95a224de",
+      "after_sha256": "1289062e2a74abfeeec6d9e712a4a63ef904eb0568b86d9b84cff82e8a879bf2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neonatal-chylothorax",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-chylothorax",
+      "image": "summary-graphics/images/remaining-bph-neonatal-chylothorax-v1.png",
+      "before_sha256": "c71b9cf3fd614ce0b370dd504fcb5eaad1281bdd1ede3862bfc1847f3f22e51b",
+      "after_sha256": "b4e4423c74316bcf6dc4302f9ca1a18a9839ddb20d2149ebd7789fc712127b01",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neonatal-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-lung-disease",
+      "image": "summary-graphics/images/remaining-bph-neonatal-lung-disease-v1.png",
+      "before_sha256": "adea67075a9c1cfe8d916958fdc3aab64c0d2782f08fb04b34d2e4cafc5adc10",
+      "after_sha256": "4a79f50e88506593a05213d67657c65d2371036f8637b2d46580a614c5d2a14f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neonatal-small-left-colon-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-neonatal-small-left-colon-syndrome",
+      "image": "summary-graphics/images/remaining-bph-neonatal-small-left-colon-syndrome-v1.png",
+      "before_sha256": "655ed29647f9b178acc0a03387c272bdf18538c4243f4d95caff81811a9cb7ab",
+      "after_sha256": "953a2ec52a085542d2e915ee8fff8b1314f7ef3cb9b59f46cf63e696cc01b7ee",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neuroblastoma-mediastinal",
+      "brief": "summary-graphics/briefs/remaining-bph-neuroblastoma-mediastinal",
+      "image": "summary-graphics/images/remaining-bph-neuroblastoma-mediastinal-v1.png",
+      "before_sha256": "a629359204d4c13685d2e33b95b5c5be0b395867ed245387c547a4c0641e6ff1",
+      "after_sha256": "624d743dcdb9a5f46f4c5ca27bc9b2f94585ca5db310494b28d84bab594b579d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neuromyelitis-optica",
+      "brief": "summary-graphics/briefs/remaining-nma-neuromyelitis-optica",
+      "image": "summary-graphics/images/remaining-nma-neuromyelitis-optica-v1.png",
+      "before_sha256": "d00091e06ab976fb8402f66fee54285122e64e10d5afd987ea680e51333f2005",
+      "after_sha256": "9690cff689860f00c274be42853b59512f8d101b7ed2a1e3512e0bcc120e0d21",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/nonspecific-interstitial-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-ipf",
+      "image": "summary-graphics/images/remaining-chcv-ipf-v1.png",
+      "before_sha256": "efdb954f13e1ee860bd5ba528970c38b06dd8c9eaffd4eeb1e68193b4e18a6e2",
+      "after_sha256": "55f7b6bf2a885642e78d070efa3c1eb3d77b0a495b579099502980a1c7721b06",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ntm",
+      "brief": "summary-graphics/briefs/remaining-chcv-ntm",
+      "image": "summary-graphics/images/remaining-chcv-ntm-v1.png",
+      "before_sha256": "dc6af90c8b606f52ad75752dfc67f0738346611a3b7fb2475c8421848d7e7723",
+      "after_sha256": "68b32a4826b96475eb2ed60b81ce9c864ba7f14a91edd10c7e28a7d9c73a1ed1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/orbital-cavernous-venous-malformation",
+      "brief": "summary-graphics/briefs/remaining-bph-orbital-cavernous-venous-malformation",
+      "image": "summary-graphics/images/remaining-bph-orbital-cavernous-venous-malformation-v1.png",
+      "before_sha256": "10dee95feb4c5756313d07edced8ec548586b2ceb805e4c56bc29efc7110ec58",
+      "after_sha256": "53dd0024efcf8468107cb7a41692d66a3c422932a99fa8a295c5caef4cbeef7c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/orbital-subperiosteal-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-orbital-subperiosteal-abscess",
+      "image": "summary-graphics/images/remaining-bph-orbital-subperiosteal-abscess-v1.png",
+      "before_sha256": "fb5c89576f3e4eebbd7a5c7a32fd40b2c62370897418e9618a2ddf96f1762524",
+      "after_sha256": "67da3a7c2bed81e4e3fa718e060cd93d0f91e10d4afebbfc20e6a4c47d3aeffc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/organizing-pneumonia",
+      "brief": "summary-graphics/briefs/remaining-chcv-organizing-pneumonia",
+      "image": "summary-graphics/images/remaining-chcv-organizing-pneumonia-v1.png",
+      "before_sha256": "a7785b1a16fff280bc25c9aa1cee95bf5b8b89da99efedf7f9e0c0c93acecdce",
+      "after_sha256": "93bbc02b2f563c5c05f620dabf8b4dd9f1e8449ed81dc3ef18e8d985eceae12b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ovarian-fibrothecoma",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-fibrothecoma",
+      "image": "summary-graphics/images/remaining-nma-ovarian-fibrothecoma-v1.png",
+      "before_sha256": "e6c800a08ff8cab568a24ebc467eef34476647eb6442390140b7b31fdbfdc1d4",
+      "after_sha256": "ee41c25e66758685521f0b497c67371caac29368d2db13db51a36941b1a146f1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ovarian-lesion-t2-signal",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-lesion-t2-signal",
+      "image": "summary-graphics/images/remaining-nma-ovarian-lesion-t2-signal-v1.png",
+      "before_sha256": "e5efcf1420d8f46d69ed3e45c11077d676fa1a88234717eec3b1f6ebdf137673",
+      "after_sha256": "40dcc806171f1dde98a4c9b6bf8722cd887ff5ba9486347ab8b1bd1ec4ae8669",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ovarian-mature-cystic-teratoma",
+      "brief": "summary-graphics/briefs/remaining-other-ovarian-mature-cystic-teratoma",
+      "image": "summary-graphics/images/remaining-other-ovarian-mature-cystic-teratoma-v1.png",
+      "before_sha256": "3dd4ebbc41ed0d38716e42d5d8f265612516d661f4cfe8baf80e6b7997e21c75",
+      "after_sha256": "687207b5505439660f88d4922aa7d17e0dd79c4b98fe5888e4d7d21b3efb649c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ovarian-mucinous-cystadenoma",
+      "brief": "summary-graphics/briefs/remaining-nma-ovarian-mucinous-cystadenoma",
+      "image": "summary-graphics/images/remaining-nma-ovarian-mucinous-cystadenoma-v1.png",
+      "before_sha256": "47ec698ffa50014340850c4023e0bf9c0a3397abdbecb102e229185e68268c27",
+      "after_sha256": "00653554769bf4f4a2b170bd5f5fc6558f76e02840e11d1ed1a290c6961bb330",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/paget-disease-nipple",
+      "brief": "summary-graphics/briefs/remaining-bph-paget-disease-nipple",
+      "image": "summary-graphics/images/remaining-bph-paget-disease-nipple-v1.png",
+      "before_sha256": "d30f0e32acce3b5f4cf03805bfd29abdb1a9bf4ec6e96b94f04ce04f579ee24e",
+      "after_sha256": "0aa2839ef52fdd8bdcb10d386d279b97bdd5ad1e10c9dbf603c275f68d9a2067",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/papillary-fibroelastoma",
+      "brief": "summary-graphics/briefs/remaining-transfer-papillary-fibroelastoma",
+      "image": "summary-graphics/images/remaining-transfer-papillary-fibroelastoma-v1.png",
+      "before_sha256": "b45993cdb6719e19bc188c7b1ff24f92fe6a0b1ca15b66a57c4455c4808d5425",
+      "after_sha256": "cdc6a25f68e0f3a1d312b66296e3ad27ff797f7d10d73b6c4c543422c3aedfac",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pectus-excavatum",
+      "brief": "summary-graphics/briefs/remaining-transfer-pectus-excavatum",
+      "image": "summary-graphics/images/remaining-transfer-pectus-excavatum-v1.png",
+      "before_sha256": "483710789941e7a061815b8af7462c687fddfa887dd0872e126647343b2a587c",
+      "after_sha256": "a8ad6fa2b844ca74f77920bdc341f32571b4ea412cc497a1a6348168b504fea5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pediatric-lateral-condyle-fracture",
+      "brief": "summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture",
+      "image": "summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png",
+      "before_sha256": "cfdb0ca8617d2a50e96a8f49f961e32d93375e6ddd5632552732585a64787492",
+      "after_sha256": "2240b1c7f7222a4a56cbd53f03f164bb434bf49e0b652b07b2649071fbf2e40c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pediatric-supracondylar-fracture",
+      "brief": "summary-graphics/briefs/remaining-bph-pediatric-supracondylar-fracture",
+      "image": "summary-graphics/images/remaining-bph-pediatric-supracondylar-fracture-v1.png",
+      "before_sha256": "46953736bf303fb0222585ffb824b93d1da9914a1fdf7b04ed46e741246b621c",
+      "after_sha256": "eb2bb36897bbb9ce0cb9c6e57d0078803f99b223fa61c4fec0d1cb3b43e99edd",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/penile-fracture",
+      "brief": "summary-graphics/briefs/remaining-nma-penile-fracture",
+      "image": "summary-graphics/images/remaining-nma-penile-fracture-v1.png",
+      "before_sha256": "6f10c10deb556f1aeaa61c53937cbe5f24de38370421efbd085dd7e262752b48",
+      "after_sha256": "6f09ccd7800ff7f81e2930090791500c693a6402de9f870b2bbab3b6dddc9e1e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pericardial-calcification",
+      "brief": "summary-graphics/briefs/remaining-transfer-pericardial-calcification",
+      "image": "summary-graphics/images/remaining-transfer-pericardial-calcification-v1.png",
+      "before_sha256": "689656dfa2eb99efb0203d76feccb4cbacc8040ebbff367d8e59294d9e81f378",
+      "after_sha256": "641511d0704751c3325e4ae879a86b8ece465dcbc3db66bdd86129c817afbfb8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pericardial-germ-cell-tumor",
+      "brief": "summary-graphics/briefs/remaining-transfer-pericardial-germ-cell-tumor",
+      "image": "summary-graphics/images/remaining-transfer-pericardial-germ-cell-tumor-v1.png",
+      "before_sha256": "c389fca9fca9e9a37962dbd6dfad7ceb8aebe4da69dca4923b65f453681d5a76",
+      "after_sha256": "5e1d0f16b20bf44d48614d3a906e4bb7752a8a50e1cd3483123886a6fdf66682",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/perilymphatic-nodules-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule",
+      "image": "summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png",
+      "before_sha256": "b5a232185f248a456ff6c5df4adbfe3eb567790512502ab1da4d49b7b8fa6251",
+      "after_sha256": "6731c29dd47ebc08701d0f35acf63925785f6919ea6a0da8d529f6f09f212bca",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/perineal-infection",
+      "brief": "summary-graphics/briefs/remaining-nma-perineal-infection",
+      "image": "summary-graphics/images/remaining-nma-perineal-infection-v1.png",
+      "before_sha256": "11128d7d90b83b3330dbb288e4a413a38c70ff80ebba696f9da1b6611c4a3e80",
+      "after_sha256": "ffaa429fa5c764edc6892afdfc791d6291a4708394abe0158c8d903bcaf56a40",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/persistent-lsvc",
+      "brief": "summary-graphics/briefs/remaining-chcv-persistent-lsvc",
+      "image": "summary-graphics/images/remaining-chcv-persistent-lsvc-v1.png",
+      "before_sha256": "425862c28555e2528a44edd1ca5eab9d05ea0941a8e7d271b9e3de0d362195ab",
+      "after_sha256": "a6ff1d971d84b28d37797aa0903da2e37053ef1ff4069e0879b12c174fd77417",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/photoelectric-effect-conditions",
+      "brief": "summary-graphics/briefs/remaining-other-photoelectric-effect-conditions",
+      "image": "summary-graphics/images/remaining-other-photoelectric-effect-conditions-v1.png",
+      "before_sha256": "b24c48e3283122da14638a9e28448d353809a8decdcf3a60ad15f82f4bce150a",
+      "after_sha256": "bf314c857cdd11bd1f6c041a4f90f77f5a6642b47ee2fe5e178758201a72eb92",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/phyllodes-tumor",
+      "brief": "summary-graphics/briefs/remaining-bph-phyllodes-tumor",
+      "image": "summary-graphics/images/remaining-bph-phyllodes-tumor-v1.png",
+      "before_sha256": "4beaee4a9ca359fbcb01ca797c7b85673b8f8ffd38ccfc58e19f3e9c37c58fad",
+      "after_sha256": "f59296875357c9c4a6d245d9bc87b102d8b8a9c8802fa2a7eabada3871b1e05e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pid-mimics-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-pid-mimics-imaging",
+      "image": "summary-graphics/images/remaining-nma-pid-mimics-imaging-v1.png",
+      "before_sha256": "9f924495356c280ac5feee751abe125ad96902961b1e7d007baee0fc89e2e8b8",
+      "after_sha256": "d6a80ad8b519d1b698c1492bc7d30f1747089420cb9a22708f416fe876efe1fa",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pinch-off-syndrome",
+      "brief": "summary-graphics/briefs/remaining-other-pinch-off-syndrome",
+      "image": "summary-graphics/images/remaining-other-pinch-off-syndrome-v1.png",
+      "before_sha256": "4497b714c97f1bfb5f16acbe5583caec3ad61c6674a11e741a84717b6c132b94",
+      "after_sha256": "1599506cdd9aba10e56645f6acdaa522c9432ad133548a68b9e1c864c91495e8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pituitary-macroadenoma",
+      "brief": "summary-graphics/briefs/remaining-nma-pituitary-macroadenoma",
+      "image": "summary-graphics/images/remaining-nma-pituitary-macroadenoma-v1.png",
+      "before_sha256": "633847323e0dbe37e334e1afb8769c19c0c6790f864e97fa3aab1600b362987b",
+      "after_sha256": "4e29a7f49c849b91ee2ac990da49dab6b8152ed83ba1954e5896e5344d536be6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/plch",
+      "brief": "summary-graphics/briefs/remaining-chcv-lam-plch",
+      "image": "summary-graphics/images/remaining-chcv-lam-plch-v1.png",
+      "before_sha256": "7fe19a77a92fbd8c294cf9e410d78e4cf5f9a741884be638fcdd1d8dd7ef7680",
+      "after_sha256": "877fc6a7978382ac4b9276e084ee7f7d9f6965b1fffc739bc2e572a823d539b6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pleural-calcification",
+      "brief": "summary-graphics/briefs/remaining-root2-pleural-calcification",
+      "image": "summary-graphics/images/remaining-root2-pleural-calcification-v2.png",
+      "before_sha256": "426dff1f01b5094774973d2de93b2af97a146b839bc3e1f46d2299141884f367",
+      "after_sha256": "1eeef760f1154f4e457b7d9a3ec03d543cc8e4a96c768b6ce0d78f72ccd161e6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pleural-metastases",
+      "brief": "summary-graphics/briefs/remaining-rootch-pleural-metastases",
+      "image": "summary-graphics/images/remaining-rootch-pleural-metastases-v1.png",
+      "before_sha256": "2e5d3a5b46764e53eea739516aa924294f4217f3550a2cc4451068a84e653eda",
+      "after_sha256": "98376a953163687da8603f5010fa9106a4c0919b5b2e8e87a4a7e13e2cccba4d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pneumopericardium-signs",
+      "brief": "summary-graphics/briefs/remaining-chcv-pneumopericardium-signs",
+      "image": "summary-graphics/images/remaining-chcv-pneumopericardium-signs-v1.png",
+      "before_sha256": "3c1f04763f4c04601d9168bbe4ddbfeb5c0b2341de22a4c5713c253c04512b17",
+      "after_sha256": "928778ed32f4a3024d10e4e9ae03c048f90369d8101f2708fb3e3adc69000a4f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pneumoperitoneum-signs",
+      "brief": "summary-graphics/briefs/remaining-nma-pneumoperitoneum-signs",
+      "image": "summary-graphics/images/remaining-nma-pneumoperitoneum-signs-v1.png",
+      "before_sha256": "f01cb5169eb4a8820539f563b2f4ecf467158ccb4aa9b74657f6e8ba71f704fd",
+      "after_sha256": "cfda8b98c3a0ebcd02747956f3022e247a7e2057ff827868763b76276e7a32c3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pneumothorax-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pneumothorax-imaging",
+      "image": "summary-graphics/images/remaining-chcv-pneumothorax-imaging-v1.png",
+      "before_sha256": "41c2002fa9f8fe6a0b6fce3e727bf1b49f9a34cb0c103897cb23636fbcec226b",
+      "after_sha256": "c4750434dad5bf97859095e6f868b4b3f6c941f1408b19de7fc53e4cc0efe90d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/portal-vein-doppler",
+      "brief": "summary-graphics/briefs/remaining-other-portal-vein-doppler",
+      "image": "summary-graphics/images/remaining-other-portal-vein-doppler-v1.png",
+      "before_sha256": "839d9f5744eb9f18905bc360c4bf37d3eefbbeab6762e58acaa004e0db8a3a98",
+      "after_sha256": "d6f5129eb218f35c3383f175d553aa127426d2b94a97d5ad0004db2c482709b4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/portal-venous-gas",
+      "brief": "summary-graphics/briefs/remaining-nma-portal-venous-gas",
+      "image": "summary-graphics/images/remaining-nma-portal-venous-gas-v1.png",
+      "before_sha256": "b1bc1b5764fd6caa8c25633edcd9ba2d0d03cbe54207d30f9492a47a5fa74497",
+      "after_sha256": "285794ce64abb6ccd89f4aaeb26775504ec16dab8944be35397ebbb87b28f19d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/posterior-mediastinum-nerves",
+      "brief": "summary-graphics/briefs/remaining-chcv-posterior-mediastinum-nerves",
+      "image": "summary-graphics/images/remaining-chcv-posterior-mediastinum-nerves-v1.png",
+      "before_sha256": "f8cf99e3801c0b7101f0f2449b22412a7ace478ecc4961d835593b065d5ea06a",
+      "after_sha256": "89e1fdd5a505759ea8bed2476676cfc7ca7a471930dbfe1a6e252c2e6d4747ad",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/primary-pericardial-malignancy",
+      "brief": "summary-graphics/briefs/remaining-transfer-primary-pericardial-malignancy",
+      "image": "summary-graphics/images/remaining-transfer-primary-pericardial-malignancy-v1.png",
+      "before_sha256": "948c336fd1f134b06f8a73d4d77f3c45b00085c2c2dc242fc3c5bd4c8ce96a44",
+      "after_sha256": "5f8c2a4e6b1dd10026951fecbc98cf2d1beff324448435efd07fa9bddeff4817",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/progressive-massive-fibrosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-progressive-massive-fibrosis",
+      "image": "summary-graphics/images/remaining-rootch-progressive-massive-fibrosis-v1.png",
+      "before_sha256": "91f3dbf22f86b09640237800b5ff3343b328d7cf94a2c8968f0ae74ea9ffdf33",
+      "after_sha256": "1ba4fe86378f88e9ce10b2d871ab00c739b28be47fb3fb87f922ee4976c57fd9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/proton-density-mri",
+      "brief": "summary-graphics/briefs/remaining-other-proton-density-mri",
+      "image": "summary-graphics/images/remaining-other-proton-density-mri-v1.png",
+      "before_sha256": "c3b83b7bff71735ac045c95a57fb98c68da92d4a2a36dff3d5b3b4dcf7e25c9a",
+      "after_sha256": "c9b48f67619eba838aab81a3e34d632766254c37a2c5f6351a5ca5cb1af12b3d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pseudoangiomatous-stromal-hyperplasia",
+      "brief": "summary-graphics/briefs/remaining-bph-pseudoangiomatous-stromal-hyperplasia",
+      "image": "summary-graphics/images/remaining-bph-pseudoangiomatous-stromal-hyperplasia-v1.png",
+      "before_sha256": "302bd74b41d9a926a06c3b619aa8d2581b035f4112463644d98bf855a9b240d2",
+      "after_sha256": "ffc07d0ca25a1d8fd2f7f562de97615186c27d11153f4c6e92b96b3743e785c2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-alveolar-microlithiasis",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-alveolar-microlithiasis",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-alveolar-microlithiasis-v1.png",
+      "before_sha256": "5d5b5424330a69f438fe974b4b99447a3e608152ce457288a7cb06416a5b4215",
+      "after_sha256": "2a6bc6a9d251ac5cb87e939e5ebaa4a52e944ef6069bb786755941dc668ddc6e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-amyloidosis",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-amyloidosis",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-amyloidosis-v1.png",
+      "before_sha256": "8885652f52e1ac83d5f8fd620e2f78e5482346ee88a5b7e03de6a2f79b413c5f",
+      "after_sha256": "c9d34e5469059b3db5d59fd4979b86ccbdc3709d2906ef706d80130127f6cc8e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-artery-enlargement",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-artery-enlargement",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-artery-enlargement-v1.png",
+      "before_sha256": "ef827d79fde749cc5d28566df4498e100900813cb23a7ebcdc151e570d6bb592",
+      "after_sha256": "9778d52bffe6b67aa64217ec430d67c83da881d65d53cd3abb185b1c456b6db5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-artery-sarcoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-artery-sarcoma",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-artery-sarcoma-v1.png",
+      "before_sha256": "de662f43935e292d892307d17baa51557b616b4d1278ac203262bca33cefe0ab",
+      "after_sha256": "945c26774c5ca4fc0c1ac1317cb23fb54f69233357366065322f3463ff0d6cf5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-avm",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-avm",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-avm-v1.png",
+      "before_sha256": "b932780ab21456f7a9c8fc14dd7db73dc59e5209d00338bde41a54a332f1b7ae",
+      "after_sha256": "2c3cf2d213f430e7bf7622af27f8587ff741a6d2753c379aa42964d2840587b9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-bulla-cyst-definitions",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-bulla-cyst-definitions",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-bulla-cyst-definitions-v1.png",
+      "before_sha256": "e13d7e566e5a76972842fc4b77a0783d51b3a3341ebdabcc1ab1af36ef451c2e",
+      "after_sha256": "18981f95c297e927492a89ff27528eaefd4401d20829617720c420a6abd77233",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-calcification",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png",
+      "before_sha256": "bcf284aa838494dc75a8bce0720bd68b0b17de31ff520f08c2a4edcae83b40d0",
+      "after_sha256": "fa6cddb536ed9c388a1c45b2755f84e32e40b8a4a4b096fdba819ec412101138",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-embolism-acute-vs-chronic",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-embolism-acute-vs-chronic",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-embolism-acute-vs-chronic-v1.png",
+      "before_sha256": "9a454e4906bee8f85de8905e64e0c28fc83b0c88655c4173ad74520424fec16a",
+      "after_sha256": "39f95c54c975b6657c927b94910812f3d39b8ab0ac52a80b382b7de857a2fe4d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-fibrosis-signs",
+      "brief": "summary-graphics/briefs/remaining-chcv-honeycombing-lung",
+      "image": "summary-graphics/images/remaining-chcv-honeycombing-lung-v1.png",
+      "before_sha256": "cecf38cafb3501cb561917c9556a963450849c5d0c21cb42ba23379fbab176e1",
+      "after_sha256": "12f632ae6c9b7b3342b432a9d93bc335aeb67dade3d92e30d9b3d67b9097fb86",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-hamartoma",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-hamartoma",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-hamartoma-v1.png",
+      "before_sha256": "61196c4397957f1995c4e4bc13e95574b610b65edc75b2b1b4f6090972bd3b6a",
+      "after_sha256": "2da3be45fef207b5782d8f778e22d029ae0d7ae1aa439af3e97cf7a33d473836",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-interstitial-emphysema",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-interstitial-emphysema",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-interstitial-emphysema-v1.png",
+      "before_sha256": "ddc5d8cdfe2c49ffc479e7a54f7c9ee1b5c6fd24a3978b9781021d9d9b1b7a3e",
+      "after_sha256": "e72aa8cbfadbcbacb80de4758b67ec894ed03c7e0a461d259676d3eeaaa1bde4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-kaposi-sarcoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-pulmonary-kaposi-sarcoma",
+      "image": "summary-graphics/images/remaining-rootch-pulmonary-kaposi-sarcoma-v1.png",
+      "before_sha256": "0a4939a2d558452f34fc6f511fbcbc5e2fed7bc4c81976aa5345614e58d0a490",
+      "after_sha256": "f224bd3eca5a74e0814105e8a00d4723711c9c7cb1ee55e2b5b1230a94c2a930",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-ossification",
+      "brief": "summary-graphics/briefs/remaining-root2-pulmonary-calcification",
+      "image": "summary-graphics/images/remaining-root2-pulmonary-calcification-v1.png",
+      "before_sha256": "cddc4f62cb9b633ae9052e5bb9ef15ca1f9d8221463aba1da3e0827547dd904a",
+      "after_sha256": "0eb8d6b37eb8793e93bcba5d45213107c29f3cb07f1a5c847c5c05f6c99bbf98",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-sarcoidosis",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-sarcoidosis",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-sarcoidosis-v1.png",
+      "before_sha256": "1ee5ca2a538dcdcc3e5a1ae3e66562055e566ba15cfc3d1d22b43de2fc5ee67e",
+      "after_sha256": "93529d5a0eef827e3b6b5f7836492fa0c3effd20ca795d6b884ca602066fa831",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-sequestration",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-sequestration",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-sequestration-v1.png",
+      "before_sha256": "f1cfdac07dff031579f3bd74212176cfbc1132edf94bba9ecbbbfa1d0579b0ee",
+      "after_sha256": "157b01fbe0ed485081eaede3e24edbed66dafec8c798310e773c6791b8d06017",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-stenosis",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-stenosis",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-stenosis-v1.png",
+      "before_sha256": "36ba177dd3907d7bcdaa37468d9948921078ed8de82dac4ea092e615509709ca",
+      "after_sha256": "0993707876679954799d13d71b1e3d8fa95b168959508aee2caeceda9dcc01b9",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-tb",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png",
+      "before_sha256": "42d52ae4bdd930c05e33a6444c45e3dccd5517711794862066d16986fc8e1314",
+      "after_sha256": "939ecee44c42ee4c195c2f16f535be1be9fbef859dff1e46443c8de3966ce227",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-tb-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png",
+      "before_sha256": "faf109ba41342ad5a00ff67feccddf3c9da31b53a4c8c6de96031c78133e2a1a",
+      "after_sha256": "1d50ec8963a7113af4b19f70e961c941727213602efa714590fc2be49177695c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-tuberculosis-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-pulmonary-tb",
+      "image": "summary-graphics/images/remaining-chcv-pulmonary-tb-v1.png",
+      "before_sha256": "2c6cc4267edae3b70155a63221e97a02b201a4267ee274762076c8b53e707b73",
+      "after_sha256": "04e895da1c7c9144b5759d6cb22ca865a58dfaa90a442737cad601bd74b4ac86",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-vein-anatomy",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-vein-anatomy",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-vein-anatomy-v2.png",
+      "before_sha256": "664b36818a5c4976d2e376fd30be003244af8680bbe7980afc7c92623e5e81d1",
+      "after_sha256": "06768d4d56af9422bda3a57f9def2de8be3aacbfdd22a768f3a1f0a768bb068f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pulmonary-venous-hypertension",
+      "brief": "summary-graphics/briefs/remaining-transfer-pulmonary-venous-hypertension",
+      "image": "summary-graphics/images/remaining-transfer-pulmonary-venous-hypertension-v1.png",
+      "before_sha256": "02e7eec287881f4bfaa2de5458abba842b8581c3e5827d519ba8896948530466",
+      "after_sha256": "8434b717a09033ef2b91ec0d259edfbbbcbbbcac8c4c00fdb99328cb1da5a9d7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/pyogenic-liver-abscess-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-pyogenic-liver-abscess-ultrasound",
+      "image": "summary-graphics/images/remaining-other-pyogenic-liver-abscess-ultrasound-v1.png",
+      "before_sha256": "5327292a663537fb7e21601c8151f6b40b60a986599e86502935b5225c0d2836",
+      "after_sha256": "59e032fa81a177a33f031a2558f1df528e64e9aec1a30933f687f7c3dec8a847",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/radiation-induced-lung-disease",
+      "brief": "summary-graphics/briefs/remaining-rootch-radiation-induced-lung-disease",
+      "image": "summary-graphics/images/remaining-rootch-radiation-induced-lung-disease-v1.png",
+      "before_sha256": "bf307330a44b13cc7774cf79727da75bcdc34aa543495edafcdb00c243cc23b7",
+      "after_sha256": "65ef376e271eadad1ebaa2c0f026bc634788d06375b42446865915a3d3d370ac",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/rasmussen-aneurysm",
+      "brief": "summary-graphics/briefs/remaining-rootch-rasmussen-aneurysm",
+      "image": "summary-graphics/images/remaining-rootch-rasmussen-aneurysm-v1.png",
+      "before_sha256": "52253ce21c3af82fe50fe8590342a3b9457e3a21dc232a0c1fb8ef0c35183ac3",
+      "after_sha256": "141a98576f0c18b168aaab001400611bb5ff932aca4aedb37306ba1c14caaac0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-artery-stenosis",
+      "brief": "summary-graphics/briefs/remaining-other-renal-artery-stenosis",
+      "image": "summary-graphics/images/remaining-other-renal-artery-stenosis-v1.png",
+      "before_sha256": "d530c3a827eccfbd899fef42ac132af42ce7b8e386fddbbf69fa2d92d9657337",
+      "after_sha256": "5e92346ec156ec92073219eb13d66a10c3c557976c4cfa6f60639c55aa97f10f",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-av-shunt-classification",
+      "brief": "summary-graphics/briefs/remaining-other-renal-av-shunt-classification",
+      "image": "summary-graphics/images/remaining-other-renal-av-shunt-classification-v1.png",
+      "before_sha256": "421f18e44aa708d8835f2bced5e788465b35b44747526e10240651df9882f8e7",
+      "after_sha256": "6ba0f4b78e7abbe894f34bbd69370a78c881d90be770881fbe3d2009d0274063",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-tuberculosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-tuberculosis",
+      "image": "summary-graphics/images/remaining-nma-renal-tuberculosis-v1.png",
+      "before_sha256": "7e5f7f8272050a21153cc01b69f00bea8534aba53e71a5783199a86b32950585",
+      "after_sha256": "9b7626ad384edff6ebb048c438799f6730bef7e59bbfe458b681cbedc3bb7022",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-ultrasound-normal-anatomy",
+      "brief": "summary-graphics/briefs/remaining-other-renal-ultrasound-normal-anatomy",
+      "image": "summary-graphics/images/remaining-other-renal-ultrasound-normal-anatomy-v1.png",
+      "before_sha256": "f62107d26fecdf469369cd7c324fc036ed2ff16da9204799bb405f72f254ce40",
+      "after_sha256": "9a6001b5aab390cbcce7e22c35f6c94aa1aa13055e9bb8d41fa87dacba14fc72",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-venous-thrombosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-venous-thrombosis",
+      "image": "summary-graphics/images/remaining-nma-renal-venous-thrombosis-v1.png",
+      "before_sha256": "b9a31d63619f0918a453a0f37ffe00c113db76390c49e17fd26e46908132c6e7",
+      "after_sha256": "b21a5eac13d5c96626dcfd8d21c0d46bfca6d36287791885f0dddd09fa1f2079",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/retropharyngeal-abscess",
+      "brief": "summary-graphics/briefs/remaining-bph-retropharyngeal-abscess",
+      "image": "summary-graphics/images/remaining-bph-retropharyngeal-abscess-v1.png",
+      "before_sha256": "4ceebad947785f34ce0cd52d1e0fe5f3134feecbcded583abf21c7c3e34a9e54",
+      "after_sha256": "1aa1978f244fe5d89a596509aa1aa0ffbf0b4b322348e7fe413366cd7566a0be",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/rfa-ultrasound-monitoring",
+      "brief": "summary-graphics/briefs/remaining-other-rfa-ultrasound-monitoring",
+      "image": "summary-graphics/images/remaining-other-rfa-ultrasound-monitoring-v1.png",
+      "before_sha256": "9ede42bc28c813f17bd5a03d09ed81a45caa1a2cdf2b255c2f7b0300bbfc40b3",
+      "after_sha256": "25ba41e36e6767b79bb0ccfda49280196b04a193131d2c07ad7ea7cc761e9702",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ring-sling-syndrome",
+      "brief": "summary-graphics/briefs/remaining-bph-ring-sling-syndrome",
+      "image": "summary-graphics/images/remaining-bph-ring-sling-syndrome-v1.png",
+      "before_sha256": "a86ad4d974e02b7e8303a9ab4c715309afb8fe3b71d62a9a19aee1d1f6b447f0",
+      "after_sha256": "d99eaeac21464882c881e5077a9a0ace73f27af00c6a55e211724facf153c00c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/scimitar-syndrome",
+      "brief": "summary-graphics/briefs/remaining-chcv-scimitar-syndrome",
+      "image": "summary-graphics/images/remaining-chcv-scimitar-syndrome-v1.png",
+      "before_sha256": "14b4976baed63b1ba8612606f038e1e6043dc09d6b30e617d15ec971ba66c5c4",
+      "after_sha256": "616b08404523058ef1faec11e232900234fc2828dada3d3cb8ea93340ee8b9df",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sciwora",
+      "brief": "summary-graphics/briefs/remaining-nma-sciwora",
+      "image": "summary-graphics/images/remaining-nma-sciwora-v1.png",
+      "before_sha256": "fa265d380ac0829d9da93ff16a930d1de7549ccc87bd0cb89041a193ce5d0f96",
+      "after_sha256": "0a413ead3b5768535fbd5eabb88cfbc223f93473ab6e287c2f60730972c8ec2e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sclerosing-pneumocytoma",
+      "brief": "summary-graphics/briefs/remaining-rootch-sclerosing-pneumocytoma",
+      "image": "summary-graphics/images/remaining-rootch-sclerosing-pneumocytoma-v1.png",
+      "before_sha256": "1332037aa26a89a57a793d088327b923bced35935eeaadcd69174871f122fde6",
+      "after_sha256": "d4f890fb7ffcc02bbf4c9db7690089402c40ed822b283b7692acdfb4a3ffbd85",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/scrotal-emergencies",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-emergencies",
+      "image": "summary-graphics/images/remaining-nma-scrotal-emergencies-v1.png",
+      "before_sha256": "8458217a11f60358c9d78dc947a469a57cdaae711ecf05e4bcd0706d890fbf93",
+      "after_sha256": "9888836375fdf7b4e5d6753d6d2fdb073c85becf1835f6169526400928ea2526",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/scrotal-trauma",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging",
+      "image": "summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png",
+      "before_sha256": "d4450b4c4345c79ff3cd75d874f2b822dbe9a8742cf79df088ba74902de8152b",
+      "after_sha256": "33fb1c7b24e33e1b29d9adc183bd8bdb474fcf7a630a5ca33604a259cf8e815c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/scrotal-trauma-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-scrotal-trauma-imaging",
+      "image": "summary-graphics/images/remaining-nma-scrotal-trauma-imaging-v1.png",
+      "before_sha256": "0a51abc26ef7d14dc17f3e48825feb66c718474f28edbfd5fef93268bdedcf72",
+      "after_sha256": "b955df21147db51753cbba3c0d89373b70baf7dd976b28fb35b1028555ddff3e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/secondary-pulmonary-lobule",
+      "brief": "summary-graphics/briefs/remaining-chcv-secondary-pulmonary-lobule",
+      "image": "summary-graphics/images/remaining-chcv-secondary-pulmonary-lobule-v1.png",
+      "before_sha256": "d08077c34a6b5abda7f2f0c11f5ff4a33c34bd2f8098b38ce82b094ac562bf28",
+      "after_sha256": "7d5dfc6de730c9218114982c457e6f123f4bc1fbe76377006b1f1c83d4bf9a3a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/septic-pulmonary-emboli",
+      "brief": "summary-graphics/briefs/remaining-chcv-septic-pulmonary-emboli",
+      "image": "summary-graphics/images/remaining-chcv-septic-pulmonary-emboli-v1.png",
+      "before_sha256": "3dcfd3770115766f4aad7c47820bbbd44725b8f0a5d35eef86001f78b92653ed",
+      "after_sha256": "4c6b0c4bf016838fcc432ee7882ded18e28e4649579f93cef80d037b8684c637",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/silhouette-sign",
+      "brief": "summary-graphics/briefs/remaining-chcv-cardiac-mediastinal-contours-cxr",
+      "image": "summary-graphics/images/remaining-chcv-cardiac-mediastinal-contours-cxr-v1.png",
+      "before_sha256": "235a70b235859b940d1534773247c30e347ee6bf7d3ce7a931ff81ade7f565ca",
+      "after_sha256": "a964e7fd44a6d08c36f14269be440ebe7a795f0ca85c61c0b5d80f29640fec83",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sinus-venosus-atrial-septal-defect",
+      "brief": "summary-graphics/briefs/remaining-transfer-sinus-venosus-atrial-septal-defect",
+      "image": "summary-graphics/images/remaining-transfer-sinus-venosus-atrial-septal-defect-v1.png",
+      "before_sha256": "25f82f598ef6ea07bdcd7e303556216df8d2d883a1500d9e7899775fa2cd948c",
+      "after_sha256": "fd793f12a69868e24d6984f576a7518ec1d040632c6d02685e41a1a8cd7ba2d8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sinusoidal-obstruction-syndrome",
+      "brief": "summary-graphics/briefs/remaining-nma-sinusoidal-obstruction-syndrome",
+      "image": "summary-graphics/images/remaining-nma-sinusoidal-obstruction-syndrome-v1.png",
+      "before_sha256": "709e3864f4f203cb0cd869a1f3d71da52e97fbc971845824e1c95b570cafe3d9",
+      "after_sha256": "6da03945d35c5b055899dd7db8860bac6a6024d47b76b8c7bcd6109d0209a702",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sjogren-syndrome-salivary-gland",
+      "brief": "summary-graphics/briefs/remaining-bph-sjogren-syndrome-salivary-gland",
+      "image": "summary-graphics/images/remaining-bph-sjogren-syndrome-salivary-gland-v1.png",
+      "before_sha256": "47e8c71d17626bdc8a1df8a5978a6ce630ed160e94b97465657e84c11918be04",
+      "after_sha256": "34718359a28829d8545458e6725ee04c65cbd22fee4b476bbf5498ab341dc693",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/skene-gland-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-urethral-diverticulum",
+      "image": "summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png",
+      "before_sha256": "4427608cdcc74f08767c133b6b51c26a742bcd7a0c3d187e406f3c33487b9c97",
+      "after_sha256": "5e7bd665bd4bcd998719c69e106b61ad64ad4bc5116edbcfc9a9f1202299be08",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/small-airway-disease-imaging",
+      "brief": "summary-graphics/briefs/remaining-chcv-bronchiolitis-imaging",
+      "image": "summary-graphics/images/remaining-chcv-bronchiolitis-imaging-v1.png",
+      "before_sha256": "f2273d4d87acae2d555391d592f5e202a1b8bc5dfa64d4fb26c978c0de47eaf6",
+      "after_sha256": "57dfe1db622906bd15ad68ff0b98819b0c76160c61c43aefc8288108d8634a51",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/small-bowel-hemangioma",
+      "brief": "summary-graphics/briefs/remaining-nma-small-bowel-hemangioma",
+      "image": "summary-graphics/images/remaining-nma-small-bowel-hemangioma-v1.png",
+      "before_sha256": "8a78886c4fc5ae31ff00e126527915c2600814b1ef5227cc72c9d65038b8903f",
+      "after_sha256": "095e480eba733b0220e60762b11a5398395e277948447dacb52971bfd138cc9d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/smoke-lung",
+      "brief": "summary-graphics/briefs/remaining-chcv-smoke-lung",
+      "image": "summary-graphics/images/remaining-chcv-smoke-lung-v1.png",
+      "before_sha256": "8edffe4d475d58626c9360e7603673ac2b14cd0ea74e68fa2fc707aea6a3295a",
+      "after_sha256": "c78cd37ad37c0fdd4db8ee641b0482e013c6f12e497a76ce98d64b1895821390",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/soft-tissue-lipoma-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-soft-tissue-lipoma-ultrasound",
+      "image": "summary-graphics/images/remaining-other-soft-tissue-lipoma-ultrasound-v1.png",
+      "before_sha256": "e569418d3fd41c17b99be3a471214bce7cc4ad716a8294517e2e21b1ff19123d",
+      "after_sha256": "b2e4479c9e3a54caae8ad6f52dd4f1a622855b0828642477269ab80b7f25064c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/solitary-fibrous-tumor-pleura",
+      "brief": "summary-graphics/briefs/remaining-rootch-solitary-fibrous-tumor-pleura",
+      "image": "summary-graphics/images/remaining-rootch-solitary-fibrous-tumor-pleura-v1.png",
+      "before_sha256": "d3a95695d7b2bbde421f0762ecbd4cff5a16bed518f8133105e3b966f5fbc400",
+      "after_sha256": "8b93014775d102737b05bccd41699a60e3a6139e77c23e4c036c946952095908",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/spinal-meningocele",
+      "brief": "summary-graphics/briefs/remaining-bph-spinal-meningocele",
+      "image": "summary-graphics/images/remaining-bph-spinal-meningocele-v1.png",
+      "before_sha256": "a7fdc9521d2fc460030250ee0f9ec94864aedf80a5cd23032a1cf60cbbfb83dd",
+      "after_sha256": "b2e4b7a269c30a8e3b6fa02cb6091b3700264e85ccfdf1dd945b27ab8367f672",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/spontaneous-coronary-artery-dissection",
+      "brief": "summary-graphics/briefs/remaining-transfer-spontaneous-coronary-artery-dissection",
+      "image": "summary-graphics/images/remaining-transfer-spontaneous-coronary-artery-dissection-v1.png",
+      "before_sha256": "03620cb8d1ab9d7998402b2b9a11523ccf741892fb51f664d5c99a911c0202d8",
+      "after_sha256": "a7c90ac335f6460e3b8856aa0bfb931b5eae770b1a1417cf812500b5d59f9c5b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/spontaneous-intracranial-hypotension",
+      "brief": "summary-graphics/briefs/remaining-nma-idiopathic-intracranial-hypertension",
+      "image": "summary-graphics/images/remaining-nma-idiopathic-intracranial-hypertension-v1.png",
+      "before_sha256": "de54cb93a4cfb56ad26d6159bf11d4c037aa8f687f5d0fbe56feb49e1eaf24bd",
+      "after_sha256": "03d9b3f5e1595ea91c322f28e16bbe484d3a1e92a0b0d471f2e1bba52d0807f4",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/sternalis-muscle",
+      "brief": "summary-graphics/briefs/remaining-bph-sternalis-muscle",
+      "image": "summary-graphics/images/remaining-bph-sternalis-muscle-v1.png",
+      "before_sha256": "b0ee7f5b31a4baf4a952cfdb13b79c997891ed761c413106f1cea5927edbb926",
+      "after_sha256": "8b73c9fa135c10d8754f02b38a7f660ffc12a2f07250b2c34d611a10c5750ec1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/subependymoma",
+      "brief": "summary-graphics/briefs/remaining-nma-subependymoma",
+      "image": "summary-graphics/images/remaining-nma-subependymoma-v1.png",
+      "before_sha256": "651514bc21bd5cdf0441246f97dad252606e5ab46613ce316e2cd29377ded6a1",
+      "after_sha256": "fd7cfafb7038a13380daf8506a9c19f46e8cd03a5975a702da6291b5ba78a2bc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/superficial-thrombophlebitis",
+      "brief": "summary-graphics/briefs/remaining-other-superficial-thrombophlebitis",
+      "image": "summary-graphics/images/remaining-other-superficial-thrombophlebitis-v1.png",
+      "before_sha256": "e82c14e25ac30cc7c076c046f52218e31f8d5dc41669f2024efbea3f578d120a",
+      "after_sha256": "fd0f6336e78e52ce2a61b64600252cf045f3433a484e09e4025cef42784fd3c7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/svc-syndrome",
+      "brief": "summary-graphics/briefs/remaining-transfer-svc-syndrome",
+      "image": "summary-graphics/images/remaining-transfer-svc-syndrome-v1.png",
+      "before_sha256": "402b0ed0fe2f12062752c49cd4c3b0f5e51610f7de5ad17d9b76bd10c0587ab4",
+      "after_sha256": "19472f7fc7a50162839370b4e5bacefd4dd45fd893410044f5d200e040a83afd",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tace-extrahepatic-collateral",
+      "brief": "summary-graphics/briefs/remaining-other-tace-extrahepatic-collateral",
+      "image": "summary-graphics/images/remaining-other-tace-extrahepatic-collateral-v1.png",
+      "before_sha256": "0dd2e03aa6367461337719e212e04a8f62a29f9887d5806a2f797dd521027daa",
+      "after_sha256": "0a4cd69bc246f4acc113d20db5a1ce2e276f8886836299846def11bab7338db5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/testicular-epidermoid-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-epidermoid-cyst",
+      "image": "summary-graphics/images/remaining-other-testicular-epidermoid-cyst-v1.png",
+      "before_sha256": "732bff8984156cb1d09f4faacfda305ffb9a45aa2172120a2b5648c32ca2d1ff",
+      "after_sha256": "6a11245a9d3f33d7afddd664cd91be033bfb0b867dd0b9dc5cdeac10074075a6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/testicular-lymphoma",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-lymphoma",
+      "image": "summary-graphics/images/remaining-other-testicular-lymphoma-v1.png",
+      "before_sha256": "1daf3c95f801d85149e1792f7163bce273bb9e0059afe0441511b13aa6aca254",
+      "after_sha256": "0145083fd9605083c019d3eac8074a7dbb7c5bef2ef788e7cd46b992b4a306d6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/testicular-microlithiasis",
+      "brief": "summary-graphics/briefs/remaining-nma-testicular-microlithiasis",
+      "image": "summary-graphics/images/remaining-nma-testicular-microlithiasis-v1.png",
+      "before_sha256": "f42b8770681add885f954de98230cb9c2236aa568dc4d312ae28769feae694f1",
+      "after_sha256": "e233dc5b358c77d57b8b3da35d1d6ca530a8a76ef84c46085053edb54134f59a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/testicular-seminoma",
+      "brief": "summary-graphics/briefs/remaining-bph-testicular-seminoma",
+      "image": "summary-graphics/images/remaining-bph-testicular-seminoma-v1.png",
+      "before_sha256": "8c7cf8bf243f17e8433f67c9a247b00af6118551aff8c019f4c1f58605b0e431",
+      "after_sha256": "ff1879ecbc9413378e4e6292db4c1d470fa92651311e4c3c61a0283b312fbda1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/testicular-torsion",
+      "brief": "summary-graphics/briefs/remaining-other-testicular-torsion",
+      "image": "summary-graphics/images/remaining-other-testicular-torsion-v1.png",
+      "before_sha256": "558f80d8fcfa092d3f58a6fb70d33edd4f71098db778c11e31267210380b4475",
+      "after_sha256": "a3be672ebbb26d09267c4e54541cc04adf0ac3924305b6da9ce180584cf1cd8e",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tetralogy-of-fallot",
+      "brief": "summary-graphics/briefs/remaining-root3-tetralogy-of-fallot",
+      "image": "summary-graphics/images/remaining-root3-tetralogy-of-fallot-v1.png",
+      "before_sha256": "7355ffbd1b833a252e842c34a362ee4b772f6f5bf02175bfbc9f488bed1c4e1e",
+      "after_sha256": "dcbd48ff42eefd646330c6f79bac2dde5fd2c61159f000f0b5f8ab83ad99006c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tevar-bird-beak-configuration",
+      "brief": "summary-graphics/briefs/remaining-root3-tevar-bird-beak-configuration",
+      "image": "summary-graphics/images/remaining-root3-tevar-bird-beak-configuration-v1.png",
+      "before_sha256": "7b5b6914ba5c4ab17c639eaf853288dc7fb84a2c890f1610402de51b7043cf85",
+      "after_sha256": "052d93208f7e4c18e13e6e6360146c400dcf0606984aab54e8565a4e8078a455",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/theca-lutein-cyst",
+      "brief": "summary-graphics/briefs/remaining-nma-theca-lutein-cyst",
+      "image": "summary-graphics/images/remaining-nma-theca-lutein-cyst-v1.png",
+      "before_sha256": "e60e6f31c6894d69c254f294c2eca9bce8937e2445cce4a7d26df40d16bac462",
+      "after_sha256": "05df20510993d7f284219981627a666d6ea434817d55a3cbe45c9fd659ea5129",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thoracic-inlet-anatomy",
+      "brief": "summary-graphics/briefs/remaining-chcv-thoracic-inlet-anatomy",
+      "image": "summary-graphics/images/remaining-chcv-thoracic-inlet-anatomy-v1.png",
+      "before_sha256": "702c00981db610fdeeceb0952b4b4e404d0875daea6e806112b458df87a5529d",
+      "after_sha256": "80b0a65609812913d93d737bf5f990f89c47f8232d5522b381f66963d650f96b",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thoracic-lymphoma-hd-nhl",
+      "brief": "summary-graphics/briefs/remaining-chcv-thoracic-lymphoma-hd-nhl",
+      "image": "summary-graphics/images/remaining-chcv-thoracic-lymphoma-hd-nhl-v1.png",
+      "before_sha256": "3c8399d56ea894d244a3df008114796dcfd1e6821dfc0e0cabd427f121404cea",
+      "after_sha256": "523c560b8b21be6476b6b06a53c06761112a3800890a711296c0c66ec9b09091",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thymic-hyperplasia",
+      "brief": "summary-graphics/briefs/remaining-chcv-thymic-hyperplasia",
+      "image": "summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png",
+      "before_sha256": "59863f6add2d5dd66d3f70e763f90e9813485cf897824ca1b27125561c7a99e6",
+      "after_sha256": "7d84281424f581b5c2e88261478e7895ce516d954f5ed4a631c195cad8d75836",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thymoma",
+      "brief": "summary-graphics/briefs/remaining-chcv-thymic-hyperplasia",
+      "image": "summary-graphics/images/remaining-chcv-thymic-hyperplasia-v1.png",
+      "before_sha256": "15632da6d9e66d09ba038ba22c7765fdd5331964efea2fd7d046e298faa67e54",
+      "after_sha256": "03e5d92c1934df767d67052c394d8a3116bdfdcf0c02cf4696663c753a497309",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thyroglossal-duct-cyst",
+      "brief": "summary-graphics/briefs/remaining-other-thyroglossal-duct-cyst",
+      "image": "summary-graphics/images/remaining-other-thyroglossal-duct-cyst-v1.png",
+      "before_sha256": "c27c3f399c1a6e13f9001ca6b2612159b33cf540e8379756e03d864bd904755f",
+      "after_sha256": "016692bb62e3e768e18cdc95b60a28bdd34c8c3b9ab7272aa4d4a30667e49fbb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/thyroid-nodule-us",
+      "brief": "summary-graphics/briefs/remaining-other-thyroid-nodule-us",
+      "image": "summary-graphics/images/remaining-other-thyroid-nodule-us-v1.png",
+      "before_sha256": "5abbcb81fad33c510d4f1ab68057ba7cfcc16c0716fd473f6b7f1ada8a6903d5",
+      "after_sha256": "51c37a8698a6f0ee9df0616d8fc1ade96e34f03ea806d50980fc43ed50150110",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tracheal-bronchus",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-bronchus",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-bronchus-v1.png",
+      "before_sha256": "3345a01d3e9c6ed5c265bc6c004c9c56d25667926b3d39456f2090a88cdda759",
+      "after_sha256": "ebbca5e8edf01f2b6468f277e04cacebc7e4714a2b3e76b0838901aa2a7bc611",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tracheal-tumors",
+      "brief": "summary-graphics/briefs/remaining-chcv-tracheal-tumors",
+      "image": "summary-graphics/images/remaining-chcv-tracheal-tumors-v1.png",
+      "before_sha256": "49b94f93c8fccf81eb531119b1dfb1db33638df04d4b9a180ae628c0cea1ee41",
+      "after_sha256": "dd2e0e1061fbdcba0a0c1ab13dd316ddb2f8fc481822cc4adc47a6809fd7d98d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tracheoesophageal-fistula",
+      "brief": "summary-graphics/briefs/remaining-bph-tracheoesophageal-fistula",
+      "image": "summary-graphics/images/remaining-bph-tracheoesophageal-fistula-v1.png",
+      "before_sha256": "7c24dcd42e4afe88ff2d5ac7711336c519a56e9795fc8356f20d9fa3aa400867",
+      "after_sha256": "9707309648883212f692dd108c0d3b9cc4f4ce12a5b182d346a96a18028a67a5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/traumatic-aortic-injury",
+      "brief": "summary-graphics/briefs/remaining-root3-traumatic-aortic-injury",
+      "image": "summary-graphics/images/remaining-root3-traumatic-aortic-injury-v1.png",
+      "before_sha256": "ad16c86b4ca42e5ea989af609f9510f5a3c9ba9d9beb6561862950ff2f7132a5",
+      "after_sha256": "8b780c1e244c73a17e8d9da3b9980a9a518130642fb03f6262d0c6577f9c9810",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tree-in-bud",
+      "brief": "summary-graphics/briefs/remaining-chcv-tree-in-bud",
+      "image": "summary-graphics/images/remaining-chcv-tree-in-bud-v1.png",
+      "before_sha256": "f900d592456df639dbd8a33b3601ce7fbe4ec6494484b786f53a61a7177cb20a",
+      "after_sha256": "7f62dd6211fa7a01ef7eda4963823b37d445355d2c619ffe41aa888c673a9e69",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/trigeminal-neuralgia-neurovascular-compression",
+      "brief": "summary-graphics/briefs/remaining-nma-trigeminal-neuralgia-neurovascular-compression",
+      "image": "summary-graphics/images/remaining-nma-trigeminal-neuralgia-neurovascular-compression-v1.png",
+      "before_sha256": "baef83b6b44a32339f9756748f7e84e1d45dce7bfdda86d4bc6d36ebd2eb3f62",
+      "after_sha256": "74f690db4867799bd656af12439e4d2f5d4de1e2503792c5f5fb6842b623005d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/truncus-arteriosus",
+      "brief": "summary-graphics/briefs/remaining-root3-truncus-arteriosus",
+      "image": "summary-graphics/images/remaining-root3-truncus-arteriosus-v1.png",
+      "before_sha256": "6cf267f38eb12add40722e5d3815c6d9eabbc80be4f34bb74547e0bf1d2b44a2",
+      "after_sha256": "8b1b499849afbe524c231868bb9610626ce5da3588a43f070fb3c73e69227cbf",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tumor-ablation",
+      "brief": "summary-graphics/briefs/remaining-other-tumor-ablation",
+      "image": "summary-graphics/images/remaining-other-tumor-ablation-v1.png",
+      "before_sha256": "27238d4221d2d5a2201d612b72e6bd20eda852894e24504a144770481c259b10",
+      "after_sha256": "c66d1902af69b5e1e953b444e2e3f34af7ce35091f1f2241cb59c6524f0c26e1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-artifacts",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-artifacts",
+      "image": "summary-graphics/images/remaining-other-ultrasound-artifacts-v2.png",
+      "before_sha256": "dff7120692e731e014f47bfdfbcb7ebaabf0fce2a28bfd73d62d479d228daf4f",
+      "after_sha256": "14345d19ec85f6bb9f8d62896fc1c3c9dfd866a0a895a8e3f4228062e35dad59",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-attenuation",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-attenuation",
+      "image": "summary-graphics/images/remaining-other-ultrasound-attenuation-v1.png",
+      "before_sha256": "8f68f02f0be804e89b2e9555fa3c431bdefca3c88a8d3556a787dec6f24270b3",
+      "after_sha256": "37077e98bae4ad5f41afd0245941ec886d74a91b591b894a503dfd519f3743c6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-display-modes",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-display-modes",
+      "image": "summary-graphics/images/remaining-other-ultrasound-display-modes-v1.png",
+      "before_sha256": "92d2ff3f8d21b214e05bcf4f043af4e0cc147cecc2b98ec537fd455ab86c7305",
+      "after_sha256": "3d6ecf896e0ba578ce06e65ae7575c9870fdc39e91e116e18aec92dbe8dd4b02",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-fresnel-fraunhofer-zone",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-fresnel-fraunhofer-zone",
+      "image": "summary-graphics/images/remaining-other-ultrasound-fresnel-fraunhofer-zone-v1.png",
+      "before_sha256": "d5e221db5155a3c02de098988d3cb2a207178c4c3c01bda3aeae3ef6d9b1499e",
+      "after_sha256": "ff69c4dfa7471eacd13d04943b27e9dd76a2c50f1b32c9327c789b2fb51a1a79",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-fusion-imaging",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-fusion-imaging",
+      "image": "summary-graphics/images/remaining-other-ultrasound-fusion-imaging-v1.png",
+      "before_sha256": "e882658f416da06259e0ff0562eec136d9e42c4c971940d6e9a83f4d0bc80476",
+      "after_sha256": "663619946ac3888d121bbcea00568c1837fef7873b037753935631d182451f12",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-harmonics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-harmonics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png",
+      "before_sha256": "396ae0417d5358875c50e52e5338ca8fff901ac51406a3d8639115bf0e935b39",
+      "after_sha256": "b0b62d02b43413499ab39c6c4e36651077d2024cf5889065767cf5adab391533",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-image-orientation",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-image-orientation",
+      "image": "summary-graphics/images/remaining-other-ultrasound-image-orientation-v1.png",
+      "before_sha256": "a0b8c2886d846d29100dbb0201a71912457faaceb545b6b190ca0f2431d1c991",
+      "after_sha256": "584bd5d80429533ee25c999e1bd2edbd83fc27c7dccebd9c2dc686a1029c3313",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-physics-basics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-physics-basics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-physics-basics-v1.png",
+      "before_sha256": "81dccef6afd080c196489321e3efdf01287b2e9d7dc05228e16296e9f895c6de",
+      "after_sha256": "afbd032db8cdda9581293789f9c0e651c5508fc937f2639ab3cb29c36d0810f1",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-prf-depth",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-prf-depth",
+      "image": "summary-graphics/images/remaining-other-ultrasound-prf-depth-v1.png",
+      "before_sha256": "990d5aadfe0fcb0bc11f298c9804ff7223d6ad9b1c208d5ec2135991efbf7b92",
+      "after_sha256": "1f0d6ab3fd84f44fd1624037436ca06ccbd3f8cc583c7f24d52ae113ea575797",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-reflection-scatter",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-reflection-scatter",
+      "image": "summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png",
+      "before_sha256": "2caad1ffeb910bd7a37b63df93515fc74f0efd21bd9698d58231b75b1e0a6fe3",
+      "after_sha256": "ce7ae803443e4a9095f6f425c0cd91d06b688d3f18807147530e336d2e3dbd00",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-speed-artifact",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-speed-artifact",
+      "image": "summary-graphics/images/remaining-other-ultrasound-speed-artifact-v1.png",
+      "before_sha256": "1160fd7b28e3e9e111e8a0471ce15663f1925388b762f0be02d99f94e6e722ee",
+      "after_sha256": "ddddfd2ce881148ddb2058ce1632d586799df612a3fa590971b08e06ea33b9dc",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-transducer-physics",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-transducer-physics",
+      "image": "summary-graphics/images/remaining-other-ultrasound-transducer-physics-v1.png",
+      "before_sha256": "ac77af34855b4714f2ebc33bb48923d4a2f37d99840c45c54431dfe3b85d6ffd",
+      "after_sha256": "ec56b6f1e64bdf8e1ab3607e1f1627896c01773485573dac3d4aec2f794b72e8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ureteritis-cystica",
+      "brief": "summary-graphics/briefs/remaining-nma-ureteritis-cystica",
+      "image": "summary-graphics/images/remaining-nma-ureteritis-cystica-v1.png",
+      "before_sha256": "4b4891ebd0427f981d585ce9baedbc2d7ec4ec8ca2ddcd1f7e5d8a90fd7d0796",
+      "after_sha256": "0e5de66ae4885ab889bc8cb2640211693c606c66ec9313fc56398902a7ecad76",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ureteroenteric-anastomotic-stricture",
+      "brief": "summary-graphics/briefs/remaining-nma-ureteroenteric-anastomotic-stricture",
+      "image": "summary-graphics/images/remaining-nma-ureteroenteric-anastomotic-stricture-v1.png",
+      "before_sha256": "1433ca467ed59e1ac0ee9cdf82de3e4daa8093ad5ad7390b78a8b92128a1ddb2",
+      "after_sha256": "6e71c9c230a1714c9f82ad3e2b0a630da19ef0b0b2071ca821c43f4882a5bea3",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/urethral-diverticulum",
+      "brief": "summary-graphics/briefs/remaining-nma-urethral-diverticulum",
+      "image": "summary-graphics/images/remaining-nma-urethral-diverticulum-v1.png",
+      "before_sha256": "cf1704c23fc2b994675672f0943f9c458f37e478c712a0296360113724a8b0a1",
+      "after_sha256": "cd725fa64591367ed8a4c646b1150c304d4b2330c83772290c6e28e7dfe87279",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/urolithiasis-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-urolithiasis-ultrasound",
+      "image": "summary-graphics/images/remaining-other-urolithiasis-ultrasound-v1.png",
+      "before_sha256": "9e0c84df63e0f9001890bc60db4a0e062442b9d294ff551548e03796233ecb2f",
+      "after_sha256": "a345196beb5f0ec0ddeb2fb4477b9a9f9286e23b5e2bb988749df9794f1af7e2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/us-contrast-agents-sonazoid",
+      "brief": "summary-graphics/briefs/remaining-other-us-contrast-agents-sonazoid",
+      "image": "summary-graphics/images/remaining-other-us-contrast-agents-sonazoid-v1.png",
+      "before_sha256": "a0e845a5a8f9b64e3a6673f805ddb58b921cb905bf80416801bb09ee167526ec",
+      "after_sha256": "511c8ae445783d46e51760d2805c7cc4209f0c8de00e651529ed96f4889a94a2",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/vascular-calcification-breast",
+      "brief": "summary-graphics/briefs/remaining-bph-vascular-calcification-breast",
+      "image": "summary-graphics/images/remaining-bph-vascular-calcification-breast-v1.png",
+      "before_sha256": "8cd66d970b4ad171e501e860cacdf7d7f9886e8f6b9ac5162bdae699450fa330",
+      "after_sha256": "733764b51ebf3a6a68cd149731c1df8a6a187f491cde12b9ddb63fe1fc6220ca",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/vascular-rings-slings",
+      "brief": "summary-graphics/briefs/remaining-chcv-vascular-rings-slings",
+      "image": "summary-graphics/images/remaining-chcv-vascular-rings-slings-v1.png",
+      "before_sha256": "fbf5d221f23da7b03f3c569a51701322bbcc841c5f8f419344bbb05a9d0a6187",
+      "after_sha256": "bf0eb210f644f0aa46f99296be75116c1ccf6dec935f1640af4758d95d1b9265",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ventricular-septal-defect",
+      "brief": "summary-graphics/briefs/remaining-root3-vsd-types",
+      "image": "summary-graphics/images/remaining-root3-vsd-types-v1.png",
+      "before_sha256": "adab427054d10727de2a72ddd0d53a0dd6b6b40b094d057994aad1e9b14698e7",
+      "after_sha256": "15de46c9a8933d55c005f55b009fb0da715077fcfaee5f7a5456fff7578a0d9a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/vsd-types",
+      "brief": "summary-graphics/briefs/remaining-root3-vsd-types",
+      "image": "summary-graphics/images/remaining-root3-vsd-types-v1.png",
+      "before_sha256": "498b5ac6d1b1a0bd37ebafc35b2caa2f27d8ba7808031baa139b6ae28ac88e2a",
+      "after_sha256": "f61c3c0cf52edb7980ab51b1fbebecae9f154f89b795833baf6d0f4563ae7023",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/xray-tissue-interactions",
+      "brief": "summary-graphics/briefs/remaining-other-xray-tissue-interactions",
+      "image": "summary-graphics/images/remaining-other-xray-tissue-interactions-v1.png",
+      "before_sha256": "02a62a883ae6e3a349968b49696f65551763b18f3cf2feebd122b1bf0f0238be",
+      "after_sha256": "5e9749634f55c3beb66a6863d648db20b9afec50242555df8339459ea208f5bb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/xray-tube-output",
+      "brief": "summary-graphics/briefs/remaining-other-xray-tube-output",
+      "image": "summary-graphics/images/remaining-other-xray-tube-output-v1.png",
+      "before_sha256": "894635076e9fe1c2c5d815ccb99a8cb9cf71ec2a3240b5843084d0a2d9b139bb",
+      "after_sha256": "8c5d8b6f3f10172fe74d443c0d7989efa8b9a99e23c65a997082530a084ffcc5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/cirrhosis-ultrasound",
+      "brief": "summary-graphics/briefs/abd-cirrhosis-morphology-imaging",
+      "image": "summary-graphics/images/abd-cirrhosis-morphology-imaging-v1.png",
+      "before_sha256": "eafadd031f56f453f4b7a4b873f34d0866244999b6a9f8bbe9c49c597b3f96f0",
+      "after_sha256": "dd33a36875a7db1101398545eb2994255620030191e599b8aebdf8256ff4283a",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/contrast-enhanced-ultrasound",
+      "brief": "summary-graphics/briefs/remaining-other-contrast-enhanced-ultrasound",
+      "image": "summary-graphics/images/remaining-other-ceus-microbubble-agents-v1.png",
+      "before_sha256": "07d93225c161e1f856ca19c311edaaa25a3e87c9aa7ceceb3201cca20a8578db",
+      "after_sha256": "9f16a0e80feea217a2a50b1bddaa9fc44639e387d86339f7ae315d11267306b7",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/dural-av-fistula",
+      "brief": "summary-graphics/briefs/remaining-nma-dural-av-fistula",
+      "image": "summary-graphics/images/dural-avf-v1.png",
+      "before_sha256": "c19510aed2c49feeec01e284de2ab10218311524fe128623e8d8be27cfb0f9b4",
+      "after_sha256": "bd5d0631dfb7e68d2deaedc408795e3da30f7d8518a06e506c5e2cddae768e80",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/moyamoya",
+      "brief": "summary-graphics/briefs/remaining-nma-moyamoya",
+      "image": "summary-graphics/images/moyamoya-disease-v2.png",
+      "before_sha256": "47a079a951ff56038e07b5cdff3f08345df47bc3657274e66f93752012ab5db7",
+      "after_sha256": "37e51ecd9e41b694ef910e90f6f483c2ed7ac1a87ba4b465a5ec02869c72ea0c",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/neuropsychiatric-sle",
+      "brief": "summary-graphics/briefs/remaining-nma-neuropsychiatric-sle",
+      "image": "summary-graphics/images/npsle-imaging-v1.png",
+      "before_sha256": "81f5764a0f21d0c671e634035822747e53fe07fdf2cfcb4996499cae46b7afc4",
+      "after_sha256": "2593d9cc98767a203c545c57b2b462e89dd7679c0d7b1e52b5a0c870a81b63d5",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/optic-nerve-meningioma",
+      "brief": "summary-graphics/briefs/remaining-nma-optic-nerve-meningioma",
+      "image": "summary-graphics/images/optic-nerve-sheath-meningioma-v1.png",
+      "before_sha256": "114c8063aac243ca32145d8568c01c30afc26f6a6c02e04ac663912e58b75287",
+      "after_sha256": "67635589bcec780f0dd94511caf739fbaacf9b86a8945e29a3f35c71e26ddff8",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-aml-tuberous-sclerosis",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-aml-tuberous-sclerosis",
+      "image": "summary-graphics/images/abd-renal-angiomyolipoma-v1.png",
+      "before_sha256": "269ce662adaca01af44e6d46a9dcfe3574b2389212fd9d7081a640e03658cf06",
+      "after_sha256": "27c1139cc9f115757821826bfdf6336d19f46f0a93c1717cde23a16221d09cc0",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/renal-lymphoma-imaging",
+      "brief": "summary-graphics/briefs/remaining-nma-renal-lymphoma-imaging",
+      "image": "summary-graphics/images/abd-renal-lymphoma-v1.png",
+      "before_sha256": "5cce461bb0ce0676a71bf19ff0e643d14a8333f33b7e15a6d41568e44df96c66",
+      "after_sha256": "c2939843373f7ee73c1663213f76f61a457d6ea3370b20e4d6c044a7fd6480d6",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/standing-arterial-wave",
+      "brief": "summary-graphics/briefs/remaining-other-standing-arterial-wave",
+      "image": "summary-graphics/images/remaining-other-angiography-standing-wave-v1.png",
+      "before_sha256": "9decce01939326f9744c9bd5cbaa4229b0e689a37d30645cd7831b384de51523",
+      "after_sha256": "d3662903d6204e16d66344f20a16615d977dadbc824f9b5b6b231db7e215fb8d",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/temporomandibular-joint-disorder-mri",
+      "brief": "summary-graphics/briefs/remaining-nma-temporomandibular-joint-disorder-mri",
+      "image": "summary-graphics/images/msk-tmj-internal-derangement-v3.png",
+      "before_sha256": "9d8cffc02bbd05e57a68a7625cff0cf786d5cfeea62eb31a641a315138b67932",
+      "after_sha256": "9a5d37497ca77c1a784c67a4577eb32bd9469026b818316d3760c837e67a1764",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/tissue-harmonic-imaging",
+      "brief": "summary-graphics/briefs/remaining-other-tissue-harmonic-imaging",
+      "image": "summary-graphics/images/remaining-other-ultrasound-harmonics-v1.png",
+      "before_sha256": "4ddc9e20837eb1d952c25399b07abda693e7b1354ba1e1d93653bb718089b287",
+      "after_sha256": "0cd780175745f3215d1a7ed243c8f6fd9338ccd3f4b33902a991138f9d6d82bb",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/ultrasound-tissue-interaction",
+      "brief": "summary-graphics/briefs/remaining-other-ultrasound-tissue-interaction",
+      "image": "summary-graphics/images/remaining-other-ultrasound-reflection-scatter-v1.png",
+      "before_sha256": "f84044dbe2566fe700a26b5e0b3d689671ee9c89fa1c1238d641cef53f42f429",
+      "after_sha256": "7375cba67398468ee800ac5aaa081d56042ffc2fefee7a0d6d7bd07e5a695630",
+      "body_preserved": true
+    },
+    {
+      "concept": "concepts/bowel-wall-us-gut-signature",
+      "image": "https://img-hosting.jieyu166.workers.dev/i/upiD86y.png",
+      "brief": "concepts/bowel-wall-layers",
+      "before_sha256": "57530c7e255c62f141aa982c567191852f9e7afb99fe6cd8891b114431d7a473",
+      "after_sha256": "7c7b7c781c837df37398b67095cd17d4179301d297e11ef7779f3341d0baac00",
+      "body_preserved": true
+    }
+  ]
+}

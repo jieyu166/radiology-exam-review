@@ -1,0 +1,37 @@
+{
+  "id": "dural-based-masses-aids",
+  "source_sha256": "5fdf81e1e97aca110d68258b99ac88207b5408beb838370f31bf0e95ce6b0399",
+  "draft": "vault/concept-rewrites/dural-based-masses-aids.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "EBV細胞起源免疫背景集中",
+    "全DDx分表"
+  ],
+  "uncertainties": [
+    "extraaxial誤作硬膜外",
+    "AIDS特有但同稿列移植",
+    "RDD/ECD淋巴增生分類",
+    "EBV必要條件/細胞起源與治療排序"
+  ],
+  "coverage_notes": [
+    "通用影像全部徵象 → 開頭",
+    "所有EBV病理多中心EBER → 第一節",
+    "全部四類DDx及模態線索 → 表",
+    "CD4全身ART手術 → 第三節",
+    "題中glioma與一般GBM清單區分 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: Arterial dissection：MRI重點
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- 經典外觀：偏心狹窄管腔＋新月形壁內血腫。
+- 訊號會變：壁內血腫隨血紅素階段演變。
+- 亞急性期：methemoglobin使T1 fat-sat呈高訊號crescent sign。
+- 陷阱：急性deoxyhemoglobin期可低至等訊號，不能要求一律T1高。
+- 管腔：壁內血腫／血栓可伴狹窄或閉塞，正常flow void可減少。
+Composition instructions: 血管橫斷新月形壁內血腫＋急性至亞急性時間軸。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

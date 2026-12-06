@@ -1,0 +1,19 @@
+{
+  "id": "bladder-cancer-ajcc8-staging",
+  "source_sha256": "a3515fc1152fecee99bde4e9fd18831103662bffb289bf402bfeacb0386f4741",
+  "draft": "vault/concept-rewrites/bladder-cancer-ajcc8-staging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "原TURBT半數殘存/低估與可切除性概括待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "深度分期、侵犯路徑、VI-RADS分開解釋"
+  ]
+}

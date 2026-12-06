@@ -1,0 +1,37 @@
+{
+  "id": "dural-venous-sinus-thrombosis",
+  "source_sha256": "f7d814e504ef7666e2623d66c9ed95857d7fdc01c743b7b273ca973d82d91550",
+  "draft": "vault/concept-rewrites/dural-venous-sinus-thrombosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "原直接徵象兩段集中",
+    "臨床與病理重複合併"
+  ],
+  "uncertainties": [
+    "DIC非CVST成因重大疑義原題保留",
+    "所有效能與2/3出血研究分母",
+    "hypoplasia易栓及CE-MRV完全無慢流概括",
+    "NCCT急診入口非確認"
+  ],
+  "coverage_notes": [
+    "全部直接徵象時間數字DWI再通 → 第一節",
+    "所有分布水腫機轉 → 第二節",
+    "全部偽影變異82/92 → 第三節",
+    "全部風險比例症狀及非侵入模態 → 第四節",
+    "DIC與鐮型原題內容 → 後兩段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

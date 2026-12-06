@@ -1,0 +1,65 @@
+{
+  "id": "ct-image-quality-parameters",
+  "source_sha256": "ad03f65187099db805a79191f3abca4e472d5a0b246206e72b0dd7b102f3c06e",
+  "draft": "vault/concept-rewrites/ct-image-quality-parameters.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問目標：要辨認細小邊緣，還是很淡的病灶？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問目標：要辨認細小邊緣，還是很淡的病灶？／第一步：把各參數對雜訊及細節的方向放一起",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "第一步：把各參數對雜訊及細節的方向放一起；第二步：為什麼厚切片也可能把病灶平均掉？；回顧：原題 C 是四個選項中合適的方向；待核對：FOV 名稱及「唯一」的適用範圍",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿將 scan FOV 與提高像素取樣密度混寫，需分清 acquisition／reconstruction FOV、matrix 等固定條件；「增加切厚唯一提高低對比」只針對原題選項。低對比偵測也受物件大小及部分容積影響，原文「凡降雜訊就改善」不宜當無條件公式。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問目標：要辨認細小邊緣，還是很淡的病灶？／第一步：把各參數對雜訊及細節的方向放一起",
+      "第一步：把各參數對雜訊及細節的方向放一起；第二步：為什麼厚切片也可能把病灶平均掉？；回顧：原題 C 是四個選項中合適的方向；待核對：FOV 名稱及「唯一」的適用範圍",
+      "第二步：為什麼厚切片也可能把病灶平均掉？；回顧：原題 C 是四個選項中合適的方向；待核對：FOV 名稱及「唯一」的適用範圍"
+    ],
+    "clinical_approval": false
+  }
+}

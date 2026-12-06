@@ -1,0 +1,36 @@
+{
+  "id": "basilar-artery-occlusion",
+  "source_sha256": "f3189622206034088290f9b138480fe850d24b12fbf333dfd4b1a0e3288633aa",
+  "draft": "vault/concept-rewrites/basilar-artery-occlusion.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "取栓組別與臨床段整併",
+    "近端口訣與來源distal衝突集中待核對"
+  ],
+  "uncertainties": [
+    "proximal最常見與distal tip最常見矛盾",
+    "穿通枝/丘腦與阻塞節段解剖",
+    "不同試驗good outcome範圍"
+  ],
+  "coverage_notes": [
+    "Summary8點含全部85/53/55/20/mRS完整保留",
+    "影像4點與3個丘腦DDx完整重寫",
+    "臨床5點/ATTENTION90天/橋接/支架與來源4剝離機轉保留",
+    "參考後兩個未置題目標題的question完整擷取，PDF289未匯入提示保留",
+    "原note/Dataview/footnotes不改"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

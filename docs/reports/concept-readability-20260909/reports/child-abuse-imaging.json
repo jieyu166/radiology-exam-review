@@ -1,0 +1,79 @@
+{
+  "id": "child-abuse-imaging",
+  "source_sha256": "9aa2c7b7212a35bd9d75f617f573a1562f22d644c8ef22438bff54e897d29167",
+  "draft": "vault/concept-rewrites/child-abuse-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先辨識需要完整評估的情境，再看影像特異性",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary（一般受虐徵象）",
+      "destination": "開場臨床線索／第一站完整評估／第二站腦部",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Summary（頭部創傷相關）",
+      "destination": "開場臨床線索／第一站完整評估／第二站腦部",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第三站 skeletal survey／第四站模仿病變／CT-MRI 待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第一站多專科與再受虐風險／骨折特異性表",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "骨折特異性（child abuse specificity，2018-382）",
+      "destination": "第三站骨折特異性表；鎖骨矛盾原主張另列待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿在高特異性骨折清單加入「鎖骨」，但低特異性清單又列「單純鎖骨骨折」，所引腳註的高特異性列表未列鎖骨。需核對是否缺少骨折型態或情境條件；此處不把籠統「鎖骨骨折」列為已確認的高特異性證據。[^2][^3]\n- 原稿「無症狀者 MRI 較佳」缺少年齡與風險分層；急性 CT 優先及後續檢查選擇需放在具體流程中。[^1]\n- 視網膜出血 **85%** 為原稿考點，待核對適用族群，不能延伸成診斷機率或單一必要條件。[^1]\n- torn frenula 原譯「舌繫帶」須核對解剖名稱。[^1]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "開場臨床線索／第一站完整評估／第二站腦部",
+      "第三站 skeletal survey／第四站模仿病變／CT-MRI 待核對",
+      "第一站多專科與再受虐風險／骨折特異性表"
+    ],
+    "clinical_approval": false
+  }
+}

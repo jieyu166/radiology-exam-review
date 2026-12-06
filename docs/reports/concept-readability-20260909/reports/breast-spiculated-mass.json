@@ -1,0 +1,30 @@
+{
+  "id": "breast-spiculated-mass",
+  "source_sha256": "e737f3f178131b6f62227f6c3e7f7841118f6698914cb0fd391d10ef8fcaee35",
+  "draft": "vault/concept-rewrites/breast-spiculated-mass.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複整併"
+  ],
+  "uncertainties": [
+    "正文已分別記錄絕對句、舊研究範圍及引用涵蓋問題"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37733620/",
+      "full_text_url": "https://pubs.rsna.org/radiographics/doi/10.1148/rg.230022",
+      "scope": "實讀摘要及期刊相關段落，僅RS取樣/影像病理一致性決策及2023出版年",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "Summary/DDx→六病因及其他模仿者",
+    "所有模態→第二節",
+    "原RS統計及upgrade→第三節",
+    "分級/mucinous問題→第四節",
+    "原兩考點→第五節"
+  ]
+}

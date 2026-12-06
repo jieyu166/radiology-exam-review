@@ -1,0 +1,49 @@
+{
+  "id": "cardiac-ct-contrast-injection",
+  "source_sha256": "8bcbb4af7c41bf478857bf6b9c9e17c1b1da29947d5afb58440a03e21f72ded1",
+  "draft": "vault/concept-rewrites/cardiac-ct-contrast-injection.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-ct-contrast-injection",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "把重複流速與saline chaser重整為碘輸入、計時及安全三步。"
+  ],
+  "uncertainties": [
+    "原稿「1–3 mL/s必定不足、>7非常規」及固定18–20G、低kVp／減量範例，來自既有協定範圍，需依設備、掃描時間、病人體型與通路核對；不作跨設備硬性界線。",
+    "原文以減量降低對比劑腎病風險，並列β-blocker／NTG；尚未完整交代腎風險因果用詞及用藥禁忌，不應當成可直接執行的處方。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hiv-chest-manifestations",
+  "source_sha256": "aeadb30175ebd0743b71d5fbc809fd2b507c808ed87fc0a45c193bd86acf85da",
+  "draft": "vault/concept-rewrites/hiv-chest-manifestations.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "hiv-chest-manifestations",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀及第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "依 CD4 分層之胸腔病譜（STATdx）",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "肺門/縱膈淋巴結腫大之鑑別（考點核心）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "ART 病譜變化與 IRIS／模態",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀、第三步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "所有CD4病譜與感染/非感染病名保留，LAD相對傾向與絕對考題措辭明確區分。"
+  ],
+  "uncertainties": [
+    "原AIDS＝CD4<200不涵蓋完整診斷條件；各病CD4、TB第二常見、PCP胸片>40%正常及Nocardia絕不LAD均不能作硬界線。",
+    "原ART後餘命20–50年、無ART進AIDS後6–19個月屬來源年代和族群數字，完整留此不當現今個人預測；預防TB/NTM等不能只依CD4決定。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

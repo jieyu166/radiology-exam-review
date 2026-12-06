@@ -1,0 +1,35 @@
+{
+  "id": "brachial-plexus-anatomy",
+  "source_sha256": "a5ad958c88382ca0689a9455a279db1486cbd566d9a2fb267eb8c3d8938eddf1",
+  "draft": "vault/concept-rewrites/brachial-plexus-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary8點與五層解剖/臨床功能合併",
+    "兩處外傷時點與pseudomeningocele限制重組"
+  ],
+  "uncertainties": [
+    "3–4週不可一概外推所有急性外傷MRI",
+    "節前多不宜手術修補的重建範圍",
+    "放射/轉移與急性強化模式例外"
+  ],
+  "coverage_notes": [
+    "五層/變異/五終支/頸後三角/ErbKlumpke完整保留",
+    "所有模態/序列/病理分類/放射對照完整重寫",
+    "來源4獨有DRG/空CSF/無神經/急性脊髓水腫出血與手術限制保留",
+    "2/3/3–4週/48hr與3原因全保留；原兩題note/Dataview/footnotes不改"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "concept": "siderotic-nodules-liver",
+    "source_sha256": "ff55958ee425b1c48628cc5d6d37fd3e0b1300ab1c8f046b270fcd148c46e0ee",
+    "image": "vault/summary-graphics/images/remaining-20260914-siderotic-nodules-liver-v1.png",
+    "image_sha256": "7cd57cd08d5fadef174c94bece670cc20e2de93c204de4117181612d2cad040b",
+    "brief": "vault/summary-graphics/briefs/remaining-20260914-siderotic-nodules-liver-v1.md",
+    "asset": "asset-2872aa98a4a0d9fa",
+    "status": "needs-physician-review"
+  },
+  {
+    "concept": "small-bowel-disease-distribution",
+    "source_sha256": "a7c8b6f82c345ed031ddab68c10288fd04f11f72c861f65b56732af6be002a20",
+    "image": "vault/summary-graphics/images/remaining-20260914-small-bowel-disease-distribution-v1.png",
+    "image_sha256": "509c3ffca1f0673a7ee526d1d5d614333254236853ea0ad9259cb107479cf557",
+    "brief": "vault/summary-graphics/briefs/remaining-20260914-small-bowel-disease-distribution-v1.md",
+    "asset": "asset-7b61a3c4d26ac41d",
+    "status": "needs-physician-review"
+  },
+  {
+    "concept": "salivary-gland-ultrasound",
+    "source_sha256": "5ddd14728b04c01047a868f340ade699697daddd20335694c51db37d38e959ae",
+    "image": "vault/summary-graphics/images/remaining-20260914-salivary-gland-ultrasound-v1.png",
+    "image_sha256": "e4fe7bc2b21d8b41adf04cfed4e25f240999f34686bfd1bf5b789eed41915892",
+    "brief": "vault/summary-graphics/briefs/remaining-20260914-salivary-gland-ultrasound-v1.md",
+    "asset": "asset-6b3067545e996fc8",
+    "status": "needs-physician-review"
+  }
+]

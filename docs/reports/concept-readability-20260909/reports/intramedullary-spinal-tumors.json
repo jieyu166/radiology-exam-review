@@ -1,0 +1,36 @@
+{
+  "id": "intramedullary-spinal-tumors",
+  "source_sha256": "50f3fc98d6e6b91e888c90db97561dcfc2a2626d78bb3fafb48192012226b3d4",
+  "draft": "vault/concept-rewrites/intramedullary-spinal-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "年齡與三主角及5句臨床整併，CSFcap/含鐵cap分清。"
+  ],
+  "uncertainties": [
+    "HIGH PRIORITY myxopapillary原WHOgrade1需分類年代核對。",
+    "髓內對稱必要化/年齡一刀切、全軸範圍與研究百分比限制。",
+    "原引2只索引未讀全文，不能升格逐句證據。"
+  ],
+  "coverage_notes": [
+    "全部compartment與cap區別→第一步。",
+    "60/30%/中心/全訊號囊/手術/older larger solid→第二步。",
+    "MPE所有形態黏液T1與位置grade；HB所有表現25mm/>50/30%與VHL器官→第三步。",
+    "全mimic/LETM/急性MRI/ASAowl/trident淋巴例外→第四步。",
+    "MRI完整protocol與報告全軸→報告。",
+    "原題note引用查詢保留，same原concept回連。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

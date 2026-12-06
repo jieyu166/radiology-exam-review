@@ -1,0 +1,35 @@
+{
+  "id": "aspects-score",
+  "source_sha256": "f51954f0d1d85c31d5222dcf9806080fed8cf984bfe721cad9edd5cf48ac71d5",
+  "draft": "vault/concept-rewrites/aspects-score.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary/兩套pc-ASPECTS/模態重複段整併",
+    "原正誤表改成計分教學"
+  ],
+  "uncertainties": [
+    "原來源6將ASPECTS稱CTA側枝系統與正文互補不同家族衝突",
+    "pc-ASPECTS10區與加權10分混用"
+  ],
+  "coverage_notes": [
+    "所有MCA分區/倒扣/≤7預後/目視1/3背景保留",
+    "全部窗位與盲點、冠矢狀腦溝出血保留",
+    "pc各構造/單雙側規則/BAO來源完整保留",
+    "所有5模態及Miteff/Maas/Tan、非劣研究範圍保留",
+    "原三note/question/Dataview/9footnotes逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

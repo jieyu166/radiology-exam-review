@@ -1,0 +1,470 @@
+{
+  "adnexal-tumor-claw-sign": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-adnexal-tumor-claw-sign-v1",
+      "image": "summary-graphics/images/batch20-20260914-adnexal-tumor-claw-sign-v1.png"
+    }
+  ],
+  "ankle-mortise-view": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-ankle-mortise-view-v1",
+      "image": "summary-graphics/images/batch20-20260914-ankle-mortise-view-v1.png"
+    }
+  ],
+  "atlantodental-interval": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-atlantodental-interval-v1",
+      "image": "summary-graphics/images/batch20-20260914-atlantodental-interval-v1.png"
+    }
+  ],
+  "bone-lesion-sclerotic-border": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-bone-lesion-sclerotic-border-v1",
+      "image": "summary-graphics/images/batch20-20260914-bone-lesion-sclerotic-border-v1.png"
+    }
+  ],
+  "chemical-shift-artifact": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-chemical-shift-artifact-v1",
+      "image": "summary-graphics/images/batch20-20260914-chemical-shift-artifact-v1.png"
+    }
+  ],
+  "chemical-shift-mri": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-chemical-shift-mri-v1",
+      "image": "summary-graphics/images/batch20-20260914-chemical-shift-mri-v1.png"
+    }
+  ],
+  "elbow-ossification-centers": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-elbow-ossification-centers-v1",
+      "image": "summary-graphics/images/batch20-20260914-elbow-ossification-centers-v1.png"
+    }
+  ],
+  "fracture-terminology": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-fracture-terminology-v1",
+      "image": "summary-graphics/images/batch20-20260914-fracture-terminology-v1.png"
+    }
+  ],
+  "gre-hemorrhage-detection": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-gre-hemorrhage-detection-v1",
+      "image": "summary-graphics/images/batch20-20260914-gre-hemorrhage-detection-v1.png"
+    }
+  ],
+  "hair-on-end-skull": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-hair-on-end-skull-v1",
+      "image": "summary-graphics/images/batch20-20260914-hair-on-end-skull-v1.png"
+    }
+  ],
+  "lateral-ankle-ligaments": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-lateral-ankle-ligaments-v1",
+      "image": "summary-graphics/images/batch20-20260914-lateral-ankle-ligaments-v1.png"
+    }
+  ],
+  "medial-meniscus-attachment": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-medial-meniscus-attachment-v1",
+      "image": "summary-graphics/images/batch20-20260914-medial-meniscus-attachment-v1.png"
+    }
+  ],
+  "msk-mri-fat-suppression-magic-angle": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-msk-mri-fat-suppression-magic-angle-v1",
+      "image": "summary-graphics/images/batch20-20260914-msk-mri-fat-suppression-magic-angle-v1.png"
+    }
+  ],
+  "normal-myelination-pattern": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-normal-myelination-pattern-v1",
+      "image": "summary-graphics/images/batch20-20260914-normal-myelination-pattern-v1.png"
+    }
+  ],
+  "rotator-cuff-muscles": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-rotator-cuff-muscles-v1",
+      "image": "summary-graphics/images/batch20-20260914-rotator-cuff-muscles-v1.png"
+    }
+  ],
+  "salter-harris": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-salter-harris-v1",
+      "image": "summary-graphics/images/batch20-20260914-salter-harris-v1.png"
+    }
+  ],
+  "true-diverticulum": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-true-diverticulum-v1",
+      "image": "summary-graphics/images/batch20-20260914-true-diverticulum-v1.png"
+    }
+  ],
+  "ureter-stricture-signs": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-ureter-stricture-signs-v1",
+      "image": "summary-graphics/images/batch20-20260914-ureter-stricture-signs-v1.png"
+    }
+  ],
+  "weber-ankle-fracture-classification": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260914-weber-ankle-fracture-classification-v1",
+      "image": "summary-graphics/images/batch20-20260914-weber-ankle-fracture-classification-v1.png"
+    }
+  ],
+  "acute-pyelonephritis-imaging": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-acute-pyelonephritis-imaging-v1",
+      "image": "summary-graphics/images/batch20-20260925-acute-pyelonephritis-imaging-v1.png"
+    }
+  ],
+  "adnexal-torsion": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-adnexal-torsion-v1",
+      "image": "summary-graphics/images/batch20-20260925-adnexal-torsion-v1.png"
+    }
+  ],
+  "autoimmune-encephalitis": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-autoimmune-encephalitis-v1",
+      "image": "summary-graphics/images/batch20-20260925-autoimmune-encephalitis-v1.png"
+    }
+  ],
+  "basal-ganglia-t1-shortening": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-basal-ganglia-t1-shortening-v1",
+      "image": "summary-graphics/images/batch20-20260925-basal-ganglia-t1-shortening-v1.png"
+    }
+  ],
+  "brain-herniation-syndromes": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-brain-herniation-syndromes-v1",
+      "image": "summary-graphics/images/batch20-20260925-brain-herniation-syndromes-v1.png"
+    }
+  ],
+  "peritoneal-lymphoma": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-peritoneal-lymphoma-v1",
+      "image": "summary-graphics/images/batch20-20260925-peritoneal-lymphoma-v1.png"
+    }
+  ],
+  "rib-congenital-anomalies": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-rib-congenital-anomalies-v1",
+      "image": "summary-graphics/images/batch20-20260925-rib-congenital-anomalies-v1.png"
+    }
+  ],
+  "spontaneous-abdominal-hemorrhage": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-spontaneous-abdominal-hemorrhage-v1",
+      "image": "summary-graphics/images/batch20-20260925-spontaneous-abdominal-hemorrhage-v1.png"
+    }
+  ],
+  "temporal-bone-fracture": [
+    {
+      "brief": "summary-graphics/briefs/batch20-20260925-temporal-bone-fracture-v1",
+      "image": "summary-graphics/images/batch20-20260925-temporal-bone-fracture-v1.png"
+    }
+  ],
+  "craniosynostosis-suture-fusion": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-craniosynostosis-suture-fusion-v1",
+      "image": "summary-graphics/images/batch20b-20260925-craniosynostosis-suture-fusion-v1.png"
+    }
+  ],
+  "knee-bone-contusion-patterns": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-knee-bone-contusion-patterns-v1",
+      "image": "summary-graphics/images/batch20b-20260925-knee-bone-contusion-patterns-v1.png"
+    }
+  ],
+  "persistent-stapedial-artery": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-persistent-stapedial-artery-v1",
+      "image": "summary-graphics/images/batch20b-20260925-persistent-stapedial-artery-v1.png"
+    }
+  ],
+  "temporal-bone-trauma-ossicular": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-temporal-bone-trauma-ossicular-v1",
+      "image": "summary-graphics/images/batch20b-20260925-temporal-bone-trauma-ossicular-v1.png"
+    }
+  ],
+  "tibial-plateau-fracture-classification": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-tibial-plateau-fracture-classification-v1",
+      "image": "summary-graphics/images/batch20b-20260925-tibial-plateau-fracture-classification-v1.png"
+    }
+  ],
+  "visceral-artery-aneurysm": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-visceral-artery-aneurysm-v1",
+      "image": "summary-graphics/images/batch20b-20260925-visceral-artery-aneurysm-v1.png"
+    }
+  ],
+  "wrist-ulnar-variance-carpal-instability": [
+    {
+      "brief": "summary-graphics/briefs/batch20b-20260925-wrist-ulnar-variance-carpal-instability-v1",
+      "image": "summary-graphics/images/batch20b-20260925-wrist-ulnar-variance-carpal-instability-v1.png"
+    }
+  ],
+  "adc-msk-imaging": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-adc-msk-imaging-v1",
+      "image": "summary-graphics/images/batch40-20260923-adc-msk-imaging-v1.png"
+    }
+  ],
+  "bone-marrow": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-bone-marrow-v1",
+      "image": "summary-graphics/images/batch40-20260923-bone-marrow-v1.png"
+    }
+  ],
+  "ct-urography": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-ct-urography-v1",
+      "image": "summary-graphics/images/batch40-20260923-ct-urography-v1.png"
+    }
+  ],
+  "ct-venography": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-ct-venography-v1",
+      "image": "summary-graphics/images/batch40-20260923-ct-venography-v1.png"
+    }
+  ],
+  "double-contrast-barium-study": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-double-contrast-barium-study-v1",
+      "image": "summary-graphics/images/batch40-20260923-double-contrast-barium-study-v1.png"
+    }
+  ],
+  "dysmyelinating-u-fiber": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-dysmyelinating-u-fiber-v1",
+      "image": "summary-graphics/images/batch40-20260923-dysmyelinating-u-fiber-v1.png"
+    }
+  ],
+  "hepatic-ligaments-fetal-remnants": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-hepatic-ligaments-fetal-remnants-v1",
+      "image": "summary-graphics/images/batch40-20260923-hepatic-ligaments-fetal-remnants-v1.png"
+    }
+  ],
+  "hepatic-vein-variants": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-hepatic-vein-variants-v1",
+      "image": "summary-graphics/images/batch40-20260923-hepatic-vein-variants-v1.png"
+    }
+  ],
+  "hepatobiliary-mri-contrast": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-hepatobiliary-mri-contrast-v1",
+      "image": "summary-graphics/images/batch40-20260923-hepatobiliary-mri-contrast-v1.png"
+    }
+  ],
+  "machine-learning-radiomics-basics": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-machine-learning-radiomics-basics-v1",
+      "image": "summary-graphics/images/batch40-20260923-machine-learning-radiomics-basics-v1.png"
+    }
+  ],
+  "microscopic-fat-tumors": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-microscopic-fat-tumors-v1",
+      "image": "summary-graphics/images/batch40-20260923-microscopic-fat-tumors-v1.png"
+    }
+  ],
+  "mr-elastography-brain": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-mr-elastography-brain-v1",
+      "image": "summary-graphics/images/batch40-20260923-mr-elastography-brain-v1.png"
+    }
+  ],
+  "mr-spectroscopy-brain": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-mr-spectroscopy-brain-v1",
+      "image": "summary-graphics/images/batch40-20260923-mr-spectroscopy-brain-v1.png"
+    }
+  ],
+  "peritoneal-fluid-watershed-areas": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-peritoneal-fluid-watershed-areas-v1",
+      "image": "summary-graphics/images/batch40-20260923-peritoneal-fluid-watershed-areas-v1.png"
+    }
+  ],
+  "prostate-zonal-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-prostate-zonal-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260923-prostate-zonal-anatomy-v1.png"
+    }
+  ],
+  "renal-vascular-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-renal-vascular-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260923-renal-vascular-anatomy-v1.png"
+    }
+  ],
+  "right-gastric-artery-origin": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260923-right-gastric-artery-origin-v1",
+      "image": "summary-graphics/images/batch40-20260923-right-gastric-artery-origin-v1.png"
+    }
+  ],
+  "appendix-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-appendix-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260924-appendix-anatomy-v1.png"
+    }
+  ],
+  "artery-of-adamkiewicz": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-artery-of-adamkiewicz-v1",
+      "image": "summary-graphics/images/batch40-20260924-artery-of-adamkiewicz-v1.png"
+    }
+  ],
+  "carpal-instability": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-carpal-instability-v1",
+      "image": "summary-graphics/images/batch40-20260924-carpal-instability-v1.png"
+    }
+  ],
+  "coracoid-process": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-coracoid-process-v1",
+      "image": "summary-graphics/images/batch40-20260924-coracoid-process-v1.png"
+    }
+  ],
+  "cranial-nerve-muscle-atrophy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-cranial-nerve-muscle-atrophy-v1",
+      "image": "summary-graphics/images/batch40-20260924-cranial-nerve-muscle-atrophy-v1.png"
+    }
+  ],
+  "enteric-nervous-system-plexuses": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-enteric-nervous-system-plexuses-v1",
+      "image": "summary-graphics/images/batch40-20260924-enteric-nervous-system-plexuses-v1.png"
+    }
+  ],
+  "guillain-mollaret-triangle": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-guillain-mollaret-triangle-v1",
+      "image": "summary-graphics/images/batch40-20260924-guillain-mollaret-triangle-v1.png"
+    }
+  ],
+  "hepatic-hilum-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-hepatic-hilum-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260924-hepatic-hilum-anatomy-v1.png"
+    }
+  ],
+  "hepatic-lymphatic-drainage": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-hepatic-lymphatic-drainage-v1",
+      "image": "summary-graphics/images/batch40-20260924-hepatic-lymphatic-drainage-v1.png"
+    }
+  ],
+  "lenticulostriate-arteries": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-lenticulostriate-arteries-v1",
+      "image": "summary-graphics/images/batch40-20260924-lenticulostriate-arteries-v1.png"
+    }
+  ],
+  "male-urethra-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-male-urethra-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260924-male-urethra-anatomy-v1.png"
+    }
+  ],
+  "masticator-space": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-masticator-space-v1",
+      "image": "summary-graphics/images/batch40-20260924-masticator-space-v1.png"
+    }
+  ],
+  "meninges-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-meninges-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260924-meninges-anatomy-v1.png"
+    }
+  ],
+  "mri-vessel-wall-imaging": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-mri-vessel-wall-imaging-v1",
+      "image": "summary-graphics/images/batch40-20260924-mri-vessel-wall-imaging-v1.png"
+    }
+  ],
+  "pterygopalatine-fossa": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-pterygopalatine-fossa-v1",
+      "image": "summary-graphics/images/batch40-20260924-pterygopalatine-fossa-v1.png"
+    }
+  ],
+  "renal-donor-vascular-evaluation": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-renal-donor-vascular-evaluation-v1",
+      "image": "summary-graphics/images/batch40-20260924-renal-donor-vascular-evaluation-v1.png"
+    }
+  ],
+  "retropharyngeal-space": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-retropharyngeal-space-v1",
+      "image": "summary-graphics/images/batch40-20260924-retropharyngeal-space-v1.png"
+    }
+  ],
+  "rotator-cuff-interval": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-rotator-cuff-interval-v1",
+      "image": "summary-graphics/images/batch40-20260924-rotator-cuff-interval-v1.png"
+    }
+  ],
+  "spinal-metastasis-pathways": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-spinal-metastasis-pathways-v1",
+      "image": "summary-graphics/images/batch40-20260924-spinal-metastasis-pathways-v1.png"
+    }
+  ],
+  "subtle-fracture-radiographic-signs": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-subtle-fracture-radiographic-signs-v1",
+      "image": "summary-graphics/images/batch40-20260924-subtle-fracture-radiographic-signs-v1.png"
+    }
+  ],
+  "superior-orbital-fissure": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-superior-orbital-fissure-v1",
+      "image": "summary-graphics/images/batch40-20260924-superior-orbital-fissure-v1.png"
+    }
+  ],
+  "synovial-bursa-communication": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-synovial-bursa-communication-v1",
+      "image": "summary-graphics/images/batch40-20260924-synovial-bursa-communication-v1.png"
+    }
+  ],
+  "talus-anatomy": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-talus-anatomy-v1",
+      "image": "summary-graphics/images/batch40-20260924-talus-anatomy-v1.png"
+    }
+  ],
+  "xenon-ct-perfusion": [
+    {
+      "brief": "summary-graphics/briefs/batch40-20260924-xenon-ct-perfusion-v1",
+      "image": "summary-graphics/images/batch40-20260924-xenon-ct-perfusion-v1.png"
+    }
+  ],
+  "siderotic-nodules-liver": [
+    {
+      "brief": "summary-graphics/briefs/remaining-20260914-siderotic-nodules-liver-v1",
+      "image": "summary-graphics/images/remaining-20260914-siderotic-nodules-liver-v1.png"
+    }
+  ],
+  "small-bowel-disease-distribution": [
+    {
+      "brief": "summary-graphics/briefs/remaining-20260914-small-bowel-disease-distribution-v1",
+      "image": "summary-graphics/images/remaining-20260914-small-bowel-disease-distribution-v1.png"
+    }
+  ]
+}

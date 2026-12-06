@@ -1,0 +1,54 @@
+{
+  "id": "ards-pulmonary-edema-differential",
+  "source_sha256": "89a988f6a9b27699c93fdd1354fc1d6f09a1862c7d3280cf0d920f0fe8303da6",
+  "draft": "vault/concept-rewrites/ards-pulmonary-edema-differential.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ards-pulmonary-edema-differential",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第二至四步"
+    },
+    {
+      "original_section": "靜水壓性肺水腫依PCWP分期（Pressure lung edema，2020考點）",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "分布與徵象重複量化集中表格，影像/病理時間軸合併，PCWP獨立於ARDS解釋。"
+  ],
+  "uncertainties": [
+    "心因性90%均勻與另段中央bat-wing、ARDS Kerley「無」與另段較少，原稿表述不同；比例與絕對排除需要核對。",
+    "原稿Berlin以<300而非是否含等號、損傷12–24h可正常與24h內陰影、纖維化時序及PCWP界線均原樣保留數值，不能當無例外界線。",
+    "三表現型的PEEP反應與「治療高PEEP」高度概括，需核對研究與病人條件；本輪未更新ARDS定義或治療指引。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

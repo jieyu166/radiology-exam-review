@@ -1,0 +1,23 @@
+{
+  "id": "noe-fracture",
+  "source_sha256": "bdaa6c0b05ee291e0f32061e541a3f4f02ff8446601d78b694d7c576114d70a8",
+  "draft": "vault/concept-rewrites/noe-fracture.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 中央骨塊與內眥肌腱為何重要？",
+    "2. 薄層 CT 依序查五個區域",
+    "3. 內眥距離與合併傷一起報告",
+    "覆核範圍"
+  ]
+}

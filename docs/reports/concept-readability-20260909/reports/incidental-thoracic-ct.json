@@ -1,0 +1,44 @@
+{
+  "id": "incidental-thoracic-ct",
+  "source_sha256": "ae3c3dae8ee32e0a38128f9f1555c696a05489afcfa9b0e6911b4f2927564033",
+  "draft": "vault/concept-rewrites/incidental-thoracic-ct.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "incidental-thoracic-ct",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "全部五類偶發現與原數字保留，不把疑似混用標準直接教為規則。"
+  ],
+  "uncertainties": [
+    "原pericardial cyst液體<50 ml與無心包增厚疑混積液條件；MPA與15 mm結門檻以及前縱膈純囊免追蹤都需對應白皮書完整條件，不能一律處置。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

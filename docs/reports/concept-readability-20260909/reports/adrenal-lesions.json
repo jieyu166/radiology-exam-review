@@ -1,0 +1,20 @@
+{
+  "id": "adrenal-lesions",
+  "source_sha256": "ee27679c4a81c6994e354287c5e46708cd9062e8a71095a9bf811ee129331b3f",
+  "draft": "vault/concept-rewrites/adrenal-lesions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、考題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/鑑別/臨床內容合併"
+  ],
+  "uncertainties": [
+    "原稿混用族群、數值、protocol及處置規則均明列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "原內容逐節重寫；獨特數字與鑑別完整保留",
+    "成人/兒童及不同病理證據分開，未杜撰更新門檻"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "breast-premalignant-lesions",
+  "source_sha256": "6fc05a2c24427b261b989abd1c753b444dc8c509edd3722e394bc1710271bc9e",
+  "draft": "vault/concept-rewrites/breast-premalignant-lesions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複整併"
+  ],
+  "uncertainties": [
+    "正文已分別記錄絕對句、舊研究範圍及引用涵蓋問題"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37733620/",
+      "full_text_url": "https://pubs.rsna.org/radiographics/doi/10.1148/rg.230022",
+      "scope": "實讀摘要及期刊相關段落，僅RS取樣/影像病理一致性決策及2023出版年",
+      "accessed": "2026-09-09"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28095868/",
+      "scope": "實讀摘要，僅分子比較支持LCIS可能前驅角色，不增分子處置",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "四病灶重複段合併為各一節",
+    "原所有upgrade值→相應表及風險分母",
+    "LCIS非前驅絕對句→新摘要證據限制",
+    "RS僅追蹤絕對句→新查證條件"
+  ]
+}

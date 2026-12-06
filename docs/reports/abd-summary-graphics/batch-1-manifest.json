@@ -1,0 +1,443 @@
+[
+  {
+    "slug": "abdominal-organ-vertebral-levels",
+    "status": "hold",
+    "reason": "多器官椎體定位解剖表，非單一疾病或常見 DDx；不縮成疾病圖。",
+    "brief": "vault/summary-graphics/briefs/abd-abdominal-organ-vertebral-levels.md",
+    "image": null
+  },
+  {
+    "slug": "abdominal-sarcoidosis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-abdominal-sarcoidosis.md",
+    "image": "vault/summary-graphics/images/abd-abdominal-sarcoidosis-v1.png"
+  },
+  {
+    "slug": "acalculous-cholecystitis",
+    "status": "shared",
+    "reason": "與急性結石性膽囊炎共用圖，突顯有無結石、重症背景及共同非專一徵象。",
+    "brief": "vault/summary-graphics/briefs/abd-acalculous-cholecystitis.md",
+    "image": "vault/summary-graphics/images/abd-acute-cholecystitis-v1.png"
+  },
+  {
+    "slug": "acquired-cystic-kidney-disease",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-acquired-cystic-kidney-disease.md",
+    "image": "vault/summary-graphics/images/abd-acquired-cystic-kidney-disease-v1.png"
+  },
+  {
+    "slug": "acute-appendicitis-imaging",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-acute-appendicitis-imaging.md",
+    "image": "vault/summary-graphics/images/abd-acute-appendicitis-imaging-v1.png"
+  },
+  {
+    "slug": "acute-cholecystitis",
+    "status": "generated",
+    "reason": "與 [[concepts/acalculous-cholecystitis]] 合併兩類比較；只畫辨識線索，非診斷或處置流程。",
+    "brief": "vault/summary-graphics/briefs/abd-acute-cholecystitis.md",
+    "image": "vault/summary-graphics/images/abd-acute-cholecystitis-v1.png"
+  },
+  {
+    "slug": "acute-hepatitis-us",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-acute-hepatitis-us.md",
+    "image": "vault/summary-graphics/images/abd-acute-hepatitis-us-v1.png"
+  },
+  {
+    "slug": "acute-mesenteric-ischemia",
+    "status": "hold",
+    "reason": "原筆記將保留強化與可逆、pneumatosis與不可逆過度直接對應，且混合處置；需先醫師重整分型與腸活性判斷，暫不生成可能誤導急症決策的圖。",
+    "brief": "vault/summary-graphics/briefs/abd-acute-mesenteric-ischemia.md",
+    "image": null
+  },
+  {
+    "slug": "acute-pancreatitis-ultrasound",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-acute-pancreatitis-ultrasound.md",
+    "image": "vault/summary-graphics/images/abd-acute-pancreatitis-ultrasound-v1.png"
+  },
+  {
+    "slug": "acute-pyelonephritis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-acute-pyelonephritis.md",
+    "image": "vault/summary-graphics/images/abd-acute-pyelonephritis-v1.png"
+  },
+  {
+    "slug": "adenoma-malignum",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adenoma-malignum.md",
+    "image": "vault/summary-graphics/images/abd-adenoma-malignum-v1.png"
+  },
+  {
+    "slug": "adenomyosis-mri",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adenomyosis-mri.md",
+    "image": "vault/summary-graphics/images/abd-adenomyosis-mri-v1.png"
+  },
+  {
+    "slug": "adnexal-tumor-claw-sign",
+    "status": "hold",
+    "reason": "跨器官起源判定徵象與技術；需要保留多平面解剖及陷阱，不宜濃縮成單一病圖。",
+    "brief": "vault/summary-graphics/briefs/abd-adnexal-tumor-claw-sign.md",
+    "image": null
+  },
+  {
+    "slug": "adpkd-complications",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adpkd-complications.md",
+    "image": "vault/summary-graphics/images/abd-adpkd-complications-v1.png"
+  },
+  {
+    "slug": "adpkd-diagnostic-criteria",
+    "status": "hold",
+    "reason": "年齡、家族史與不同基因型的診斷／排除門檻交織，屬診斷標準表；保留完整筆記覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-adpkd-diagnostic-criteria.md",
+    "image": null
+  },
+  {
+    "slug": "adrenal-adenoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adrenal-adenoma.md",
+    "image": "vault/summary-graphics/images/abd-adrenal-adenoma-v1.png"
+  },
+  {
+    "slug": "adrenal-imaging",
+    "status": "hold",
+    "reason": "多病灶、內分泌表現與技術混合，部分舊比例需覆核；本批另做 adrenal-adenoma 與 ACC，不能宣稱覆蓋全篇。",
+    "brief": "vault/summary-graphics/briefs/abd-adrenal-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "adrenal-incidentaloma-washout",
+    "status": "hold",
+    "reason": "涉及 incidentaloma 風險分層、washout 技術及處置，單用門檻易誤將 pheochromocytoma 等判為 adenoma；不製作脫離情境的門檻圖。",
+    "brief": "vault/summary-graphics/briefs/abd-adrenal-incidentaloma-washout.md",
+    "image": null
+  },
+  {
+    "slug": "adrenal-lesions",
+    "status": "hold",
+    "reason": "多疾病綜合與重複影像技術內容，非精簡單一疾病；另有 adenoma／ACC 圖但未覆蓋本篇全部範圍。",
+    "brief": "vault/summary-graphics/briefs/abd-adrenal-lesions.md",
+    "image": null
+  },
+  {
+    "slug": "adrenocortical-carcinoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adrenocortical-carcinoma.md",
+    "image": "vault/summary-graphics/images/abd-adrenocortical-carcinoma-v1.png"
+  },
+  {
+    "slug": "adult-intussusception",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-adult-intussusception.md",
+    "image": "vault/summary-graphics/images/abd-adult-intussusception-v1.png"
+  },
+  {
+    "slug": "androgen-insensitivity-syndrome",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-androgen-insensitivity-syndrome.md",
+    "image": "vault/summary-graphics/images/abd-androgen-insensitivity-syndrome-v1.png"
+  },
+  {
+    "slug": "anomalous-pancreatobiliary-duct-union",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-anomalous-pancreatobiliary-duct-union.md",
+    "image": "vault/summary-graphics/images/abd-anomalous-pancreatobiliary-duct-union-v1.png"
+  },
+  {
+    "slug": "appendix-anatomy",
+    "status": "hold",
+    "reason": "闌尾解剖、位置及淋巴引流，非疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-appendix-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "ascites-malignant-imaging",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-ascites-malignant-imaging.md",
+    "image": "vault/summary-graphics/images/abd-ascites-malignant-imaging-v1.png"
+  },
+  {
+    "slug": "autoimmune-pancreatitis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-autoimmune-pancreatitis.md",
+    "image": "vault/summary-graphics/images/abd-autoimmune-pancreatitis-v1.png"
+  },
+  {
+    "slug": "bclc-hcc",
+    "status": "hold",
+    "reason": "分期、肝功能、體能與治療選擇交織；須核對現行完整版本，不適合本次單病影像圖。",
+    "brief": "vault/summary-graphics/briefs/abd-bclc-hcc.md",
+    "image": null
+  },
+  {
+    "slug": "bilateral-enlarged-kidneys-ddx",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-bilateral-enlarged-kidneys-ddx.md",
+    "image": "vault/summary-graphics/images/abd-bilateral-enlarged-kidneys-ddx-v1.png"
+  },
+  {
+    "slug": "biliary-atresia",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-biliary-atresia.md",
+    "image": "vault/summary-graphics/images/abd-biliary-atresia-v1.png"
+  },
+  {
+    "slug": "biliary-hamartoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-biliary-hamartoma.md",
+    "image": "vault/summary-graphics/images/abd-biliary-hamartoma-v1.png"
+  },
+  {
+    "slug": "bladder-cancer-ajcc8-staging",
+    "status": "hold",
+    "reason": "AJCC 分期表需完整保留 T/N/M 層次；非本次影像疾病摘要範圍。",
+    "brief": "vault/summary-graphics/briefs/abd-bladder-cancer-ajcc8-staging.md",
+    "image": null
+  },
+  {
+    "slug": "bladder-injury-ct-cystography",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-bladder-injury-ct-cystography.md",
+    "image": "vault/summary-graphics/images/abd-bladder-injury-ct-cystography-v1.png"
+  },
+  {
+    "slug": "bosniak-classification",
+    "status": "hold",
+    "reason": "Bosniak 版本、壁／分隔厚度、結節定義與追蹤交織，不截取少數門檻以免誤分類。",
+    "brief": "vault/summary-graphics/briefs/abd-bosniak-classification.md",
+    "image": null
+  },
+  {
+    "slug": "bowel-rotational-abnormalities",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-bowel-rotational-abnormalities.md",
+    "image": "vault/summary-graphics/images/abd-bowel-rotational-abnormalities-v1.png"
+  },
+  {
+    "slug": "bowel-wall-layers",
+    "status": "hold",
+    "reason": "正常腸壁解剖層次，非疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-bowel-wall-layers.md",
+    "image": null
+  },
+  {
+    "slug": "bowel-wall-us-gut-signature",
+    "status": "hold",
+    "reason": "正常US五層與組織界面技術，非疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-bowel-wall-us-gut-signature.md",
+    "image": null
+  },
+  {
+    "slug": "budd-chiari-syndrome",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-budd-chiari-syndrome.md",
+    "image": "vault/summary-graphics/images/abd-budd-chiari-syndrome-v1.png"
+  },
+  {
+    "slug": "calcified-liver-metastases",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-calcified-liver-metastases.md",
+    "image": "vault/summary-graphics/images/abd-calcified-liver-metastases-v1.png"
+  },
+  {
+    "slug": "candida-esophagitis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-candida-esophagitis.md",
+    "image": "vault/summary-graphics/images/abd-candida-esophagitis-v1.png"
+  },
+  {
+    "slug": "cervical-cancer-staging",
+    "status": "hold",
+    "reason": "癌症分期、多器官侵犯與淋巴結判定，須完整版本覆核；不濃縮成少數影像徵象。",
+    "brief": "vault/summary-graphics/briefs/abd-cervical-cancer-staging.md",
+    "image": null
+  },
+  {
+    "slug": "ceus-liver-nodule-patterns",
+    "status": "hold",
+    "reason": "CEUS 多期判讀與 LI-RADS 適用族群交織，原稿概括所有背景需修正；不能只以 washout 做無條件良惡性圖。",
+    "brief": "vault/summary-graphics/briefs/abd-ceus-liver-nodule-patterns.md",
+    "image": null
+  },
+  {
+    "slug": "ceus-microbubble-agents",
+    "status": "hold",
+    "reason": "藥劑、成分與技術範圍，非單一疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-ceus-microbubble-agents.md",
+    "image": null
+  },
+  {
+    "slug": "chemical-shift-artifact",
+    "status": "hold",
+    "reason": "MRI 物理與偽影技術，非疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-chemical-shift-artifact.md",
+    "image": null
+  },
+  {
+    "slug": "chemical-shift-mri",
+    "status": "hold",
+    "reason": "MRI 技術與跨器官應用，非疾病或 DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-chemical-shift-mri.md",
+    "image": null
+  },
+  {
+    "slug": "cholangiocarcinoma-precursors",
+    "status": "hold",
+    "reason": "BilIN／IPNB 前驅病變分類與最常見敘述須先釐清；本輪不把未核實優先次序畫入圖。",
+    "brief": "vault/summary-graphics/briefs/abd-cholangiocarcinoma-precursors.md",
+    "image": null
+  },
+  {
+    "slug": "choledochal-cyst",
+    "status": "generated",
+    "reason": "聚焦最常見Type I與重要Type IVA範圍差異；非完整Todani五型表。",
+    "brief": "vault/summary-graphics/briefs/abd-choledochal-cyst.md",
+    "image": "vault/summary-graphics/images/abd-choledochal-cyst-v1.png"
+  },
+  {
+    "slug": "chronic-cholecystitis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-chronic-cholecystitis.md",
+    "image": "vault/summary-graphics/images/abd-chronic-cholecystitis-v1.png"
+  },
+  {
+    "slug": "cirrhosis-morphology-imaging",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-cirrhosis-morphology-imaging.md",
+    "image": "vault/summary-graphics/images/abd-cirrhosis-morphology-imaging-v1.png"
+  },
+  {
+    "slug": "cirrhotic-liver-nodules",
+    "status": "hold",
+    "reason": "再生、異生、早期HCC跨病理連續光譜與多模態分期，資訊量超過本次4–6點圖的安全範圍。",
+    "brief": "vault/summary-graphics/briefs/abd-cirrhotic-liver-nodules.md",
+    "image": null
+  },
+  {
+    "slug": "colon-volvulus",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-colon-volvulus.md",
+    "image": "vault/summary-graphics/images/abd-colon-volvulus-v1.png"
+  },
+  {
+    "slug": "colorectal-cancer-obstruction",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-colorectal-cancer-obstruction.md",
+    "image": "vault/summary-graphics/images/abd-colorectal-cancer-obstruction-v1.png"
+  },
+  {
+    "slug": "colorectal-cancer-screening",
+    "status": "hold",
+    "reason": "依年代、國家與風險分層的篩檢指南，不是疾病影像摘要。",
+    "brief": "vault/summary-graphics/briefs/abd-colorectal-cancer-screening.md",
+    "image": null
+  },
+  {
+    "slug": "column-of-bertin",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-column-of-bertin.md",
+    "image": "vault/summary-graphics/images/abd-column-of-bertin-v1.png"
+  },
+  {
+    "slug": "congenital-adrenal-hyperplasia",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-congenital-adrenal-hyperplasia.md",
+    "image": "vault/summary-graphics/images/abd-congenital-adrenal-hyperplasia-v1.png"
+  },
+  {
+    "slug": "congenital-hydronephrosis",
+    "status": "hold",
+    "reason": "產前／產後 UTD、UTI、VUR、追蹤與介入條件混合；需完整年齡風險分層，不做簡化處置圖。",
+    "brief": "vault/summary-graphics/briefs/abd-congenital-hydronephrosis.md",
+    "image": null
+  },
+  {
+    "slug": "contrast-enhanced-ultrasound",
+    "status": "hold",
+    "reason": "對比劑物理、技術與適應症，非疾病／DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-contrast-enhanced-ultrasound.md",
+    "image": null
+  },
+  {
+    "slug": "contrast-induced-aki",
+    "status": "hold",
+    "reason": "CA-AKI／CI-AKI 因果、腎功能門檻、給藥及預防處置複雜，須完整指南版本覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-contrast-induced-aki.md",
+    "image": null
+  },
+  {
+    "slug": "contrast-media-safety",
+    "status": "hold",
+    "reason": "孕哺、腎功能、過敏與年代指南混合；少數要點圖易造成不完整用藥建議。",
+    "brief": "vault/summary-graphics/briefs/abd-contrast-media-safety.md",
+    "image": null
+  },
+  {
+    "slug": "cross-fused-renal-ectopia",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-cross-fused-renal-ectopia.md",
+    "image": "vault/summary-graphics/images/abd-cross-fused-renal-ectopia-v1.png"
+  },
+  {
+    "slug": "ct-urography",
+    "status": "hold",
+    "reason": "多期掃描與 split-bolus 協定，屬技術而非疾病／DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-ct-urography.md",
+    "image": null
+  },
+  {
+    "slug": "desmoid-tumor",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-desmoid-tumor.md",
+    "image": "vault/summary-graphics/images/abd-desmoid-tumor-v1.png"
+  },
+  {
+    "slug": "diverticulitis-vs-colon-cancer",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/abd-diverticulitis-vs-colon-cancer.md",
+    "image": "vault/summary-graphics/images/abd-diverticulitis-vs-colon-cancer-v1.png"
+  },
+  {
+    "slug": "double-contrast-barium-study",
+    "status": "hold",
+    "reason": "雙重對比原理與操作技術，非單一疾病／DDx。",
+    "brief": "vault/summary-graphics/briefs/abd-double-contrast-barium-study.md",
+    "image": null
+  }
+]

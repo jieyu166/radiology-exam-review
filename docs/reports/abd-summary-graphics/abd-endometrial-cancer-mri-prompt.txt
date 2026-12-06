@@ -1,0 +1,10 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Endometrial carcinoma：MRI 辨識
+Print EXACTLY these facts, preserve qualifiers:
+T1：通常與肌層等訊號。
+T2：通常中等訊號，較肌層亮。
+增強後：腫瘤通常較肌層低強化。
+DWI 高、ADC 低：支持擴散受限。
+結合 T2、DWI 與增強影像評估肌層侵犯。
+Composition: Four simple abstract uterine wall concentric cross-sections for T1 T2 contrast DWI/ADC. Tumor centered in endometrium not myometrium; simplified relative-brightness patches not fake MRI. No FIGO labels, thresholds or stages.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

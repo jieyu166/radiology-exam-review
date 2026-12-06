@@ -1,0 +1,90 @@
+{
+  "id": "hemodialysis-access",
+  "source_sha256": "ab4a355b6ccc15c788ce1da007dc0c49de35986a7711f62860ecc43c09693f52",
+  "draft": "vault/concept-rewrites/hemodialysis-access.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "從建立前、成熟到功能異常，分階段讀通路",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "從建立前、成熟到功能異常，分階段讀通路／術前 mapping 把直徑與可用長度一起量",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像判讀骨架",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "術前 mapping（preoperative duplex）",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "成熟評估：rule of 6（建立後約 6 週）",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "都卜勒波形與流量",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "併發症影像",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "介入（PTA／支架）評估",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx 與判讀陷阱",
+      "destination": "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文 AVF 所有感染／steal／中央狹窄均低於 graft、AVF 永遠最佳，須保留患者與通路條件。原把 tunneled catheter 排序和「7–10 天即移除」並列，須核對是否混用臨時非隧道導管；不能依此直接移除。Rule of 6 的 6 cm 是距離還是可穿刺長度、juxta-anastomotic 與 swing 是否同義、低阻流入稱動脈化均須核實。[^2] 原明列未讀 AJR 全文，本次亦未升級；數值不作單項介入指令。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 7,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "從建立前、成熟到功能異常，分階段讀通路／術前 mapping 把直徑與可用長度一起量",
+      "術前 mapping 把直徑與可用長度一起量；成熟數字與實際可穿刺範圍分開看；先看全路徑的波形與 Qa，再找局部加速；把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧",
+      "把常見併發症依影像問題分類；待核對：歷史首選與導管時限不可混用；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

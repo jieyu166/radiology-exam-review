@@ -1,0 +1,20 @@
+{
+  "id": "acute-pyelonephritis",
+  "source_sha256": "26e10f40011ba6e64c830954b20e3bf5ef51690eae6ee2f3f87826179a8b9902",
+  "draft": "vault/concept-rewrites/acute-pyelonephritis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原footnotes、圖片、原考題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複段落整併"
+  ],
+  "uncertainties": [
+    "未逐項核對原來源，疑義完整列於文中"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "保留平掃/CECT/US數字與研究物種",
+    "完整保留Huang–Tseng/Wan分類、DDx、臨床與考題"
+  ]
+}

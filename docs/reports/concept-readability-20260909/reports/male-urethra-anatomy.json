@@ -1,0 +1,70 @@
+{
+  "id": "male-urethra-anatomy",
+  "source_sha256": "15fe1d2e3626f90fae9cfcdf43762c38b14331b931fc6cfc4856670797260a54",
+  "draft": "vault/concept-rewrites/male-urethra-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先沿尿流方向定位，再命名狹窄",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先沿尿流方向定位，再命名狹窄／前後尿道分界與近端球部外觀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點（尿道分段與造影）",
+      "destination": "前後尿道分界與近端球部外觀；不同模態對不同區段提供互補資訊；病史幫忙解釋狹窄位置；待核對：Pars Nuda 與壓迫肌的命名；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "病史幫忙解釋狹窄位置；待核對：Pars Nuda 與壓迫肌的命名；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原把 Pars Nuda、musculus compressor nudae、肌腱吊帶及尿道交界混寫，需回原教科書圖與定義核對，原題順序照留。Urogenital diaphragm 是原用語，現代分區對應需查；US 長度精度與 MRI「最有價值」也須限定來源族群，不能以 2002 綜論直接認證當前通用流程。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先沿尿流方向定位，再命名狹窄／前後尿道分界與近端球部外觀",
+      "前後尿道分界與近端球部外觀；不同模態對不同區段提供互補資訊；病史幫忙解釋狹窄位置；待核對：Pars Nuda 與壓迫肌的命名；回顧",
+      "病史幫忙解釋狹窄位置；待核對：Pars Nuda 與壓迫肌的命名；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

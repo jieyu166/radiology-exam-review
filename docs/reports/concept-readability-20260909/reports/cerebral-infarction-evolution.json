@@ -1,0 +1,35 @@
+{
+  "id": "cerebral-infarction-evolution",
+  "source_sha256": "e761201c0b0177a840724a517f07d982adfa4760c78ca155932d2e1547a9eb50",
+  "draft": "vault/concept-rewrites/cerebral-infarction-evolution.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "定義機轉與第二週考點集中"
+  ],
+  "uncertainties": [
+    "6–36天與CT2–3週模態族群待核對",
+    "介入研究不足支撐全套中風處置引用",
+    "DWI亞急性時點限制待核對"
+  ],
+  "coverage_notes": [
+    "CT四時序 → 表",
+    "30人50%、6–36中位10、2–3週 → 時間段",
+    "術後13%與對比劑滲漏 → 相似現象",
+    "所有錯誤選項/強化DDx → 考題範圍",
+    "五臨床點完整移至臨床段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

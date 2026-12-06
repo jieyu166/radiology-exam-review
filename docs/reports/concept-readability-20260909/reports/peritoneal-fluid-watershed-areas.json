@@ -1,0 +1,60 @@
+{
+  "id": "peritoneal-fluid-watershed-areas",
+  "source_sha256": "91a8fb497f566ce92301f85776577b1e59c49d48f6c272d60ab8c2603a749a7a",
+  "draft": "vault/concept-rewrites/peritoneal-fluid-watershed-areas.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "用腹膜皺褶理解液體為何集中在某些地方",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "用腹膜皺褶理解液體為何集中在某些地方／三個原稿列出的分水嶺",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "三個原稿列出的分水嶺；循路線搜尋，別只看最大的腹水區；待核對：姿勢與原文 watershed 範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿把站立／仰臥的依存區合併列出，實際重力方向不同，需核原圖，不能說兩種姿勢全部有相同終點。大網膜「非導流、只沉積」的二分過度簡化，應限定為原題所列分水嶺構造，而非否認其所有解剖作用。來源僅卷頁及詳解，需補文章題名並查其用語與路線。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "用腹膜皺褶理解液體為何集中在某些地方／三個原稿列出的分水嶺",
+      "三個原稿列出的分水嶺；循路線搜尋，別只看最大的腹水區；待核對：姿勢與原文 watershed 範圍；回顧",
+      "循路線搜尋，別只看最大的腹水區；待核對：姿勢與原文 watershed 範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

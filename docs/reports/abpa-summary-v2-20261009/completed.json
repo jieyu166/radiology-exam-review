@@ -1,0 +1,16 @@
+{
+  "image": "vault/summary-graphics/images/remaining-chcv-allergic-bronchopulmonary-aspergillosis-v2.png",
+  "sha256": "383815f6677acb66bb050a9e5231a0226c2b8f1d7f52d809fe4568d169fe392f",
+  "size": [
+    1536,
+    1024
+  ],
+  "source_sha256": "c9c4e2166f9c350ede549132405bf3025c48a85a0f248b61f7071a56fe6ea1d5",
+  "asset": "asset-d1059eb0a807a145",
+  "current": "local-383815f6677a",
+  "old_version_preserved": true,
+  "source_unchanged": true,
+  "wikilinks": "passed",
+  "status": "needs-physician-review",
+  "publication": "not-uploaded-not-deployed"
+}

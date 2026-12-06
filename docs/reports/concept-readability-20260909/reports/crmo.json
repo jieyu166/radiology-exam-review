@@ -1,0 +1,35 @@
+{
+  "id": "crmo",
+  "source_sha256": "48ed1608612a293cffdc4544f10aff9d01dec5a8aa790d8e698383ac1c962c29",
+  "draft": "vault/concept-rewrites/crmo.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "長期病程及感染警訊集中"
+  ],
+  "uncertainties": [
+    "MRI金標準不可等同單獨確診",
+    "典型骨質型態詞不清",
+    "多數自限性與治療適用範圍"
+  ],
+  "coverage_notes": [
+    "全部病程症狀年齡 → 開頭",
+    "所有分布及對稱性 → 第一節",
+    "全部XRCTMRWBMR及塌陷 → 第二節",
+    "四感染警訊 → 第三節",
+    "所有預後治療及考點 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Synovial sarcoma｜小腫瘤也會偽裝
+Layout: Two panels small rounded periarticular SOFT TISSUE nodule vs larger lobulated heterogeneous soft tissue mass outside knee capsule, with 3 texture colors as schematic triple signal not real MRI. Caution band at bottom. No assertion all tumors have triple sign.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 常在關節附近深部軟組織；名稱不代表起源於滑膜。
+2. 小病灶可邊界清楚、訊號均勻，甚至像 ganglion。
+3. 較大病灶可呈不均勻訊號；triple sign 並非專一。
+4. 評估強化的實質成分與侵犯範圍；不能僅憑囊狀外觀判良性。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

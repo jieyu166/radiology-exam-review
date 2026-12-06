@@ -1,0 +1,69 @@
+{
+  "id": "henoch-schonlein-purpura",
+  "source_sha256": "5ea06d338012c5e97f1d51866d248c8d4d0ef15ce28927a330dcc8b5e835ccad",
+  "draft": "vault/concept-rewrites/henoch-schonlein-purpura.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "腹痛伴腸壁增厚，先看是否「跳著分布」",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "疾病四聯與來源比例／第一步 skip 分布",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步 US-CT／第二步套疊與缺血穿孔",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "症狀輕重與全身整合／nonprogressive 原句待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿稱「**早發型本質為非進行性（nonprogressive）**」，但未定義早發型，且同篇列出嚴重 GI 與腎臟併發症。這句保存為原主張，需核對所指病程或族群，不宜變成整個疾病一定不惡化的保證。[^1]\n- 原稿稱「長節段小腸增厚、充液與腹水為**診斷性**」。這是原題答案語句，仍需確認特異性與適用情境，不能由這個組合單獨確診 IgAV。[^1][^2]\n- 原稿將 ileoileal 套疊寫作「非阻塞性、可自復或需處理」，需保留後半的病程差異，不概括為不會阻塞。[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "疾病四聯與來源比例／第一步 skip 分布",
+      "第一步 US-CT／第二步套疊與缺血穿孔",
+      "症狀輕重與全身整合／nonprogressive 原句待核對"
+    ],
+    "clinical_approval": false
+  }
+}

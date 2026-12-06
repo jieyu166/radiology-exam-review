@@ -1,0 +1,48 @@
+{
+  "id": "pulmonary-hypertension-classification",
+  "source_sha256": "ab0fddc1f708dc71458ec07bfa9697766d228892929e3d5c8f52df1883b1e26e",
+  "draft": "vault/concept-rewrites/pulmonary-hypertension-classification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-hypertension-classification",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "原WHO五組及DDx清單限制"
+    },
+    {
+      "original_section": "Pre-capillary vs Post-capillary PH（血流動力學分類）",
+      "draft_destination": "解剖、血流動力與量測版本"
+    },
+    {
+      "original_section": "Idiopathic PAH 的影像診斷邏輯——「排除法」",
+      "draft_destination": "伴隨徵象、D-shape及排除限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原Group 1′屬舊分類語境；PVOD按靜脈位置放postcapillary可能混淆血流動力分類，需查完整定義，不默默改成新版本。",
+    "原不對稱PA擴大指HPS與D-shape排除即idiopathic過於特異／簡化；影像不能單獨完成排除診斷。",
+    "原題25 mm不會見於PH、降主動脈比較、mPAP≥25與正文>20及31.6 mm研究閾值混用，需原卷／來源核對。原sarcoid不在清單也不等於排除PH病因。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

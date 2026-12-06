@@ -1,0 +1,100 @@
+{
+  "id": "smoke-lung",
+  "source_sha256": "8edffe4d475d58626c9360e7603673ac2b14cd0ea74e68fa2fc707aea6a3295a",
+  "draft": "vault/concept-rewrites/smoke-lung.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "smoke-lung",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "分組路線與疾病分布"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "氣腫、ILD與吸入暴露判讀"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "急慢性、戒菸與LAM比較"
+    },
+    {
+      "original_section": "分類框架（兩組）",
+      "draft_destination": "開頭兩組框架"
+    },
+    {
+      "original_section": "氣腫與氣道（COPD 譜系）",
+      "draft_destination": "氣腫腺泡定位與COPD"
+    },
+    {
+      "original_section": "Smoking-related ILDs（第一組）",
+      "draft_destination": "兩節第一組ILD"
+    },
+    {
+      "original_section": "AEP（acute eosinophilic pneumonia）",
+      "draft_destination": "急性AEP定義與暴露"
+    },
+    {
+      "original_section": "RB 與 RB-ILD",
+      "draft_destination": "病理RB與臨床RB-ILD"
+    },
+    {
+      "original_section": "AMP（原 DIP）",
+      "draft_destination": "AMP名稱、病理與GGO"
+    },
+    {
+      "original_section": "PLCH",
+      "draft_destination": "上肺結節至囊腫"
+    },
+    {
+      "original_section": "SRIF（smoking-related interstitial fibrosis）",
+      "draft_destination": "SRIF病理組合與HC區分"
+    },
+    {
+      "original_section": "第二組（強烈吸菸關聯）",
+      "draft_destination": "IPF／CPFE"
+    },
+    {
+      "original_section": "IPF",
+      "draft_destination": "IPF分布與連結"
+    },
+    {
+      "original_section": "CPFE（combined pulmonary fibrosis and emphysema）",
+      "draft_destination": "容積、DLCO、PH及名詞爭議"
+    },
+    {
+      "original_section": "其他與相關",
+      "draft_destination": "ILA／EVALI／marijuana"
+    },
+    {
+      "original_section": "鑑別與報告要點（分布線索）",
+      "draft_destination": "最後回顧分布與暴露"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "「DIP已改名AMP」依原2026文章用語保留，尚未核實是否所有分類體系均正式採用。",
+    "原RB／RB-ILD以症狀作簡化分界；COPD「不可逆」也不宜解讀為沒有任何bronchodilator反應。",
+    "原marijuana排名、吸氣憋氣與胸內壓機轉及各比例均未本輪實读；戒菸改善不是保證完全逆轉。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

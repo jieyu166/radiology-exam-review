@@ -1,0 +1,48 @@
+{
+  "id": "hrct-lung-technique",
+  "source_sha256": "d0af201971292a4f64bd0a962fcd5f420957c1ccdfec31adb4a58230acdbc390",
+  "draft": "vault/concept-rewrites/hrct-lung-technique.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "hrct-lung-technique",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第一至二步"
+    },
+    {
+      "original_section": "技術要點（Kazerooni）",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "技術數字全部保留並依來源脈絡分開，三種相位對應不同問題。"
+  ],
+  "uncertainties": [
+    "原「不可用smooth」應限診斷肺實質重組，不否定可另有軟組織系列；足夠kVp/mAs不是固定高劑量要求。現代0.5–0.625與2001來源、俯臥適應須依設備和臨床問題核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

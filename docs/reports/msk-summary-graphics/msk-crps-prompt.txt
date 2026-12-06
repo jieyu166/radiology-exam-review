@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: CRPS｜影像的角色與限制
+Print these exact fact sentences with their qualifiers:
+診斷以臨床 Budapest criteria 為核心
+X 光可見關節周圍斑片狀骨質減少
+MRI 可見水腫，但缺乏專一性
+骨掃描不能單獨確診；正常影像亦不排除
+Composition: Four conceptual cards: clinician plus checklist headed Budapest; two isolated adjacent joint bones with patchy sparse trabeculae around joint; enlarged bone with nonspecific blue edema and MRI equipment icon; generic bone-scan equipment plus uncertainty question mark. No invented real scans, no full hand anatomy, no extra diagnostic thresholds.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

@@ -1,0 +1,48 @@
+{
+  "id": "neonatal-chest-disease",
+  "source_sha256": "eea8bb07e61a37dfb0a580336f5c1b5977f366da8b23ba2f11d94c8d95a224de",
+  "draft": "vault/concept-rewrites/neonatal-chest-disease.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "neonatal-chest-disease",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "胎齡與三疾病"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "積液air leak及PDA/US"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "治療與風險"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "SDD活產最常死因、50%早產、BPD17–55%、GBS胸水67%唯一鑑別等需核對年代分母；「唯一」不宜保留為排除規則。",
+    "原US易漏氣胸／縱膈氣腫／PIE的合併說法需按模態與技術拆開核對；正常Z-line用語亦需查證。",
+    "Surfactant風險、MAS恢復／死亡與ECMO存活比例適用條件未重查，不作個案治療規範。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

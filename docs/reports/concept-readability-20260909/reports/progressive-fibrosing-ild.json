@@ -1,0 +1,48 @@
+{
+  "id": "progressive-fibrosing-ild",
+  "source_sha256": "0271019e25c90312ccaa1fd813f5f0399cdd519b22d2560cee0f7f6aa671e90e",
+  "draft": "vault/concept-rewrites/progressive-fibrosing-ild.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "progressive-fibrosing-ild",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "病程標籤與原2022條件"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "序列HRCT與其他惡化原因"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "進展後討論、AI與ILA限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原INBUILD僅列兩年FVC≥10%一項，不能代表完整試驗納入條件；與2022定義的鬆緊比較需實讀。",
+    "原題把pulse／單用steroid與PANTHER傷害證據相連，需核對PANTHER所測組合療法與單一藥物的區別。原題未改答案，亦未據此新增治療指令。",
+    "原「traction最早最可靠」、UIP-like／non-UIP簡化及nintedanib適應情境均需來源逐項核實；原ILA／AI討論不視為目前已更新的規範。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

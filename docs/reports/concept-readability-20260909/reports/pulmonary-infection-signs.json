@@ -1,0 +1,51 @@
+{
+  "id": "pulmonary-infection-signs",
+  "source_sha256": "9b5acdcf77c8b555ec0ae38c05c72eefa1d4a5e6947f122998acce78dd106861",
+  "draft": "vault/concept-rewrites/pulmonary-infection-signs.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-infection-signs",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "結構與病程路線"
+    },
+    {
+      "original_section": "真菌（aspergillus 譜系）",
+      "draft_destination": "空氣新月、新舊術語及halo"
+    },
+    {
+      "original_section": "寄生蟲",
+      "draft_destination": "water-lily與signet-ring區別"
+    },
+    {
+      "original_section": "氣道/其他",
+      "draft_destination": "分枝、膨大與狹窄徵象"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "結構、時序與非特異性"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原2024 glossary內容是經Radiopaedia轉述，本輪未開啟原文；保留傳統Monod二分與新傘狀術語的差異，不選一套覆蓋另一套。",
+    "原air crescent約50%與好預後、典型免疫背景及halo時序需依研究病程解讀；feeding vessel只能提供線索。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

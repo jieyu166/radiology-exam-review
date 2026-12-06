@@ -1,0 +1,35 @@
+{
+  "id": "ddh-hip-lines",
+  "source_sha256": "3320f5fcd7c4fbf0dcb41532e7443f82383af6826aadbeb111ab121110fd6aea",
+  "draft": "vault/concept-rewrites/ddh-hip-lines.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三線一角與模態時機集中"
+  ],
+  "uncertainties": [
+    "Graf等號邊界與III/IV不測卻列43",
+    "acetabular index年齡適用",
+    "所有dysplasia等同脫位過度概括",
+    "36–40週與包裹時序"
+  ],
+  "coverage_notes": [
+    "全部HPS及index/Wiberg → 第一節",
+    "所有Graf角度年齡beta與軟骨方向 → 表",
+    "4–6月及動態/早期XR限制 → 開頭",
+    "36–40週全部因素與Pavlik → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

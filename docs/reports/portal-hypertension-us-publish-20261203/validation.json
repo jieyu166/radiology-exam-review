@@ -1,0 +1,113 @@
+[
+  {
+    "command": [
+      "scripts/audit_vault_native_cutover.py",
+      "--vault",
+      "vault",
+      "--report",
+      "tmp/cutover-audit.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "scripts/build_vault_site.py",
+      "--vault",
+      "vault",
+      "--output",
+      "dist",
+      "--report",
+      "dist/build-report.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "scripts/validate_vault_site.py",
+      "--vault",
+      "vault",
+      "--output",
+      "dist",
+      "--report",
+      "tmp/validate.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "scripts/build_static_site.py",
+      "--output",
+      "dist"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "scripts/test_vault_site.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_content_store.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_note_renderer.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_vault_question_view.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_study_progress.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_question_timer.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_attempt_outbox.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_sync_client.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_scheduler.js"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "node",
+      "scripts/test_review_view.js"
+    ],
+    "exit_code": 1
+  }
+]

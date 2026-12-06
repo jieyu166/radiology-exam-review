@@ -1,0 +1,110 @@
+{
+  "checked": 12,
+  "errors": [],
+  "inherited_link_warnings": [
+    [
+      "hcc-bone-metastasis",
+      "source PDF unavailable; original footnote preserved",
+      "1986 R Skeletal metastases from hepatoma.pdf"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "hair-on-end-skull",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2086,
+      "draft_characters": 2283,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hand-bone-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3158,
+      "draft_characters": 3126,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hand-wrist-soft-tissue-masses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4949,
+      "draft_characters": 4418,
+      "footnote_definitions": 6
+    },
+    {
+      "id": "hcc-bone-metastasis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6463,
+      "draft_characters": 6086,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "head-melanoma-mri-signal",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2721,
+      "draft_characters": 2749,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hemangioblastoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5678,
+      "draft_characters": 4922,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "hemichorea-hemiballism",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3017,
+      "draft_characters": 3189,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hemimegalencephaly",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2896,
+      "draft_characters": 2673,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "hemophilic-arthropathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5746,
+      "draft_characters": 4921,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "hemorrhagic-mass-vs-hematoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2950,
+      "draft_characters": 2790,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "hepatic-encephalopathy-manganese-deposition",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6091,
+      "draft_characters": 5372,
+      "footnote_definitions": 6
+    },
+    {
+      "id": "hereditary-multiple-exostoses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2876,
+      "draft_characters": 2731,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

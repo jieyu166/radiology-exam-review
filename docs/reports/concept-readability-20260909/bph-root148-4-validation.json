@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root148-4",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "hepatic-lymphoma-myeloma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c7d32db0494982b5cc21fd29501eeb3779cf303685fc83f87d75444c2625db76",
+      "draft_bytes": 4421,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hepatic-metastasis-vascularity",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "10d89b18f506f09708a8505734202240900626a6cb18ac09529cb06d991d03e0",
+      "draft_bytes": 4213,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-schistosomiasis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "487b2b7b922c9666d2c0bef63e50d4367c7fe23d85128e0f69b807f28e949910",
+      "draft_bytes": 5236,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "hepatic-tumor-blood-supply-embolization",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "eba517d7c1565849cb449ef83817f9f878a48d505023ba5ba34987b8427f106a",
+      "draft_bytes": 5572,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hepatic-vein-variants",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "35874fcd3441e2af6b5a353220294aa7e93b95e593c31750a09a4046659b695b",
+      "draft_bytes": 6916,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatobiliary-mri-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "43080fbba7a476bf4f2a4b87bd673117cf60ceabcbd1b74a251d811f6646e9ce",
+      "draft_bytes": 11181,
+      "questions": 5,
+      "images": 0,
+      "footnotes": 8
+    },
+    {
+      "id": "hepatoblastoma-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "618cc1aa257359f0c18b5b8967773eac7d7c6338c6c361fef5092d9eb9ce9db3",
+      "draft_bytes": 8042,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "hepatocellular-adenoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2c005d6bbf7312906258dde74f48830de533e2d46ee11d69a799b67c72591ac2",
+      "draft_bytes": 7235,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "hereditary-gi-cancer-syndromes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e8916b04bb2d890a3c86990df3b5126d167295b4b2c4216d474006411ad168c9",
+      "draft_bytes": 6849,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "hereditary-renal-cystic-disorders",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "15e151102093c9d5d5395bcff565f2b3b92e4201e4c1a488dc81fde62eddb1d5",
+      "draft_bytes": 5439,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "hernia-incarceration-risk",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "03740cf5c4e830791cb1328dc1e31d372fa6a936a195e9fb0398dded02bf65f2",
+      "draft_bytes": 4935,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "heterotopic-pancreas",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "6a36f99fa0f5664f75e249ec3e040a679e94ae3b670292e2f8274b68cbeb65c3",
+      "draft_bytes": 4475,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

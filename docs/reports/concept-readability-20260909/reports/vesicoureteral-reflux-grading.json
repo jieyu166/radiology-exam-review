@@ -1,0 +1,79 @@
+{
+  "id": "vesicoureteral-reflux-grading",
+  "source_sha256": "69f49f9113e4e172608bb2cd85901f90ffc5a1388071204ce2432d358a020528",
+  "draft": "vault/concept-rewrites/vesicoureteral-reflux-grading.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認逆流，再描述它使尿路變成什麼樣子",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認逆流，再描述它使尿路變成什麼樣子／第一步：五級用同一組影像問題比較",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：五級用同一組影像問題比較；第二步：VCUG 要看充填，也要看排尿；第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "自然史、預後與適應症（2021 補充）",
+      "destination": "第一步：五級用同一組影像問題比較；第二步：VCUG 要看充填，也要看排尿；第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床處置（補充）",
+      "destination": "第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "1. 原稿「低壓逆流只在排尿時出現」需核對其定義；不能把排尿期與低壓簡單畫等號。漏診約 20% 也需確認檢查流程與樣本。[^2][^3][^4]\n2. 瘢痕 50%／低於 10%，以及青春期前約 80% 緩解，需確認是否含所有分級與病人；本輪未重新查證。[^3]\n3. 原稿列「grade V 兒童通常手術，嬰兒仍可能緩解」、Deflux 為 inert 材料，以及抗生素對 UTI／瘢痕的不同效益；適用年齡、當代治療條件與材料描述需回查，不能當成未限定的現行指引。[^3][^4]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認逆流，再描述它使尿路變成什麼樣子／第一步：五級用同一組影像問題比較",
+      "第一步：五級用同一組影像問題比較；第二步：VCUG 要看充填，也要看排尿；第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述",
+      "第三步：不同檢查回答的問題不完全相同；第四步：分級用來估計風險，不直接等於治療答案；待核對：生理用語、分母及歷史治療敘述"
+    ],
+    "clinical_approval": false
+  }
+}

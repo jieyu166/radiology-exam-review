@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "ac-joint-injury",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ac-joint-injury.md",
+    "image": "vault/summary-graphics/images/msk-ac-joint-injury-v2.png",
+    "image_sha256": "527ef56d3d6e574bd97442cd72628ac59a42ae39fbabf8a0e8f807642cc3f65e",
+    "qa": "v1額外錯誤 Zanca 軸位說明已移除；v2 AC 水平間隙、CC 垂直距離與韌帶附著讀回通過。"
+  },
+  {
+    "slug": "accessory-ossicles-foot",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-accessory-ossicles-foot.md",
+    "image": "vault/summary-graphics/images/msk-accessory-ossicles-foot-v2.png",
+    "image_sha256": "f76092a97dfe6d454cdc0f4326a5fefe9d73478bbc63e7a466afd67fdb7a1abb",
+    "qa": "v1舟狀骨誤標距骨未選用；v2隔離舟狀骨與內侧副骨，四點及os peroneum肌腱內位置已讀回。"
+  },
+  {
+    "slug": "achondroplasia",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-achondroplasia.md",
+    "image": "vault/summary-graphics/images/msk-achondroplasia-v2.png",
+    "image_sha256": "ee73159ca8a490e20f26651b79e2d94e978e79732a49c5f94e173aa5c2641251",
+    "qa": "v1比例不明確未選用；v2已讀回近端肱骨明顯短、方形髂骨及水平髖臼頂，椎弓根距向下縮小。"
+  },
+  {
+    "slug": "acl-reconstruction-tunnel-mri",
+    "status": "hold",
+    "reason": "核心為術後骨隧道量測、切面與多種重建技術，非單一疾病摘要；需先分開技術位置與併發症再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-acl-reconstruction-tunnel-mri.md",
+    "image": null
+  },
+  {
+    "slug": "acro-osteolysis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-acro-osteolysis.md",
+    "image": "vault/summary-graphics/images/msk-acro-osteolysis-v1.png",
+    "image_sha256": "67ebdc2b1e1ce3ddefe9719a273cc98c32cada58f92d65425180cad9c3ebffda",
+    "qa": "已逐字讀回四點；末端吸收、軟組織鈣化、DIP侵蝕增生及皮質側吸收箭頭符合示意。"
+  },
+  {
+    "slug": "adc-msk-imaging",
+    "status": "hold",
+    "reason": "ADC 原理與骨／軟組織腫瘤的方向不一致，受脂肪、壞死及序列影響；不宜用單一閾值或良惡性二分圖。",
+    "brief": "vault/summary-graphics/briefs/msk-adc-msk-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "aneurysmal-bone-cyst",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-aneurysmal-bone-cyst.md",
+    "image": "vault/summary-graphics/images/msk-aneurysmal-bone-cyst-v1.png",
+    "image_sha256": "69ea05426c0ebfe1e05bb51d1ed2740f0f833a7cffd5d4e51286368a845db012",
+    "qa": "四點逐字讀回；偏心幹骺端、水平液液層、薄緣與厚結節示意對應，保留非專屬與惡性鑑別。"
+  },
+  {
+    "slug": "ankle-mortise-view",
+    "status": "hold",
+    "reason": "攝影擺位與投射量測技術，非單病／常見 DDx；角度與正常值需校對標準攝影流程。",
+    "brief": "vault/summary-graphics/briefs/msk-ankle-mortise-view.md",
+    "image": null
+  },
+  {
+    "slug": "ankylosing-spondylitis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ankylosing-spondylitis.md",
+    "image": "vault/summary-graphics/images/msk-ankylosing-spondylitis-v2.png",
+    "image_sha256": "ffcbc01efa5395ed70bb2897b8e52c44aa8e9d9dffb6bbcaf963a08370940c2d",
+    "qa": "v1脊椎骨橋不明確未選用；v2方形椎體與跨椎間盤細骨橋、bamboo spine和骨折提醒已讀回。"
+  },
+  {
+    "slug": "atlantodental-interval",
+    "status": "hold",
+    "reason": "純量測筆記且混合成人兒童、動態、CT 與介入門檻；不能壓成通用數字圖。",
+    "brief": "vault/summary-graphics/briefs/msk-atlantodental-interval.md",
+    "image": null
+  },
+  {
+    "slug": "avascular-necrosis-knee",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-avascular-necrosis-knee.md",
+    "image": "vault/summary-graphics/images/msk-avascular-necrosis-knee-v1.png",
+    "image_sha256": "a5cea6f88487a057baeb36a625284943ea3a5ac250f0b085eb79096560a90cf0",
+    "qa": "已讀回蛇行邊界、早期T1脂肪保留及T2外暗內亮；圖面明列AVN不等同SIFK。"
+  },
+  {
+    "slug": "avulsion-fracture-attachments",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-avulsion-fracture-attachments.md",
+    "image": "vault/summary-graphics/images/msk-avulsion-fracture-attachments-v2.png",
+    "image_sha256": "2db1b83ce3fa86237d832da4d9028f1d961adcc805d3607da946bc2e84e62f07",
+    "qa": "v2已更正骨片與母骨間裂隙、肌腱附著骨片外側；三個附著點及文字讀回。"
+  },
+  {
+    "slug": "baker-cyst",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-baker-cyst.md",
+    "image": "vault/summary-graphics/images/msk-baker-cyst-v1.png",
+    "image_sha256": "72bc1f9c916a79617af68b5244deb4463fe4fc39f29bff06d8885e02e6f7c356",
+    "qa": "已讀回頸部位於两結構間、T1低T2高、分隔碎屑、破裂小腿延伸；未宣稱排除DVT。"
+  },
+  {
+    "slug": "bone-age-assessment",
+    "status": "hold",
+    "reason": "手部骨齡圖譜與方法學，需要年齡性別校準及標準參照，非適合四點疾病示意。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-age-assessment.md",
+    "image": null
+  },
+  {
+    "slug": "bone-lesion-sclerotic-border",
+    "status": "hold",
+    "reason": "跨多種腫瘤、感染與骨齡的邊界判讀框架；硬化緣不能等同良性，需先拆主題。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-lesion-sclerotic-border.md",
+    "image": null
+  },
+  {
+    "slug": "bone-marrow",
+    "status": "hold",
+    "reason": "包含正常轉換、再轉換、浸潤、多種序列與全身分布；範圍過廣，單圖易把正常變異與疾病混淆。",
+    "brief": "vault/summary-graphics/briefs/msk-bone-marrow.md",
+    "image": null
+  },
+  {
+    "slug": "bowed-legs-children-ddx",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-bowed-legs-children-ddx.md",
+    "image": "vault/summary-graphics/images/msk-bowed-legs-children-ddx-v3.png",
+    "image_sha256": "4930e83613bc60db3dfabfab8a578a23679017fc3b8761891afd9a36c63b72e2",
+    "qa": "v3改隔離近端脛骨與生長板，內側幹骺端beaking清楚；Rickets另為寬杯狀毛刷狀幹骺端，三類文字讀回。"
+  },
+  {
+    "slug": "brachial-plexus-anatomy",
+    "status": "hold",
+    "reason": "神經叢根幹束支及多肌肉去神經支配時序，屬廣泛解剖圖，非單病／常見DDx。",
+    "brief": "vault/summary-graphics/briefs/msk-brachial-plexus-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "brodie-abscess",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-brodie-abscess.md",
+    "image": "vault/summary-graphics/images/msk-brodie-abscess-v1.png",
+    "image_sha256": "d75947a9e8771576804fd7f6c62e6641551b5cb0875de82901fd38c278a5bd11",
+    "qa": "已逐字讀回；幹骺端與硬化緣位置、T1較亮肉芽層/較暗中心示意及非專屬提醒相符。"
+  },
+  {
+    "slug": "brown-tumor",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-brown-tumor.md",
+    "image": "vault/summary-graphics/images/msk-brown-tumor-v1.png",
+    "image_sha256": "c57092a5f294590e6bd29079ead2b83745cead4451883fcee1d450a8487657fb",
+    "qa": "四點已讀回，保留單多發/混合性與實驗室整合；無鈣磷固定方向箭頭。"
+  },
+  {
+    "slug": "buford-complex",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-buford-complex.md",
+    "image": "vault/summary-graphics/images/msk-buford-complex-v1.png",
+    "image_sha256": "cf16198f1aaa9cfd75be562a7f9394de0364a55840927e4a046325d337a45c3b",
+    "qa": "前上方缺如與粗厚MGHL皆呈現；上下前後已標，保留可合併SLAP及勿誤判提醒。"
+  },
+  {
+    "slug": "calcific-tendinitis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-calcific-tendinitis.md",
+    "image": "vault/summary-graphics/images/msk-calcific-tendinitis-v2.png",
+    "image_sha256": "849a1d66969bc891fa06eef2c54f52fe608afc7200e46fec394a1f38360d1617",
+    "qa": "v1末欄錯誤骨內鈣化縮圖已刪除；v2設備圖示對照、肌腱鈣化及水腫四點讀回通過。"
+  },
+  {
+    "slug": "carpal-arcs-lunate-dislocation",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-carpal-arcs-lunate-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-carpal-arcs-lunate-dislocation-v2.png",
+    "image_sha256": "150612d3043ec20dee5b7b452508925ddc88a4e07d38a4d2b37c696d51664098",
+    "qa": "v2加大脫位位移，月骨掌側翻轉與capitate背側分別對應；三骨對位及掌背方向逐字讀回。"
+  },
+  {
+    "slug": "carpal-instability",
+    "status": "hold",
+    "reason": "混合舟狀骨骨折、韌帶不穩定、角度與治療；先用另一篇月狀骨／月狀骨周圍脫位比較，完整本篇暫緩。",
+    "brief": "vault/summary-graphics/briefs/msk-carpal-instability.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-nerve-root-dermatome",
+    "status": "hold",
+    "reason": "純皮節與肌節對照；個體重疊且缺單一病灶影像特徵，不以固定體表邊界圖取代臨床定位。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-nerve-root-dermatome.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-radiculopathy",
+    "status": "hold",
+    "reason": "原稿主要為神經根／皮節定位及椎間盤節段映射，影像病因尚未聚焦；待拆單一狹窄或壓迫主題。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-radiculopathy.md",
+    "image": null
+  },
+  {
+    "slug": "cervical-spine-fracture-stability",
+    "status": "hold",
+    "reason": "原稿將 Jefferson 與 Hangman 概括為不穩定，需依骨折亞型、TAL／椎間盤韌帶校對；涉及臨床穩定性，不宜直接製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-cervical-spine-fracture-stability.md",
+    "image": null
+  },
+  {
+    "slug": "charcot-arthropathy-foot",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-charcot-arthropathy-foot.md",
+    "image": "vault/summary-graphics/images/msk-charcot-arthropathy-foot-v2.png",
+    "image_sha256": "b88ed66b33cd02d4845abe14cfe4e26dd0843e81886e6953ee58a83b0a5a29d0",
+    "qa": "v1誤畫六趾已修為五趾；v2逐字及關節周圍水腫、塌陷、潰瘍竇道連骨讀回通過。"
+  },
+  {
+    "slug": "chemical-shift-mri",
+    "status": "hold",
+    "reason": "序列物理與多器官脂肪判讀技術，非單病／常見DDx；訊號下降需控制TE與混合脂水比例。",
+    "brief": "vault/summary-graphics/briefs/msk-chemical-shift-mri.md",
+    "image": null
+  },
+  {
+    "slug": "chest-wall-malignancy",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chest-wall-malignancy.md",
+    "image": "vault/summary-graphics/images/msk-chest-wall-malignancy-v1.png",
+    "image_sha256": "b93f224914a1dbbadf1c98777be485961bc8eaf4ba3a80a7d3e1aeb52bd09e2c",
+    "qa": "四點讀回；肋骨肋軟骨交界、分葉環弧鈣化、皮質破壞及骨外延伸對應。限 chondrosarcoma。"
+  },
+  {
+    "slug": "chest-wall-tumors",
+    "status": "hold",
+    "reason": "涵蓋大量良惡性、神經、骨軟骨與軟組織實體；來源書目及頻率仍須醫師校對，完整清單不適合單圖。",
+    "brief": "vault/summary-graphics/briefs/msk-chest-wall-tumors.md",
+    "image": null
+  },
+  {
+    "slug": "child-abuse-skeletal-survey",
+    "status": "hold",
+    "reason": "兒虐全骨骼攝影涉及年齡、投照組合、追加追蹤與鑑別脈絡；屬完整檢查流程，不壓成少量診斷徵象。",
+    "brief": "vault/summary-graphics/briefs/msk-child-abuse-skeletal-survey.md",
+    "image": null
+  },
+  {
+    "slug": "chondroblastoma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chondroblastoma.md",
+    "image": "vault/summary-graphics/images/msk-chondroblastoma-v2.png",
+    "image_sha256": "612ce61c66487a7d5db36fc106f6cdbf2e99d8040196803aa8d2fab672829340",
+    "qa": "v1病灶誤置生長板上方已棄用；v2病灶位於骨骺，四點及液液層、薄硬化緣逐字讀回通過。"
+  },
+  {
+    "slug": "chordoma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-chordoma.md",
+    "image": "vault/summary-graphics/images/msk-chordoma-v1.png",
+    "image_sha256": "fb53abb024103cf71fa7e1c6727b5253d6ba3666cf69fe71289e668f8caca683",
+    "qa": "已讀回四點及典型限定；中軸位置為概略圖，薦骨中線破壞/軟組織與T2分隔相符。"
+  },
+  {
+    "slug": "cleidocranial-dysplasia",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-cleidocranial-dysplasia.md",
+    "image": "vault/summary-graphics/images/msk-cleidocranial-dysplasia-v1.png",
+    "image_sha256": "2f95ffeb7eb141b315fc72e2e28439fd4313535f9cf7ab4f8688b092d9cb609c",
+    "qa": "四點文字清晰；鎖骨缺損、縫間骨、多生/阻生齒與恥骨聯合增寬示意讀回通過。"
+  },
+  {
+    "slug": "compartment-syndrome-imaging",
+    "status": "hold",
+    "reason": "混合急性／慢性運動型、筋膜疝、壓力與手術門檻；急性診斷不能等待MRI，先分拆再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-compartment-syndrome-imaging.md",
+    "image": null
+  },
+  {
+    "slug": "coracoid-process-bone-tumors",
+    "status": "hold",
+    "reason": "侷限罕見解剖部位的多腫瘤清單；18例研究比例不可當普遍惡性機率，需更完整病例選樣與來源查核。",
+    "brief": "vault/summary-graphics/briefs/msk-coracoid-process-bone-tumors.md",
+    "image": null
+  },
+  {
+    "slug": "coracoid-process",
+    "status": "hold",
+    "reason": "核心為多條肌肉及韌帶附著，另混合罕見腫瘤頻率；應拆解剖與疾病筆記，非單一概念摘要。",
+    "brief": "vault/summary-graphics/briefs/msk-coracoid-process.md",
+    "image": null
+  },
+  {
+    "slug": "cppd-chondrocalcinosis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-cppd-chondrocalcinosis.md",
+    "image": "vault/summary-graphics/images/msk-cppd-chondrocalcinosis-v2.png",
+    "image_sha256": "33678591e25076939c3a19b033744df8111ba96523a7bc13ec74680cfef90993",
+    "qa": "v2軟骨變薄箭頭已移至髕股間；鈣化位於軟骨內，保留非必有非專屬，四點讀回。"
+  },
+  {
+    "slug": "crmo",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-crmo.md",
+    "image": "vault/summary-graphics/images/msk-crmo-v1.png",
+    "image_sha256": "e65f4a7013e877ad064551e340b403bdf958c83bb908219e2fbb913efde58fc5",
+    "qa": "四點讀回；幹骺端、內側鎖骨、椎體病灶與WB-MRI概念相符，感染惡性排除保留。"
+  },
+  {
+    "slug": "crps",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-crps.md",
+    "image": "vault/summary-graphics/images/msk-crps-v2.png",
+    "image_sha256": "a1545232c9ee24b532b6fcf9c252a81797b5e2deab09b56331dfd91078c13346",
+    "qa": "v2已移除模擬骨掃描；四點保留臨床核心、影像非專屬及正常不排除，讀回通過。"
+  },
+  {
+    "slug": "ddh-hip-lines",
+    "status": "generated",
+    "reason": "來源與圖面已讀回；待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ddh-hip-lines.md",
+    "image": "vault/summary-graphics/images/msk-ddh-hip-lines-v2.png",
+    "image_sha256": "3aecd9cb87e553157cf56a5057e34c259fb09330453f5e01762888fa74bff1c9",
+    "qa": "v2明確標示 triradiate cartilage，H 穿過兩側Y交會；P與股骨頭象限、Shenton中斷示例讀回。"
+  },
+  {
+    "slug": "desmoid-tumor",
+    "status": "shared",
+    "reason": "同一疾病既有 ABD 圖可直接共用，來源與圖面本輪重新讀回",
+    "brief": "vault/summary-graphics/briefs/msk-desmoid-tumor.md",
+    "image": "vault/summary-graphics/images/abd-desmoid-tumor-v1.png",
+    "image_sha256": "7d08c1797f62d8127a457f2919f3d99dc7e7eae572c36bc0192923f6966c99ba",
+    "qa": "重新讀回四點與來源；舊 ABD 檔案未變更。"
+  },
+  {
+    "slug": "developmental-dysplasia-hip",
+    "status": "shared",
+    "reason": "共用 DDH 正位定位圖；不宣稱涵蓋原稿超音波分型與治療",
+    "brief": "vault/summary-graphics/briefs/msk-developmental-dysplasia-hip.md",
+    "image": "vault/summary-graphics/images/msk-ddh-hip-lines-v2.png",
+    "image_sha256": "3aecd9cb87e553157cf56a5057e34c259fb09330453f5e01762888fa74bff1c9",
+    "qa": "共用已讀回 ddh-hip-lines v2，限定正位定位範圍。"
+  }
+]

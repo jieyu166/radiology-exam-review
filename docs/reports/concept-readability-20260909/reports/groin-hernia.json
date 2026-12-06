@@ -1,0 +1,95 @@
+{
+  "id": "groin-hernia",
+  "source_sha256": "7da8293732364077eedb672ce0ebab03915d37db2364b44cc932d9ed43b522b1",
+  "draft": "vault/concept-rewrites/groin-hernia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找疝頸，再拿血管與韌帶定位",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找疝頸，再拿血管與韌帶定位／三型的空間關係",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架：inferior epigastric vessels 是分水嶺",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "股疝四字訣與分水嶺",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "模態與內容物判讀",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "嵌頓／絞扼影像（emergency flag）",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點（femoral vs inguinal）",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "各型腹壁疝盛行率排序（2018-147）",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx（腹股溝區腫塊 mimics）",
+      "destination": "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 lateral crescent sign 指向間接疝，其精確定義與分型需回 [^3] 核對，不能只沿用未讀全文摘要。原蠕動「提示未阻塞」不宜作排除規則；靜脈受壓近乎專屬、MRI 最高準確度與絞扼百分比均需研究條件。[^2]、[^3]、[^8] 原有 403／摘要層級限制保留；[^5] 書目較模糊，本次未升級為已查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找疝頸，再拿血管與韌帶定位／三型的空間關係",
+      "三型的空間關係；股疝線索是小局限囊加靜脈受壓；模態選擇與內容物；疝存在之後，再回答有沒有受困與缺血；其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧",
+      "其他腹壁疝與 mimics；待核對：徵象歸屬與數字適用性；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

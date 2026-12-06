@@ -1,0 +1,24 @@
+{
+  "id": "renal-tuberculosis",
+  "source_sha256": "7e5f7f8272050a21153cc01b69f00bea8534aba53e71a5783199a86b32950585",
+  "draft": "vault/concept-rewrites/renal-tuberculosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 早期破壞與慢性狹窄可以同時存在",
+    "2. 狹窄向下看，鈣化向整個腎看",
+    "3. CTU整合範圍，不能單靠鈣化確診",
+    "4. 症狀與檢驗要支持影像推測",
+    "覆核範圍"
+  ]
+}

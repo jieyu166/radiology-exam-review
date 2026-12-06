@@ -1,0 +1,49 @@
+{
+  "id": "dvt-management-thrombolysis",
+  "source_sha256": "93fd5e661f2b99722b379955ab9de69de08f32bb8645b296a6c0490d3353465a",
+  "draft": "vault/concept-rewrites/dvt-management-thrombolysis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "dvt-management-thrombolysis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第一、三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三至四步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留解剖、所有試驗與成功率數字，藥物程序細節留原footnote並明確標出風險。"
+  ],
+  "uncertainties": [
+    "原ACCP孤立distal「無嚴重症狀即不抗凝」可能遺漏延伸風險；calf臨床意義有限、soleal無瓣、左腿3–5倍、May-Thurner有DVT才稱syndrome、US calf特異48%及時程第14天缺口皆待核對。",
+    "原footnote保留tPA0.5–1.0 mg/h、fibrinogen每6h監測、<150減半／<100停的程序數字；缺單位與完整適應／監測條件，不能把它當本篇操作處方。IVC filter已明列原年代與新版摘要差異。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pulmonary-tb",
+  "source_sha256": "42d52ae4bdd930c05e33a6444c45e3dccd5517711794862066d16986fc8e1314",
+  "draft": "vault/concept-rewrites/pulmonary-tb.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-tb",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "模式到檢驗與限制"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "模式、CT角色及免疫例外"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "檢驗、防疫與抗藥性"
+    },
+    {
+      "original_section": "Primary TB",
+      "draft_destination": "族群、各肺葉、nodes及胸水"
+    },
+    {
+      "original_section": "Postprimary（reactivation）TB",
+      "draft_destination": "再活化／再感染、位置與空洞"
+    },
+    {
+      "original_section": "免疫低下病人的特殊型態",
+      "draft_destination": "primary-like、正常CXR及miliary"
+    },
+    {
+      "original_section": "Miliary 與抗藥性",
+      "draft_destination": "血行微結節與原MDR／XDR"
+    },
+    {
+      "original_section": "鑑別與報告要點（Primary vs Postprimary）",
+      "draft_destination": "兩模式內容整併於分步段落"
+    },
+    {
+      "original_section": "空洞（cavitation）併發症",
+      "draft_destination": "氣道、真菌球及Rasmussen"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原XDR使用fluoroquinolone＋二線注射劑的舊定義，需以現行WHO定義查核；原文保留而未當現行分類。",
+    "原tree-in-bud近乎診斷性、primary胸水常見與HIV20–30倍／正常CXR10–40%需限定族群，未本輪實讀。",
+    "原隔離直到排除屬防疫提醒，實際適用及解除條件須依院內與主管機關規範；影像不能單獨定活性或傳染力。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

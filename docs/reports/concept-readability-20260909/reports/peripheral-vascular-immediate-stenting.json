@@ -1,0 +1,43 @@
+{
+  "id": "peripheral-vascular-immediate-stenting",
+  "source_sha256": "709eefbf068935dbf51a9f639a6161f5ccec4c8f3e45c41ba2a4298339613754",
+  "draft": "vault/concept-rewrites/peripheral-vascular-immediate-stenting.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "peripheral-vascular-immediate-stenting",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "支架目的與四情境"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CTA急慢、May-Thurner與AF比較"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "兩篇May-Thurner來源不能直接涵蓋全部動脈急性缺血／Leriche／SFA處置，原2016 PAD指引需原文實讀。",
+    "原2022-400選項合併與thrombosis／embolism用字需對照原卷；溶栓及即時支架各需完整適應症，非固定二分。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

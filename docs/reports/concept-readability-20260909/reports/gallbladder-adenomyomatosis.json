@@ -1,0 +1,90 @@
+{
+  "id": "gallbladder-adenomyomatosis",
+  "source_sha256": "34d4e17aa6c7dd709140419cbb3fcd81f3eec7af194e373f3127f7aeaf1d3de6",
+  "draft": "vault/concept-rewrites/gallbladder-adenomyomatosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找壁內小囊，其他徵象就有共同來源",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找壁內小囊，其他徵象就有共同來源／先描述分布，不要把局部增厚直接當惡性",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "本質與病理基礎",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "核心判讀徵象（依模態）",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "分型",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "與膽囊癌的鑑別重點",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原前言「任一增厚加 comet-tail 即可診斷」及「無症狀一定不需切除」需保留診斷信心與惡性疑慮的條件。原文把 comet-tail／ring-down 並列為同義，機轉用語須核對；原正文三型與 [^5] 四型（localized、segmental、fundal、diffuse）分類粒度也不同。效能數字來自特定比較研究，未重新查證，不能作所有病人的固定預測。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找壁內小囊，其他徵象就有共同來源／先描述分布，不要把局部增厚直接當惡性",
+      "先描述分布，不要把局部增厚直接當惡性；三種模態各在看 RAS 的哪一面？；膽囊癌鑑別：看壁層與黏膜，而不只看厚度；症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧",
+      "症狀與節段型爭議要一起留下；待核對：徵象與研究數字不可升級為絕對規則；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

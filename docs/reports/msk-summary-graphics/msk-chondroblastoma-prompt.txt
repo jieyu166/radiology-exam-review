@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Chondroblastoma｜軟骨母細胞瘤
+Print these exact fact sentences with their qualifiers:
+多見於年輕族群；好發骨骺或骨突
+界線清楚的溶骨病灶，常有薄硬化緣
+可見點狀鈣化；CT 較易辨識
+MRI 可有明顯周圍水腫，亦可伴 ABC-like 變化
+Composition: Four simple bone lesion cards: distal femoral epiphyseal lesion below clear physis and within epiphysis; magnified well-defined lytic lesion with thin sclerotic rim; internal tiny punctate calcium; edema halo and small secondary cystic spaces with straight fluid-fluid interface. Do not imply compulsory physeal crossing or absence of crossing. No real scan.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

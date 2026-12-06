@@ -1,0 +1,19 @@
+{
+  "id": "bowel-wall-layers",
+  "source_sha256": "e13fac9e687b933fbaeafcea32cf8c12368129d4f41c7d632fcece58701b7f86",
+  "draft": "vault/concept-rewrites/bowel-wall-layers.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "第二低回音組織對應、缺血pathognomonic與數據歸屬待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "五層與原圖、CT四pattern、所有比例/厚度/分布/DDx保留"
+  ]
+}

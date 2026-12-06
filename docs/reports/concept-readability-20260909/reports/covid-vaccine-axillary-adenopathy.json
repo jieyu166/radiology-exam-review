@@ -1,0 +1,70 @@
+{
+  "id": "covid-vaccine-axillary-adenopathy",
+  "source_sha256": "4cb3597bfd0516bf94d7fbd0b1a2c83e7d379d419cd883d281b5939cca93c5c9",
+  "draft": "vault/concept-rewrites/covid-vaccine-axillary-adenopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "接種史是一條線索，不是看到腋下淋巴結就結案",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "接種史是一條線索，不是看到腋下淋巴結就結案／第一步：US 與 mammography 的偵測不能倒過來記",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：US 與 mammography 的偵測不能倒過來記；第二步：看皮質與淋巴門，再對照側別；第三步：數月不退，不等於超過疫苗反應的時間上限；第四步：處置從乳癌風險與影像背景決定；待核對：研究設計及追蹤建議的適用條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：數月不退，不等於超過疫苗反應的時間上限；第四步：處置從乳癌風險與影像背景決定；待核對：研究設計及追蹤建議的適用條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿同時稱 AJR 研究前瞻及回顧，需核對設計；「US 最敏感」在此是與 MG 比較，不能外推所有模態。Radiology 原文有勘誤紀錄，本輪未重新核對。原稿無需追蹤、至少 12 週追蹤與舊題「依時序調整篩檢」的條件須分清，尤其有乳癌病史或可疑乳房病灶者。[^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "接種史是一條線索，不是看到腋下淋巴結就結案／第一步：US 與 mammography 的偵測不能倒過來記",
+      "第一步：US 與 mammography 的偵測不能倒過來記；第二步：看皮質與淋巴門，再對照側別；第三步：數月不退，不等於超過疫苗反應的時間上限；第四步：處置從乳癌風險與影像背景決定；待核對：研究設計及追蹤建議的適用條件",
+      "第三步：數月不退，不等於超過疫苗反應的時間上限；第四步：處置從乳癌風險與影像背景決定；待核對：研究設計及追蹤建議的適用條件"
+    ],
+    "clinical_approval": false
+  }
+}

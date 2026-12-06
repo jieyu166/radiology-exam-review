@@ -1,0 +1,24 @@
+{
+  "id": "sjogren-syndrome-salivary-gland",
+  "source_sha256": "47e8c71d17626bdc8a1df8a5978a6ce630ed160e94b97465657e84c11918be04",
+  "draft": "vault/concept-rewrites/sjogren-syndrome-salivary-gland.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註定義",
+    "原題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床重點依教學路線整併"
+  ],
+  "uncertainties": [
+    "影像病程分期及低回音灶真囊腫定義待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "同一個 Sjögren，為什麼有時腺體大，有時反而小？",
+    "第一層：腺體外觀會隨病程不同",
+    "第二層：先看雙側，再注意偏離整體模式的局部變化",
+    "第三層：影像像 BLL 時，回到臨床找差異",
+    "回到題目與覆核重點"
+  ]
+}

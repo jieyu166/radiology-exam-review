@@ -1,0 +1,25 @@
+{
+  "id": "breast-bpe",
+  "source_sha256": "c3cce0dd494c90fcfe2f843452b506b2e6f783bb4e45e1854b851830c61e4914",
+  "draft": "vault/concept-rewrites/breast-bpe.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "Day7–20≠第二週；新增研究限制無條件排程說法，原書目待查"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31538142/",
+      "scope": "實讀摘要，僅高風險停經前篩檢MRI排程研究",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "定義/分級/荷爾蒙/背景病灶/風險/排程全保留"
+  ]
+}

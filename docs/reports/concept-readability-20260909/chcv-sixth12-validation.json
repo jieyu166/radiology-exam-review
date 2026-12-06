@@ -1,0 +1,162 @@
+{
+  "scope": "CH/CV sixth12 pedagogical rewrites",
+  "drafts": 12,
+  "errors": [],
+  "inherited_missing_links": [],
+  "inherited_dangling_footnotes": [
+    [
+      "ceap-classification",
+      [
+        "*"
+      ]
+    ]
+  ],
+  "medical_review": "pending physician review; structural validation is not clinical approval",
+  "new_sources": 0,
+  "rows": [
+    {
+      "id": "ceap-classification",
+      "source_sha256": "2e1da0822761e39b39989301d7f1d860ded6cafa2c01de4e3f4b455d9292ceb6",
+      "draft_sha256": "141685249c90be1af7a813465846c39d550fc4c5e84f156be7b54db6fe8ba210",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "chest-radiographic-signs",
+      "source_sha256": "3eb18c45cd1ae8ce2a92035c016b537a896b7f7655a7f828f1cb8eb4e514f0a0",
+      "draft_sha256": "8c2110ce6b49ed0acd1aa20130b51508f7193f003349b8fbce9d77bb4629f5d2",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "chest-radiography-technique",
+      "source_sha256": "4631ad2642d54374a409ce9bd9094efb36621eea66e9b654f9dc352c1340d387",
+      "draft_sha256": "13742977175460b9f437c3c950767a8a06e6d5fea539dd691951eb3a09604b3c",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "chest-trauma-imaging",
+      "source_sha256": "ce599a7fc50a41ff516a1e5235c5431a21721e44c2a262a9ec5a52d1f069ea32",
+      "draft_sha256": "a9147b929fd04b3da93ee86690b98634319635a2b2dc69002541eb99c63c1881",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "chronic-pulmonary-thromboembolism",
+      "source_sha256": "7234eb8f64e7e555f6ba4c8b56d5dbb1fa187c3222163bd494583557ce9cba64",
+      "draft_sha256": "b58aa18a81dd062ca6cf5c57682fed075a541bf34ebb5b430b16351f6fd0e53c",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "chronic-venous-insufficiency",
+      "source_sha256": "ffc176636012af3569a7696c284b2f67d840db535b0d79f428e32b10ff4af950",
+      "draft_sha256": "f7e3616e5ae63066a23acd233b5f7e577ecf03ab69a4b860482f6eae01108970",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 2,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cmr-vs-spect-mpi",
+      "source_sha256": "550d6663fcb55d6ca0bb7fac7d25b28409bb3735f8ca43e8c63ef6796f4f5a14",
+      "draft_sha256": "150e627c9bfe8269dbd939d728a18888f7e0b39fb047f57e3f4d1bd579462c97",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "congenital-diaphragmatic-hernia",
+      "source_sha256": "b06f40222e3dfb7277d640b302ac23176bf78c4c5ade354c175b0d34216464e1",
+      "draft_sha256": "704b51d8cb973d4dbace91310d390abfba33ca7692c89a80eb3027b1a9d8d58b",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "congenital-heart-disease-chest-xray",
+      "source_sha256": "e4747ab4fa7f455727a2bbf394d015da726122cae9ef0c9933dff68f74515c1d",
+      "draft_sha256": "ec0db032db448af1a1012f544f1f3c5b5729fd2241d7724a95246bde5b2048a6",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "consolidation-vs-atelectasis",
+      "source_sha256": "5a10e4da6161b16fcc5579fba1fcec8cd9c0de84530fe8a6f26524d31a866c05",
+      "draft_sha256": "d6fa27413fa45f925ff620ecbf085805883bbece0156137f3d68d40257147af1",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "contrast-enhanced-mra",
+      "source_sha256": "a6d7eca671106cb97258730c1adfec485aa6222181503677ce479df97e57d479",
+      "draft_sha256": "7d9c897d8d9f5d4ef50ef1e18841205bdf1b2eb5274d19b097ebadad6333cdf2",
+      "status": "needs-source-verification",
+      "footnote_count": 8,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "cor-triatriatum",
+      "source_sha256": "7f53c6e465f8f5b566bc2c1ba49e61d90716dcaa263dc0b29ead0edb54022070",
+      "draft_sha256": "b4471a5d0916f5e19eee0e37e1118f51b9f278ad94b1f2998d7c3678e8147513",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    }
+  ]
+}

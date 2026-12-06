@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Brown tumor｜副甲狀腺機能亢進
+Print these exact fact sentences with their qualifiers:
+反應性骨重塑病灶，非真正腫瘤
+可單發或多發，呈溶骨性或混合性病灶
+可伴骨膜下骨吸收等 hyperparathyroidism 線索
+須合併 PTH、鈣磷與腎功能；影像仍可能與腫瘤重疊
+Composition: Four cards use bone-remodeling conceptual icon, small bone cutaways with lucent and mixed lesions, magnified single middle-phalanx cortex with subperiosteal resorption, laboratory icons PTH Ca P and kidney plus uncertainty icon. No generic metastatic map or neck anatomy, no fixed Ca up arrow.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

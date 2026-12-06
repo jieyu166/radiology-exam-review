@@ -1,0 +1,36 @@
+{
+  "id": "adc-msk-imaging",
+  "source_sha256": "b197e613f0168b358d49f451bc7318daf30a1cabfe0f8ff074577e01e4f19f83",
+  "draft": "vault/concept-rewrites/adc-msk-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "軟組織與骨內ADC對照統一表格",
+    "復發肉瘤DCE/ADC/術後變化整併",
+    "技術要點與pitfalls合併"
+  ],
+  "uncertainties": [
+    "完全無液體訊號排除復發之定義與適用條件",
+    "血腫無強化/瘢痕缺乏早期強化及DCE>95%研究範圍",
+    "低ADC等於高細胞一對一說法與原稿例外衝突"
+  ],
+  "coverage_notes": [
+    "Summary所有液性/myxoid/hematoma/骨髓比較→第一步",
+    "影像5點→參照、技術、DCE三步及待核對",
+    "技術3點包括b值、eddy、脂抑、ROI、定量/半定量全部保留",
+    "原note2段與question2段、footnotes、Dataview逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

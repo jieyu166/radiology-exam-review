@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "portal-vein-doppler",
+    "sha256": "839d9f5744eb9f18905bc360c4bf37d3eefbbeab6762e58acaa004e0db8a3a98"
+  },
+  {
+    "slug": "portal-vein-thrombosis-cirrhosis",
+    "sha256": "aea7375a9eb0572e9663e97a26595c62f27d3c26d168e70986b1aa71dc4a05cb"
+  },
+  {
+    "slug": "postoperative-stomach",
+    "sha256": "a0b26aa9ae3efcd8b635832c4f8b350c3b5a04bad75cd0f27feee461544f1255"
+  },
+  {
+    "slug": "postpartum-hemorrhage-embolization",
+    "sha256": "99d4deceb1521f5d94d273fa0fa34df53695068bd231d866d0f3314d0ffe1e60"
+  },
+  {
+    "slug": "postpartum-uterine-dehiscence-imaging",
+    "sha256": "8c40e0b696c710350cf211230560adeaaed255ddf86f926ae8e7a1ca320b6638"
+  },
+  {
+    "slug": "prostate-lesions-imaging",
+    "sha256": "b36656fdce1e7c127c6a718d8683f5b46d451b916f7620f692e988a469cdfb0e"
+  },
+  {
+    "slug": "prostate-mpmri",
+    "sha256": "951025f0b6405e93d61fe22a9716239262a98aa9f6030f142da139f374112db2"
+  },
+  {
+    "slug": "prune-belly-syndrome",
+    "sha256": "4672fbd37e8f3c5d7a6e55c9ddfa14881ee7f6b627cbe9eeec9360546c726640"
+  },
+  {
+    "slug": "pseudomyxoma-peritonei",
+    "sha256": "7504ca90a3ae1d89ea273d168aa3122f4b5c9ed6f6bd057ed623d9b99e5628db"
+  },
+  {
+    "slug": "rectal-cancer-mri",
+    "sha256": "6b490a3780631ae818225c746fb883ce18bf8d367f9b47097643072bd8724787"
+  },
+  {
+    "slug": "recurrent-pyogenic-cholangitis",
+    "sha256": "b70099cd2d607e6c9875083159f4ba9aa018f59e7f3b3c68eb854f50a0390281"
+  },
+  {
+    "slug": "renal-aml",
+    "sha256": "b0cc14dd47aee64cefbf654e071b8ec20ba3b4fb73ef88bd104c4d355554121d"
+  },
+  {
+    "slug": "renal-anatomy-imaging",
+    "sha256": "09564cca23cd7d6dd8e256b6b73ca3ab160bcdf254f2bca343fbacbfe019b84e"
+  },
+  {
+    "slug": "renal-angiomyolipoma",
+    "sha256": "6ace8a6181d581882aca54e115a787cbcf922ac1ea32078afeb20a01ca38e246"
+  },
+  {
+    "slug": "renal-cell-carcinoma",
+    "sha256": "58e818b29c74f0ec66f4bec7efd28d64054b554f2a18c0e1f7744075ee04ee65"
+  },
+  {
+    "slug": "renal-donor-vascular-evaluation",
+    "sha256": "0bf35a75099d32e4aca199bf5f53fbe2c8cbd5d2a3278bbab8a0e3a1bce7aa7d"
+  },
+  {
+    "slug": "renal-infarction",
+    "sha256": "3e351fe35af902592d3996448fb836855355d497e1f0973c90e52229f9c68de4"
+  },
+  {
+    "slug": "renal-lymphoma",
+    "sha256": "a34869d7e4a13a801ffb95006b4443b1b6c57ed8a06c76eae0ed326f384ad3c6"
+  },
+  {
+    "slug": "renal-oncocytoma",
+    "sha256": "b74937c5d053558facb8566d7d81bce51c042aa1f287f9bff60e4b531486ad75"
+  },
+  {
+    "slug": "renal-vascular-anatomy",
+    "sha256": "e8a1768d389cfee17076890bb46c55f332cd24d29bf2c5bebf49df43435fda5e"
+  },
+  {
+    "slug": "retrocaval-ureter",
+    "sha256": "9a4d57e7509f04e5d6e5b437eed439967882c03d5c0f32415c021afad598cb24"
+  },
+  {
+    "slug": "retroperitoneal-fibrosis",
+    "sha256": "f155bc85ec504a60837a97b9624b81a0d1c1e7761ee27a90186cc0183c142efc"
+  },
+  {
+    "slug": "retroperitoneal-tumors",
+    "sha256": "93a28dfdc9c847628cc03a1a5863577b165560c8edae1aae46b9239e2043e588"
+  },
+  {
+    "slug": "rfa-ultrasound-monitoring",
+    "sha256": "9ede42bc28c813f17bd5a03d09ed81a45caa1a2cdf2b255c2f7b0300bbfc40b3"
+  },
+  {
+    "slug": "right-gastric-artery-origin",
+    "sha256": "9a53c3a97a9cf72b8301b7d19ef5988fcbe6523326e051249f6e941f62420b6d"
+  },
+  {
+    "slug": "sant-spleen",
+    "sha256": "8b3eb55511f18b1a24d78fe1afbbae9a49dccd0238f7766b25096bccfb5d05c5"
+  },
+  {
+    "slug": "sbo-causes-imaging",
+    "sha256": "3f28266f25d6f1d0529b8e13bf9940a272dd5459b6207dab18d462632d11f1b7"
+  },
+  {
+    "slug": "scrotal-pearl",
+    "sha256": "dfdf6af9e0db71e279d63c82bda2a0d8da89c6fb70d2fcd2a4cc286a3dd57934"
+  },
+  {
+    "slug": "shwachman-diamond",
+    "sha256": "ea8ea566c2027a57b2e6d9f8a17e332a23cfddfb8aef6b9b1a6e266e608f7157"
+  },
+  {
+    "slug": "siderotic-nodules-liver",
+    "sha256": "ff55958ee425b1c48628cc5d6d37fd3e0b1300ab1c8f046b270fcd148c46e0ee"
+  },
+  {
+    "slug": "small-bowel-disease-distribution",
+    "sha256": "a7c8b6f82c345ed031ddab68c10288fd04f11f72c861f65b56732af6be002a20"
+  },
+  {
+    "slug": "small-bowel-obstruction-ct",
+    "sha256": "c5e722f901925c2d73be9ae7acca3c53f0073ac82f2c7f3ed827795c3daffb6b"
+  },
+  {
+    "slug": "solid-pseudopapillary-neoplasm",
+    "sha256": "4a8efdbf202c20cea49794f2dd755461a1766ff6fa11d7794a284c2b336bdaa9"
+  },
+  {
+    "slug": "splenic-angiosarcoma",
+    "sha256": "668ab6ab9a3fc471ed85082eb1e90bec26f156e15261af4ea3dd885da2969745"
+  },
+  {
+    "slug": "splenic-pyogenic-abscess",
+    "sha256": "8721f86cc01e9c8407172a080f54488409b0a8b1ffdc6fc77be7458a202d1bd6"
+  },
+  {
+    "slug": "splenic-trauma",
+    "sha256": "63301d43dd17b7337da84f7078b1aa8b06c81c264e212e72d3736d29f0244343"
+  },
+  {
+    "slug": "splenic-tumors",
+    "sha256": "57124306cc7c24bcb8c265c7d37f2cc0efa34ce2acbfbcb5f534370cd169b604"
+  },
+  {
+    "slug": "splenomegaly",
+    "sha256": "cd5e7673170eae31543cc16850f60f94b2924d14fbebcf6521b5389bab3feaba"
+  },
+  {
+    "slug": "spontaneous-abdominal-hemorrhage",
+    "sha256": "e369a53028b05414f8c3605416f7f2fe8a3bb54e2514fec8bc06f1badd5bfda4"
+  },
+  {
+    "slug": "struma-ovarii",
+    "sha256": "cd7c8dc16c76a9c010656422c13e1b204fec47d01c57059d4c7e681b0def2ce5"
+  },
+  {
+    "slug": "tace",
+    "sha256": "be3c7df6d0b21ffd830db2bd7729685292844b1d35463b7906d284f3a1f63eeb"
+  },
+  {
+    "slug": "tips-portal-hypertension",
+    "sha256": "ca740b46652f2271a44381068babbd3236a554d18d92573761de12ac67cb663b"
+  },
+  {
+    "slug": "trauma-injury-mechanism-patterns",
+    "sha256": "1fd8b2044906a5ae565cd13e40bee2e8618788bdacf40741cfac78fc9215fe24"
+  },
+  {
+    "slug": "true-diverticulum",
+    "sha256": "aa51a89182f90bf4932d8c7ebae23a41a41e8fe97db87de3a2f8119984d4bf5f"
+  },
+  {
+    "slug": "tuberous-sclerosis-renal",
+    "sha256": "276339f17a4ca9c86e48f518695e67ec7f7bd6209d4a10e86f6bd90a2cc507ce"
+  },
+  {
+    "slug": "typhlitis",
+    "sha256": "d5ec5c2fbdc4065515619f7de9203ab9c630d34367ce2cc3939d6348abce80bf"
+  },
+  {
+    "slug": "upj-obstruction",
+    "sha256": "bab8d0a71033ae239a07d39f234a89f36fdbf7d4e076447727e7bc4043941a4e"
+  },
+  {
+    "slug": "upper-tract-urothelial-carcinoma-staging",
+    "sha256": "2e5a62103dac619a88d282937e919d1ebf5d2e539be876eae32e5a1c7120dff7"
+  },
+  {
+    "slug": "urachal-carcinoma",
+    "sha256": "671686eba8d167edf4720d800f81407166a25c55e666f9da75b18d6104c9a1ed"
+  },
+  {
+    "slug": "ureteral-calculi-imaging",
+    "sha256": "19025fc86e83e98d9cc5ecab58bdcadfabd75b23ae8523a78f80c337b646ce73"
+  },
+  {
+    "slug": "ureteral-duplication",
+    "sha256": "545225c4a161741fcf6de089d27ce7b5339e8d52fa9daed379cabef6dc168d3f"
+  },
+  {
+    "slug": "ureteral-endometriosis",
+    "sha256": "db471689d6a5bb22994640df311b74366f8bca251eee305d7bc55985f54fe17c"
+  },
+  {
+    "slug": "ureteral-filling-defect",
+    "sha256": "4f64cb5e72310a82ae503c1557d98b0890d10636aaf99b027c38c5b7c87992bd"
+  },
+  {
+    "slug": "urinary-tract-congenital-anomalies",
+    "sha256": "fe360a5140f281d0213f46949882adf7fd1f76f52e9eae02bab148e9349443b4"
+  },
+  {
+    "slug": "urogenital-tuberculosis",
+    "sha256": "991e3335e31f2f03916291b2d9281a0b6cbcdea8c01fe2dc72053ac07b7cde5d"
+  },
+  {
+    "slug": "uterine-mullerian-anomalies",
+    "sha256": "300bb429fa5291d9370dddbd2e650326b5102cd453be519092338cb952390757"
+  },
+  {
+    "slug": "uterine-position-and-sarcoma",
+    "sha256": "68c7e60f929696a0c586f15396629aaa783a854cb5960998b542636b6f207e33"
+  },
+  {
+    "slug": "visceral-artery-aneurysm",
+    "sha256": "c367b9ffda7703043ebcc525fe1b3247fa0bc6f7ef0332d5e29863d178ecffcf"
+  },
+  {
+    "slug": "von-hippel-lindau-disease",
+    "sha256": "0930b2efbbf9f91457bc6c3daf7a7f27c2ceb0fd3e3d538090ab814008be5f6b"
+  },
+  {
+    "slug": "wandering-spleen",
+    "sha256": "7c6cb90c2ba5b14965005ae4e3aca53f6d76ca479ad45c18bf2ea9845c6e4a37"
+  },
+  {
+    "slug": "wilms-tumor",
+    "sha256": "171ef4160d26594d93b11e65434f179bf29a9f1c91a90fd40c5804d5193eca04"
+  },
+  {
+    "slug": "xanthogranulomatous-cholecystitis",
+    "sha256": "a2d09097e2cc478343185e8d9d21a5edb9031e482879f797b0668b1a050dbb46"
+  },
+  {
+    "slug": "xanthogranulomatous-pyelonephritis",
+    "sha256": "d29f7e39d740d45573046aa96a2da972d59c33b1dc62fa9fa12b3bd23b335514"
+  }
+]

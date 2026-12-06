@@ -1,0 +1,30 @@
+{
+  "id": "cervical-radiculopathy",
+  "source_sha256": "86f376cc7555dd51404f449bd582897a00fbc56d4cef5f5456b48a7160b514c9",
+  "draft": "vault/concept-rewrites/cervical-radiculopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "C6拇指與C5/6重複合併"
+  ],
+  "uncertainties": [
+    "來源欠題名及完整皮節表/MRI引用範圍待核對"
+  ],
+  "coverage_notes": [
+    "五根全部皮節 → 表",
+    "C5/6突出骨刺神經孔與症狀交叉 → 前後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

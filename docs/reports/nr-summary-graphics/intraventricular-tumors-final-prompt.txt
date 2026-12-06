@@ -1,0 +1,9 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. DDx comparison of ONLY the supplied diseases. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: 腦室內腫瘤：年齡與位置 DDx
+Print ONLY these facts verbatim:
+- Subependymoma：中年男性、常偶發；第四腦室常見。
+- Ependymoma：較常見於年輕族群。
+- Central neurocytoma：年輕成人、側腦室，可鈣化。
+- Choroid plexus papilloma：兒童偏側腦室，成人較偏第四腦室。
+Composition: FOUR columns, exactly these four supplied diagnoses only. Subependymoma column simple small adult and abstract fourth-ventricle pocket icon; Ependymoma young-person icon ONLY, do not invent location; Central neurocytoma a lateral-ventricle chamber with small nodular mass and tiny calcification dots; Choroid plexus papilloma child/adult pictograms beside text location. Do NOT draw precise full brain anatomy. Each column has exactly its one supplied fact, no invented extra rows.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

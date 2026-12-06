@@ -1,0 +1,31 @@
+{
+  "id": "atypical-teratoid-rhabdoid-tumor",
+  "source_sha256": "389222ce72bb5475feb15db94b025f1c54a1ac54798d8b9e858098af2fb3be27",
+  "draft": "vault/concept-rewrites/atypical-teratoid-rhabdoid-tumor.md",
+  "status": "needs-physician-review",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "年齡與後顱窩鑑別重複整併"
+  ],
+  "uncertainties": [],
+  "coverage_notes": [
+    "Summary5項的年齡/病理/位置/播散/預後完整重寫",
+    "影像5項與全部DDx均保留",
+    "播散15–20/15–30、50%幕下與47/41/12按原來源並列",
+    "SMARCB1/DNA methylation、30/50%存活與題目性別差異保留",
+    "原圖/question/Dataview/footnotes逐字保留；無新查證聲明"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

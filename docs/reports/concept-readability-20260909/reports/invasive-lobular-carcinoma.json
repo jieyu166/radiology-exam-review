@@ -1,0 +1,25 @@
+{
+  "id": "invasive-lobular-carcinoma",
+  "source_sha256": "0ad5be0f9075dbeddd1cb115f7a26e5ec6f65a024b84e8c2c8052718b7b7cb00",
+  "draft": "vault/concept-rewrites/invasive-lobular-carcinoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview；醫師既有裁決"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文數字版本、來源範圍及絕對句逐項標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 從生長型態理解影像限制",
+    "2. 乳攝：不只找一個圓形腫塊",
+    "3. US 與 MRI：偵測到病灶後，還要問範圍有沒有低估",
+    "4. 毛刺與扭曲也有其他鑑別",
+    "5. 追蹤時別只看典型乳癌轉移位置",
+    "原題與覆核範圍"
+  ]
+}

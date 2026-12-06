@@ -1,0 +1,28 @@
+{
+  "id": "sbo-causes-imaging",
+  "source_sha256": "264ab5cd537d243fcbb5c4fe7e2beff48b185955c24267210dc11d2a00f0d47c",
+  "draft": "vault/concept-rewrites/sbo-causes-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "2013 CT效能數字非所有現代CT效能",
+    "closed loop單一徵象非自動手術指令",
+    "feces sign定位病程與冠狀替代軸位說法待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "先問三件事：有阻塞嗎？在哪裡？有危險徵象嗎？",
+    "第一步：沿腸管找擴張到塌陷的交界",
+    "第二步：在過渡帶附近找病因，而非只背清單",
+    "第三步：先處理危險徵象，再談原因排名",
+    "最後理解 CT 效能數字的限制",
+    "回顧"
+  ]
+}

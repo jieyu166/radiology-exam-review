@@ -1,0 +1,48 @@
+{
+  "id": "mounier-kuhn-syndrome",
+  "source_sha256": "e89465bb563c97d9da84662373f70a8ca86fc954e0c5c86163fc50ec648b1a25",
+  "draft": "vault/concept-rewrites/mounier-kuhn-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "mounier-kuhn-syndrome",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "氣道機轉尺寸與病因"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CT靜動態與憩室"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "族群症狀與dead space"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "吸呼方向"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿男女氣管與主支氣管門檻未完整交代平面／呼吸相及來源差異，需核對，不能只用單一尺寸排除。",
+    "原稿支氣管樹myenteric plexus用語、先天因果與exon19排除的來源依據不完整；保留原主張待查。",
+    "系統性回顧169例比例及個案diffusion dead-space校正不得視為一般族群固定值。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

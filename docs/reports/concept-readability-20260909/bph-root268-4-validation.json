@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root268-4",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "placenta-accreta-spectrum",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "1bcc0d9a17acb0920ea876f25a7b26d244c4f55a8e44aec6c29c248da395ca03",
+      "draft_bytes": 4741,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "pneumoperitoneum-signs",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f01cb5169eb4a8820539f563b2f4ecf467158ccb4aa9b74657f6e8ba71f704fd",
+      "draft_bytes": 5264,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "polycystic-ovary-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "f73a370b10075a2d6383965389500103459f52c1d4446d4c09fd5d98d24616ed",
+      "draft_bytes": 7151,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 8
+    },
+    {
+      "id": "portal-hypertension-collaterals",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e5d5fbbe3f39e63210717a92479a5da961e3897d3cce1e68a3464476e59763f2",
+      "draft_bytes": 4271,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "portal-hypertension-us",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "47b2ec744d2efc5499e0f89d718605ff9707645e8f61b7fc6442ee34dc75aedc",
+      "draft_bytes": 6872,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "portal-vein-doppler",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "839d9f5744eb9f18905bc360c4bf37d3eefbbeab6762e58acaa004e0db8a3a98",
+      "draft_bytes": 3463,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "portal-vein-thrombosis-cirrhosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "91b813e54ef0abde35a09e1f623ad285e22319a0d1bb7a1fabfd4a8b3b800c56",
+      "draft_bytes": 5254,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "portal-venous-gas",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "b1bc1b5764fd6caa8c25633edcd9ba2d0d03cbe54207d30f9492a47a5fa74497",
+      "draft_bytes": 5365,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "post-void-residual",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0f725adb6afaa57aca8b3b80191df4549ef43a01e17f255cf14b2dc10c6c3349",
+      "draft_bytes": 6970,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "postoperative-stomach",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a0b26aa9ae3efcd8b635832c4f8b350c3b5a04bad75cd0f27feee461544f1255",
+      "draft_bytes": 5417,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "postpartum-hemorrhage-embolization",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "99d4deceb1521f5d94d273fa0fa34df53695068bd231d866d0f3314d0ffe1e60",
+      "draft_bytes": 4573,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "postpartum-uterine-dehiscence-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c45d5a0b3d186dadcaded6c99619bc9e7a12b34d010307e6c7d866ae835eea1d",
+      "draft_bytes": 4583,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

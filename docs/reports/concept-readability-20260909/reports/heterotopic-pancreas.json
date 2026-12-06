@@ -1,0 +1,70 @@
+{
+  "id": "heterotopic-pancreas",
+  "source_sha256": "6a36f99fa0f5664f75e249ec3e040a679e94ae3b670292e2f8274b68cbeb65c3",
+  "draft": "vault/concept-rewrites/heterotopic-pancreas.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "胃竇黏膜下腫塊，先想到哪個位置最吻合",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "胃竇黏膜下腫塊，先想到哪個位置最吻合／CT 用形狀與生長方向逐步比較",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "CT 用形狀與生長方向逐步比較；MRI 與鋇劑各提供一種補充線索；胃之外的位置，對應不同症狀；待核對：來源書目與典型表現的限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "胃之外的位置，對應不同症狀；待核對：來源書目與典型表現的限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原腳註包含「RadioGraphics Vol. 37, No.27」等待釐清書目寫法，本文只沿用原引用而未重新核全文。6 cm 是原好發範圍；T1 高與強烈增強偏腺體成分典型，不能視為所有異位胰臟必備條件，也不宜以缺少中央凹陷直接排除。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "胃竇黏膜下腫塊，先想到哪個位置最吻合／CT 用形狀與生長方向逐步比較",
+      "CT 用形狀與生長方向逐步比較；MRI 與鋇劑各提供一種補充線索；胃之外的位置，對應不同症狀；待核對：來源書目與典型表現的限制；回顧",
+      "胃之外的位置，對應不同症狀；待核對：來源書目與典型表現的限制；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

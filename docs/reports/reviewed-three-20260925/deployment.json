@@ -1,0 +1,37 @@
+{
+  "commit": "134887cb4b5ed6536a899bb9d14fca169f0d5d6d",
+  "actions": "https://github.com/jieyu166/radiology-exam-review/actions/runs/36091700049",
+  "conclusion": "success",
+  "checks": [
+    "audit exit 0",
+    "build exit 0",
+    "validate exit 0",
+    "static build exit 0",
+    "CI smoke tests success",
+    "three remote SHA256 match",
+    "three live concept images visually verified"
+  ],
+  "images": [
+    {
+      "slug": "adrenoleukodystrophy",
+      "version": 3,
+      "url": "https://img-hosting.jieyu166.workers.dev/i/iQljMqY.png",
+      "sha256": "9538c6299a2503a7f1394ab29c50762a87a8fe59499f0e218665aac5682ab277",
+      "remote_hash_match": true
+    },
+    {
+      "slug": "aicardi-syndrome",
+      "version": 2,
+      "url": "https://img-hosting.jieyu166.workers.dev/i/3PjxS5N.png",
+      "sha256": "727b87269407760f7e1c03ccb3e86c82929c359163f4af90b37af0daa5278527",
+      "remote_hash_match": true
+    },
+    {
+      "slug": "als-imaging",
+      "version": 2,
+      "url": "https://img-hosting.jieyu166.workers.dev/i/u1MHcRS.png",
+      "sha256": "0c03a4ee6a6ad9d6835b36bbe47c6353fb8da1fbd6c6edf18cddc0f01bec2e00",
+      "remote_hash_match": true
+    }
+  ]
+}

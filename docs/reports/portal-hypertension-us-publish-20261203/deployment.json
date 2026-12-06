@@ -1,0 +1,10 @@
+{
+  "commit": "61c540761a67f63a70b5ed18e447f3e6d0f7629b",
+  "run": "https://github.com/jieyu166/radiology-exam-review/actions/runs/47140981540",
+  "status": "success",
+  "page": "https://jieyu166.github.io/radiology-exam-review/#/concept/portal-hypertension-us",
+  "image": "https://img-hosting.jieyu166.workers.dev/i/GsrmazE.png",
+  "browser": {"complete": true, "naturalWidth": 1536, "naturalHeight": 1024, "reviewLabel": "待醫師覆核"},
+  "localValidation": "Audit, build, package validation, static build and Python tests passed. All 11 Node tests passed; last 3 rerun successfully with network access after sandbox DNS failure.",
+  "remoteHashMatches": true
+}

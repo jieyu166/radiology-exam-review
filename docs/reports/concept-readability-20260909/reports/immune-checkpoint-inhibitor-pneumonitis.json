@@ -1,0 +1,48 @@
+{
+  "id": "immune-checkpoint-inhibitor-pneumonitis",
+  "source_sha256": "3f26ec41cbb0f939867021d462c006f4c77aa032031f40e8df06aa650d7076f1",
+  "draft": "vault/concept-rewrites/immune-checkpoint-inhibitor-pneumonitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "immune-checkpoint-inhibitor-pneumonitis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀至第四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀、第四步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留四pattern、所有DDx、兩項rechallenge數字，區分觀察結果與處置規則。"
+  ],
+  "uncertainties": [
+    "原約1/3可重用與25–28%復發為選擇性研究，缺grade及禁忌；停藥+steroid也不能不分grade一律照做。Sarcoid-like影像不可直接認定非轉移。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

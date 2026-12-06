@@ -1,0 +1,65 @@
+{
+  "id": "half-value-layer",
+  "source_sha256": "3770944e21aa5be21de8550e074c162590426178b3c837999f1f352e8018a82a",
+  "draft": "vault/concept-rewrites/half-value-layer.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分清厚度與時間",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分清厚度與時間／單能例題：每層再乘二分之一",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "單能例題：每層再乘二分之一；為何量測要避開散射？；多能 X 光：下一個半值厚度可能不同；待核對：單位、法規與濾片效果的條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿「HVL 以 mm Al 量測」是診斷領域常用材料，不是所有 X／γ 射束只能使用鋁。原文「改善影像品質」須依影像任務及設備條件核對，不能由 HVL 增加單獨保證。乳攝／診斷機法定最低 HVL 屬地區與設備規範，本次未查法規或新增門檻；單能計算與多能連續 HVL 的差異已保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分清厚度與時間／單能例題：每層再乘二分之一",
+      "單能例題：每層再乘二分之一；為何量測要避開散射？；多能 X 光：下一個半值厚度可能不同；待核對：單位、法規與濾片效果的條件；回顧",
+      "多能 X 光：下一個半值厚度可能不同；待核對：單位、法規與濾片效果的條件；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

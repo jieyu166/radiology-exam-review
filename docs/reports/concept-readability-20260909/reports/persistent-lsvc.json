@@ -1,0 +1,68 @@
+{
+  "id": "persistent-lsvc",
+  "source_sha256": "425862c28555e2528a44edd1ca5eab9d05ea0941a8e7d271b9e3de0d362195ab",
+  "draft": "vault/concept-rewrites/persistent-lsvc.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "persistent-lsvc",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "路徑與引流目的"
+    },
+    {
+      "original_section": "胚胎與解剖",
+      "draft_destination": "右SVC、橋接、胚胎比例"
+    },
+    {
+      "original_section": "CT/MR 辨識路徑（追到 dilated coronary sinus）",
+      "draft_destination": "連續切面段"
+    },
+    {
+      "original_section": "變異組合與臨床意義",
+      "draft_destination": "isolated及介入分流"
+    },
+    {
+      "original_section": "DDx（左上縱膈血管影）",
+      "draft_destination": "五路線表"
+    },
+    {
+      "original_section": "判讀陷阱",
+      "draft_destination": "單張CS與引流風險"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "全部路線整併"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "比例、症狀及術前用途"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原胚胎把left anterior cardinal退化→CS／Marshall合寫，需核對common cardinal／sinus horn等精確來源；CS稱後縱膈的定位亦待確認。",
+    "Dilated CS最敏感、入RA皆無影響、LA直接與unroofed機轉、vertical vein支氣管關係／levoatriocardinal幾乎伴阻塞等不能完全等號。",
+    "90／92%、isolated10–20%及0.09–0.13%分母不同，不互相換算。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Buford complex｜肩盂唇變異
+Print these exact fact sentences with their qualifiers:
+前上方 glenoid labrum 缺如
+MGHL 呈粗厚 cord-like 外觀
+勿直接誤判為前上方盂唇撕裂
+仍可合併 SLAP tear，須檢視其餘盂唇
+Composition: One large simple en-face glenoid diagram with explicit 上 at top and 前 on RIGHT side. Upper RIGHT quadrant of labrum ABSENT smooth bony rim, remaining rim continuous posterior/inferior. Thick rope-like MGHL branches from superior labrum and extends inferiorly anterior to glenoid, not filling the absent rim. Four numbered fact callouts plus only necessary labeled anatomy. NO clock numbers, no extra full shoulder bones. SLAP warning is text and small magnifying icon, don't draw additional actual tear in main variant.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "carpal-arcs-lunate-dislocation",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2310,
+      "draft_characters": 2640,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "carpal-instability",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2265,
+      "draft_characters": 2081,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cavernous-sinus-schwannoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1191,
+      "draft_characters": 1665,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "central-neurocytoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2733,
+      "draft_characters": 2705,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cerebral-amyloid-angiopathy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6155,
+      "draft_characters": 6483,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "cerebral-border-zone-infarct-arteries",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4699,
+      "draft_characters": 4184,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "cerebral-cavernous-malformation",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4782,
+      "draft_characters": 4083,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "cerebral-deep-venous-cortex",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6762,
+      "draft_characters": 5234,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "cerebral-herniation-types",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2516,
+      "draft_characters": 2157,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "cerebral-infarction-evolution",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2785,
+      "draft_characters": 2537,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cerebral-infarction-fogging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2140,
+      "draft_characters": 1978,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cerebral-microbleeds",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4121,
+      "draft_characters": 3698,
+      "footnote_definitions": 3
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "breast-mri-morphology-features",
+  "source_sha256": "effc3088cfdbab7b283ffdec2be63d809db5ba4c200cc86b0128cd47c84e53da",
+  "draft": "vault/concept-rewrites/breast-mri-morphology-features.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註定義、題目及Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary、判讀及考點重複敘述整併"
+  ],
+  "uncertainties": [
+    "舊版術語與統計適用條件、原稿矛盾及來源涵蓋範圍已在正文分別標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Summary/判讀→形態與Cooper/中央強化差異",
+    "Kuhl資料→明確分母表及效能比較",
+    "三題學習目標→第五節"
+  ]
+}

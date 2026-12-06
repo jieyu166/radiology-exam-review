@@ -1,0 +1,85 @@
+{
+  "id": "ceap-classification",
+  "source_sha256": "2e1da0822761e39b39989301d7f1d860ded6cafa2c01de4e3f4b455d9292ceb6",
+  "draft": "vault/concept-rewrites/ceap-classification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ceap-classification",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第一、五步"
+    },
+    {
+      "original_section": "CEAP 是什麼與沿革",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "C — Clinical（臨床）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "E — Etiology（病因）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "A — Anatomy（解剖）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "P — Pathophysiology（病生理）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "Basic vs Advanced CEAP",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "完整編碼範例（如何寫出一個 CEAP code）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "影像對應（Imaging role mapped to CEAP）",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "都卜勒超音波（首選、gold standard）",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "CT / MR venography（何時用）",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "報告與陷阱（Reporting pearls & pitfalls）",
+      "draft_destination": "第五步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "相關概念",
+      "draft_destination": "原尾段保留與回顧"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "四軸重複表與影像軸對照合併，原範例、沿革、18節段與未證實警示完整保留。"
+  ],
+  "uncertainties": [
+    "原Es-i／Es-e與L I/II/III細項已標未全文證實，本輪沿用此不確定性；[^1]內原有未定義的[^*]也原樣保留，屬既有懸空標記，非新增來源。",
+    "原「其他任何層級>0.5秒」、穿通直徑3.5 mm、逆流越長越嚴重與正常釋壓完全無逆向流皆須核對協定，不以單參數判嚴重度。原C2≥3與另一處≥3–4 mm定義也保留差異。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

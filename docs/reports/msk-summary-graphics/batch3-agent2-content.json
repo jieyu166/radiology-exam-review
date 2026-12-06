@@ -1,0 +1,50 @@
+{
+  "meniscal-tear-patterns": {
+    "title": "Wrisberg rip｜外側半月板後角撕裂",
+    "points": [
+      "定位：外側半月板後角",
+      "鄰近 Wrisberg 韌帶附著處",
+      "常見情境：合併 ACL 撕裂",
+      "MRI：勿把真撕裂當正常附著"
+    ],
+    "source": "[Posterior horn lateral meniscal tears simulating meniscofemoral ligament attachment in the setting of ACL tear: MRI findings](https://pubmed.ncbi.nlm.nih.gov/17225148/)；[Clinical Anatomy of the Posterior Meniscofemoral Ligament of Wrisberg](https://pmc.ncbi.nlm.nih.gov/articles/PMC7903841/)",
+    "qualifier": "聚焦 Wrisberg rip，不套用整體內外側比例；原稿 uncovered lateral meniscus 移位說法與絕對特異性另待覆核。正常附著可呈假撕裂，須多切面追蹤，不採固定切片數。",
+    "layout": "Use isolated crescent meniscus with labelled posterior end 後角, then a closeup short ligament attached there with adjacent red cleft. No whole knee, PCL or femoral insertions. Third abstract broken ACL icon. Fourth magnifier icon without MRI scan.",
+    "prompt": "Create landscape 16:9 radiology infographic, white navy teal, large Traditional Chinese and English, clean flat schematic illustrations. Title: Wrisberg rip｜外側半月板後角撕裂. Exactly four cards with exact text: 定位：外側半月板後角 | 鄰近 Wrisberg 韌帶附著處 | 常見情境：合併 ACL 撕裂 | MRI：勿把真撕裂當正常附著. Use isolated crescent meniscus with labelled posterior end 後角, then a closeup short ligament attached there with adjacent red cleft. No whole knee, PCL or femoral insertions. Third abstract broken ACL icon. Fourth magnifier icon without MRI scan. Footer: 示意圖・待醫師覆核. No extra claims, fake scans, numerical cutoffs or treatments.",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-patterns-v3.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-428abfb2-1ed0-47b5-bd8d-2bfb871f3baf.png",
+    "qa": "v1透明噪點渲染不合格；v2清理白底但誤改footer；v3只修footer並逐字讀回。外側後角、Wrisberg附著旁裂隙、ACL合併及正常附著鑑別正確；孤立組織示意無全膝精確方向推論。AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "nerve-entrapment-syndromes": {
+    "title": "上肢神經症候群｜神經對照",
+    "points": [
+      "Quadrilateral space：axillary nerve",
+      "Pronator syndrome：median nerve",
+      "Cubital tunnel：ulnar nerve",
+      "AIN syndrome：median 分支；純運動"
+    ],
+    "source": "[Nerve entrapment syndromes of the upper limb: a pictorial review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/)；[Anterior Interosseous Nerve Syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC9547755/)",
+    "qualifier": "神經對照不表示所有 AINS 均為機械壓迫；可涉及神經炎／神經痛性肌萎縮。US/MRI 與理學及電生理互補。",
+    "layout": "Abstract nerve bundle icons only, no precise arm anatomy. Fourth show median trunk with small AIN branch toward muscle icon. Do not draw sensory map.",
+    "prompt": "Create landscape 16:9 radiology infographic, white navy teal, large Traditional Chinese and English, clean flat schematic illustrations. Title: 上肢神經症候群｜神經對照. Exactly four cards with exact text: Quadrilateral space：axillary nerve | Pronator syndrome：median nerve | Cubital tunnel：ulnar nerve | AIN syndrome：median 分支；純運動. Abstract nerve bundle icons only, no precise arm anatomy. Fourth show median trunk with small AIN branch toward muscle icon. Do not draw sensory map. Footer: 示意圖・待醫師覆核. No extra claims, fake scans, numerical cutoffs or treatments.",
+    "image": "vault/summary-graphics/images/msk-nerve-entrapment-syndromes-v1.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-3a48a0a1-983a-4f5e-b4db-6955b2661b24.png",
+    "qa": "四組神經對應讀回正確；AIN為median分支，肌肉圖示不含感覺地圖。其餘神經走行為抽象概念圖，不作解剖切面。 AI 視覺 QA 通過，仍待醫師覆核。"
+  },
+  "pediatric-athlete-upper-extremity-injury": {
+    "title": "兒童上肢過度使用｜生長板重點",
+    "points": [
+      "Little League shoulder：近端肱骨生長板",
+      "Little League elbow：內側上髁骨突",
+      "Gymnast wrist：遠端橈骨生長板",
+      "腕伸展承重；X 光可見生長板增寬"
+    ],
+    "source": "[Common Upper Extremity Injuries in Pediatric Athletes](https://pmc.ncbi.nlm.nih.gov/articles/PMC9789231/)；[Imaging the Pediatric Athlete: Acute and Stress Skeletal Injuries](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140258/)",
+    "qualifier": "Little League elbow 譜系廣，本圖限內上髁骨突炎；生長板增寬需合併症狀及比較片，不能把無症狀影像直接當傷害。原文 physes/epiphyses 中文易混，本圖使用生長板。",
+    "layout": "First proximal humerus head with open blue growth plate below head. Second isolated apophysis bone fragment icon labelled 內側上髁, no full elbow. Third isolated distal radius widened end and epiphysis separated by blue physis, no ulna. Fourth simple hand palm-flat on floor in wrist EXTENSION with forearm vertical, plus growth-plate widening inset. No forces arrows, angles or numbers.",
+    "prompt": "Create landscape 16:9 radiology infographic, white navy teal, large Traditional Chinese and English, clean flat schematic illustrations. Title: 兒童上肢過度使用｜生長板重點. Exactly four cards with exact text: Little League shoulder：近端肱骨生長板 | Little League elbow：內側上髁骨突 | Gymnast wrist：遠端橈骨生長板 | 腕伸展承重；X 光可見生長板增寬. First proximal humerus head with open blue growth plate below head. Second isolated apophysis bone fragment icon labelled 內側上髁, no full elbow. Third isolated distal radius widened end and epiphysis separated by blue physis, no ulna. Fourth simple hand palm-flat on floor in wrist EXTENSION with forearm vertical, plus growth-plate widening inset. No forces arrows, angles or numbers. Footer: 示意圖・待醫師覆核. No extra claims, fake scans, numerical cutoffs or treatments.",
+    "image": "vault/summary-graphics/images/msk-pediatric-athlete-upper-extremity-injury-v1.png",
+    "generated_source": "C:\\Users\\jai16\\.codex\\generated_images\\01a075b2-c880-7531-89f3-cf88e6b9383f\\exec-9aeb8106-06a5-4f66-adea-9f2b7645a49f.png",
+    "qa": "近端肱骨與遠端橈骨生長板位在骨骺/幹骺交界；內上髁為孤立附骨突示意，腕確為手掌貼地伸展承重。四欄文字正確。 AI 視覺 QA 通過，仍待醫師覆核。"
+  }
+}

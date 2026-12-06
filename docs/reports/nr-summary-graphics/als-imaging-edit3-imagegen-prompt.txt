@@ -1,0 +1,1 @@
+Change ONLY the small isolated mechanism box text from 機轉：慢性去神經後脂肪取代 to Bright tongue 機轉：慢性去神經後脂肪取代. This explicitly ties fat replacement to bright tongue, not motor band. Keep every other illustration, text, panel and footer unchanged.

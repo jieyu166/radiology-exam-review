@@ -1,0 +1,12 @@
+{
+  "concepts": 44,
+  "statuses": {
+    "generated": 24,
+    "shared": 2,
+    "hold": 18
+  },
+  "unique_selected_images": 25,
+  "source_hashes_unchanged": 44,
+  "question_links_expected": 55,
+  "errors": []
+}

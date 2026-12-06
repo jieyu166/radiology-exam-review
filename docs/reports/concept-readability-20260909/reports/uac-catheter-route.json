@@ -1,0 +1,64 @@
+{
+  "id": "uac-catheter-route",
+  "source_sha256": "e35d519dc525470e939421ec8fddac16311ea01b47a9d717a280d44aa7c540b1",
+  "draft": "vault/concept-rewrites/uac-catheter-route.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先追路徑，再看尖端高度",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先追路徑，再看尖端高度／第一步：把「經過的血管」和「最後的位置」分開",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：把「經過的血管」和「最後的位置」分開；第二步：尖端在主動脈，仍要避開重要分支；第三步：用錯位方向預想受影響的區域；回顧：放置後的問題不只發生在當下；待核對：低位界線與追蹤適用對象",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "1. 原稿正文／STATdx 引用使用 L3–L4，Radiopaedia 引用使用 L3–L5；本輪不自行選一個當唯一標準。[^1][^2]\n2. 「首次置放 >50% 不正確」未交代研究族群與錯位定義；「首年超音波追蹤」也需核對是否適用所有 UAC 或特定併發症情境。[^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先追路徑，再看尖端高度／第一步：把「經過的血管」和「最後的位置」分開",
+      "第一步：把「經過的血管」和「最後的位置」分開；第二步：尖端在主動脈，仍要避開重要分支；第三步：用錯位方向預想受影響的區域；回顧：放置後的問題不只發生在當下；待核對：低位界線與追蹤適用對象",
+      "第三步：用錯位方向預想受影響的區域；回顧：放置後的問題不只發生在當下；待核對：低位界線與追蹤適用對象"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "acalculous-cholecystitis",
+  "source_sha256": "970bb44725754831637bab6cf6c970828aa4b60e30b86b32359ce18add3cd163",
+  "draft": "vault/concept-rewrites/acalculous-cholecystitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片",
+    "全部原footnotes",
+    "原題目及Dataview若存在"
+  ],
+  "merged_repetitions": [
+    "流病與風險數字集中",
+    "Summary和影像重複整併"
+  ],
+  "uncertainties": [
+    "原膿胸翻譯、肝動脈速度引用未見、治療指引未核對"
+  ],
+  "new_sources": [
+    "Manning STATdx 2021章節，本輪Chrome定點閱讀可核對內容，無代登入"
+  ],
+  "coverage_notes": [
+    "導讀重寫",
+    "全部各模態細節/數字保留",
+    "DDx完整改寫",
+    "臨床處置原文主張留在需覆核範圍"
+  ]
+}

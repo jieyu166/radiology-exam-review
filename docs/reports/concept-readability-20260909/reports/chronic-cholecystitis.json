@@ -1,0 +1,24 @@
+{
+  "id": "chronic-cholecystitis",
+  "source_sha256": "1236bc3fefcae8941c7d0d8eb061463e9b0efd20075208ab3fe882eb728847b9",
+  "draft": "vault/concept-rewrites/chronic-cholecystitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "T1比值前提→第一節",
+    "CT全部數字與MRI差異→第二節",
+    "瓷化風險全部數字→第三節",
+    "XGC與癌全部線索→第四節",
+    "腺肌症及次發原因→第五節",
+    "原題獨有點→第六節"
+  ]
+}

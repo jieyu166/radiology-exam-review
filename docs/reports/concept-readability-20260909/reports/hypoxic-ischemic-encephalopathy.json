@@ -1,0 +1,34 @@
+{
+  "id": "hypoxic-ischemic-encephalopathy",
+  "source_sha256": "b1786d599cffbbaf2924f7c32f4837c1dc5fee540c01cbd10b2edb3bd0a42b7b",
+  "draft": "vault/concept-rewrites/hypoxic-ischemic-encephalopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "五句與Summary重複整併分布/CT/DWI時序。"
+  ],
+  "uncertainties": [
+    "嚴重度直接決定分布過度概括，來源亦列isolatedBG/watershed；成人新生兒範圍混用。",
+    "whitecerebellum為嚴重線索不等個案確定預後。"
+  ],
+  "coverage_notes": [
+    "完整watershed parasagittal與嚴重核團→第一步。",
+    "whitecerebellum相對小腦腦幹與預後→第二步。",
+    "DWI早期/假正常化/數週白質延遲→第三步。",
+    "全部成人病因及周產期→臨床。",
+    "原題note圖引用查詢保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

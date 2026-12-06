@@ -1,0 +1,100 @@
+{
+  "id": "pancreatitis-severity",
+  "source_sha256": "333777f13ea6fab0ee794895f5d54c28580558973c66bfd9578f347bb0863cf4",
+  "draft": "vault/concept-rewrites/pancreatitis-severity.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分清楚三種「嚴重」在說什麼",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分清楚三種「嚴重」在說什麼／第一層：病程與臨床嚴重度",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "一、Revised Atlanta 兩種型態與分期",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "二、積液四型（Revised Atlanta 命名邏輯）",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "三、CTSI（Balthazar）與 modified CTSI",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "四、壞死判讀與 CECT 時機",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "五、局部與血管併發症影像",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "六、判讀陷阱與鑑別（DDx）",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿器官衰竭 <48／>48 小時、collection <4／>4 週均未完整交代恰好邊界，且成熟壁不能只由日期推定。中重度的併發症定義及 mCTSI 7–10（量表主要偶數得分）需與原分類逐項核對。原文「感染性壞死確診須針吸」及原題「無症狀 pseudocyst 不論大小位置皆不介入」「穩定感染性壞死延後 >4 週」未列完整適用條件，不能視為一律現行處置。囊性腫瘤無胰臟炎病史也非絕對排除條件。各 CT 時點及來源作者／題名配對未本次重驗。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 6,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分清楚三種「嚴重」在說什麼／第一層：病程與臨床嚴重度",
+      "第一層：病程與臨床嚴重度；第二層：用內容物與成熟壁命名積液；第三層：CTSI 與 modified CTSI 各自計算；CT 時機：影像會隨病程改變；最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧",
+      "最後一輪：找感染、血管及出血併發症；待核對：邊界、感染確診與處置限制；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

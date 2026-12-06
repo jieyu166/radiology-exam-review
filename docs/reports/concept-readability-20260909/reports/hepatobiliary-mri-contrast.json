@@ -1,0 +1,67 @@
+{
+  "id": "hepatobiliary-mri-contrast",
+  "source_sha256": "43080fbba7a476bf4f2a4b87bd673117cf60ceabcbd1b74a251d811f6646e9ce",
+  "draft": "vault/concept-rewrites/hepatobiliary-mri-contrast.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "同一顯影劑，要分兩個時間尺度讀",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "同一顯影劑，要分兩個時間尺度讀／先辨認藥物，才知道何時等到 HBP",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "先辨認藥物，才知道何時等到 HBP；把進肝細胞與出肝細胞分開；HBP 亮暗如何縮小鑑別；原題如何連回上述路線；待核對：運輸方向與來源可讀範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 summary 曾把 MRP1／MRP3 一起寫成 biliary excretion，與正文 sinusoidal export 不一致。Mn-DPDP 的路徑不可僅由原題類推；MRP3 上升與 HCC 保留的敘述需核研究上下文。原來源「HBP 攝取可排除 extrahepatic metastases」過於絕對，不能升級成單一影像排除規則。原引用包含摘要、索引及曾遇 403 的 snippet，本次未重新查證全文。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 5,
+  "image_count": 0,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "gadolinium-contrast"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "同一顯影劑，要分兩個時間尺度讀／先辨認藥物，才知道何時等到 HBP",
+      "先辨認藥物，才知道何時等到 HBP；把進肝細胞與出肝細胞分開；HBP 亮暗如何縮小鑑別；原題如何連回上述路線；待核對：運輸方向與來源可讀範圍；回顧",
+      "原題如何連回上述路線；待核對：運輸方向與來源可讀範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

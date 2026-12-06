@@ -1,0 +1,10 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Lemierre syndrome
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 起點：口咽感染，例如咽炎／扁桃腺炎。
+- 擴散：經側咽／頸動脈間隙至internal jugular vein。
+- 核心：IJV化膿性血栓性靜脈炎。
+- 病菌：典型Fusobacterium necrophorum，厭氧革蘭氏陰性桿菌。
+- 遠處：敗血性栓塞以肺最常見，可形成肺膿瘍／膿胸。
+Layout guidance: 口咽→側咽/頸動脈間隙→IJV→肺的機轉箭頭。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

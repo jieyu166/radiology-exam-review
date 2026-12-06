@@ -1,0 +1,22 @@
+{
+  "id": "adpkd-complications",
+  "source_sha256": "fcb5ffeb32a3d4fd990242d300ad16e090eb9abbb56a2c80bfc16e28745ec0d1",
+  "draft": "vault/concept-rewrites/adpkd-complications.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目、Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/主體重複句合併"
+  ],
+  "uncertainties": [
+    "原來源適用性及舊處置另標示"
+  ],
+  "new_sources": [
+    "PMID21269589 abstract: hepatic infected cyst case"
+  ],
+  "coverage_notes": [
+    "全文逐節重寫，全部原數字與鑑別留於主體或覆核表",
+    "ADPKD門檻修正與個案證據範圍有新增引用；腺瘤內部矛盾保留"
+  ]
+}

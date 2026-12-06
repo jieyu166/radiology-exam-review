@@ -1,0 +1,9 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: GBM vs PCNSL
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- PCNSL：實質腫瘤ADC通常比GBM低。
+- GBM：相較PCNSL，壞死較多。
+- 強化：免疫正常者PCNSL常較均勻，GBM常不均勻。
+- 使用方式：以相對影像差異輔助鑑別。
+Composition instructions: 兩欄病灶形態與ADC示意；文字明確相對比較非絕對診斷。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

@@ -1,0 +1,70 @@
+{
+  "id": "lead-apron-lead-equivalent",
+  "source_sha256": "f168a7a49576506741b006da20d879a5f8e2b0649dd12d8d0f104bd2c4d6f8a1",
+  "draft": "vault/concept-rewrites/lead-apron-lead-equivalent.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "鉛當量是在說防護規格，不是衣服實際厚度",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "鉛當量是在說防護規格，不是衣服實際厚度／防護效能必須連著照射條件讀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點（輻射防護實務）",
+      "destination": "防護效能必須連著照射條件讀；標籤之外，要看整件覆蓋與保存狀況；待核對：衰減數字與普遍要求；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "標籤之外，要看整件覆蓋與保存狀況；待核對：衰減數字與普遍要求；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "95–97% 與 70–280 倍並非相同量級的衰減換算，需核原研究條件；腳註作者／年代與 Kim 等研究缺完整書目。原「重量與防護成正比」「散射由所有物體產生、人人穿戴」都過度概括，須限定材料、覆蓋與操作情境。年度檢查、器材選擇與汰換條件本次未重新查現行規範。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "鉛當量是在說防護規格，不是衣服實際厚度／防護效能必須連著照射條件讀",
+      "防護效能必須連著照射條件讀；標籤之外，要看整件覆蓋與保存狀況；待核對：衰減數字與普遍要求；回顧",
+      "標籤之外，要看整件覆蓋與保存狀況；待核對：衰減數字與普遍要求；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "cardiac-mri-safety",
+  "source_sha256": "c972614c20ef9f1373c7c29c201be342bc352d34b8917d5da3e6eaef37cca537",
+  "draft": "vault/concept-rewrites/cardiac-mri-safety.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-mri-safety",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "MRI 安全性分類（依裝置）",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "人工瓣膜與瓣環",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "冠狀動脈金屬支架",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "骨科植入物／關節置換",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "胸骨鋼絲、ASD/PFO 封堵器",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "心臟植入式電子裝置（CIED：pacemaker/ICD）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "幽閉恐懼",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "裝置安全重複列表合併為被動植入物與CIED兩組，場界線另述。"
+  ],
+  "uncertainties": [
+    "原稿「只有CIED需要特別流程」「被動金屬普遍MR-safe／conditional」「不會移位受損」過於概括，需以精確型號、標示及所有適用條件核對，不能把MR Safe與MR Conditional混為一類。",
+    "原non-conditional／abandoned leads分類及5 G→9 G管制用語與適用範圍尚未本輪重讀指引；口服鎮定亦沒有完整評估、監測與用藥條件，不是操作流程。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

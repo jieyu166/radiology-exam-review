@@ -1,0 +1,66 @@
+{
+  "id": "fontan-tcpc-imaging",
+  "source_sha256": "976b9b0d6a8e68af537e6794fbaf3f8701624a0b9ee8e4bf57e81f16cb5322e9",
+  "draft": "vault/concept-rewrites/fontan-tcpc-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "fontan-tcpc-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀至回顧"
+    },
+    {
+      "original_section": "循環原理與術式演進",
+      "draft_destination": "導讀至第一步"
+    },
+    {
+      "original_section": "CT/MRI 影像技術要點（避開假性血栓陷阱）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "併發症判讀",
+      "draft_destination": "第三及五步"
+    },
+    {
+      "original_section": "MRI 量測",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "完整判讀要點（題目）",
+      "draft_destination": "第三步及回顧"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至五步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀與第一、五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "完整四術式、四監測點、所有側枝/淋巴/肝併發與數字保留，按通路到器官後果重組。"
+  ],
+  "uncertainties": [
+    "原Kawashima「SVC經奇靜脈引流」方向疑倒置，需核對實際IVC/azygos/SVC連接；原dual-injection「雙側上肢＋下肢」注射點與兩台注射器描述不一致。",
+    "原阻力零容忍、所有側枝竊血直接降CO、3分鐘最均勻、血栓發生率與PLE預後均非所有術式普遍值。CT不能只憑延遲缺損區分血栓與內膜。",
+    "FALD十年起監測與肝硬化30年97.9%須查原提案/研究，不當全部年齡通則；良性結節可washout，影像疑癌需完整情境，原footnote5未讀付費全文的限制保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

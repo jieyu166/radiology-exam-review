@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Gastric bull’s-eye：中央潰瘍型病灶
+Print EXACTLY these facts, preserve qualifiers:
+黏膜下樣隆起合併中央潰瘍，可呈牛眼外觀。
+Melanoma 胃轉移是典型鑑別之一。
+淋巴瘤、Kaposi sarcoma 也可有類似外觀。
+牛眼徵象並非專一，需結合病史與組織診斷。
+Composition: One original schematic pink mucosal mound with central crater, beside topdown concentric bullseye illustration. Underneath THREE DDx labels Melanoma metastasis, Lymphoma, Kaposi sarcoma, without invented distinctions. Fourfacts. No benignGISTclaims nor percentages, no histologylabels.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

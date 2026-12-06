@@ -1,0 +1,79 @@
+{
+  "id": "pyloric-stenosis",
+  "source_sha256": "9acb71e3db591debe0cf7511d350709bde72c32cefe587b40206b039ba45892c",
+  "draft": "vault/concept-rewrites/pyloric-stenosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看固定肌肥厚與通過情形，再解讀毫米數",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "年齡、傳統數字與研究比較表",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "量測切點交叉佐證（Radiopaedia 以外）",
+      "destination": "所有模態徵象／動態、體位、黏膜與DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像徵象判讀骨架",
+      "destination": "所有模態徵象／動態、體位、黏膜與DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "掃描技術陷阱與鑑別",
+      "destination": "所有模態徵象／動態、體位、黏膜與DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床特徵補充（2017-337）",
+      "destination": "olive與血流題／月齡、量測方法及來源分歧待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 不同研究的「肌肉長度／幽門管長」和量測邊界需明確；保留 **3／14／15–17、2.5／11／16、10 mm**及 **1.4 vs 1.5 mL**差異，不能只選喜歡的一組。[^1][^2][^3][^7][^8]\n- 原稿右側臥寫「液體流向胃底側、幽門前移」的解剖機轉需核對；不影響保留原來源右側臥改善顯示的觀察。[^3]\n- 「全程無蠕動穿越」及切點的絕對語氣需與掃描時間、年齡及研究方法整合。[^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "年齡、傳統數字與研究比較表",
+      "所有模態徵象／動態、體位、黏膜與DDx",
+      "olive與血流題／月齡、量測方法及來源分歧待核對"
+    ],
+    "clinical_approval": false
+  }
+}

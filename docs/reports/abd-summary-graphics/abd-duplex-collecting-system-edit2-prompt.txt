@@ -1,0 +1,1 @@
+Change ONLY lower-pole teal connector: it currently wrongly ends at bladder neck left side. Erase that wrong terminal segment and continue teal line smoothly to the TEAL circle on bladder RIGHT UPPER side, creating continuous connection. Orange upper-pole line already correctly connects to orange lower circle and MUST remain unchanged. All text untouched.

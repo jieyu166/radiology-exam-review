@@ -1,0 +1,19 @@
+{
+  "id": "bowel-wall-us-gut-signature",
+  "source_sha256": "57530c7e255c62f141aa982c567191852f9e7afb99fe6cd8891b114431d7a473",
+  "draft": "vault/concept-rewrites/bowel-wall-us-gut-signature.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "精確組織對應與經腹優於經陰道的泛化待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "五層、3/4mm、collapsed rectum、套疊、漂浮回音與題目保留"
+  ]
+}

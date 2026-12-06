@@ -1,0 +1,12 @@
+{
+  "concepts": 63,
+  "statuses": {
+    "generated": 38,
+    "shared": 5,
+    "hold": 20,
+    "pending": 0
+  },
+  "selected_unique_images": 38,
+  "original_concepts_unchanged": true,
+  "errors": []
+}

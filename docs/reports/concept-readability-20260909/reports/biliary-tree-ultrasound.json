@@ -1,0 +1,19 @@
+{
+  "id": "biliary-tree-ultrasound",
+  "source_sha256": "b9fd4ac87523e7c8938c56fbccc34121744d03b94c8a0a06bf18fad3b1c5e512",
+  "draft": "vault/concept-rewrites/biliary-tree-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "Summary/判讀/臨床重複整併"
+  ],
+  "uncertainties": [
+    "原門檻/解剖概括與ductal plate分類待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "保留管徑、長度、技術、假影與原20%"
+  ]
+}

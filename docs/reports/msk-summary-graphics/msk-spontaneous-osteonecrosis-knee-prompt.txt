@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): SIFK｜重新理解傳統 SONK
+Layout: Coronal knee schematic with femur above tibia, small fibula on image RIGHT labeled 外側, image LEFT labeled 內側. Only medial femoral condyle LEFT highlighted. Thin dark fracture line lies within bone immediately ABOVE cartilage and roughly parallel to articular surface, pale marrow edema halo extends upward. Do not place line in joint gap, meniscus or lateral condyle.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 傳統 SONK 許多病例屬軟骨下不全骨折（SIFK）光譜。
+2. MRI：軟骨下低訊號線，伴骨髓水腫樣訊號。
+3. 常見於股骨內側髁；須查看半月板與關節面。
+4. 部分病灶可進展為壞死或塌陷；骨髓水腫本身不專一。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

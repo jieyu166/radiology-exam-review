@@ -1,0 +1,61 @@
+{
+  "id": "splenic-trauma",
+  "source_sha256": "c224be9f2e49b63ac559cad41a650dc33fadbe0305f8dd046ec98f6fb4eca6ec",
+  "draft": "vault/concept-rewrites/splenic-trauma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "splenic-trauma",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "實質→血管→分級與臨床路線"
+    },
+    {
+      "original_section": "判讀骨架與基本徵象（CECT 為主）",
+      "draft_destination": "裂傷、血腫、缺血及伴隨傷"
+    },
+    {
+      "original_section": "血管損傷判讀核心：active extravasation vs contained vascular injury",
+      "draft_destination": "跨時相blood pool、CVI與檢出率"
+    },
+    {
+      "original_section": "AAST 脾損傷分級（2018 update）",
+      "draft_destination": "AAST表格與最高級規則"
+    },
+    {
+      "original_section": "判讀陷阱（pitfalls）",
+      "draft_destination": "cleft／zebra／shock"
+    },
+    {
+      "original_section": "治療決策（非所有CT出血皆立即TAE）與脾切除後續",
+      "draft_destination": "血流動力、NOM／介入／手術及encapsulated bacteria"
+    },
+    {
+      "original_section": "延遲性破裂與遲發血管損傷",
+      "draft_destination": "延遲事件比例與時間"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原laceration的「肝門」應核對是否誤植脾門；正文以hilum表達，不沿用錯誤器官指向。",
+    "原開頭偏重延遲期，後文卻強調arterial＋venous可找出約半數單期漏掉CVI；不同時相用途須區分。",
+    "原CVI把pseudoaneurysm與AVF合述，單靠局限血池與washout不足完成所有AVF診斷；具體條件待查。",
+    "原zebra的慢注射建議、各延遲事件比例與stable blush處置門檻尚未重新核實；不可把AAST或單一CT出血徵象直接當完整治療指令。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote定義、note考點與Summary圖片callout原樣保留。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

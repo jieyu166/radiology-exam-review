@@ -1,0 +1,50 @@
+{
+  "id": "aaa-evar-followup-imaging",
+  "source_sha256": "6aa27dd3a50261b4f7be046127c26ff5b44102e48de60e48720e3eb79f0a4820",
+  "draft": "vault/concept-rewrites/aaa-evar-followup-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "aaa-evar-followup-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至四步、CEUS 判讀"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至四步、CEUS 判讀"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "Summary、判讀重點、臨床五句的囊袋與避碘敘述整併成檢查分工；多期 CTA 與 CEUS 相位集中一次說明。"
+  ],
+  "uncertainties": [
+    "原稿導讀寫「追蹤 20–40%」發生內漏，Summary／[^3] 則寫「20–50%」；兩個數值皆保留於此，需核對族群、追蹤期間與來源，未任選一個當通則。",
+    "原稿把「腎功能差→避碘」「半劑量仍腎毒」與「重度腎功能不全避免 gadolinium／NSF」作概括敘述；原題情境為 Cr 2.0、eGFR 40。須核對顯影劑種類、當時腎功能及指引適用條件，不能把題目答案直接擴成所有患者的禁忌。",
+    "原稿「Type V 多為未偵測慢流 II／III」、「無強化＝無內漏」與治療節奏屬來源主張；需核對診斷定義及檢查條件，草稿保留分類但未宣稱可單獨據此處置。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

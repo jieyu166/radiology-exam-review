@@ -1,0 +1,12 @@
+[DataLoader] rex_progress parse error SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at Object.getProgress (evalmachine.<anonymous>:281:44)
+    at C:\Users\jai16\OneDrive\00 放射科\radiology-exam-review\tmp\portal-hypertension-us-publish-20261203\scripts\test_study_progress.js:37:14
+    at Object.<anonymous> (C:\Users\jai16\OneDrive\00 放射科\radiology-exam-review\tmp\portal-hypertension-us-publish-20261203\scripts\test_study_progress.js:190:3)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+study progress tests passed

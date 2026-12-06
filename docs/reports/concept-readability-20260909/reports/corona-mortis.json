@@ -1,0 +1,65 @@
+{
+  "id": "corona-mortis",
+  "source_sha256": "830f34907bf8f5edcb1011ed1b0f68f9afb48777d81e45969685c0ff73dc6d2f",
+  "draft": "vault/concept-rewrites/corona-mortis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找恥骨上枝後方，別被「死亡冠」的名字帶離解剖",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找恥骨上枝後方，別被「死亡冠」的名字帶離解剖／第一步：動脈和靜脈都要認得",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架（影像辨識）",
+      "destination": "第一步：動脈和靜脈都要認得；第二步：薄層影像一路追到它兩端；第三步：骨折旁出血，回追是否來自外髂交通；第四步：術前提醒要說明具體危險位置；待核對：原題推論與「一指幅」安全帶",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床意義與判讀重點",
+      "destination": "第三步：骨折旁出血，回追是否來自外髂交通；第四步：術前提醒要說明具體危險位置；待核對：原題推論與「一指幅」安全帶",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原題 D 以高盛行率推成必須常規檢查 external iliac，被原稿列為過度；但整體 49.3% 不宜直接稱罕見，也不能僅靠盛行率決定攝影範圍。原選項 C 的 inferior pubic ramus 與正文 superior 不一致，已保留提示。[^1]\n\n原稿將 35–90 mm 與「聯合外側約一指幅」危險區相連，尺度不一致，需核對；Retzius 與 Bogros 的空間名稱也不宜直接互換。原引文地區排序寫 Asia 59.3% > Europe 42.8% > North America 44.3%，後兩者數字與符號矛盾，原數字保留待核對。[^1][^4][^8]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找恥骨上枝後方，別被「死亡冠」的名字帶離解剖／第一步：動脈和靜脈都要認得",
+      "第一步：動脈和靜脈都要認得；第二步：薄層影像一路追到它兩端；第三步：骨折旁出血，回追是否來自外髂交通；第四步：術前提醒要說明具體危險位置；待核對：原題推論與「一指幅」安全帶",
+      "第三步：骨折旁出血，回追是否來自外髂交通；第四步：術前提醒要說明具體危險位置；待核對：原題推論與「一指幅」安全帶"
+    ],
+    "clinical_approval": false
+  }
+}

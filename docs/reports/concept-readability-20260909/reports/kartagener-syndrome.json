@@ -1,0 +1,48 @@
+{
+  "id": "kartagener-syndrome",
+  "source_sha256": "6fa4ba180bb40288f282fa30c3e193a3157722f0aaa205606c8bf4af1d8c68e3",
+  "draft": "vault/concept-rewrites/kartagener-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "kartagener-syndrome",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭與左右配置"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "影像從標記到三部位"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "症狀與診斷整合"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "無反位仍可能PCD與待核對區"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿將PCD概括為autosomal recessive，並列超過50基因；遺傳型別與基因數需依來源版本核對。",
+    "原稿稱situs inversus totalis相關心病以TGA最多、situs inversus with levocardia發生率0.00005%；排名與極低數值需核對原資料，暫不當固定考點。",
+    "原稿body及考題分別以situs solitus／ambiguus對照，應依各題原字句辨識；題目原樣保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

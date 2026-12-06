@@ -1,0 +1,24 @@
+{
+  "id": "renal-lymphoma",
+  "source_sha256": "7693e8e8f8e3b48e7cea36de3b47477d0057510b47141a6ed26dd9eb5bfb71e8",
+  "draft": "vault/concept-rewrites/renal-lymphoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 多數是系統性疾病的一部分",
+    "2. 用四種分布整理原影像",
+    "3. 腹膜後旁證有用，但不是絕對不阻塞",
+    "4. 影像推測與病理確診分開",
+    "覆核範圍"
+  ]
+}

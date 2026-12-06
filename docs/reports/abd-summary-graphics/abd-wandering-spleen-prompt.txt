@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Wandering spleen：異位與血管蒂扭轉
+Layout: Simplified frontal torso outline. Patient LEFT equals viewer RIGHT; show empty dashed spleen silhouette in viewer upper RIGHT, label正常脾窩. Show only ONE actual spleen relocated to lower central pelvis, connected to a long gently curved vascular pedicle. Separate inset enlarged pedicle has a clear spiral twist, labelwhirl sign. Perfusion small swatch muted, marked可減少. Do not connect urinary tract or pancreas to spleen.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 正常左上腹脾窩未見脾臟，於其他腹部或骨盆位置找到脾臟。
+2. 固定韌帶鬆弛與較長血管蒂，使脾臟容易移位及扭轉。
+3. 扭轉時可見血管蒂 whirl sign。
+4. 合併灌流受損時，脾臟增強可減少或缺失。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

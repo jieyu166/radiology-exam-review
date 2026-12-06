@@ -1,0 +1,34 @@
+{
+  "id": "chest-wall-malignancy",
+  "source_sha256": "f09e4b0f5569c674022dc145f6e6b6d3c1539a495d7f1d6abde08e2fc43f931a",
+  "draft": "vault/concept-rewrites/chest-wall-malignancy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "最常見/前costochondral/軟骨基質重複合併"
+  ],
+  "uncertainties": [
+    "desmoid被列惡性框架待核對",
+    ">5cm與化放療差的亞型範圍"
+  ],
+  "coverage_notes": [
+    "位置基質及年齡 → 前段",
+    "CTMRI髓內胸內侵犯 → 模態",
+    "尺寸痛速度 → 良惡性",
+    "所有骨性軟組織轉移骨髓瘤 → 分類",
+    "切除邊界grade/dedifferentiation → 臨床"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

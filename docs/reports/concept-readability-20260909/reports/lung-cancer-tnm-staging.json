@@ -1,0 +1,56 @@
+{
+  "id": "lung-cancer-tnm-staging",
+  "source_sha256": "e697339f4d54453ac94000152ce14fa0173b2a2417f6ddbd88367208c97db626",
+  "draft": "vault/concept-rewrites/lung-cancer-tnm-staging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lung-cancer-tnm-staging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary（T/N/M 骨架）",
+      "draft_destination": "三問題與T/N/M重寫"
+    },
+    {
+      "original_section": "判讀骨架：本題（2018-146）之分期推導",
+      "draft_destination": "M段原例及待核對區"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "判讀骨架：本題（2018-417）之AJCC 7th vs 8th",
+      "draft_destination": "T段版本比較；原段亦保留"
+    },
+    {
+      "original_section": "Part-solid 結節之 T 分期（2021 補充：2021-228）",
+      "draft_destination": "Part-solid段；原段亦保留"
+    },
+    {
+      "original_section": "IASLC 淋巴結分站圖邊界（2021 補充：2021-341）",
+      "draft_destination": "N段邊界；原段亦保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿2018-146將同時M1a病灶與單一胸外轉移描述為無單一M類對應，需核對正式第8版規則；本輪不自行確定最終M類或更改原答案。",
+    "原稿前段AAH／AIS／MIA不納入TNM與後段AIS Tis／MIA T1mi矛盾；原文全部保留，待醫師修正。",
+    "原稿另以25 mm總徑誤分T1b／T1c的說法不一致；原表>2–3 cm為T1c。所有分期為原稿第7／8版，未查證現行版。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Acro-osteolysis｜常見 DDx 線索
+Print these exact fact sentences with their qualifiers:
+共同表現：末節指骨骨吸收
+Systemic sclerosis：末端骨吸收＋軟組織鈣化
+Psoriatic arthritis：合併 DIP 侵蝕與骨增生
+Hyperparathyroidism：合併骨膜下骨吸收
+Composition: Four clear cards with enlarged single-finger or finger-pair diagrams. Show distal tuft resorption, separate soft tissue calcification next to distal finger, DIP erosions and periosteal new bone for PsA, cortex-side resorption for HPT. Labels exactly match affected regions. Not exhaustive differential.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

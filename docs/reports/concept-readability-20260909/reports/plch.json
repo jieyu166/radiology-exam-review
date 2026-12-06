@@ -1,0 +1,55 @@
+{
+  "id": "plch",
+  "source_sha256": "7fe19a77a92fbd8c294cf9e410d78e4cf5f9a741884be638fcdd1d8dd7ef7680",
+  "draft": "vault/concept-rewrites/plch.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "plch",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "族群與疾病本質"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "演變與分布"
+    },
+    {
+      "original_section": "CT / HRCT",
+      "draft_destination": "同時多階段段"
+    },
+    {
+      "original_section": "併發症（判讀同時掃描）",
+      "draft_destination": "氣胸與PH"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "四病表與LCH譜系"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原「肋膈角留著不動」、emphysema無結節、PLCH無LAD需讀為典型趨勢，不能作絕對排除。",
+    "吸菸>90–95%、PTX15–25%、LIP大小／年齡及PCP10%LAD等為原來源群體；myeloid neoplasm用語／AMP縮寫及完整突變分類未重查。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

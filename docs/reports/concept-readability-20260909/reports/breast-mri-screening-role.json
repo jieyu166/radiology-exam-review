@@ -1,0 +1,20 @@
+{
+  "id": "breast-mri-screening-role",
+  "source_sha256": "0f111d77f0d858884d95f6353dae43a7a2272292b29701da6a177cc32107b1c9",
+  "draft": "vault/concept-rewrites/breast-mri-screening-role.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複整併"
+  ],
+  "uncertainties": [
+    "正文已分別記錄絕對句、舊研究範圍及引用涵蓋問題"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Summary/判讀/臨床→三工具表、效能分母、適應族群與預後",
+    "原DCE特異度75.7%保留"
+  ]
+}

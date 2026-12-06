@@ -1,0 +1,47 @@
+{
+  "id": "pulmonary-malignancy-pearls",
+  "source_sha256": "d28338113b4a5e76d2712e6b032c214f61da61b07f3baafdf04bc1da57f67f51",
+  "draft": "vault/concept-rewrites/pulmonary-malignancy-pearls.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-malignancy-pearls",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "四個原考點與範圍"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "carcinoid、神經內分泌譜及其他器官"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "原預後方向與characterization"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原adrenal良性2/3、carcinoid20–30／central40／達30及central75／peripheral16–40來自不同來源／分母，未本輪實讀校對。",
+    "原Kulchitzky起源及typical到SCLC連續排序屬2006教學框架，不能當同一病灶必然逐級演變；nodes最特異也不等於確診。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

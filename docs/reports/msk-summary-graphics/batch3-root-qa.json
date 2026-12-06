@@ -1,0 +1,5 @@
+{
+  "multiple-myeloma-vs-bone-metastasis": {"version": 1, "note": "已讀回 MM 溶骨／骨髓浸潤與轉移溶骨／硬化／混合示意、骨掃描限制及椎弓根非排除條件；圖文皆保留診斷限定詞。"},
+  "pip-soft-tissue-swelling-ddx": {"version": 4, "note": "v1 關節面凹凸顛倒，v2 修正為上方中節骨基底凹面／下方近節骨頭凸面。v3 關節腔指線仍落軟骨，v4 移除不準確的關節腔標示；已讀回滑膜腫脹位於關節囊內、皮下增厚位於其外，以及不能以無侵蝕排除早期 RA／JIA 的限定文字。"},
+  "rheumatoid-arthritis-imaging": {"version": 2, "note": "v1 將整個關節間隙畫成軟骨，v2 改為兩側骨面的薄軟骨層與中央間隙。已讀回 MCP／PIP／腕分布、bare area 侵蝕、滑膜炎、MRI 骨髓水腫非專屬及風險用語。"}
+}

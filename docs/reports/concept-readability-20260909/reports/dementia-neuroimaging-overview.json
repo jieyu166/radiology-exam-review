@@ -1,0 +1,35 @@
+{
+  "id": "dementia-neuroimaging-overview",
+  "source_sha256": "8f381e4eae3f26e8496391763c560fad4f610611e5562389e98767c63300e17d",
+  "draft": "vault/concept-rewrites/dementia-neuroimaging-overview.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "病理表型與影像分表",
+    "血管出血微大尺度分開"
+  ],
+  "uncertainties": [
+    "固定側別/基因蛋白影像映射",
+    "DLB VBM分布與AD secondary tau用語",
+    "AJNR簡略書目"
+  ],
+  "coverage_notes": [
+    "所有蛋白分類 → 第一節",
+    "三FTD臨床/四病理分布 → 第二節",
+    "ADDLBPSP三徵象與所有血管指標 → 第三節",
+    "完整報告流程生物標記可治療原因與臨床表型 → 前後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

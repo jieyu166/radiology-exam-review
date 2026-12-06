@@ -1,0 +1,70 @@
+{
+  "id": "mesenteric-lymphoma-ultrasound",
+  "source_sha256": "52ee47518361f7068fc3b269f20af64411ff76325befe309bc2e70b0775bb4d7",
+  "draft": "vault/concept-rewrites/mesenteric-lymphoma-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "Sandwich sign 先看被夾住的是什麼",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "Sandwich sign 先看被夾住的是什麼／為什麼原文較想到 NHL",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "為什麼原文較想到 NHL；把血管關係與組織訊號一起描述；其他徵象與淋巴結鑑別分兩組讀；待核對：特異性、血管不阻塞與整體效能；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "其他徵象與淋巴結鑑別分兩組讀；待核對：特異性、血管不阻塞與整體效能；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原「特異於 NHL」「血管不壓迫／不阻塞」均應限制為典型傾向，不能由單徵排除其他疾病。>1.5 cm 的 Lugano 條件需確認量測方向；PET／CT、存活率、FNA不足的適用情境須核原資料。未本次重新查證各數值或切片指示。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "Sandwich sign 先看被夾住的是什麼／為什麼原文較想到 NHL",
+      "為什麼原文較想到 NHL；把血管關係與組織訊號一起描述；其他徵象與淋巴結鑑別分兩組讀；待核對：特異性、血管不阻塞與整體效能；回顧",
+      "其他徵象與淋巴結鑑別分兩組讀；待核對：特異性、血管不阻塞與整體效能；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

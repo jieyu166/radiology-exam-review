@@ -1,0 +1,37 @@
+{
+  "id": "cpa-masses",
+  "source_sha256": "aadcb581200523a66f0500c35cdaa9e7dddbb5506970593acf11716de2ed70bb",
+  "draft": "vault/concept-rewrites/cpa-masses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三主角頻率集中",
+    "PWI兩處整合"
+  ],
+  "uncertainties": [
+    "meningioma不進IAC絕對說法",
+    "perfusion固定配對及來源實讀範圍",
+    "CPA池內容物與相鄰神經混用",
+    "聽損大小關係範圍"
+  ],
+  "coverage_notes": [
+    "所有頻率/三主角特徵 → 表",
+    "所有非增強/顱底/外突與其他DDx → 第二節",
+    "全部灌流配對 → 第三節",
+    "全部神經及AICA絨球Dorello → 第四節",
+    "症狀NF2VHL治療與復發 → 第五節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

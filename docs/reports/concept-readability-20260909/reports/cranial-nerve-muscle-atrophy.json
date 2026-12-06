@@ -1,0 +1,36 @@
+{
+  "id": "cranial-nerve-muscle-atrophy",
+  "source_sha256": "171e03f5d952478c272ba718744336ba38d586fcb2b0635f7ef8e2639136823e",
+  "draft": "vault/concept-rewrites/cranial-nerve-muscle-atrophy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "運動/感覺與時序合併",
+    "腫瘤模仿集中"
+  ],
+  "uncertainties": [
+    "必進展不可逆無治療的重大過度概括",
+    "ansa cervicalis隨XII與帶狀肌解剖範圍",
+    "時間框架及多顱神經症候群範圍"
+  ],
+  "coverage_notes": [
+    "全部神經肌群與I/II/VIII → 開頭表",
+    "三時期全部數字訊號增強 → 時序表",
+    "舌偏向、LMN症狀及三種誤判 → 第三節",
+    "全部模態範圍、病因、四症候群 → 第四節",
+    "不可逆主張明確保留待核實 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

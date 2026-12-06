@@ -1,0 +1,37 @@
+{
+  "id": "cerebral-amyloid-angiopathy",
+  "source_sha256": "5a790e1ffb3917d66994b9427d9382f6f217b513db3f5e0b196b190ff64c4996",
+  "draft": "vault/concept-rewrites/cerebral-amyloid-angiopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "CAA淺HTN深與族群重複合併"
+  ],
+  "uncertainties": [
+    "Boston2.0摘要未涵蓋完整適用/排除條款",
+    "幕下cSS用語與風險範圍待核對",
+    "正常血壓及保留深部不可變成無共病規則",
+    "CAAri可逆及steroid條件待覆核"
+  ],
+  "coverage_notes": [
+    "病理/認知AD → 開頭",
+    "SWI/後部/APOE與全部位置 → 第一步",
+    "cSS<4/≥4及cSAH → 第二步",
+    "所有Boston數字及definite → 表與病理說明",
+    "CAAri → 第四步",
+    "四DDx → 對照表"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

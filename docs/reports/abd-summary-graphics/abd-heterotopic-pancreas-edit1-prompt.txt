@@ -1,0 +1,1 @@
+Remove ALL left side tissue-layer labels and brackets: 黏膜層,黏膜下層,固有肌層,漿膜層. Preserve tissue illustration, central duct to umbilication, four factcards and footer. No new text or anatomy labels. The bracket for mucosa was incorrect; simply omit histologic labeling from this conceptual teaching image.

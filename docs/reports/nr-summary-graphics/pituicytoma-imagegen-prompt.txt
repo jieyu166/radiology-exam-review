@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Pituicytoma
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 起源：神經垂體／漏斗部pituicytes。
+- 位置：鞍內或鞍上，常與漏斗難以分離。
+- 形態：邊界清楚的實性腫塊，可推擠正常腺垂體。
+- 病理提示：TTF-1陽性支持後垂體起源。
+Layout guidance: 矢狀蝶鞍圖標後垂體/漏斗起源與正常前葉位置。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

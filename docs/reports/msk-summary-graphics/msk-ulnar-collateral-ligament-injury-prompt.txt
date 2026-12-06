@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 肘 UCL 損傷｜遠端深層撕裂
+Layout: Simple coronal medial elbow detail ONLY humeral medial epicondyle above-left and ulna sublime tubercle below-right. A broad teal oblique ligament joins those two bony attachments. Blue joint fluid tracks UNDER distal ligament on ARTICULAR deep side at sublime tubercle, forming small T-shaped cleft. Preserve superficial fibers continuous. Label humerus 內上髁 and ulna sublime tubercle accurately. No radius, thumb, wrist, tendon or postoperative tunnels drawn.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. Anterior bundle：內上髁連至尺骨 sublime tubercle。
+2. 投擲外翻應力可使 UCL 受傷。
+3. T sign：液體／造影劑延伸至遠端附著深面，提示部分撕裂。
+4. 需區分正常附著變異；術後須對照重建方式。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

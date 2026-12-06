@@ -1,0 +1,19 @@
+{
+  "id": "breast-implant-rupture",
+  "source_sha256": "366e3bda2f915aa9dfc0313fb00a0121df8422a1fc61d06b427f091ec1d4ba9d",
+  "draft": "vault/concept-rewrites/breast-implant-rupture.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "85/15和其他80差異、必然合併的解剖與影像分開、tattoo外觀待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部徵象/比例/saline/自然史/處置與題目保留"
+  ]
+}

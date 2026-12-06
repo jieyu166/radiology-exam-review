@@ -1,0 +1,69 @@
+{
+  "id": "ureteral-duplication",
+  "source_sha256": "96d6e2d86b196b117c547ad8e5209126631151f93bbe0da5f0e11b1981da27a8",
+  "draft": "vault/concept-rewrites/ureteral-duplication.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找到兩套系統，再問哪一套有問題",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找到兩套系統，再問哪一套有問題／第一步：用胚胎來源理解 Weigert–Meyer rule",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：用胚胎來源理解 Weigert–Meyer rule；第二步：超音波先看整顆腎，再連接囊狀空間；第三步：症狀要對照異位開口與括約肌；第四步：用相同問題比較幾種容易混淆的擴張；第五步：檢查與治療取決於受損腎段及併發症；待核對：流行病學與合併異常的分母",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第四步：用相同問題比較幾種容易混淆的擴張；第五步：檢查與治療取決於受損腎段及併發症；待核對：流行病學與合併異常的分母",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿列本病為最常見泌尿道畸形、部分重複約 1:150、重複系統合併異位 ureterocele 約 1:9000；單側 83–90%、雙側 10–20%，ureterocele 可達 50%。這些數字的族群、產前／產後與完整／部分重複分母需重新對齊。[^1][^2]\n\n「女性有 50% Müllerian defect」、「尿道異位最少見」及「microarray 無額外效益」均需核對限定人群與研究條件，不能直接套用所有女孩或所有胎兒。上腎段水腎＋ureterocele 在原稿被稱作診斷性組合，本草稿保留其強提示意義，仍需實際追蹤解剖。[^1][^2][^3][^4]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 4,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找到兩套系統，再問哪一套有問題／第一步：用胚胎來源理解 Weigert–Meyer rule",
+      "第一步：用胚胎來源理解 Weigert–Meyer rule；第二步：超音波先看整顆腎，再連接囊狀空間；第三步：症狀要對照異位開口與括約肌；第四步：用相同問題比較幾種容易混淆的擴張；第五步：檢查與治療取決於受損腎段及併發症；待核對：流行病學與合併異常的分母",
+      "第四步：用相同問題比較幾種容易混淆的擴張；第五步：檢查與治療取決於受損腎段及併發症；待核對：流行病學與合併異常的分母"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chest-radiography-technique",
+  "source_sha256": "4631ad2642d54374a409ce9bd9094efb36621eea66e9b654f9dc352c1340d387",
+  "draft": "vault/concept-rewrites/chest-radiography-technique.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "chest-radiography-technique",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "技術要點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "CXR for acute dyspnea（急性呼吸困難之胸片判讀，2018-147）",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "合併重複急性喘段，分技術角色與診斷限制。"
+  ],
+  "uncertainties": [
+    "原呼氣片常規查小氣胸、前凸改善RML／舌葉及高kVp必降有效劑量需核對適用條件與設備；不能把舊題投照建議當現行固定流程。",
+    "原高kVp120–150與120–140不同，胸水mL界線與心因性／ARDS分布亦是情境參考而非絕對門檻。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

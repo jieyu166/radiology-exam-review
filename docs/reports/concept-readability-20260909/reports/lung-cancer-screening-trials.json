@@ -1,0 +1,69 @@
+{
+  "id": "lung-cancer-screening-trials",
+  "source_sha256": "e6271a14b74e7d45730efd310072192cceb3c63060f45a76a708fcb1148f6542",
+  "draft": "vault/concept-rewrites/lung-cancer-screening-trials.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "lung-cancer-screening-trials",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "NLST與篩檢目的"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "Lung-RADS版本、分類、量測"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "資格、效益風險與技術"
+    },
+    {
+      "original_section": "2021 補充考點",
+      "draft_destination": "台灣流程／風險／NELSON／LCINS"
+    },
+    {
+      "original_section": "台灣 LDCT 手冊：實心結節（Solid）追蹤處置演算法（2021-217）",
+      "draft_destination": "原2021台灣實心結節演算法"
+    },
+    {
+      "original_section": "ACR–STR 肺癌篩檢：風險因子與技術參數（2021-220／223）",
+      "draft_destination": "風險與掃描品質"
+    },
+    {
+      "original_section": "NELSON 試驗（2021-221）",
+      "draft_destination": "NLST後NELSON比較"
+    },
+    {
+      "original_section": "Never-smoker 肺癌（LCINS）病因（2021-222）",
+      "draft_destination": "Never-smoker段"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿稱NELSON男女均達顯著死亡下降，女性族群信賴區間與檢定結果需原試驗核對，暫不擴寫為已證實。",
+    "NLST陽性>4或≥4、Lung-RADS PET >8或≥8、CTDIvol <3或≤3的邊界及版本需核對。",
+    "原稿吸菸相關90%與另一來源約80%不同；EGFR、ALK、radon及非吸菸男女比例的分母／族群未核實。",
+    "USPSTF、CMS、ACA及台灣2021流程均為原稿年代資料，本輪未證明2026仍適用；不作現行個案處置指引。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

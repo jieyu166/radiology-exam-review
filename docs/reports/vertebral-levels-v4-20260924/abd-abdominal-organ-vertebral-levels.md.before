@@ -1,0 +1,71 @@
+---
+publish: false
+subspecialty: [ABD]
+source_concept: "abdominal-organ-vertebral-levels"
+source_sha256: "b5201bfb9b21c10b3e35f2505b17b41bf42b21af0d51afd65b23fa0638a30bc5"
+status: image-generated-needs-physician-review
+---
+
+# 腹部解剖定位｜T12–L4
+
+![[summary-graphics/images/abd-abdominal-organ-vertebral-levels-v3.png]]
+
+> [!info] 待醫師覆核
+> 2026-09-24 依使用者指定重點製作。先前因非單一疾病而暫緩，本次依明確要求改製解剖定位圖。圖片尚未上傳或部署。
+
+來源概念：[[concepts/abdominal-organ-vertebral-levels]]
+
+## 圖中文字依據
+
+- **T12**：**right adrenal gland、celiac trunk 起源**；腹主動脈經 aortic hiatus 進腹（T12）。[^1][^2]
+- **L1**：**pylorus（transpyloric plane ~L1）、SMA 起源**；renal arteries（L1-2）、胰頸、腎門。[^1][^2]
+- **L2**：**left renal vein**（走 SMA 下方、跨 aorta 前方 → nutcracker 夾角）。[^1]
+- **L3**：**IMA 起源、十二指腸水平部（3rd portion）**（跨 L3、走 SMA 與 aorta 之間 → SMA syndrome）。[^1][^2]
+- **L4**：**腹主動脈分叉為左右髂總動脈**（約臍平面）。[^1][^2]
+
+## 來源範圍
+
+依本次使用者提供重點與來源 concept 的 Summary 製圖；[^1]、[^2] 詳見原筆記，本輪未重新查證文獻全文。圖中高度為約略定位，可有個體差異，局部矢狀示意非等比例。
+
+## 生成方式與提示詞
+
+使用內建 imagegen。
+
+依使用者指定五層解剖重點製作 16:9 圖：五個椎體由上而下排列，椎體內直接標 T12、L1、L2、L3、L4；各層對應一列構造與英文名稱。右側分別畫 left renal vein 與 D3 介於前方 SMA、後方 aorta 的矢狀示意。保留 renal arteries 約 L1–L2、各層為約略定位及個體差異。頁尾標示教學示意圖・待醫師覆核；不增加治療建議。
+
+## 圖像讀回
+
+- 五個椎體內標籤 T12、L1、L2、L3、L4 由上而下正確，與五列對齊。
+- T12 的右腎上腺、celiac trunk、aortic hiatus；L1 的幽門、SMA、胰頸、腎門及 renal arteries 約 L1–L2 均保留。
+- L2 left renal vein、L3 IMA 與 D3、L4 左右 common iliac artery 分叉均保留。
+- 局部示意的前後方向及 left renal vein／D3 介於 SMA 與 aorta 之間已讀回；非臨床核准。
+
+## 醫師覆核題目
+
+- [[questions/2020/2020-215]]
+
+## 整合解剖草稿（2026-09-24；未通過解剖 QA）
+
+![[summary-graphics/images/abd-abdominal-organ-vertebral-levels-integrated-draft.png]]
+
+依使用者參考圖，以內建 imagegen 製作單一前方整合解剖視圖，含椎體內 T12–L4 標示、主動脈、IVC、雙腎動脈、左腎靜脈、双腎、右腎上腺、幽門、D3、胰頸；以透明示意顯示前後位置。
+
+**尚未通過：** 右腎誤畫高於左腎，右腎血管與腎門連接偏差；椎體高度及胰頸／幽門標線仍需逐項覆核。不得當作已核准教學圖。概念筆記繼續使用 v1，不上傳或部署本草稿。
+
+提示詞重點：單一前方解剖視圖，T12–L4 直接置於椎體內，動脈紅、靜脈藍，SMA 於左腎靜脈及 D3 前方，左右腎血管與主動脈／IVC 正確連接。先嘗試寫實圖，因層級與斷端錯誤改為簡化示意；局部修正仍產生腎臟位置偏差，故保留為草稿。
+
+位置關係查核參考：[Renal artery anatomy](https://www.ncbi.nlm.nih.gov/books/NBK459158/)、[SMA anatomy](https://www.ncbi.nlm.nih.gov/books/NBK519560/)。本輪為公開檢索摘要，不宣稱完成全文查證。
+## 2026-09-24 橫式 v2：目前 Summary 圖
+
+依使用者要求，採整合解剖圖作為本概念 Summary，改為較扁的 16:9 構圖，五個椎體移至左側對照，避免被器官遮蔽；保留 v1 與前次草稿。
+
+生成方式：內建 imagegen。提示詞重點：保持單一整合腹部前方解剖圖；椎體置於旁側，以 T12–L4 水平線對照；保留主動脈、IVC、雙側 renal arteries、left renal vein、雙腎、右腎上腺、幽門、胰頸與 D3。微調右腎低於左腎、IMA 對應 L3；維持 SMA 在 left renal vein 與 D3 前方。
+
+版面讀回：橫式、椎體內五層標示完整可見；新版作為本機 concept 的 Summary 圖。尚待醫師覆核解剖細節，非等比例圖；尤其右腎上腺畫面位置偏向 L1，不能視為精確 T12 定位，血管起源及遮擋仍需檢視。本次未上傳或部署，未標示醫師已覆核。前段未通過 QA 紀錄指前次整合草稿，保留作歷史追溯。
+## v3：右腎內移與移除 ureters（2026-09-24）
+
+使用內建 imagegen 編輯 v2：右腎稍向中線移動、移除雙側 ureter；局部透明 IVC 顯示其後方的右腎動脈，新增「Right renal a.：IVC 後方」標示。保留前方視角與側邊椎體對照。圖片仍待醫師覆核，尤其透明窗內血管連續性與各層高度不應視為精確解剖驗證；未上傳部署。
+
+查核：一般右腎動脈通過 IVC 後方，前方走行屬 precaval 變異，因此本一般定位圖未將其改畫成前方。[原始解剖研究：Precaval right renal artery](https://pubmed.ncbi.nlm.nih.gov/12350471/)；[Renal artery anatomy](https://www.ncbi.nlm.nih.gov/books/NBK459158/)。
+
+提示詞：只內移右腎、刪除雙側輸尿管；以 IVC 局部透明窗呈現右腎動脈後方走行，保留其餘標籤、SMA 與 left renal vein／D3 關係、橫式版型及待覆核標示。v2 保留作版本紀錄。

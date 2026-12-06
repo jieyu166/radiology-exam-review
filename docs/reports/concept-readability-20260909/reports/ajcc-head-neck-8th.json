@@ -1,0 +1,64 @@
+{
+  "id": "ajcc-head-neck-8th",
+  "source_sha256": "0a8f6b666424d34869191c5781681730158cec347fb66c9fbc0dfe82a8ed4494",
+  "draft": "vault/concept-rewrites/ajcc-head-neck-8th.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先決定用哪一套分期，再看淋巴結",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一層：p16 陽性口咽癌為何獨立？／第二層：cN 與 pN 回答不同問題",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第三層：影像按原發灶、淋巴結、周圍侵犯讀／待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第一層／回頭檢查自己是否混用了系統／T 分期待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- **原稿完整 cN 主張：**「cN1＝同側淋巴結 ≤6 cm 且在環狀軟骨下緣以上；cN2＝雙側淋巴結 ≤6 cm 且在該界標以上；cN3＝>6 cm 或延伸至環狀軟骨下緣以下。」原稿又稱側性、大小、環狀軟骨下緣三者決定 p16+ OPC 的 N 分級。**待核對原因：**需對照 p16+ OPC 原始分期表，確認是否混入其他頭頸癌的下頸部界標；cN2 只寫雙側，也未交代單獨對側淋巴結。這裡保存原主張，不把它製成可直接使用的分期速查表。[^1]\n- 原稿稱「p16+ OPC 的 T 分期取消原位癌／Tis 並整併」，但未說明整併哪些層級。需補齊第八版正式條文，不能憑這句簡寫推導完整 T 表。[^1]\n- 考題及原考點仍原樣保留，包含上述環狀軟骨界標；它們是待覆核的歷史題目整理，**不代表本次已核實其答案解釋**。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一層：p16 陽性口咽癌為何獨立？／第二層：cN 與 pN 回答不同問題",
+      "第三層：影像按原發灶、淋巴結、周圍侵犯讀／待核對",
+      "第一層／回頭檢查自己是否混用了系統／T 分期待核對"
+    ],
+    "clinical_approval": false
+  }
+}

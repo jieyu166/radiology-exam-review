@@ -1,0 +1,32 @@
+{
+  "id": "colloid-cyst",
+  "source_sha256": "c02e269909995094cff6aa650857a3f746a156b079ac2945c10fdb5b26be533d",
+  "draft": "vault/concept-rewrites/colloid-cyst.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "兩種2/3比例與Monro位置集中"
+  ],
+  "uncertainties": [
+    "最常見腫瘤的解剖分母",
+    "小而穩定病灶急性事件風險及處置適應症"
+  ],
+  "coverage_notes": [
+    "位置外形全部CT/MRI訊號比例 → 第一節",
+    "T2FLAIR風險與rim非厚壁 → 第二節",
+    "全部症狀、罕見急死及治療方向 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

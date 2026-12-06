@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：PNST：MRI 提示徵象
+圖中文字逐字：
+Entering／exiting nerve：神經與腫塊連續。
+Target sign：T2 中央低、周邊高。
+Fascicular sign：內含多個小環狀結構。
+Split-fat sign：腫塊周圍保留脂肪。
+徵象提示神經來源，不能單獨判定良惡性。
+構圖：四獨立符號：黃色神經連橢圓腫塊；深色中心淡色外環；橢圓內多個小環；橢圓外黃色脂肪細邊。全部示意，非MRI。第五句底部。
+頁腳逐字：示意圖｜內容待醫師覆核

@@ -1,0 +1,33 @@
+{
+  "id": "coracoid-process-bone-tumors",
+  "source_sha256": "79ab3684a114f2f0736b1b3f7003c50c87e9111fbd81e39a95150e55d81612d7",
+  "draft": "vault/concept-rewrites/coracoid-process-bone-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "最常見與平片盲點集中"
+  ],
+  "uncertainties": [
+    "小系列最常見不能無限制外推",
+    "整體軟骨肉瘤排名與尺寸/扇貝門檻用於喙突範圍",
+    "軟骨形成潛能因果解釋待核實"
+  ],
+  "coverage_notes": [
+    "全部腫瘤清單與一般流病數字含骨盆25% → 第一節",
+    "50%70%2/3尺寸4cm10cm及全部侵襲徵象 → 第二節",
+    "OO/GCT及皮質陷阱 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

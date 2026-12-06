@@ -1,0 +1,1 @@
+Edit only the first panel foot anatomy: it incorrectly has SIX toes and six rays. Replace the first panel foot drawing with anatomically correct FIVE toes and FIVE metatarsals, with the hallux the medial larger toe, no accessory duplicated toe. Preserve midfoot multiple joint red highlights. Keep ALL text, other three panels, layout and footer exactly unchanged.

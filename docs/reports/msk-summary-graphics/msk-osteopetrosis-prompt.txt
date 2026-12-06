@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：石骨症 Osteopetrosis
+圖中文字逐字：
+瀰漫性骨硬化
+Bone-in-bone：骨中骨
+Sandwich vertebra：上下終板銳利硬化帶
+Erlenmeyer flask：幹骺端塑形不良
+骨密度高，仍可脆弱骨折
+構圖：五獨立卡，骨密度以白色增密表示；骨中骨用長骨輪廓內再套較小相同骨輪廓；sandwich只畫單一長方形椎體上下白色硬化带、中央淡灰；Erlenmeyer畫長骨幹骺端喇叭狀外擴；最後小裂骨符號。
+頁腳逐字：示意圖｜內容待醫師覆核

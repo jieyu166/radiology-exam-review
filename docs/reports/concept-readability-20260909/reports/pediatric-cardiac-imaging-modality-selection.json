@@ -1,0 +1,50 @@
+{
+  "id": "pediatric-cardiac-imaging-modality-selection",
+  "source_sha256": "6740389928a15b355bc5204f532adeb624b5670d7e5d17f906f78d4cc3d1179c",
+  "draft": "vault/concept-rewrites/pediatric-cardiac-imaging-modality-selection.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pediatric-cardiac-imaging-modality-selection",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "模態問題導讀"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "問題配對與劑量"
+    },
+    {
+      "original_section": "影像模態選擇重點",
+      "draft_destination": "四工具逐步對照"
+    },
+    {
+      "original_section": "臨床應用重點（5 句）",
+      "draft_destination": "ALARA、配合與組合用途"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原2017 AUC是否逐項支持小兒CT所有首選、最高解析度與<1 mSv需核對情境；劑量／免鎮靜不能當所有平台保證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

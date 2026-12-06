@@ -1,0 +1,35 @@
+{
+  "id": "foot-ankle-soft-tissue-masses",
+  "source_sha256": "e953636e521dc9aab95dd636b1c200f8c50eebe5831c07a7dea76d0059512f64",
+  "draft": "vault/concept-rewrites/foot-ankle-soft-tissue-masses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "五訊號指紋集中",
+    "三種考點於正文各一次"
+  ],
+  "uncertainties": [
+    "固定訊號/成熟膠原與增強關係",
+    "中央增強不直接惡性",
+    "MRI最特異與頻率分母"
+  ],
+  "coverage_notes": [
+    "全部病灶訊號增強位置 → 表",
+    "鈣化含鐵陷阱 → 表後",
+    "四模態與中央增強 → 第二段",
+    "70–80女性及PVNS比較 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

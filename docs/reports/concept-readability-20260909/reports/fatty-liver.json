@@ -1,0 +1,90 @@
+{
+  "id": "fatty-liver",
+  "source_sha256": "3cdaecbc53d52828b9131121771e440821051227e0e6ec6376338d107000a1a7",
+  "draft": "vault/concept-rewrites/fatty-liver.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分清：整體脂肪變性，還是局部假病灶？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分清：整體脂肪變性，還是局部假病灶？／US：先把四個徵象連成同一幅影像",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "各模態判讀骨架",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波（US）",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "電腦斷層（CT）",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "磁振造影（MRI）",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Focal fat sparing / deposition 與假腫瘤陷阱",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷（DDx）",
+      "destination": "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文「chemical shift 一招定案、可排除腫瘤」過於絕對，本次只採支持脂肪的描述並保留原主張待核。原稿「可誤認轉移，因此『可區別』必錯」的推論須對照完整題目與檢查條件。<40、≤40、<40–45 HU 及 PDFF 分級不可抹成同一固定標準；局部灌流假病灶與脂肪亦須分開。原題 insulin theory 細節是否由 [^5] 充分支持，仍待查原文；本次未重新查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分清：整體脂肪變性，還是局部假病灶？／US：先把四個徵象連成同一幅影像",
+      "US：先把四個徵象連成同一幅影像；CT：先確認沒有顯影劑，再談 HU；MRI：分清定性訊號下降與真正定量；局部脂肪與 sparing：先看形狀及血管是否移位；多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧",
+      "多灶脂肪與轉移：有陷阱，也有進一步判別線索；待核對：不要把脂肪線索升級為排除腫瘤；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

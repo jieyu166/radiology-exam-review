@@ -1,0 +1,70 @@
+{
+  "id": "diverticulitis-vs-colon-cancer",
+  "source_sha256": "8f8b9b4dbeefe7d21c6e353265320b8215bdfec8f63295f16f8583248164c5d8",
+  "draft": "vault/concept-rewrites/diverticulitis-vs-colon-cancer.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "腸壁厚加周圍發炎，還不足以在兩者間選邊",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "腸壁厚加周圍發炎，還不足以在兩者間選邊／第一步：CE-CT 先看腸壁，再看腸外",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：CE-CT 先看腸壁，再看腸外；第二步：把傾向性特徵放一起比較；第三步：除了這兩者，還有什麼要排除？；待核對與回顧：追蹤的對象及方法需保留條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第二步：把傾向性特徵放一起比較；第三步：除了這兩者，還有什麼要排除？；待核對與回顧：追蹤的對象及方法需保留條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿建議急性緩解後大腸鏡或 CTC 排除惡性，但未完整列出首次／復發、複雜程度與近期內視鏡史等條件，需查證後才能當通用流程。原題 A 是「淋巴結較支持癌」，不是看到淋巴結即可確診；長度 10 cm、halo 及憩室存在皆為整合線索。[^1][^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "腸壁厚加周圍發炎，還不足以在兩者間選邊／第一步：CE-CT 先看腸壁，再看腸外",
+      "第一步：CE-CT 先看腸壁，再看腸外；第二步：把傾向性特徵放一起比較；第三步：除了這兩者，還有什麼要排除？；待核對與回顧：追蹤的對象及方法需保留條件",
+      "第二步：把傾向性特徵放一起比較；第三步：除了這兩者，還有什麼要排除？；待核對與回顧：追蹤的對象及方法需保留條件"
+    ],
+    "clinical_approval": false
+  }
+}

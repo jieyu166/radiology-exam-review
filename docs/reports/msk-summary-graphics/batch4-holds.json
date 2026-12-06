@@ -1,0 +1,17 @@
+{
+ "rib-congenital-anomalies": "先天變異與多種分叉亞型分類，並非單一疾病；適合保留原解剖筆記及實例影像，暫不濃縮成疾病圖。",
+ "rotator-cuff-interval": "多平面滑車解剖、韌帶束與損傷分型、沾黏性關節囊炎門檻混合；需分成解剖與病變專題。",
+ "rotator-cuff-muscles": "主要為 SITS 肌肉與功能解剖列表，非單一疾病或常見影像 DDx。",
+ "salter-harris": "完整生長板分類與預後、延伸分型及多部位陷阱；依本次疾病／DDx範圍暫緩，需專門骨折分類圖。",
+ "scoliosis-cobb-angle-management": "角度量測與年齡、骨骼成熟度及處置門檻混合；需依現行處置指引另行醫師確認，不能以單一角度自動決定治療。",
+ "spinal-metastasis-pathways": "骨轉移、軟腦膜播散與多種解剖路徑混合，不宜一張圖概括；原文淋巴與血行的絕對排序亦需覆核。",
+ "subtle-fracture-radiographic-signs": "跨部位間接徵象與投影／癒合時間混合；原文脂肪液平「只要看到就代表骨折」過於絕對，需另做實際病例教學。",
+ "synovial-bursa-communication": "肩、髖、膝、肘正常變異與病理相通路徑混合，需依關節拆圖，非本次單病範圍。",
+ "talus-anatomy": "距骨表面與多來源供血解剖；需經醫師核對的專門解剖圖，避免把分區血供簡化成互不重疊。",
+ "tfcc-palmer-classification": "TFCC 細部解剖、創傷及退化九型與 DRUJ 穩定度混合，需獨立多圖分類教材。",
+ "tibial-plateau-fracture-classification": "CT 三柱、Schatzker 對應、骨塊數及固定策略混合，原分類對應應先醫師覆核後製作。",
+ "trauma-injury-mechanism-patterns": "全身多器官碰撞機轉與伴隨損傷清單，不能當成單病或局限 DDx 摘要。",
+ "upper-extremity-nerve-entrapment-syndromes": "跨肩、肘、腕的神經層級與多種肌肉去神經分布；本輪優先單一部位概念，不以總覽取代完整定位。",
+ "weber-ankle-fracture-classification": "骨折高度分類與韌帶穩定度／處置混合，需專門分類圖；不可由 A/B/C 字母單獨判斷穩定度。",
+ "wrist-ulnar-variance-carpal-instability": "尺骨變異、撞擊、兩種腕骨壞死、DISI/VISI 與 TFCC 正常變異混合，並有原考題答案爭議，應拆成主題再製圖。"
+}

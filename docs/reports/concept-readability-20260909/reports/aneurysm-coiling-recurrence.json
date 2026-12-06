@@ -1,0 +1,32 @@
+{
+  "id": "aneurysm-coiling-recurrence",
+  "source_sha256": "79ea9f25ed20bc2249ca0418bf81d3cbfcae2353a1fab80cf134685bb632ede9",
+  "draft": "vault/concept-rewrites/aneurysm-coiling-recurrence.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary與臨床5句的風險、復發率與三機轉整併"
+  ],
+  "uncertainties": [
+    "風險關聯與VER≥20–25%介入目標、支架機轉及追蹤密度共用一來源，範圍需核對"
+  ],
+  "coverage_notes": [
+    "開頭及Summary全部風險(含吸菸)與83/658→表格與研究段",
+    "判讀5點含VER、支架、dome-neck、位置與MRA/DSA、Raymond-Roy→風險/追蹤",
+    "臨床技術目標20–25%及密集追蹤原主張保留並標限制",
+    "原note、question、Dataview、footnotes保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

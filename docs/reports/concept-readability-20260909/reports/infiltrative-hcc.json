@@ -1,0 +1,26 @@
+{
+  "id": "infiltrative-hcc",
+  "source_sha256": "d79fea88f92ef75fc0355625698135804d2bd61c2eeeb7abc7c53b0f43388b57",
+  "draft": "vault/concept-rewrites/infiltrative-hcc.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [
+    "PMID27390544 Abstract; accessed20260909"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 浸潤型的問題是邊界不清",
+    "2. 看實質，也看門脈中的內容物",
+    "3. 瀰漫不均的其他原因",
+    "4. 為什麼辨識瘤栓會改變臨床判斷？",
+    "圖示與來源覆核"
+  ]
+}

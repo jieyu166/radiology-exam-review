@@ -1,0 +1,22 @@
+{
+  "id": "ceus-liver-nodule-patterns",
+  "source_sha256": "ecea0b4142bf7f00f0f54cad7ffdea031cb0e7278a4bf54dbf010cbba247f6ee",
+  "draft": "vault/concept-rewrites/ceus-liver-nodule-patterns.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/全部原脚註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "版本/絕對句/模型與來源範圍已逐節標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "四病灶所有型態→第一節",
+    "原晚期回音→第二節且標時相問題",
+    "即時優勢/CTMR差異→第三節",
+    "RN-DN-HCC/原不論背景句→第四節"
+  ]
+}

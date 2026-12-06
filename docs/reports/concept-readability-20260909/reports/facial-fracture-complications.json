@@ -1,0 +1,32 @@
+{
+  "id": "facial-fracture-complications",
+  "source_sha256": "c583d547af5a057f49001b64866f946648e779f375dfb4c0a4f3b449a9e5efd6",
+  "draft": "vault/concept-rewrites/facial-fracture-complications.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "四組神經症狀與通道集中"
+  ],
+  "uncertainties": [
+    "可見骨折不能等同所有神經損傷/症候群必要條件",
+    "Dataview原vault/cards保留"
+  ],
+  "coverage_notes": [
+    "全部通道神經症狀 → 表與第二節",
+    "碎片血腫眼肌嵌頓下疝 → 前兩節",
+    "視力急症與報告意義 → 各段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

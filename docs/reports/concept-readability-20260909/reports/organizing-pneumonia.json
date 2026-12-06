@@ -1,0 +1,63 @@
+{
+  "id": "organizing-pneumonia",
+  "source_sha256": "a7785b1a16fff280bc25c9aa1cee95bf5b8b89da99efedf7f9e0c0c93acecdce",
+  "draft": "vault/concept-rewrites/organizing-pneumonia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "organizing-pneumonia",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "型態與fibrosing路線"
+    },
+    {
+      "original_section": "影像判讀",
+      "draft_destination": "從分布到病程"
+    },
+    {
+      "original_section": "定義與分類",
+      "draft_destination": "COP/secondary與Masson bodies"
+    },
+    {
+      "original_section": "HRCT 特徵與徵象",
+      "draft_destination": "位置、非典型與atoll"
+    },
+    {
+      "original_section": "分布與移行性",
+      "draft_destination": "位置與時間"
+    },
+    {
+      "original_section": "DDx（reversed halo sign 的鑑別）",
+      "draft_destination": "免疫背景與完整DDx"
+    },
+    {
+      "original_section": "判讀陷阱",
+      "draft_destination": "小樣本限制與不消退"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原OP／NSIP histologic overlap68%未給清楚研究分母，需核對來源2；fibrosing OP好發CTD不代表所有持續白影都是fOP。",
+    "IFI15對OP25的93/0%、73/0%及rim厚度為特定研究，不宜作絕對排除；免疫低下者優先感染評估不等同未評估即固定給藥。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

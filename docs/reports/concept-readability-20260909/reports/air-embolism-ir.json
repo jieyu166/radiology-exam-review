@@ -1,0 +1,20 @@
+{
+  "id": "air-embolism-ir",
+  "source_sha256": "2b87bb78b533e80d21c8baedcee3915f633697305231db4386a3508629be380d",
+  "draft": "vault/concept-rewrites/air-embolism-ir.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目、Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複內容整併"
+  ],
+  "uncertainties": [
+    "原文分母/條件與處置限制詳見草稿"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全文改寫，原獨特數字與主張均有去向",
+    "原文內部矛盾依同稿後文限定並保留原句"
+  ]
+}

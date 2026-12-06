@@ -1,0 +1,27 @@
+{
+  "id": "small-bowel-hemangioma",
+  "source_sha256": "8a78886c4fc5ae31ff00e126527915c2600814b1ef5227cc72c9d65038b8903f",
+  "draft": "vault/concept-rewrites/small-bowel-hemangioma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "單病例不能支持好發順位與一般診療路徑",
+    "陰性或顯性出血用詞待核對",
+    "血管瘤與畸形名稱區分"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "不明原因出血時，為什麼要想到小腸血管病灶？",
+    "先找它可能躲在哪裡",
+    "再找影像線索，但不要由強化直接命名",
+    "膠囊內視鏡、CT 與病理回答不同問題",
+    "治療主旨與來源限制",
+    "回顧"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "necrotizing-enterocolitis",
+  "source_sha256": "bc70fb0407032be04b361b3dd79289176454f431447e861866a11602ad619309",
+  "draft": "vault/concept-rewrites/necrotizing-enterocolitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "新生兒腹脹時，把氣體分成腸腔、腸壁、門脈與腹腔",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一站族群與臨床／第二站平片徵象階層",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二站平片氣體與Duke／第三站US／第四站其他模態／第五站DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "X 光（主力）與 Duke 分數",
+      "destination": "第二站連續平片、三種異常氣體、Duke與包裹氣體",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波（偵測 surgical NEC 之利器）",
+      "destination": "第三站US血流、腸壁氣體、PVG與積液；準確度待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "其他模態",
+      "destination": "第四站CT及急性/後續灌腸時點",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷",
+      "destination": "第五站DDx比較表與原CT題候選",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "病因與處置段／預後數值／研究分母及益生菌待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿的「**pneumatosis → PVG → 氣腹**」是嚴重徵象整理，不代表每位病人都按同一順序進展；上述所謂診斷性徵象亦須放回新生兒情境。[^3]\n- **US 100%／95%、複雜積液＝穿孔、Duke 高分即需手術**，需確認研究族群、判準與完整決策流程，不能直接用等號取代臨床整合。[^3]\n- **1/3 穿孔／休克、配方奶 2 倍、輸血背景、死亡與狹窄比例**需核對分母及證據性質。[^3]\n- 原稿稱「**益生菌可降低 VLBW NEC 發生與死亡**」，未提供菌株、產品與適用條件；保留為原主張，須補現行來源再形成建議。[^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一站族群與臨床／第二站平片徵象階層",
+      "第二站平片氣體與Duke／第三站US／第四站其他模態／第五站DDx",
+      "病因與處置段／預後數值／研究分母及益生菌待核對"
+    ],
+    "clinical_approval": false
+  }
+}

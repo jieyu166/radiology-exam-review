@@ -1,0 +1,39 @@
+{
+  "id": "aicardi-syndrome",
+  "source_sha256": "bc34d0942bd54d438546f8687f256167eab503b1f538da106e60e05cb1f4299b",
+  "draft": "vault/concept-rewrites/aicardi-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary三主徵與考點整併跨檢查表",
+    "10項影像按結構與產前/診斷/DDx重組",
+    "臨床5項拆開遺傳/症狀/預後以免比例混淆"
+  ],
+  "uncertainties": [
+    "後顱窩95/63與影像三徵95分母不同",
+    "遺傳probable與僅女性/必須兩X/皆新突變確定措辭不一致",
+    "死亡年齡與整體存活率分母需核對",
+    "1999擴充組合規則、pathognomonic及PET語意待核對",
+    "第三孕期MRI與bracing無效絕對措辭待核對"
+  ],
+  "coverage_notes": [
+    "原Summary全部與兩組三徵→第一/二層",
+    "全部影像百分比與囊腫解剖/型別/皮質/小腦/垂體→結構巡查",
+    "產前、major/supporting各項、5項DDx完整保留",
+    "全部臨床百分比及原遺傳主張→臨床與待核對，不刪任何數字",
+    "原note/question/圖/Dataview/footnotes逐字保留，正文ACC連原concept路徑"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

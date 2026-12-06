@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "chest-wall-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6122,
+      "draft_characters": 4517,
+      "footnote_definitions": 6
+    },
+    {
+      "id": "chiari-malformation",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6604,
+      "draft_characters": 5706,
+      "footnote_definitions": 9
+    },
+    {
+      "id": "child-abuse-skeletal-survey",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3664,
+      "draft_characters": 3215,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "cholesterol-granuloma-petrous-apex",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4634,
+      "draft_characters": 3821,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "chondroblastoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2658,
+      "draft_characters": 2778,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "chordoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2004,
+      "draft_characters": 2134,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cleidocranial-dysplasia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5671,
+      "draft_characters": 3975,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "clippers",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4165,
+      "draft_characters": 3672,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "cns-germinoma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4689,
+      "draft_characters": 4330,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "cns-opportunistic-infection",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5040,
+      "draft_characters": 4929,
+      "footnote_definitions": 11
+    },
+    {
+      "id": "colloid-cyst",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1882,
+      "draft_characters": 2110,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "compartment-syndrome-imaging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4293,
+      "draft_characters": 4319,
+      "footnote_definitions": 3
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

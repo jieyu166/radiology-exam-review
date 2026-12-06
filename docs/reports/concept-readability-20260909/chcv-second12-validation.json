@@ -1,0 +1,153 @@
+{
+  "scope": "CH/CV second12 pedagogical rewrites",
+  "drafts": 12,
+  "errors": [],
+  "medical_review": "pending physician review; structural validation is not clinical approval",
+  "new_sources": 0,
+  "rows": [
+    {
+      "id": "allergic-bronchopulmonary-aspergillosis",
+      "source_sha256": "4209f059e0c0f12508e1e1420114b81ea0be635a60ba2744c8febf35aec7fff1",
+      "draft_sha256": "20062f32a17f8c534310ec1bba0991d1d1758ec6d9f85a299f17e62a43d806e2",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "annuloaortic-ectasia",
+      "source_sha256": "65e2557ed036d5f443602cb97ef207b6d4bc120af5a88722e846c85b06dcf794",
+      "draft_sha256": "a074221f7ea152707931a4175f25c1241625c7b2c9da791b169d9901e64fc688",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "anomalous-pulmonary-venous-return",
+      "source_sha256": "299c2dfb47ba82d947a0bb9306df20b41265ad444ec9ee617885743db0594e7c",
+      "draft_sha256": "bf8445e3570f875357f0b10c0f5e2fec7cd212d06757942f6c622e65d786ddb8",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "anterior-mediastinal-masses",
+      "source_sha256": "082cc06b5efa1ef9855a86bcfba7fc4a1d873748bb1a122f9b7ea37f6ca20180",
+      "draft_sha256": "eb339279d080c23cab2c660ecfb45c4c3d0bd48a5c598c9b36d2f29c0122e7c0",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 2,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "anterior-mediastinum-masses",
+      "source_sha256": "531fe937c0ab04420649a383209ade348b5afacf7a7ee8931e06d1d4e2e0a653",
+      "draft_sha256": "2c6c4422ab21f4cf411510f1aa56921a9220a493b36ad58d0594a179236aefee",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-aneurysm-rupture",
+      "source_sha256": "acbca56a16979d67b82bf2edd6f1867ea1a07535aa7f4091cecc05f74eae7259",
+      "draft_sha256": "8aef8b8ce939c3951c9a80646289cda604cc8e9db18212d244657c48670d905e",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-arch-anomalies",
+      "source_sha256": "0357f498d65a58c64874ad41a1950e0d1765631850df8cc643f4ed46157ce15b",
+      "draft_sha256": "adac8efb52347622d4a6095de9abb206a6afceff136e053e5ba1874762a1d2b6",
+      "status": "needs-source-verification",
+      "footnote_count": 7,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-coarctation",
+      "source_sha256": "77436044445b92f828680a2b989a1dd48e4247dca51a30925caeb08633fbb46f",
+      "draft_sha256": "a7fc0edd308beb55a79843ead0be37c4afae55cfa0241f60aca7b7dd73f2e51d",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 2,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-dissection",
+      "source_sha256": "146124854091fcb6558c94601e2d084cd4f1e3bed6ad345368eee3501e6dba6d",
+      "draft_sha256": "24440cfe45f5a4d15a47152632066d4921d8f948b54dd234c5d5b1f0bc36949d",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-intramural-hematoma-ibp",
+      "source_sha256": "48b3373e5b4216929b983d633ce45bee5ad060ed2355de2b7903e1aea827e97c",
+      "draft_sha256": "b1dee5c89ccf7aaee7d579c02ee175793a372c9a92cd8842a76dfea79d689547",
+      "status": "needs-source-verification",
+      "footnote_count": 1,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-nipple",
+      "source_sha256": "95710a640353c52953175825a4fa451997d9c0aee01166fd1ffb17c4d8b0bca4",
+      "draft_sha256": "7fa60e206b6802d1f9beb85fda2b22a95e66c5be71d24ded9bf1a5420f5c0158",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "aortic-stenosis",
+      "source_sha256": "3a92b0c7e7122a86e430784dce7818708ea13fc3907e4e47f437239ea0ab99b1",
+      "draft_sha256": "b0ce9b9c81e62ed5e50bf8139fc5c4a472a63fe6f17368cf3cdd0092f57efc01",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    }
+  ]
+}

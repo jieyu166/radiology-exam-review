@@ -1,0 +1,24 @@
+{
+  "id": "renal-oncocytoma",
+  "source_sha256": "d456ce030164e3bc480b9e54036e3db4af7933d311d5e2ca323eef4a61ac12ab",
+  "draft": "vault/concept-rewrites/renal-oncocytoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 良性的病理名稱，不等於影像能直接確認",
+    "2. 中央疤痕要看，但不能只看它",
+    "3. SEI是在兩個時間點比較兩個區域",
+    "4. 血管攝影與DDx各留一個限制",
+    "覆核範圍"
+  ]
+}

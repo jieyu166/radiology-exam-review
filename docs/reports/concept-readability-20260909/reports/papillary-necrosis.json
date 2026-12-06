@@ -1,0 +1,70 @@
+{
+  "id": "papillary-necrosis",
+  "source_sha256": "4f99389f0a71f2a17635d3d5a73deb514bde1558b542d52419cbceaf09c5565a",
+  "draft": "vault/concept-rewrites/papillary-necrosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問乳頭是中央侵蝕，還是已經脫落",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問乳頭是中央侵蝕，還是已經脫落／從共同路徑理解不同病因",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從共同路徑理解不同病因；沿著對比劑找缺損的位置；看完乳頭，再沿集尿系統找併發症；待核對：可逆的是哪一個階段；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "看完乳頭，再沿集尿系統找併發症；待核對：可逆的是哪一個階段；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿稱早期辨識、去除病因（停用相關止痛藥、控糖、治療感染）可逆轉缺血過程；不能延伸為已壞死或脫落乳頭必然恢復。早期可逆的證據範圍、兩型與各徵象對應、50% 的鐮型球族群與教科書年代均未本次重驗。原題 2022-282 的答案是髓質腎鈣質沉著：非陰影乳頭高回音點對應細小鈣鹽，並比較結石聲影與氣體混響；它不是乳頭壞死確診題，不能因收在本篇就改答案。原題完整保留供審核。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問乳頭是中央侵蝕，還是已經脫落／從共同路徑理解不同病因",
+      "從共同路徑理解不同病因；沿著對比劑找缺損的位置；看完乳頭，再沿集尿系統找併發症；待核對：可逆的是哪一個階段；回顧",
+      "看完乳頭，再沿集尿系統找併發症；待核對：可逆的是哪一個階段；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

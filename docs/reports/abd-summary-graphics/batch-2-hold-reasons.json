@@ -1,0 +1,20 @@
+{
+  "enteric-nervous-system-plexuses": "純腸神經叢解剖與生理，非單一影像疾病或 DDx。",
+  "esophageal-cancer-staging": "完整 TNM 涉及版本差異與治療後評估，單圖易混淆 AJCC 7/8 定義。",
+  "gallbladder-ivc-anatomy": "純肝葉裂及膽囊血管空間解剖，非疾病圖。",
+  "gastric-carcinoid-tumor-classification": "以臨床分型、胃泌素、預後比例為主；壓成圖需另核現行分類，非核心影像辨識。",
+  "gi-contrast-media-adverse-reactions": "對比劑安全／藥理主題，須版本化指引，非疾病辨識。",
+  "gi-infection-location-pattern": "多病原多腸段分布相互重疊，原文同時含腹膜結核；單圖易造成病原定位過度確定。",
+  "gynecologic-thoracic-metastases": "多種婦癌跨胸腔轉移型態，與本次腹部單病圖範圍不符。",
+  "hcc-imaging-diagnosis": "完整 LI-RADS 高危適用族群、主要特徵與閾值有版本相依，不以單圖壓縮整套診斷演算法。",
+  "hcc-tace-collateral": "介入術前側支血管定位，屬技術／血管路徑規劃。",
+  "hepatic-hilum-anatomy": "純肝門三管空間解剖。",
+  "hepatic-ligaments-fetal-remnants": "純韌帶與胚胎殘跡解剖。",
+  "hepatic-lymphatic-drainage": "多路淋巴引流解剖，非單病或常見 DDx。",
+  "hepatic-tumor-blood-supply-embolization": "動門脈交通與栓塞治療機轉，內容具處置依賴，非影像辨識。",
+  "hepatic-vein-variants": "肝靜脈變異與手術引流規劃，屬解剖。",
+  "hepatobiliary-mri-contrast": "多種藥劑與轉運子機轉／序列時相，屬技術而非單病。",
+  "igg4-related-disease": "多器官 IgG4-RD 與多個非 IgG4 頭頸疾病混合，完整圖過廣；適合另以 AIP 等單一器官概念處理。",
+  "endometriosis-extragenital-sites": "原概念同時涵蓋全身與 GI 分布、深部骨盆病灶、腹壁及胸腔表現；需多部位專用構圖且全身／GI 分母不可混用，本輪保留完整概念，不壓縮成單圖。",
+  "hypervascular-liver-tumor-mr": "原概念為多實體、多對比劑與多時相的 MRI 鑑別演算法，含舊 Gd-BOPTA 時序與 washout 絕對化速記；單張會省略慢性肝病適用條件及例外。已有血管瘤、FNH、HCA、肝轉移個別圖，本文保留為完整文字覆核。"
+}

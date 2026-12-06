@@ -1,0 +1,37 @@
+{
+  "id": "charcot-arthropathy-foot",
+  "source_sha256": "733a165af542f13ae20420906da93a6a06b3861e8aaee1ae4eea843a56242a46",
+  "draft": "vault/concept-rewrites/charcot-arthropathy-foot.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "痛少破壞多/DM與rockerbottom重複合併"
+  ],
+  "uncertainties": [
+    "0.1%vs15%及各病因族群分母",
+    "40/20/40為廣義非僅足部",
+    "Eichenholtz0正常意義",
+    "非metaphysis與炎症指數排感染不可絕對"
+  ],
+  "coverage_notes": [
+    "全部病生理與數字 → 前段",
+    "atrophic/hypertrophic全D與部位 → 型態",
+    "足內排序/Lisfranc/潰瘍 → 足弓",
+    "早晚MRI及ghost/OM軟組織/脊椎 → MRI",
+    "全身病因映射與兩分類 → 後段",
+    "全部DDx監測多科治療 → 結尾"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

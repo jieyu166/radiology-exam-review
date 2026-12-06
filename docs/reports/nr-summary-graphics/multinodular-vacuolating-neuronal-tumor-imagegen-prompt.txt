@@ -1,0 +1,10 @@
+Use case: scientific-educational. Create ONE high resolution landscape 16:9 radiology summary infographic. White background, navy headline, teal accents, thin coral/gold/blue borders, readable large Traditional Chinese and English medical terms. ORIGINAL simplified teaching illustrations, not fake patient MRI or ornate anatomy. Prioritize exact medical relationships and legible 4-5 cards. Avoid extra anatomical leader lines, labels or measurements not supplied. Simple schematic local tissue detail is preferable to unsupported detailed brain anatomy. Do not imply a single image diagnoses the condition.
+Title EXACT: MVNT：皮質下泡泡群
+Exact medical text (remove Markdown bullet syntax only):
+- 一叢邊界清楚的 T2 高訊號泡泡。
+- 主要位於皮質下白質，可延伸至覆蓋皮質。
+- 通常不強化。
+- 多為偶然發現，臨床惰性、可多年穩定。
+For a DDx comparison: use comparable side-by-side schematic columns highlighting the explicitly supplied discriminators. Never add missing facts to fill cells. For a single disease: one meaningful focal schematic and the supplied facts. Show every qualifier, no additional percentages, ages, treatment, staging or labels. Distinguish signal schematics from physical tissue appearance. No empty placeholder cards, no duplicated paragraphs, no crowded text.
+Footer EXACT: 示意圖・教學摘要・醫師覆核前草稿
+Small footer: 來源與逐項引用見同名 Markdown 圖稿

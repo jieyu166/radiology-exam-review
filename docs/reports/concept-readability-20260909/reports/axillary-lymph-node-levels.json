@@ -1,0 +1,19 @@
+{
+  "id": "axillary-lymph-node-levels",
+  "source_sha256": "195f98278de357148900997dd42548372226bbeed6565ee97acf34598ea8c0a6",
+  "draft": "vault/concept-rewrites/axillary-lymph-node-levels.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原稿歷史處置、來源推論與絕對描述另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全篇教學式重寫，獨特原文主張保留並分清條件"
+  ]
+}

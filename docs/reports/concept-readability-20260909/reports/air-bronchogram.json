@@ -1,0 +1,50 @@
+{
+  "id": "air-bronchogram",
+  "source_sha256": "f70a4f28e7145fadd73525dbe076587cada908a648966262a8894c4a8150d59f",
+  "draft": "vault/concept-rewrites/air-bronchogram.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "air-bronchogram",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "各步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "原五句與 Summary 病因重複整併；定位、容積與持續病程分別處理，保留全部 DDx 及數字。"
+  ],
+  "uncertainties": [
+    "原稿將「間質增厚」並列為直接「取代肺泡腔空氣」的物質，機轉用語不夠精確；本文保留密度增高背景與原病因範圍，需核對表述。",
+    "原稿「肺出血（切片後約 40%）」未清楚交代分母是出血發生率或 air bronchogram 出現率；low-grade B-cell 占原發肺淋巴瘤 80% 也未展開族群。兩個數字均保留，不能推用為任意 air bronchogram 的診斷機率。",
+    "原題目 2021-155 把透明膜病寫為「SDD」，另題為 HMD，且該題未掛引用；原樣保留題目，縮寫與來源需核對。純肺外病灶「不會」造成此徵象應限定於病灶本身，避免誤作任何共存肺部異常的排除。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

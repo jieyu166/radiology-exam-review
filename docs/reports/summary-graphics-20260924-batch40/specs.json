@@ -1,0 +1,242 @@
+[
+  {
+    "id": "appendix-anatomy",
+    "order": 1,
+    "title": "闌尾：找根部，也看位置變異",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「闌尾：找根部，也看位置變異」. Content and visual specification: Three panels: taeniae coli as three ribbons converging to appendix base, labelled「結腸帶匯聚：找闌尾根部」; simple cecum and retrocecal appendix labelled「盲腸後位常見；位置可變」; abstract supply chain「SMA 系統 → 闌尾動脈」. No percentages, no artery detailed anatomy. Bottom「根部定位與末端走向分開辨識。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "enteric-nervous-system-plexuses",
+    "order": 2,
+    "title": "腸神經叢：記住所在層次",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「腸神經叢：記住所在層次」. Content and visual specification: Flat wall layers from lumen downward: 黏膜, 黏膜下層 (yellow neural dots within layer labeled Meissner), 內環肌, yellow line at interface labeled Auerbach, 外縱肌. Labels「Meissner：黏膜下」「Auerbach：兩肌層之間」. Bottom「位置不同；皆屬 enteric nervous system。」No disease or vagus assertions. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "hepatic-lymphatic-drainage",
+    "order": 3,
+    "title": "肝淋巴：沿門脈與肝靜脈分路",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「肝淋巴：沿門脈與肝靜脈分路」. Content and visual specification: Two abstract flow paths, no realistic anatomy.「門脈周圍路徑 → 肝門淋巴結 → 腹腔淋巴結」and「肝靜脈／IVC 周圍路徑 → 穿越橫膈 → 縱膈淋巴結」. Label「深層引流概念圖」. Bottom「淋巴引流有多條路徑，非單一方向。」No percentages. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "hepatic-hilum-anatomy",
+    "order": 4,
+    "title": "肝門三合體：先分清三條管",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「肝門三合體：先分清三條管」. Content and visual specification: Three cross-section circles arranged bile duct and artery anterior side-by-side, larger portal vein behind. label 前 on top 後 on bottom. Label「膽管」「肝動脈」「門靜脈：位於後方」. Bottom「以走向與 Doppler 確認，勿只靠單張相對位置。」 No rigid bile duct→artery→vein serial depth claim. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "male-urethra-anatomy",
+    "order": 5,
+    "title": "男性尿道：沿主要分段往遠端",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「男性尿道：沿主要分段往遠端」. Content and visual specification: Horizontal schematic tube segments with arrows「攝護腺部 → 膜部 → 球部 → 陰莖部 → 舟狀窩」. Group last three under「海綿體部尿道」. Subtitle「主要分段概念，非比例解剖」. No pars nuda as extra urethral segment. Bottom「先定位分段，再描述狹窄或損傷。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "meninges-anatomy",
+    "order": 6,
+    "title": "腦膜：三層與 CSF 空間",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「腦膜：三層與 CSF 空間」. Content and visual specification: Flat layered anatomy strip: dura thick above, arachnoid thin below, fluid gap lightblue named 蜘蛛膜下腔 CSF, pia thin conforming to undulating brain surface below. Names「硬腦膜 Dura」「蜘蛛膜 Arachnoid」「軟腦膜 Pia」. Bottom「蜘蛛膜下腔位於 arachnoid 與 pia 之間。」No pachymeninges/leptomeninges taxonomy. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "lenticulostriate-arteries",
+    "order": 7,
+    "title": "豆紋動脈：從主幹到穿通枝",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「豆紋動脈：從主幹到穿通枝」. Content and visual specification: Simple two-column topology chart:「ACA／A1 → 內側穿通枝」and「MCA／M1 → 外側豆紋動脈」, ending simple box「基底節等深部構造」. Small branching vessel icons no Willis diagram. Bottom「小穿通枝病變可對應深部梗塞或出血。」No numeric counts or absolute absent collaterals. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "guillain-mollaret-triangle",
+    "order": 8,
+    "title": "Guillain–Mollaret：從路徑看 HOD",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「Guillain–Mollaret：從路徑看 HOD」. Content and visual specification: Two-column relational diagram not real anatomy. Left box「齒狀核」arrow crosses dotted midline to right「紅核」then straight downward right「下橄欖核」. Labels first arrow「上小腦腳：交叉」 second「中央被蓋束：同側」. Below separate card「路徑受損後：下橄欖核可 T2 高訊號、腫大」. Bottom「側別需配合原發病灶位置；示意僅畫主要傳出路徑。」No return tract or time thresholds. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "artery-of-adamkiewicz",
+    "order": 9,
+    "title": "Adamkiewicz：下段脊髓的重要供血",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「Adamkiewicz：下段脊髓的重要供血」. Content and visual specification: Single clean hairpin-shaped vessel merging into vertical anterior spinal artery. Label「Adamkiewicz 動脈」「Hairpin 髮夾轉折」「前脊髓動脈」. Add card「加強下段脊髓供血」 and card「起源側別與節段有變異」. Bottom「術前需依個別血管影像確認。」No fixedlevelpercent. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "pterygopalatine-fossa",
+    "order": 10,
+    "title": "翼腭窩：連通通道速記",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「翼腭窩：連通通道速記」. Content and visual specification: Central PPF hub with exactly four spokes to boxes「下眶裂 → 眼眶」「圓孔 → 中顱窩／V2」「蝶腭孔 → 鼻腔」「翼上頷裂 → 顳下窩」. Simple icons not anatomy. Separate bottom「卵圓孔（V3）不直接連通 PPF。」No vidian route. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "superior-orbital-fissure",
+    "order": 11,
+    "title": "上眶裂：哪些神經血管通過",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「上眶裂：哪些神經血管通過」. Content and visual specification: Central stylized opening SOF with five cards「CN III」「CN IV」「CN V1」「CN VI」「上眼靜脈」. Bottom separate comparison boxes「V2：圓孔」「V3：卵圓孔」. Caption「通道配對示意；非切面解剖。」Noopticnerve inSOF. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "retropharyngeal-space",
+    "order": 12,
+    "title": "咽後區域：分清咽後間隙與危險間隙",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「咽後區域：分清咽後間隙與危險間隙」. Content and visual specification: Simple sagittal horizontal layer cards from anterior to posterior:「咽部」|「True retropharyngeal space」|thin separator「Alar fascia」|「Danger space」|「椎前區域」. downward arrow from Danger space ONLY labeled「可向下延伸至縱膈」. smallcard「咽後間隙：脂肪、淋巴結等」. Bottom「感染／水腫需確認所在間隙與下行範圍。」No vertebral levels. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "masticator-space",
+    "order": 13,
+    "title": "咀嚼肌間隙：肌、骨、V3",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「咀嚼肌間隙：肌、骨、V3」. Content and visual specification: Three cards「肌肉：temporalis、masseter、medial／lateral pterygoid」「骨：下頷骨枝與後部」「神經：V3 與下齒槽神經血管束」 with generic muscle bone nerve icons NO precise face anatomy. Bottom「比對左右；異常時沿 V3 向卵圓孔回查。」No pterygoid boundary claim. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "coracoid-process",
+    "order": 14,
+    "title": "喙突：三條肌肉附著",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「喙突：三條肌肉附著」. Content and visual specification: Central coracoid icon, three abstract relation spokes label「Pectoralis minor」「Coracobrachialis」「Biceps short head」; group lattertwo「共同起於喙突尖端」. First「附著於喙突」. Bottom「附著關係示意，不表示完整肌肉走向。」No detailed skeleton. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "rotator-cuff-interval",
+    "order": 15,
+    "title": "Rotator interval：長頭腱與穩定結構",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「Rotator interval：長頭腱與穩定結構」. Content and visual specification: Center simple blue tendon rope LHBT supported by two schematic sling ribbons CHL and SGHL. Clearly label「肱二頭肌長頭腱 LHBT」「喙肱韌帶 CHL」「上盂肱韌帶 SGHL」. Bottom「滑車結構協助穩定 LHBT；損傷時評估腱不穩。」Caption「關係示意，非完整解剖。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "talus-anatomy",
+    "order": 16,
+    "title": "距骨：軟骨多，供血要留意",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「距骨：軟骨多，供血要留意」. Content and visual specification: Single stylized talus with blue coating covering muchsurface no%numbers. Three iconcards「大量關節軟骨覆蓋」「無肌腱附著」「移位性距骨頸骨折：留意血供與 AVN」. No detailed artery map. Bottom「骨折形態與血供風險一起評估。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "synovial-bursa-communication",
+    "order": 17,
+    "title": "滑囊相通：膝與肩不能一概而論",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「滑囊相通：膝與肩不能一概而論」. Content and visual specification: Two topology panels no joints anatomy. Left「膝關節 ↔ 髕上陷凹」blue connected reservoirs, label「常為正常延伸」. Right「盂肱關節」and「SASD 滑囊」separate reservoirs with barrier labeled「正常不相通」. Bottom「肩部異常相通時評估全層 cuff tear；仍需排除造影陷阱。」No absolute diagnosticclaim. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "subtle-fracture-radiographic-signs",
+    "order": 18,
+    "title": "隱匿骨折：骨折線之外的線索",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「隱匿骨折：骨折線之外的線索」. Content and visual specification: Three simpleschematic cards「皮質階差」show small cortical break;「嵌插緻密帶」show compressed trabeculae band;「脂肪－液平」show yellow above red in closedjointfluidabstractcontainer. Bottom「間接徵象提高懷疑；缺乏徵象不能排除骨折。」No falseexclusiveetiology. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "bone-age-assessment",
+    "order": 19,
+    "title": "骨齡：看骨化與成熟，不只看大小",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「骨齡：看骨化與成熟，不只看大小」. Content and visual specification: Stylized left hand silhouette with symbolic ossification spots not exactcarpaldiagram. Two methodcards「Greulich–Pyle：圖譜比對」「Tanner–Whitehouse：個別骨骼評分」. Bottom「比對骨化中心與骨骺成熟度；族群與方法影響解讀。」No ages or densitymethod. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "carpal-instability",
+    "order": 20,
+    "title": "腕骨不穩：韌帶損傷對應哪一對骨",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「腕骨不穩：韌帶損傷對應哪一對骨」. Content and visual specification: Two purelyabstract sets labeled「Scaphoid 舟狀骨 ↔ Lunate 月狀骨」 broken bridge「Scapholunate ligament」; second「Lunate 月狀骨 ↔ Triquetrum 三角骨」 brokenbridge「Lunotriquetral ligament」. Bottom「受損韌帶不同，分離的骨對不同。」No actual wristgeometry orsurgicalrecommendations. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "dbt-artifact",
+    "order": 21,
+    "title": "DBT 假影：高對比與重建限制",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「DBT 假影：高對比與重建限制」. Content and visual specification: Three abstractpanels「高對比物：相鄰層漣漪」brightmetal dot withghosts across stackedlayers;「視野邊緣：截斷」rectanglecroppedshape;「表淺組織：解析度下降」surfaceedgeblur. Bottom「假影需跨切面核對，勿把重建殘影當病灶。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "mammography-artifact",
+    "order": 22,
+    "title": "乳攝外源假影：先排除皮膚表面物質",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「乳攝外源假影：先排除皮膚表面物質」. Content and visual specification: Two cards「止汗劑／除臭劑：可呈高密度點影」with genericbottle armpiticon dotted patch;「刺青／金屬：也可形成高密度影」withgenericinkmetalicons. Bottom「核對表面位置與檢查準備，避免誤認鈣化。」No percent ormostcommonassertion. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "breast-normal-anatomy",
+    "order": 23,
+    "title": "乳房基本結構：從腺葉到 TDLU",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「乳房基本結構：從腺葉到 TDLU」. Content and visual specification: Clean threelevel zoomdiagram「腺葉 Lobe → 小葉 Lobule → 腺泡 Acini」, finalgrapelikecluster linkedto terminalduct label「TDLU：終末導管與小葉單位」. Smallsidecard「Cooper 韌帶：結構支持」withribbonicon. No counts. Bottom「結構層級與影像組成分開記。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "breast-cancer-molecular-subtypes",
+    "order": 24,
+    "title": "乳癌亞型：分子資訊不能靠外觀取代",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「乳癌亞型：分子資訊不能靠外觀取代」. Content and visual specification: Four equalcards「Luminal A」「Luminal B」「HER2-enriched」「Basal-like」 aroundcenter「分子／病理分類」. UnderluminalA「常見 ER 陽性、低增生」; luminalB「較高增生傾向」; HER2-enriched「與 HER2 路徑相關」; Basal-like「常與 triple-negative 重疊」. Bottom「Basal-like 與 TNBC 不完全等同；外觀良性不能排除惡性。」No prognosticranking orIHCexactequivalence. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "breast-cancer-genetics",
+    "order": 25,
+    "title": "BRCA1 與 BRCA2：染色體位置配對",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「BRCA1 與 BRCA2：染色體位置配對」. Content and visual specification: Two large matching chromosome icons labels「BRCA1 → 17」「BRCA2 → 13」. SmallDNAshieldicon「腫瘤抑制基因」. Bottom「致病變異與遺傳風險相關；位置口訣不等於個人風險估算。」No penetrance riskfiguresorPALB2risk. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "breast-premalignant-lesions",
+    "order": 26,
+    "title": "ADH：影像與取樣各有限制",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「ADH：影像與取樣各有限制」. Content and visual specification: Three panels「微鈣化可為線索」abstractdots;「切片只取部分組織」circlewithsmall sampled wedge;「影像－病理一致性」two documentscompared. Bottom「單靠 MG／US 不能可靠預測 upgrade；留意取樣低估。」No operationorVABefficacy claims. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "vacuum-assisted-breast-biopsy",
+    "order": 27,
+    "title": "真空輔助乳房切片：取樣後仍需核對",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「真空輔助乳房切片：取樣後仍需核對」. Content and visual specification: Three conceptualcards「影像定位 → 組織取樣 → Marker 標記」no needlesprocedure. Highlight bottom「看不到殘餘鈣化 ≠ 已排除殘餘惡性」. Smalltext「後續依病理與影像一致性評估。」No stats, BI-RADS thresholds or fixedtreatment. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "radiology-diagnostic-error-types",
+    "order": 28,
+    "title": "影像診斷錯誤：沒看到，或看錯意思",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「影像診斷錯誤：沒看到，或看錯意思」. Content and visual specification: Two panels sameabstractimagebrightspot:「Perceptual：異常未被偵測」eye lookingaway;「Cognitive：已看到，但解讀錯誤」eye pointsdotthen incorrectlabelicon. Bottom「搜尋與注意力，和知識／偏誤／臨床資訊，需分別檢視。」No rates or blame. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "hrct-lung-technique",
+    "order": 29,
+    "title": "HRCT：解析度與雜訊的取捨",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「HRCT：解析度與雜訊的取捨」. Content and visual specification: Two pairedabstracttextures「Sharp kernel：邊緣清楚、雜訊較高」「Soft kernel：較平滑」. Lower twocards「薄切：看細節」「必要時吐氣相：評估 air trapping」. Bottom「以全吸氣影像為主，技術依臨床問題調整。」Nofixedmillimeters. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "lung-disease-distribution",
+    "order": 30,
+    "title": "肺病分布：上肺與下肺周邊",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「肺病分布：上肺與下肺周邊」. Content and visual specification: Two pairedlung silhouettes, left highlightapices label「上肺為主：sarcoidosis、silicosis、CWP」; right highlightbasalperipheralouterregions label「下肺／周邊：asbestosis、UIP」. Bottom「好發分布是線索，不能單独確診。」Nootherdiseases. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "pulmonary-nodule-classification",
+    "order": 31,
+    "title": "肺結節：Solid 與 Subsolid",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「肺結節：Solid 與 Subsolid」. Content and visual specification: Tree「肺結節」branches「Solid」「Subsolid」 secondbranches「Pure ground-glass」「Part-solid」. Three circles: solidopaqueobscures thinvessel; GGNtranslucentpreservesvessel; partsolidtranslucentregion+opaquecore. Bottom「Subsolid 包含純毛玻璃與部分實質。」No sizecutoffs orfollowup. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "chest-radiographic-signs",
+    "order": 32,
+    "title": "胸片徵象：先問它在回答什麼",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「胸片徵象：先問它在回答什麼」. Content and visual specification: Three separateillustratedcards「Hilum convergence：辨識血管會聚」「Luftsichel：左上葉塌陷線索」「Comet tail：圓形肺不張線索」. Use abstract convergence lines, crescent air icon, curvedtailintooval icon—not real Xrays. Bottom「徵象協助定位與推理；仍需合看完整影像。」 Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "pe-cta-pitfalls",
+    "order": 33,
+    "title": "CTPA：先認對血管，再看缺損",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「CTPA：先認對血管，再看缺損」. Content and visual specification: Three simplecards「肺動脈：常伴支氣管」paired hollow airway andcontrastvessel;「肺靜脈：回流左心房」abstractflowarrow;「假影：混合、動作、部分容積」genericblur/slices. Bottom「低顯影不等於血栓；跨切面確認管腔與顯影品質。」Noacutechronicangles orabsoluteunopacifiedequalsPE. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "cardiac-ct-contrast-injection",
+    "order": 34,
+    "title": "心臟 CT 注射：團注與計時",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「心臟 CT 注射：團注與計時」. Content and visual specification: Three icons panels「對比劑團注」「Saline chaser：推進團注、減少殘留高濃度影」「Bolus tracking／Test bolus：配合掃描時機」. Bottom「用量、流速與計時依體型及掃描條件調整。」No dosage, flowrate, medicationadvice. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "contrast-enhanced-mra",
+    "order": 35,
+    "title": "MRA：對比劑與非對比路徑",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「MRA：對比劑與非對比路徑」. Content and visual specification: Two cards「CE-MRA：對比劑團注與時相」timeframesarterialtovenousillustratedbyabstracttubes;「TOF：流入增強，可不使用對比劑」movingbloodintoimaging slab. Bottom「技術名稱與臨床目的都要確認；不是所有 MRA 都需打藥。」Noclaimalltimeresolvedcontrast. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "xenon-ct-perfusion",
+    "order": 36,
+    "title": "Xenon CT：從吸入示蹤到腦血流",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「Xenon CT：從吸入示蹤到腦血流」. Content and visual specification: Abstractflow「氙氣混合吸入 → 肺部／血流 → 腦部 CT 變化 → CBF 估計」. Usemask lung bloodstream brainheatmapicons clearlyschematic. Bottom「功能性灌注方法示意；不提供吸入濃度或操作方案。」No percentages orreversibletissueclaims. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "mri-vessel-wall-imaging",
+    "order": 37,
+    "title": "Vessel-wall MRI：管腔之外的線索",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「Vessel-wall MRI：管腔之外的線索」. Content and visual specification: Two schematiccrosssectionpanels「偏心管壁增厚：粥狀硬化線索」eccentricwallthickening;「壁內血腫／內膜瓣：剝離線索」separateinset shows wallhematoma andsimpleflap. Bottom「型態有重疊；需合看血管腔、序列與臨床背景。」No aneurysm stabilityorconcentricdiagnosis. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "cranial-nerve-muscle-atrophy",
+    "order": 38,
+    "title": "顱神經去神經：從肌群回查神經",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「顱神經去神經：從肌群回查神經」. Content and visual specification: Three matchingicons「V3 → 咀嚼肌」「XI → SCM／斜方肌」「XII → 舌肌」 no exactanatomy. Lowerphasecards「早期可水腫、T2 高訊號」「慢性可脂肪化與萎縮」. Bottom「依支配分布找病灶；時序不以固定月份一概而論。」Noinevitableprogression. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "spinal-metastasis-pathways",
+    "order": 39,
+    "title": "脊柱轉移：三種擴散路徑",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「脊柱轉移：三種擴散路徑」. Content and visual specification: Three conceptualcards「血行：動脈／椎靜脈叢」vessels→vertebraicon;「CSF：軟腦膜／drop metastasis」fluid→thecalsacicon;「直接侵犯：鄰近病灶延伸」adjacentmassarrow. Bottom「先分骨、硬膜外與軟腦膜位置，再思考路徑。」No percentages or absenceoflymphatics. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  },
+  {
+    "id": "renal-donor-vascular-evaluation",
+    "order": 40,
+    "title": "活體腎捐贈 CTA：把變異先畫清楚",
+    "prompt": "Create one professional Traditional Chinese radiology teaching Summary infographic, 16:9 landscape, opaque white background, navy headings and teal accents, large legible text, generous margins. Use clean conceptual illustrations, not fake patient scans. Do not add clinical claims, citations, invented source names, numerical thresholds or decorative molecular structures. Title exactly「活體腎捐贈 CTA：把變異先畫清楚」. Content and visual specification: Fourequal checklisticoncards「動脈：數目與分支」「靜脈：引流與變異」「腎實質」「集尿系統」. Centerkidneygenericicon, no bloodvesselpreciseanatomy. Bottom「多條動脈增加重建複雜度，不等於自動排除捐贈。」No thresholds or selectionrecommendation. Footer exactly「教學示意圖｜待醫師覆核」. All anatomy schematics must be simplified and accurate; prefer relationship diagrams to uncertain realistic anatomy."
+  }
+]

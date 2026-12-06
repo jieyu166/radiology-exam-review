@@ -1,0 +1,26 @@
+{
+  "id": "renal-trauma-grading",
+  "source_sha256": "92f940316542b4d0730604add7dbbf739faa685d70801a44f3798789bf73574b",
+  "draft": "vault/concept-rewrites/renal-trauma-grading.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [
+    "https://doi.org/10.1097/TA.0000000000002058"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 原簡表保留，但先補上版本差異",
+    "2. 時相是為了分辨血、尿與實質損傷",
+    "3. 高grade與介入需求相關，不等於自動手術",
+    "4. Page kidney與urinoma的原矛盾要看見",
+    "本輪來源與覆核範圍"
+  ]
+}

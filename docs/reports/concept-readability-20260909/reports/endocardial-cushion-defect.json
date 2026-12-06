@@ -1,0 +1,74 @@
+{
+  "id": "endocardial-cushion-defect",
+  "source_sha256": "c766fb13ccbd3c0b15ee89a327dc21855e54f922a7a0a33348d9e12bf1bbdbc4",
+  "draft": "vault/concept-rewrites/endocardial-cushion-defect.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "endocardial-cushion-defect",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀至回顧"
+    },
+    {
+      "original_section": "一句話定義與核心鉤子",
+      "draft_destination": "導讀與第一步"
+    },
+    {
+      "original_section": "型態分型",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "影像判讀骨架（依模態）",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "血流動力學",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "關聯",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "鑑別診斷（DDx）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "判讀重點（陷阱）",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "STATdx 補充（各模態與臨床）",
+      "draft_destination": "第二至四步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "完整保留各型、Rastelli比例及STATdx獨有補充，重大手術時機不在正文當標準答案教學。"
+  ],
+  "uncertainties": [
+    "原STATdx摘要「完全型2–5歲擇期修補、死亡率3%、有MR則提前」涉及重大臨床時機疑義；未重讀章節前不能作預設治療建議，原數字與出處完整保留。",
+    "Partial有無inlet VSD在正文與footnote 1矛盾；單純primum ASD與partial AVSD的分類界線、Rastelli B附著方向、mitral cleft用語及offset單獨確診均需原圖／原文覆核。",
+    "「唐氏症兒童40–50%／44–48%有AVSD」可能混用全部CHD與特定缺損的分母；11肋及雙manubrial中心80%、PH橫膈外翻、MR最準確等也待確認適用情境。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

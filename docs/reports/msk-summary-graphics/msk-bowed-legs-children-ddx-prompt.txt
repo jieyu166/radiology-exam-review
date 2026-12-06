@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: 兒童 O 型腿｜常見 DDx 線索
+Print these exact fact sentences with their qualifiers:
+生理性：常對稱，隨成長逐漸改善
+Blount disease：近端脛骨內側幹骺端 beaking
+Rickets：幹骺端 cupping、fraying、splaying
+整合年齡、對稱性、影像與生化檢查
+Composition: Three clear columns and a fourth bottom caution strip. First two simple symmetric smoothly bowed legs with tiny next-to-next age progression to straighter legs, no numbered age. Second isolated proximal tibia AP with MEDIAL side labeled and a triangular medial metaphyseal beak below growth plate. Third isolated widened metaphysis with cupped concave irregular frayed edge, not fracture or osteophytes. Avoid full pelvis. Show only the exact facts; no treatment thresholds.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

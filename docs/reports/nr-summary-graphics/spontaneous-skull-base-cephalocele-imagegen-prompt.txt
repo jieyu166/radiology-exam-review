@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Spontaneous skull-base cephalocele
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 情境：肥胖、中年女性與IIH相關。
+- 解剖：可有蝶竇外側隱窩氣化與骨壁缺損。
+- 可見：自發性外側蝶骨meningoencephalocele。
+- 伴隨線索：empty sella、optic nerve sheath abnormalities可提示IIH。
+Layout guidance: 外側蝶竇氣化與薄骨壁、腦膜腦膨出示意。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

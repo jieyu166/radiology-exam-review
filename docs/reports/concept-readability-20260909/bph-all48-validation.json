@@ -1,0 +1,15 @@
+{
+  "count": 48,
+  "errors": [],
+  "status_counts": {
+    "needs-source-verification": 37,
+    "needs-physician-review": 11
+  },
+  "preserved_questions": 70,
+  "preserved_images": 18,
+  "preserved_footnotes": 141,
+  "dataviews": 48,
+  "original_hashes_verified": 48,
+  "clinical_approval": false,
+  "source_reverification": false
+}

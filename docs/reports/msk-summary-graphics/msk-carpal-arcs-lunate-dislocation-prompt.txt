@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Lunate vs perilunate dislocation
+Print these exact fact sentences with their qualifiers:
+正常側位：radius、lunate、capitate 對位
+Perilunate：lunate 仍對位 radius，capitate 向背側脫位
+Lunate dislocation：lunate 向掌側翻轉移位
+正位亦須檢視 carpal arcs 與合併骨折
+Composition: Three LARGE side-by-side minimalist lateral alignment diagrams using ONLY radius shaft below, crescent cup lunate in middle, round capitate above. Mark 掌側 LEFT and 背側 RIGHT in each. Normal all centered. Perilunate: lunate centered on radius and cup opens UP, capitate displaced RIGHT/dorsal and no contact. Lunate dislocation: lunate moved LEFT/volar and cup rotated LEFT; capitate descends centered on radius. Fourth fact is bottom full-width caution strip, no complex PA bones needed. Clear leaders to named bones and no other carpal bones. Do not swap volar/dorsal.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

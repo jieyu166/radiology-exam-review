@@ -1,0 +1,162 @@
+[
+  {
+    "id": "chemical-shift-artifact",
+    "image": "vault/summary-graphics/images/batch20-20260914-chemical-shift-artifact-v1.png",
+    "sha256": "5e67b775872645ae31252e293a7b48737d9331b22815ad57c158a740427687dd",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-chemical-shift-artifact-v1.md",
+    "asset": "asset-9eb01606e250e04d",
+    "source_sha256": "5cda01ef897f46ed22b6ca5819610bd1b1c41a3de6154510893c6ee054040fcf"
+  },
+  {
+    "id": "chemical-shift-mri",
+    "image": "vault/summary-graphics/images/batch20-20260914-chemical-shift-mri-v1.png",
+    "sha256": "f14bc6612bff668992577973941d6db9a131ad174a10992da924ad6a6198ed5d",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-chemical-shift-mri-v1.md",
+    "asset": "asset-8966c87c88669caa",
+    "source_sha256": "a90ab166e7d96235826c4535966c94f99dee14c8cdf0c0e70385cd60dc31af35"
+  },
+  {
+    "id": "gre-hemorrhage-detection",
+    "image": "vault/summary-graphics/images/batch20-20260914-gre-hemorrhage-detection-v1.png",
+    "sha256": "0dfbfa4982d4109c0750e70dd510efa80f74803497870f6ae88bbef90b9deeac",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-gre-hemorrhage-detection-v1.md",
+    "asset": "asset-cef9e21f466dbe6a",
+    "source_sha256": "466506d874a0b7da008e4f17c050d15c36cefe5831444fab82cae2138ced46d7"
+  },
+  {
+    "id": "msk-mri-fat-suppression-magic-angle",
+    "image": "vault/summary-graphics/images/batch20-20260914-msk-mri-fat-suppression-magic-angle-v1.png",
+    "sha256": "fdd5396c652632815c5ad37c1c702a4ed82cf2aeb44b2f3ad3ccbb9b7cff6570",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-msk-mri-fat-suppression-magic-angle-v1.md",
+    "asset": "asset-42e38e09a12fa6eb",
+    "source_sha256": "eb8abe3e01554c7e9dc0ffec3b6c80d9e4668c6851dcce77f5d0879d9c9ba74a"
+  },
+  {
+    "id": "bone-lesion-sclerotic-border",
+    "image": "vault/summary-graphics/images/batch20-20260914-bone-lesion-sclerotic-border-v1.png",
+    "sha256": "43834620fa0178278373351e516188f77d905df3c7445cbaa63f72b790315f8a",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-bone-lesion-sclerotic-border-v1.md",
+    "asset": "asset-fc707ae58f9f4184",
+    "source_sha256": "6d74bda6f6c7dfd7a3f39c6d6581971f94be018b0bb51c39e8395fa1ef741f69"
+  },
+  {
+    "id": "ankle-mortise-view",
+    "image": "vault/summary-graphics/images/batch20-20260914-ankle-mortise-view-v1.png",
+    "sha256": "7e247ebc0534bd2c4495f38ebe05d24ea4a5c00ff74c0066d0a9928f15cf1628",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-ankle-mortise-view-v1.md",
+    "asset": "asset-020a47ad7534d84b",
+    "source_sha256": "8a02e8b3710e0aa4fdd32dd78bd120ffce914af3627808f5a5952373f5f9c2d7"
+  },
+  {
+    "id": "atlantodental-interval",
+    "image": "vault/summary-graphics/images/batch20-20260914-atlantodental-interval-v1.png",
+    "sha256": "df463fcfb519fc74a654f8ea922f5a8e185f18aae9b6833fe1e7754c93a2a9a2",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-atlantodental-interval-v1.md",
+    "asset": "asset-fabbd8acb669b632",
+    "source_sha256": "1101286742eda9be1dba1e41747fb0bbe3d03e93f697e48e24e8e63d81915b25"
+  },
+  {
+    "id": "elbow-ossification-centers",
+    "image": "vault/summary-graphics/images/batch20-20260914-elbow-ossification-centers-v1.png",
+    "sha256": "07e84d3f6d1b0d2afbf46d89c81edae0b93900b0735ca2d35428c50f09922a6c",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-elbow-ossification-centers-v1.md",
+    "asset": "asset-2f01e93eafbdd779",
+    "source_sha256": "6de590b4622a5b6887272b6b3682a04a0b52723e03f8330d7ebf8b4fbb3a34f3"
+  },
+  {
+    "id": "fracture-terminology",
+    "image": "vault/summary-graphics/images/batch20-20260914-fracture-terminology-v1.png",
+    "sha256": "8b8f0646861041fc14385b6f4371f8a482f01fdd5e7c85e7a05b40b8001522ff",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-fracture-terminology-v1.md",
+    "asset": "asset-c32813a1bb5d0c46",
+    "source_sha256": "9b6cb9ea1ce9b52e98eba581c9c96f9c90a56cf83e5a55deb0f6e799939ead40"
+  },
+  {
+    "id": "salter-harris",
+    "image": "vault/summary-graphics/images/batch20-20260914-salter-harris-v1.png",
+    "sha256": "bd9133abdf92645beeb7e2c6b539e8d5a86064731bd1f52c3b15a96ccfd5330f",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-salter-harris-v1.md",
+    "asset": "asset-29db7ed51923e1e7",
+    "source_sha256": "12cfc47baa8468a068f3b5dd214255cc1feb7a174f9bd380c47079fe767ebf2d"
+  },
+  {
+    "id": "weber-ankle-fracture-classification",
+    "image": "vault/summary-graphics/images/batch20-20260914-weber-ankle-fracture-classification-v1.png",
+    "sha256": "720d57f2140e19992d8a5923dc137b87d4e39735615ab83fe4fb40e2c68ca3a2",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-weber-ankle-fracture-classification-v1.md",
+    "asset": "asset-4b522900663dec53",
+    "source_sha256": "f4be596f4a4af25727fa9854ffc1c75ef640b743c0a389b935776f968857e30b"
+  },
+  {
+    "id": "rotator-cuff-muscles",
+    "image": "vault/summary-graphics/images/batch20-20260914-rotator-cuff-muscles-v1.png",
+    "sha256": "82f594ae50ce88bb2860005f25825d98aca8bfcdca841b2902eb4cd2e54dd796",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-rotator-cuff-muscles-v1.md",
+    "asset": "asset-702748be4debc219",
+    "source_sha256": "23e6b03aaa0e77fe494b9eae18f6aadeaf39628e9150c95355786b6c623655d9"
+  },
+  {
+    "id": "medial-meniscus-attachment",
+    "image": "vault/summary-graphics/images/batch20-20260914-medial-meniscus-attachment-v1.png",
+    "sha256": "a66e221bdeea9c29b405ec79b8d20ce88534b6184f8f97473c6010c8a12b031b",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-medial-meniscus-attachment-v1.md",
+    "asset": "asset-6b37800993b4ad83",
+    "source_sha256": "36a30aa29804357d85102cf2bda8987dc1153c881389c78bae1f4fae9e6348f3"
+  },
+  {
+    "id": "lateral-ankle-ligaments",
+    "image": "vault/summary-graphics/images/batch20-20260914-lateral-ankle-ligaments-v1.png",
+    "sha256": "ffdc36394487cac8e1efa79eb0128bfe798d2df4c199e63f89c394b1d07459e6",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-lateral-ankle-ligaments-v1.md",
+    "asset": "asset-19925f6b69793081",
+    "source_sha256": "16b836d65b539d02a22e9a2fd25fd86a4c073a84adb9a453cf602c36707a356f"
+  },
+  {
+    "id": "adnexal-tumor-claw-sign",
+    "image": "vault/summary-graphics/images/batch20-20260914-adnexal-tumor-claw-sign-v1.png",
+    "sha256": "ee15d6d3d73f77ade0f77fc111435ca5953056de2b174a50995a77228b22595d",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-adnexal-tumor-claw-sign-v1.md",
+    "asset": "asset-e6658499a7f4f8cc",
+    "source_sha256": "98861e54a2db309a39f671b3aec220bce19fa1dda0fa35ee7f37235db82833b2"
+  },
+  {
+    "id": "bowel-wall-us-gut-signature",
+    "image": "vault/summary-graphics/images/batch20-20260914-bowel-wall-us-gut-signature-v1.png",
+    "sha256": "77747c6d49e9d65cc5fae2af98081a6c9fc8c5f518f9b63a00084cb260c0adda",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-bowel-wall-us-gut-signature-v1.md",
+    "asset": "asset-505626ef4f0fc220",
+    "source_sha256": "57530c7e255c62f141aa982c567191852f9e7afb99fe6cd8891b114431d7a473"
+  },
+  {
+    "id": "true-diverticulum",
+    "image": "vault/summary-graphics/images/batch20-20260914-true-diverticulum-v1.png",
+    "sha256": "02d378bc7ec87b95985ffb2db79763cc60f21e99d9a4a37305e96912eb27bb6a",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-true-diverticulum-v1.md",
+    "asset": "asset-d11e156e2621472f",
+    "source_sha256": "aa51a89182f90bf4932d8c7ebae23a41a41e8fe97db87de3a2f8119984d4bf5f"
+  },
+  {
+    "id": "ureter-stricture-signs",
+    "image": "vault/summary-graphics/images/batch20-20260914-ureter-stricture-signs-v1.png",
+    "sha256": "1a90772fa08b42173b8b114b9fb05a852d1d496716580f5f1431099cbe69b649",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-ureter-stricture-signs-v1.md",
+    "asset": "asset-60365926f2f02c3f",
+    "source_sha256": "f5b824f559a15d97e37d7a69a4095094d2409ee5405af24542912fb0fda06dfa"
+  },
+  {
+    "id": "hair-on-end-skull",
+    "image": "vault/summary-graphics/images/batch20-20260914-hair-on-end-skull-v1.png",
+    "sha256": "8b1038b59f79cf0f8f1be24cb1ce26be62054679ec986581c2d49a72516dc502",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-hair-on-end-skull-v1.md",
+    "asset": "asset-19aa4a7526157a1c",
+    "source_sha256": "20a1b68c73b36a19ed28d154e8a776307a8262252b48cf35fad3e4f02c19a552"
+  },
+  {
+    "id": "normal-myelination-pattern",
+    "image": "vault/summary-graphics/images/batch20-20260914-normal-myelination-pattern-v1.png",
+    "sha256": "b6d4317f7c5c2b9a459f8f63cdae22164994cae3f1fad8137cb645f4f3ec98e9",
+    "brief": "vault/summary-graphics/briefs/batch20-20260914-normal-myelination-pattern-v1.md",
+    "asset": "asset-d1b3e559efbb5c25",
+    "source_sha256": "c9ada2872b7399031fd92b9dc6188f6b8a4fed8ad6e43febbc6b88a23648b83a"
+  }
+]

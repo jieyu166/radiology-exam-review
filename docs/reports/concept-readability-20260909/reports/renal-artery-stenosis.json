@@ -1,0 +1,28 @@
+{
+  "id": "renal-artery-stenosis",
+  "source_sha256": "d530c3a827eccfbd899fef42ac132af42ce7b8e386fddbbf69fa2d92d9657337",
+  "draft": "vault/concept-rewrites/renal-artery-stenosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原數字分母、量測物件、傳統介入門檻與絕對句已標示"
+  ],
+  "new_sources": [
+    "https://professional.heart.org/en/science-news/revascularization-for-renovascular-disease/top-things-to-know"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 病變在哪一段，提示不同病因",
+    "2. 狹窄處加速，與下游上升遲緩分開量",
+    "3. RI不是腎纖維化的病理證明",
+    "4. CTA、MRA及腎圖回答不同問題",
+    "5. 陰性結果之前，先排技術與解剖遺漏",
+    "6. FMD要保留腎外範圍",
+    "本輪來源與覆核範圍"
+  ]
+}

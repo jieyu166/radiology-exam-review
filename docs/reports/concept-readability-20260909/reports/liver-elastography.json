@@ -1,0 +1,100 @@
+{
+  "id": "liver-elastography",
+  "source_sha256": "e4a5b444a901a220cb892e781f9fefd95a65d53d6a75b8d449fca63d405de97b",
+  "draft": "vault/concept-rewrites/liver-elastography.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問量到了什麼，再談纖維化",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問量到了什麼，再談纖維化／方法、單位與 B-mode 分開認",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像／量測判讀骨架",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "四種彈性造影方法與量測單位",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "量測技術要點（確保有效）",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "肝纖維化分期切點（各方法分歧、數值並列）",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Confounders（造成硬度「假性升高」）",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "脾彈性與門脈高壓評估",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波彈性影像常見臨床功能",
+      "destination": "脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別與報告要點",
+      "destination": "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原把 advanced CLD 直接括成肝硬化，並用約 2 m/s 作通用硬化值，需區分臨床分層與組織 F4。原又把「評估脂肪肝程度」列彈性常見功能，需辨認是否其實指附加 attenuation 等測量，而非 stiffness 本身；原血栓偵測非典型用途、主要靠灰階／Doppler 的考點保留。E=3μ 不能保證不同頻率／方法的臨床切點只乘三便互換。部分來源僅摘要、Baveno VI 舊版及各品質／PH 切點尚未本次重新查證。[^6]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 7,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問量到了什麼，再談纖維化／方法、單位與 B-mode 分開認",
+      "方法、單位與 B-mode 分開認；品質先過關，數字才有意義；原切點並列，不能跨表套用；硬不一定全是纖維：先排混雜因素；脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧",
+      "脾硬度與門脈高壓是另一組用途；待核對：硬度、脂肪與切點概念不能混用；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

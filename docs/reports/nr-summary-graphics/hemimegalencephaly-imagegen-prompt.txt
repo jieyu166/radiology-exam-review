@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: Hemimegalencephaly
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- 本質：先天性單側半球錯構瘤樣過度生長。
+- 大小：一側半球部分或全部增大。
+- 皮質：增厚、腦溝異常，可有heterotopia。
+- 腦室：可見同側腦室擴大。
+- 臨床：可有難治性癲癇、發展遲緩、對側偏癱。
+Composition instructions: 一側半球增大，皮質厚與同側腦室擴大的示意。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

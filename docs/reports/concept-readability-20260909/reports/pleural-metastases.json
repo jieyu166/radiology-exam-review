@@ -1,0 +1,68 @@
+{
+  "id": "pleural-metastases",
+  "source_sha256": "2e5d3a5b46764e53eea739516aa924294f4217f3550a2cc4451068a84e653eda",
+  "draft": "vault/concept-rewrites/pleural-metastases.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pleural-metastases",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "惡性形態到原發的路線"
+    },
+    {
+      "original_section": "流行病學與原發排序",
+      "draft_destination": "統計分母與原發排序"
+    },
+    {
+      "original_section": "惡性肋膜增厚徵象（Leung criteria）",
+      "draft_destination": "四形態與敏感度限制"
+    },
+    {
+      "original_section": "惡性肋膜積液",
+      "draft_destination": "MPE形態與處置情境"
+    },
+    {
+      "original_section": "影像模態角色",
+      "draft_destination": "CT、MRI與PET分工"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "結構描述與良性陷阱"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "分布、病理與症狀處理"
+    },
+    {
+      "original_section": "DDx — 與惡性間皮瘤（mesothelioma）鑑別",
+      "draft_destination": "MPM與轉移重疊"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿稱nodularity幾乎可診斷惡性；本稿保留其高特異度方向，但不是病理替代。各效能數字需回到原研究族群。",
+    "原參考[^5]另記重度asbestos暴露終生mesothelioma風險約10%、潛伏35–40年、median survival約12個月；屬2007年來源記錄，需核對適用族群與治療年代，不能當目前個人預測。",
+    "不同原發百分比、MPE比例及早期MPM的MRI效能來自不同分母；本輪未實讀重新合併。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

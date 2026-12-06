@@ -1,0 +1,34 @@
+{
+  "id": "hereditary-multiple-exostoses",
+  "source_sha256": "9e6dc9a498d137ccb9407e3003bc99eefc4ce6bebfe8fbab91af4e728b49a330",
+  "draft": "vault/concept-rewrites/hereditary-multiple-exostoses.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "遺傳/性別/形態及五句臨床整併逐步判讀。"
+  ],
+  "uncertainties": [
+    "女性不完全外顯解釋男1.5倍及診斷≥2+家族/EXT條件待核對。",
+    "惡變3–5%至25%分母年代不明，不能以高端直接泛化。"
+  ],
+  "coverage_notes": [
+    "AD基因1:50000/全部別名/5–12歲/≥2與性別→第一步。",
+    "位置生長方向皮髓連續及sessile→第二步。",
+    "尺短橈彎/橈頭脫位/Madelung/肢長/神經血管脊髓→第三步。",
+    "1.5–2cm與全部惡變警訊/3–5至25→第四步。",
+    "原題note圖引用查詢保留，osteochondroma連原concept。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

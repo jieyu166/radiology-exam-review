@@ -1,0 +1,43 @@
+{
+  "id": "pulmonary-embolism-diagnosis",
+  "source_sha256": "1472e4392762fe507fd038cdd2a9939a47b1ce4b6719357dfe8b76852420023d",
+  "draft": "vault/concept-rewrites/pulmonary-embolism-diagnosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-embolism-diagnosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "CTPA、平片與風險"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "檢查路徑、急慢性及右心"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "驗前機率、分層及治療情境"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原開頭CTPA敏感度／特異度均>90%，正文卻列83–100%敏感度，需核對設備與研究母群。",
+    "原D-dimer排除、腎功能不全／孕期V/Q選擇及2019處置路徑不等於全族群無條件規則；未本輪更新指南。原Dataview查詢中的相對wikilink逐字保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

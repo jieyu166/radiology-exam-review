@@ -1,0 +1,35 @@
+{
+  "id": "intraventricular-tumors",
+  "source_sha256": "656324f784635e8954a6542a10d650ce75ba1f95824c3f8037f06af5ac381b01",
+  "draft": "vault/concept-rewrites/intraventricular-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary與分腦室敘述按位置年齡合併。"
+  ],
+  "uncertainties": [
+    "Papilloma 5–10%退化為carcinoma疑與惡性比例混淆；SEGA 12mm/5mm生長界值待核實。",
+    "所有發生率/分布/ADC研究分母及條件未完整，不能泛化；原來源有摘要閱讀限制。"
+  ],
+  "coverage_notes": [
+    "分類來源、其他三腫瘤→開頭。",
+    "Subependymoma全數字與ependymoma對照→第一步。",
+    "Neurocytoma1982/29歲/比例/附著/訊號/Cho及SEGA界值TSC→第二步。",
+    "CP全分布/性別/症候群/水腦/形態與carcinoma疑義→第三步。",
+    "第三腦室三病與兒童第四腦室延伸15/60及ADC→第四步。",
+    "原圖題目note引用Dataview逐字保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

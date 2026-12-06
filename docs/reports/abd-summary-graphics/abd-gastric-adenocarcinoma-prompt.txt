@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Gastric adenocarcinoma：胃腺癌
+Print EXACTLY these facts, preserve qualifiers:
+胃最常見的惡性腫瘤。
+CT 可見局部胃壁增厚、息肉狀腫塊或潰瘍。
+Linitis plastica：瀰漫浸潤、胃壁僵硬且擴張度下降。
+Linitis plastica 也可見於轉移癌，不能單憑外觀定原發。
+Composition: Four cards with simple conceptual stomach outlines: focal wall thickening, polypoid intraluminal mass, ulcer crater, and thick rigid narrow stomach. This is a single disease overview. Do not add staging or extra diagnostic labels. Do not print this composition instruction.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

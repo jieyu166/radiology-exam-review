@@ -1,0 +1,10 @@
+{
+  "localBuildWarnings": 6791,
+  "status": "success",
+  "run": "https://github.com/jieyu166/radiology-exam-review/actions/runs/36002120542",
+  "liveVisualCheck": true,
+  "commit": "30408ea3d331ef79a24d8049a48ed3c303c1900c",
+  "imageShaMatches": true,
+  "localBuildErrors": 0,
+  "scope": "vault/concepts/abdominal-organ-vertebral-levels.md"
+}

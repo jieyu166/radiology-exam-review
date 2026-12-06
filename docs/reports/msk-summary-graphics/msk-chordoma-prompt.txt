@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Chordoma｜脊索瘤
+Print these exact fact sentences with their qualifiers:
+中軸骨骼病灶：斜坡、脊椎與薦尾骨
+CT：中線溶骨性破壞，可伴軟組織腫塊
+典型 MRI：T2 明顯高訊號，可有低訊號分隔
+T1 多低至中等訊號，強化可不均勻
+Composition: Four precise schematic cards. First a clean axial-skeleton outline with three small location dots labeled 斜坡, 脊椎, 薦尾骨; NOT imply peripheral appendicular sites. Second isolated sacrum with midline lower sacral bone erosion and lobulated soft tissue extension, no other pelvic organs. Third a conceptual lobulated bright mass with thin dark septations labeled T2. Fourth paired conceptual mass icons T1 dark-intermediate and variable heterogeneous enhancement colored, not fake MR scans. No ranking of site frequency, no treatment.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

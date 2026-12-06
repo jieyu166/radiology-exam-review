@@ -1,0 +1,65 @@
+{
+  "id": "perineum-anatomy-imaging",
+  "source_sha256": "23690e59d11a61030ee7829e1955484f504c0b30c08984a74af81efd2c9809f8",
+  "draft": "vault/concept-rewrites/perineum-anatomy-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先圈出會陰邊界，再分病灶在哪個三角",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先圈出會陰邊界，再分病灶在哪個三角／邊界與分區各回答不同問題",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "邊界與分區各回答不同問題；血供連到走行，而非只背動脈名稱；影像依問題選擇；待核對：骨盆底與會陰不能完全混稱；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "影像依問題選擇；待核對：骨盆底與會陰不能完全混稱；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文將 puborectalis、pubococcygeus 直接稱會陰肌肉，需區分骨盆底層次；後界 coccyx/sacrum 的範圍也應核原解剖圖。CT「急性首選」、逆行性尿道攝影「首選」都需限定實際臨床問題與病人條件，不能取代個別檢查選擇。原來源本次未重讀，保留原題答案與限制。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先圈出會陰邊界，再分病灶在哪個三角／邊界與分區各回答不同問題",
+      "邊界與分區各回答不同問題；血供連到走行，而非只背動脈名稱；影像依問題選擇；待核對：骨盆底與會陰不能完全混稱；回顧",
+      "影像依問題選擇；待核對：骨盆底與會陰不能完全混稱；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

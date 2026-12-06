@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: IgA vasculitis：腸道影像
+Print EXACTLY these facts, preserve qualifiers:
+腸道可出現節段性水腫與環周壁增厚。
+結合可觸性紫斑、腹痛、關節或腎臟線索。
+須留意缺血、穿孔、阻塞或腸套疊。
+腸壁增厚並非專一，須與臨床資料整合。
+Composition: One smallbowel tubular segment with clearly thickened edematous wall, one circular cutsection besideit. Four factcards with generic clinicalicons, no full abdomen. No claim diagnostic nor inevitableischemia.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.Do not add any histologic layer labels or brackets. Do not add text other than supplied facts/title/footer.

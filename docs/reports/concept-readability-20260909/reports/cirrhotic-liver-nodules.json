@@ -1,0 +1,79 @@
+{
+  "id": "cirrhotic-liver-nodules",
+  "source_sha256": "4ea6103bc8a6665783583df539ddb4a2fc7fa7a093dd83ea3303bfc7d0e17b09",
+  "draft": "vault/concept-rewrites/cirrhotic-liver-nodules.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "肝硬化出現結節，先問它處在什麼光譜",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "肝硬化出現結節，先問它處在什麼光譜／第一步：先辨認結節，避免把結節狀外觀都當癌",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：先辨認結節，避免把結節狀外觀都當癌；第二步：把原稿的 MR 示意表當成比較框架；第三步：分開血流變化與肝膽期攝取；回顧：把結節判讀放回慢性肝病照護；待核對：原圖缺漏與過度固定的訊號敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "肝硬化結節→HCC 之 MR 訊號進程（含肝膽期 HBP）",
+      "destination": "第一步：先辨認結節，避免把結節狀外觀都當癌；第二步：把原稿的 MR 示意表當成比較框架；第三步：分開血流變化與肝膽期攝取；回顧：把結節判讀放回慢性肝病照護；待核對：原圖缺漏與過度固定的訊號敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第三步：分開血流變化與肝膽期攝取；回顧：把結節判讀放回慢性肝病照護；待核對：原圖缺漏與過度固定的訊號敘述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "2021-247 原 schematic 圖尚未匯入，原題已要求對照 PDF p.215；其早期 HCC 的 T2 訊號與正文表格不同。表內「典型 HCC T1 亮」、「再生結節不增強」及將 HBP 寫成增強／不增強，都需回到原圖、序列與來源核對。[^2]\n\n原稿以 green HCC 的名稱直接判定 HBP 低訊號選項錯誤；所引研究證明有保留 OATP1B3 的等／高訊號 HCC，但名稱與訊號是否可一對一套用仍需核對。本輪亦未查證現行 LI-RADS 適用族群、大小及完整診斷條件。[^2][^3][^4]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [
+    "cirrhotic-liver-nodules"
+  ],
+  "original_reference_links_preserved": [
+    "cirrhotic-liver-nodules"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "肝硬化出現結節，先問它處在什麼光譜／第一步：先辨認結節，避免把結節狀外觀都當癌",
+      "第一步：先辨認結節，避免把結節狀外觀都當癌；第二步：把原稿的 MR 示意表當成比較框架；第三步：分開血流變化與肝膽期攝取；回顧：把結節判讀放回慢性肝病照護；待核對：原圖缺漏與過度固定的訊號敘述",
+      "第三步：分開血流變化與肝膽期攝取；回顧：把結節判讀放回慢性肝病照護；待核對：原圖缺漏與過度固定的訊號敘述"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "gap-score",
+  "source_sha256": "33b41dae241abc732b79c9eb6b5aa33a8d1432631bc298858ac9da50fd84ad8c",
+  "draft": "vault/concept-rewrites/gap-score.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "gap-score",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "技術要點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留所有模型變數、三個一年死亡率、c-index及影像連結，未杜撰點數表。"
+  ],
+  "uncertainties": [
+    "原「缺一不完整」、CT-GAP替代肺功能及stage3後較佳均缺精確模型條款；原GAP為IPF模型，直接泛用所有ILD需驗證。原c-index68–71應核對量尺，不自行改數字。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "contrast-induced-nephropathy-prevention",
+  "source_sha256": "8b32ddb70c90349a8c8e5bc764a2df33e9d71ed9cdceb590be6a89c48a6659f1",
+  "draft": "vault/concept-rewrites/contrast-induced-nephropathy-prevention.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "預防的問題是維持適當血容量，不是先把尿量催多",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "預防的問題是維持適當血容量，不是先把尿量催多／第一步：先判斷誰需要額外預防",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：先判斷誰需要額外預防；第二步：把四種選項的目的分開；第三步：口服與靜脈比较，必須帶著研究條件；待核對：三題不能用同一段簡化答案覆蓋",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "2017-334 原答案 **C**，頁邊紅筆 **A??** 仍屬不確定；2018-210 明確答案 **D，Volume Expansion**，可作比較但不等於已替前題完成醫師裁決。2018-442 原答案是 **None／選項 5**，對應原稿口服與靜脈四項敘述，亦原樣保留。[^1][^2][^3]\n\n正文把 bicarbonate 列作水化選項，2018-210 原題卻與 diuretics、N-acetylcysteine 一起列為非推薦常規手段，需分清替代溶液、獨立預防療法及題目語意。口服「至少同等有效」、固定 6–12／4 小時流程及廣泛高風險定義也需核對研究與現行條件；本輪未重新查證，不能稱為最新共識。[^1][^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "預防的問題是維持適當血容量，不是先把尿量催多／第一步：先判斷誰需要額外預防",
+      "第一步：先判斷誰需要額外預防；第二步：把四種選項的目的分開；第三步：口服與靜脈比较，必須帶著研究條件；待核對：三題不能用同一段簡化答案覆蓋",
+      "第二步：把四種選項的目的分開；第三步：口服與靜脈比较，必須帶著研究條件；待核對：三題不能用同一段簡化答案覆蓋"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "congenital-sensorineural-hearing-loss",
+  "source_sha256": "bbb257d508e5da7ec120651ba5d7707179e50d725cf8af6ba550653dca7fe57d",
+  "draft": "vault/concept-rewrites/congenital-sensorineural-hearing-loss.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "聽損影像先分骨迷路、液體腔與神經",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一步模態／第二步 LVA／第三步耳蝸分型",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二至第五步：LVA、骨迷路、神經、症候群、後天 DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "新生兒與波動聽損開場／基因與頭傷／人工耳蝸限制",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- LVA 的「總腳處 >2 mm」與後文 operculum ≥2 mm 不一致；應核對位置，不任意合併兩套中點門檻。[^1][^3]\n- CHARGE 基因原稿寫 **CDH7**，保留此原字串待核對，未在本次自行替換。[^3]\n- Cochlear hypoplasia 的 <4 mm、<2.5 圈，是原考題概括，不代表已完整定義 I–IV 各型；「MR CNC 骨取代」也需核對模態。[^1][^3]\n- LVA 85%、LVA＋IP-II 40%，以及避免運動、植入效益的建議須保持原來源族群與適應範圍。[^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一步模態／第二步 LVA／第三步耳蝸分型",
+      "第二至第五步：LVA、骨迷路、神經、症候群、後天 DDx",
+      "新生兒與波動聽損開場／基因與頭傷／人工耳蝸限制"
+    ],
+    "clinical_approval": false
+  }
+}

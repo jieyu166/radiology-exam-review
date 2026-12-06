@@ -1,0 +1,37 @@
+{
+  "id": "corpus-callosum-dysgenesis",
+  "source_sha256": "781de5cc751a219f5f97ff065a21d2920724d7eee1ef21188a06107ebb217fdb",
+  "draft": "vault/concept-rewrites/corpus-callosum-dysgenesis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "三面及Probst重複集中",
+    "扁桃體題旨改為徵象歸屬"
+  ],
+  "uncertainties": [
+    "胚胎模型和互參不同",
+    "最常見/孤立僅少數分母",
+    "Aicardi清單是否完整定義",
+    "descended tonsil無關不可推永不共存"
+  ],
+  "coverage_notes": [
+    "三分類五部分AP、6/15週 → 開頭",
+    "所有三面T2/DTI/SP → 第一節",
+    "lipoma/cyst兩型/三連合/全部血管及畸形 → 表",
+    "24週產前、流病與全部症候群治療 → 第三節",
+    "所有DDx → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "dvt-ultrasound",
+  "source_sha256": "51653bd8d82d2ff8e7d6175be68a3db06c9950a916b6983c724cf12fe3c11d15",
+  "draft": "vault/concept-rewrites/dvt-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "dvt-ultrasound",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第一至四步"
+    },
+    {
+      "original_section": "判讀骨架",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "核心技術：壓迫性超音波（compression US, CUS）",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "流程：2-point vs whole-leg vs 完整 CUS",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "急性 vs 慢性（後血栓變化）影像鑑別",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "都卜勒輔助徵象",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "判讀陷阱與 DDx",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "上肢／中央靜脈考量",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "將陰性覆蓋範圍與形態定齡分開，八項DDx／陷阱完整保留。"
+  ],
+  "uncertainties": [
+    "原唯一金準則／能壓扁即正常須限該受檢段及技術品質；3-point不等於完整近端掃描。Footnote 3慢性「纖維化低回音」與正文回音增強不一致，RVO≥3 mm之量測方式待核對。",
+    "急性無側枝／幾乎無color、慢性縮小等是組合傾向，不靠單徵象定齡；重複股靜脈>40%與90日0.57%須保留研究分母。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

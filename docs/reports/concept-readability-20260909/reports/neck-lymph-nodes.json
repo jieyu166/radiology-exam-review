@@ -1,0 +1,80 @@
+{
+  "id": "neck-lymph-nodes",
+  "source_sha256": "4d4768723f9cb61f90fe8867108c593cd4b6a99a95053f7d4f31d78260c69f04",
+  "draft": "vault/concept-rewrites/neck-lymph-nodes.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先描述可疑節點，再精確命名位置",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先描述可疑節點，再精確命名位置／形態比單一大小更有資訊",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "淋巴結轉移判讀",
+      "destination": "形態比單一大小更有資訊；原影像level界線逐個辨認；淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像分區（AJCC/AAO-HNS）",
+      "destination": "形態比單一大小更有資訊；原影像level界線逐個辨認；淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "形態比單一大小更有資訊；原影像level界線逐個辨認；淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "淋巴瘤之頸部淋巴結超音波",
+      "destination": "形態比單一大小更有資訊；原影像level界線逐個辨認；淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "2018-342原官方「A or D?」仍未定：胸骨上凹在VI／VII交界，A措辭有爭議；D用HL回音不均作分類也與來源限制衝突。兩方與原warning原樣保留，未替醫師選定。原所有小囊變／鈣化一概惡性的措辭需感染等完整情境；敏感度優先不等於忽略特異度。IIA／IIB界線需核距離及影像定義完整條件。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 3,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先描述可疑節點，再精確命名位置／形態比單一大小更有資訊",
+      "形態比單一大小更有資訊；原影像level界線逐個辨認；淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧",
+      "淋巴瘤US與轉移位置的不同提示；待核對：原題A或D未定案與特異性用語；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

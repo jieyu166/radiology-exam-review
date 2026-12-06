@@ -1,0 +1,80 @@
+{
+  "id": "ivc-leiomyosarcoma",
+  "source_sha256": "a8466c7f0c46af5757a7719091688fae9eba644fd5035e06af6081e8afac4508",
+  "draft": "vault/concept-rewrites/ivc-leiomyosarcoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "沿 IVC 上下追蹤，先回答腫瘤在哪一段",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "沿 IVC 上下追蹤，先回答腫瘤在哪一段／三段定位連到受影響的回流",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "三段定位連到受影響的回流；腔外腫塊也可能由 IVC 起源；鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "節段定位與生長型態（CT/MRI）",
+      "destination": "三段定位連到受影響的回流；腔外腫塊也可能由 IVC 起源；鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "DDx 與判讀陷阱",
+      "destination": "三段定位連到受影響的回流；腔外腫塊也可能由 IVC 起源；鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原「愈往下愈單純」的記憶句容易淡化下段大腫瘤的嚴重性，不用作風險排序。中段對應 nephrotic syndrome 及上／中／下症候群是原題主張，需按實際回流侵犯理解。唯一引用明列支持三段分類，腔外最常見、人口分布、重建與預後等延伸尚未逐項核全文。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "沿 IVC 上下追蹤，先回答腫瘤在哪一段／三段定位連到受影響的回流",
+      "三段定位連到受影響的回流；腔外腫塊也可能由 IVC 起源；鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧",
+      "鑑別先尋原發灶與連續性；待核對：症候群不是一對一必然關係；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

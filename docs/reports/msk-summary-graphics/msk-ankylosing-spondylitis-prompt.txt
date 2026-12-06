@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Ankylosing spondylitis｜影像線索
+Print these exact fact sentences with their qualifiers:
+薦髂關節：常見雙側 sacroiliitis
+MRI：關節旁骨髓水腫可反映活動性發炎
+脊椎：椎體方形化、邊緣性 syndesmophytes
+晚期骨橋可形成 bamboo spine；留意脊椎骨折
+Composition: Four clean cards: symmetric SI joints highlighted, magnified joint with juxta-articular edema colored on bone side, squared vertebral body with thin marginal vertical syndesmophyte bridging outside disc, bamboo spine small overview and subtle fracture caution icon. Not pseudo MRI.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

@@ -1,0 +1,26 @@
+{
+  "id": "hypervascular-liver-metastases",
+  "source_sha256": "1030cf419aeb0d69bda1c55a5b3408c3da3039b04876466cf733ffd452e2ad8f",
+  "draft": "vault/concept-rewrites/hypervascular-liver-metastases.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [
+    "NCI GIST PDQ Incidence; accessed20260909"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 病灶在哪個時相最容易被看到？",
+    "2. 原發腫瘤名單要保留，家族分類則要正確",
+    "3. 富血管肝病灶也可能不是轉移",
+    "4. 回到 2018-132",
+    "本輪補充來源與範圍"
+  ]
+}

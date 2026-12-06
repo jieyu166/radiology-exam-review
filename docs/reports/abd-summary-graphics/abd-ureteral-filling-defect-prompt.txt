@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Ureteral filling defect：結石、血塊、UTUC
+Layout: Three equal columns with short straight ureter cutaway, no whole renal anatomy. Stone: pale angular solid inside lumen, shown in unenhanced conceptual inset. Clot: dark smooth nonattached piece surrounded by blue urine, dotted arrow suggests possible mobility. UTUC: red enhancing nodule broadly ATTACHED to ureter wall, continuous with wall thickening. Keep illustrations abstract and clean, not grayscale scans. Bottom phase-comparison caution.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 結石：未增強 CT 尋找高密度灶；勿只看排泄期。
+2. 血塊：通常不增強，可被對比尿液包圍；改變姿勢可能移動。
+3. UTUC：可見增強的壁附著軟組織或局部壁增厚。
+4. 表現可能重疊；需對照未增強、增強及排泄期。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

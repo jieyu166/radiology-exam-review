@@ -1,0 +1,23 @@
+{
+  "id": "accessory-breast-tissue",
+  "source_sha256": "f51b237169afdddee1266927654ebd31f33255d11aa2ab92b5317f484821ae3e",
+  "draft": "vault/concept-rewrites/accessory-breast-tissue.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原題目與Dataview",
+    "原footnotes"
+  ],
+  "merged_repetitions": [
+    "重複Summary/臨床重點改為主體與速記"
+  ],
+  "uncertainties": [
+    "見文末原稿精確用語／考題措辭"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "原導讀與Summary重寫",
+    "所有獨特判讀與臨床細節移入循序主體",
+    "原引用摘要中的數字與變異保留",
+    "原題目及選項答案不動"
+  ]
+}

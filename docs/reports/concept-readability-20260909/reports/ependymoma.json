@@ -1,0 +1,34 @@
+{
+  "id": "ependymoma",
+  "source_sha256": "7ebc97f087b06ad70fd441e02a05e7449f54d882bce883d5c595af127c60d910",
+  "draft": "vault/concept-rewrites/ependymoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "可塑延伸與三腫瘤對照集中"
+  ],
+  "uncertainties": [
+    "底頂起源/最常見型態外推",
+    "DWI固定分群限制",
+    "術前後分期時機與早期來源"
+  ],
+  "coverage_notes": [
+    "全部孔道及橋前 → 開頭",
+    "50%所有訊號增強型態 → 第一節",
+    "全部四DDx及brainstemglioma → 第二節",
+    "5歲排序症狀CSF分期治療預後 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

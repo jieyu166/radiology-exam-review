@@ -1,0 +1,604 @@
+{
+  "abdominal-sarcoidosis": {
+    "title": "腹部 Sarcoidosis",
+    "points": [
+      "肝脾腫大：常見表現",
+      "肝脾結節：可呈低密度、T2 低訊號",
+      "淋巴結：肝門、腹主動脈旁、celiac axis",
+      "影像非專一：可類似 lymphoma 或感染"
+    ],
+    "source": "Gezer NS, et al. Abdominal sarcoidosis: cross-sectional imaging findings. Diagnostic and Interventional Radiology 2015. [文章](https://pmc.ncbi.nlm.nih.gov/articles/PMC4463323/)",
+    "layout": "Four cards: standalone liver and spleen icons, conceptual dark nodules in isolated liver and spleen icons, small connected lymph node circles without anatomic positioning, diagnostic uncertainty icon. Not a torso anatomy diagram.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-3e9b7f3b-b3aa-4625-a856-6adf01919fb4.png",
+    "qa": "逐字與示意圖讀回：首版肝門漏字，edit1 已修正；4重點與非專一性均保留。肝脾為獨立圖示，非解剖定位圖。"
+  },
+  "column-of-bertin": {
+    "title": "柏氏柱肥大｜Column of Bertin",
+    "points": [
+      "正常變異：兩腎錐體間的皮質組織增厚",
+      "US：與腎皮質等回音",
+      "Doppler：血流型態與腎實質相似",
+      "CT／MRI：強化與周圍腎實質同步"
+    ],
+    "source": "Mazziotti S, et al. Imaging and Management of Incidental Renal Lesions. BioMed Research International 2017;2017:1854027. [文章](https://pmc.ncbi.nlm.nih.gov/articles/PMC5470004/)",
+    "qualifier": "不沿用原筆記『所有實質腫瘤均推移輪廓』或『MRI 比 CT 敏感』等過度概括；本圖只呈現正常皮質連續性與同步表現。",
+    "layout": "One small simple kidney cross-section: cortex continuous with a thick cortical column extending between two medullary pyramids, smooth outer contour. Other cards use equal-sign conceptual icons rather than simulated scans.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-4aba6c25-2b4e-46b2-b0b1-b56dd8bb9a71.png",
+    "qa": "逐字讀回4點正確；皮質與錐體間組織連續、外輪廓平滑。等號為同步表現概念，非真實US或CT。"
+  },
+  "desmoid-tumor": {
+    "title": "Desmoid tumor｜硬纖維瘤",
+    "points": [
+      "纖維母細胞腫瘤：局部侵犯",
+      "MRI band sign：T1／T2 低訊號膠原帶",
+      "強化程度隨組織成分而變化",
+      "Band sign 非專屬：仍須整合病理"
+    ],
+    "source": "Rosa F, et al. Multimodality imaging features of desmoid tumors: a head-to-toe spectrum. Insights into Imaging 2020. [文章](https://pmc.ncbi.nlm.nih.gov/articles/PMC7520866/)",
+    "qualifier": "未照搬原稿將 APC 體細胞突變概括所有 desmoid；本圖不呈現未在本輪核實的基因比例、穿刺手感及固定診斷效能。",
+    "layout": "Conceptual irregular soft tissue nodule with dark internal collagen bands and thin local extensions, no fake MRI. Do not draw distant metastatic lesions.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-54736657-a59b-4574-94dd-0e655b7d0318.png",
+    "qa": "4點文字正確；低訊號膠原帶、局部侵犯與組織成分差異以概念圖呈現，非真實MRI；保留band sign非專屬。"
+  },
+  "abdominal-organ-vertebral-levels": {
+    "title": "abdominal-organ-vertebral-levels｜暫緩圖像",
+    "hold": "多器官椎體定位解剖表，非單一疾病或常見 DDx；不縮成疾病圖。"
+  },
+  "adnexal-tumor-claw-sign": {
+    "title": "adnexal-tumor-claw-sign｜暫緩圖像",
+    "hold": "跨器官起源判定徵象與技術；需要保留多平面解剖及陷阱，不宜濃縮成單一病圖。"
+  },
+  "adpkd-diagnostic-criteria": {
+    "title": "adpkd-diagnostic-criteria｜暫緩圖像",
+    "hold": "年齡、家族史與不同基因型的診斷／排除門檻交織，屬診斷標準表；保留完整筆記覆核。"
+  },
+  "adrenal-imaging": {
+    "title": "adrenal-imaging｜暫緩圖像",
+    "hold": "多病灶、內分泌表現與技術混合，部分舊比例需覆核；本批另做 adrenal-adenoma 與 ACC，不能宣稱覆蓋全篇。"
+  },
+  "adrenal-incidentaloma-washout": {
+    "title": "adrenal-incidentaloma-washout｜暫緩圖像",
+    "hold": "涉及 incidentaloma 風險分層、washout 技術及處置，單用門檻易誤將 pheochromocytoma 等判為 adenoma；不製作脫離情境的門檻圖。"
+  },
+  "adrenal-lesions": {
+    "title": "adrenal-lesions｜暫緩圖像",
+    "hold": "多疾病綜合與重複影像技術內容，非精簡單一疾病；另有 adenoma／ACC 圖但未覆蓋本篇全部範圍。"
+  },
+  "appendix-anatomy": {
+    "title": "appendix-anatomy｜暫緩圖像",
+    "hold": "闌尾解剖、位置及淋巴引流，非疾病或 DDx。"
+  },
+  "bclc-hcc": {
+    "title": "bclc-hcc｜暫緩圖像",
+    "hold": "分期、肝功能、體能與治療選擇交織；須核對現行完整版本，不適合本次單病影像圖。"
+  },
+  "bladder-cancer-ajcc8-staging": {
+    "title": "bladder-cancer-ajcc8-staging｜暫緩圖像",
+    "hold": "AJCC 分期表需完整保留 T/N/M 層次；非本次影像疾病摘要範圍。"
+  },
+  "bosniak-classification": {
+    "title": "bosniak-classification｜暫緩圖像",
+    "hold": "Bosniak 版本、壁／分隔厚度、結節定義與追蹤交織，不截取少數門檻以免誤分類。"
+  },
+  "bowel-wall-layers": {
+    "title": "bowel-wall-layers｜暫緩圖像",
+    "hold": "正常腸壁解剖層次，非疾病或 DDx。"
+  },
+  "bowel-wall-us-gut-signature": {
+    "title": "bowel-wall-us-gut-signature｜暫緩圖像",
+    "hold": "正常US五層與組織界面技術，非疾病或 DDx。"
+  },
+  "cervical-cancer-staging": {
+    "title": "cervical-cancer-staging｜暫緩圖像",
+    "hold": "癌症分期、多器官侵犯與淋巴結判定，須完整版本覆核；不濃縮成少數影像徵象。"
+  },
+  "ceus-liver-nodule-patterns": {
+    "title": "ceus-liver-nodule-patterns｜暫緩圖像",
+    "hold": "CEUS 多期判讀與 LI-RADS 適用族群交織，原稿概括所有背景需修正；不能只以 washout 做無條件良惡性圖。"
+  },
+  "ceus-microbubble-agents": {
+    "title": "ceus-microbubble-agents｜暫緩圖像",
+    "hold": "藥劑、成分與技術範圍，非單一疾病或 DDx。"
+  },
+  "chemical-shift-artifact": {
+    "title": "chemical-shift-artifact｜暫緩圖像",
+    "hold": "MRI 物理與偽影技術，非疾病或 DDx。"
+  },
+  "chemical-shift-mri": {
+    "title": "chemical-shift-mri｜暫緩圖像",
+    "hold": "MRI 技術與跨器官應用，非疾病或 DDx。"
+  },
+  "cholangiocarcinoma-precursors": {
+    "title": "cholangiocarcinoma-precursors｜暫緩圖像",
+    "hold": "BilIN／IPNB 前驅病變分類與最常見敘述須先釐清；本輪不把未核實優先次序畫入圖。"
+  },
+  "cirrhotic-liver-nodules": {
+    "title": "cirrhotic-liver-nodules｜暫緩圖像",
+    "hold": "再生、異生、早期HCC跨病理連續光譜與多模態分期，資訊量超過本次4–6點圖的安全範圍。"
+  },
+  "colorectal-cancer-screening": {
+    "title": "colorectal-cancer-screening｜暫緩圖像",
+    "hold": "依年代、國家與風險分層的篩檢指南，不是疾病影像摘要。"
+  },
+  "congenital-hydronephrosis": {
+    "title": "congenital-hydronephrosis｜暫緩圖像",
+    "hold": "產前／產後 UTD、UTI、VUR、追蹤與介入條件混合；需完整年齡風險分層，不做簡化處置圖。"
+  },
+  "contrast-enhanced-ultrasound": {
+    "title": "contrast-enhanced-ultrasound｜暫緩圖像",
+    "hold": "對比劑物理、技術與適應症，非疾病／DDx。"
+  },
+  "contrast-induced-aki": {
+    "title": "contrast-induced-aki｜暫緩圖像",
+    "hold": "CA-AKI／CI-AKI 因果、腎功能門檻、給藥及預防處置複雜，須完整指南版本覆核。"
+  },
+  "contrast-media-safety": {
+    "title": "contrast-media-safety｜暫緩圖像",
+    "hold": "孕哺、腎功能、過敏與年代指南混合；少數要點圖易造成不完整用藥建議。"
+  },
+  "ct-urography": {
+    "title": "ct-urography｜暫緩圖像",
+    "hold": "多期掃描與 split-bolus 協定，屬技術而非疾病／DDx。"
+  },
+  "double-contrast-barium-study": {
+    "title": "double-contrast-barium-study｜暫緩圖像",
+    "hold": "雙重對比原理與操作技術，非單一疾病／DDx。"
+  },
+  "acute-mesenteric-ischemia": {
+    "title": "acute-mesenteric-ischemia｜暫緩圖像",
+    "hold": "原筆記將保留強化與可逆、pneumatosis與不可逆過度直接對應，且混合處置；需先醫師重整分型與腸活性判斷，暫不生成可能誤導急症決策的圖。"
+  },
+  "acquired-cystic-kidney-disease": {
+    "title": "ACKD｜後天性囊性腎病",
+    "points": [
+      "背景：CKD／ESRD；透析年數越久越常見",
+      "腎臟正常大小或縮小，出現多發囊腫",
+      "併發症：囊腫出血或感染",
+      "腎臟惡性腫瘤風險增加"
+    ],
+    "source": "NIDDK. [Acquired Cystic Kidney Disease](https://www.niddk.nih.gov/health-information/kidney-disease/acquired-cystic-kidney-disease)，2015年檢閱之官方衛教頁。",
+    "access": "官方網頁定義、PKD比較與併發症段落全文",
+    "qualifier": "囊腫與原有CKD相關，不能把透析說成直接病因；不呈現族群固定百分比或篩檢處方。",
+    "layout": "Four simple cards, two small kidneys containing fluid cysts, a timeline icon, small hemorrhage/infection icons, an alert for solid nodule. Do not make the kidneys enlarged like ADPKD.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-84dbf779-c9d1-4681-b773-49ebb2735cec.png",
+    "qa": "4點讀回正確，保留正常大小或縮小、年數相關而非透析致病；囊腫與實質結節以概念圖區分。"
+  },
+  "acute-appendicitis-imaging": {
+    "title": "急性闌尾炎｜Acute appendicitis",
+    "points": [
+      "從盲腸延伸的盲端管狀結構",
+      "US：腫脹、難以壓扁",
+      "CT：壁增厚與周圍脂肪發炎",
+      "結合臨床；單一徵象不足以確診"
+    ],
+    "source": "[Imaging As An Aid To The Diagnosis Of Acute Appendicitis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4170352/)，文章公開索引之 US 與 CT 段落。",
+    "layout": "Simple separate blind-ending tubular appendix extending from a short cecum; swollen wall and pink surrounding fat. No whole abdomen, no diameter measurements, no fake scans.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-3e9f7e40-4ffe-41d3-8217-fdf26be59a13.png",
+    "qa": "4點文字與盲端闌尾概念正確；無口徑數值，壓迫圖沒有把闌尾畫成扁平。"
+  },
+  "acute-cholecystitis": {
+    "title": "急性膽囊炎｜結石性 vs 無結石性",
+    "points": [
+      "Calculous：膽囊結石合併發炎徵象",
+      "Acalculous：無結石，常見於重症背景",
+      "共同線索：膽囊擴張、壁增厚、周圍液體",
+      "壁增厚非專一；須結合臨床"
+    ],
+    "source": "[Accuracy of ultrasonography in the diagnosis of acute calculous cholecystitis: review of the literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC3711721/)；[What imaging modalities should be considered in suspected acute acalculous cholecystitis?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12630445/)；[Recent advances in management of acalculous cholecystitis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6194724/)。",
+    "reason": "與 [[concepts/acalculous-cholecystitis]] 合併兩類比較；只畫辨識線索，非診斷或處置流程。",
+    "layout": "Two columns with standalone gallbladders: left contains clearly visible stones, right contains NO stones and a small ICU monitor icon. Both thick walls and a little outside fluid. Shared two bottom lines; do not imply that stone absence rules out cholecystitis.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-dc94fb77-285c-4be8-8edc-50ccc07db001.png",
+    "qa": "左右膽囊有／無結石清楚，重症背景與共有3徵象、壁增厚非專一均讀回正確。沒有處置指示。"
+  },
+  "acalculous-cholecystitis": {
+    "title": "無結石性膽囊炎｜共用比較圖",
+    "shared": "acute-cholecystitis",
+    "reason": "與急性結石性膽囊炎共用圖，突顯有無結石、重症背景及共同非專一徵象。"
+  },
+  "acute-hepatitis-us": {
+    "title": "急性肝炎｜US 線索",
+    "points": [
+      "肝臟可腫大",
+      "Starry sky：低回音背景中門脈壁明亮",
+      "可伴膽囊壁水腫增厚",
+      "US 徵象非專一；須結合臨床與血清檢驗"
+    ],
+    "source": "Arooj S, et al. [An acute viral hepatitis epidemic: does ultrasound help the pediatrician?](https://pmc.ncbi.nlm.nih.gov/articles/PMC7944630/). BMC Research Notes 2021;14. DOI 10.1186/s13104-021-05510-1。",
+    "qualifier": "該研究主要為兒童 HAV／HEV，不將其效能泛化至所有肝炎；未沿用原筆記互相矛盾的敏感度敘述。",
+    "layout": "Liver icon and a separate schematic dark field with branching bright portal tract walls, never a fake ultrasound image. Gallbladder edema shown without stones. Avoid claiming starry sky is diagnostic.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-6ec5ab31-209f-4ae5-a607-44a810126aa4.png",
+    "qa": "4點文字讀回；starry sky明亮分枝為概念圖非US，膽囊水腫與非專一性保留。"
+  },
+  "acute-pyelonephritis": {
+    "title": "急性腎盂腎炎｜CT 線索",
+    "points": [
+      "腎臟可腫大，腎周脂肪發炎",
+      "CECT：楔形低強化區",
+      "Striated nephrogram：條紋狀強化",
+      "影像需結合感染症狀與檢驗"
+    ],
+    "source": "[Role of CT in Pyelonephritis: A Comprehensive Pictorial Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12374602/)；[CT and MRI in Urinary Tract Infections: A Spectrum of Different Imaging Findings](https://pmc.ncbi.nlm.nih.gov/articles/PMC7824127/)。",
+    "qualifier": "楔形低強化與條紋 nephrogram 均非單一病因專屬；另可對照 [[concepts/renal-infarction]]。不標註特定期相或將徵象當成必有。",
+    "layout": "Conceptual kidney cross sections: one pale wedge with broad cortical base and tip toward renal sinus; one with alternating radial pale bands. Explicitly schematic, no CT texture; no invented peripheral rim sign.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-4e353c74-3cd8-48f2-a0cf-97e924a9e275.png",
+    "qa": "楔形低強化方向、條紋狀強化與腎周發炎圖示讀回，4點文字正確；不新增cortical rim sign。"
+  },
+  "adenomyosis-mri": {
+    "title": "子宮肌腺症｜Adenomyosis",
+    "points": [
+      "Junctional zone：增厚、邊界不清",
+      "T2：低訊號區夾雜高訊號小點",
+      "出血灶：可呈 T1 高訊號",
+      "暫時性子宮收縮可模仿局部病灶"
+    ],
+    "source": "Agostinho L, et al. [MRI for adenomyosis: a pictorial review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5707223/). Insights into Imaging 2017;8:549–556. DOI 10.1007/s13244-017-0576-z。",
+    "qualifier": "不將junctional zone厚度視為單一確診條件；保留局部收縮陷阱。",
+    "layout": "Use a simple uterus cross-section with dark thick inner myometrial zone outside central endometrial cavity, scattered tiny bright gland foci. No fake MRI, no measurements, no arrows into bladder or cervix.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-c25739df-5125-495f-8930-dd99c1aa9395.png",
+    "qa": "4點讀回，JZ位於內膜腔之外且內膜腔保留；小高訊號灶及收縮陷阱均正確，無厚度量測。"
+  },
+  "adpkd-complications": {
+    "title": "ADPKD｜囊腫出血 vs 感染",
+    "points": [
+      "出血：囊腫可呈 T1 高訊號",
+      "感染：壁增厚、強化與周圍發炎",
+      "DWI 高訊號並非感染專屬",
+      "影像可能重疊；結合發燒與檢驗"
+    ],
+    "source": "ACR. [Appropriateness Criteria: Autosomal Dominant Polycystic Kidney Disease](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=359)，2026版公開索引之囊腫感染與出血段落。",
+    "access": "官方PDF之公開搜尋索引擷取段落，未下載或逐頁閱讀PDF",
+    "layout": "Two columns, enlarged cystic kidney concept icons. Left cyst has dark red hemorrhage; right has thick wall and surrounding inflammatory halo. Bottom text stresses overlap. No false MRI images or fixed ADC threshold.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-f2d2984c-403b-411d-8484-829b1ed1732d.png",
+    "qa": "出血／感染左右比較與4點文字正確；DWI非專屬與影像重疊警示清楚，不以單徵象確診。"
+  },
+  "adrenal-adenoma": {
+    "title": "Adrenal adenoma｜腎上腺腺瘤",
+    "points": [
+      "Lipid-rich：細胞內脂肪為辨識重點",
+      "未顯影 CT：均質、≤10 HU 支持腺瘤",
+      "Opposed-phase：可見訊號下降",
+      "Lipid-poor 可不降訊號；須整合判讀"
+    ],
+    "source": "[Adrenal imaging for adenoma characterization: imaging features, diagnostic accuracies and differential diagnoses](https://pmc.ncbi.nlm.nih.gov/articles/PMC5258164/)；[Washed up: the end of an era for adrenal incidentaloma CT](https://pmc.ncbi.nlm.nih.gov/articles/PMC12204974/)。",
+    "qualifier": "≤10 HU需套用均質病灶及臨床背景，不把washout當成專一確診，也不以2025作者提議冒充所有指南已改版。",
+    "layout": "Adrenal nodule icon, intracellular tiny fat droplets, a plain CT scanner icon with ≤10 HU, two identical conceptual circles labeled In-phase and Opposed-phase only if those labels fit: the latter darker. No actual scans.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-1d9d3e1d-bdd2-494c-a063-6074723f3ccf.png",
+    "qa": "均質≤10 HU與opposed-phase下降正確；圖示非真實影像。版面將lipid-rich文字重複於器官／細胞兩格，屬排版冗餘，不新增醫療內容；仍待醫師覆核。"
+  },
+  "adrenocortical-carcinoma": {
+    "title": "ACC｜腎上腺皮質癌",
+    "points": [
+      "大型、異質性腎上腺腫塊",
+      "內部可有壞死與不均強化",
+      "可侵犯腎靜脈與 IVC",
+      "可有荷爾蒙分泌；須結合生化"
+    ],
+    "source": "[Adrenocortical Carcinoma with Inferior Vena Cava Thrombus on 18F-FDG-PET-Computed Tomography](https://pmc.ncbi.nlm.nih.gov/articles/PMC6958943/)，原始病例及討論段落。",
+    "qualifier": "保留「可」；單一病例不轉成固定盛行率或影像診斷效能。",
+    "layout": "Four conceptual cards. Isolated heterogeneous adrenal mass with pale necrosis; a generic blue tube with intraluminal extension; laboratory icon. Avoid full torso vascular anatomy and do not put tumor inside renal collecting system.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-94213393-bcde-4e19-a994-9bab9ff2f0c1.png",
+    "qa": "4點讀回；異質腫塊在腎上方、靜脈內延伸以獨立血管圖示，保留可侵犯與可分泌用詞。"
+  },
+  "adult-intussusception": {
+    "title": "成人腸套疊｜Adult intussusception",
+    "points": [
+      "Bowel-within-bowel：腸管套入腸管",
+      "CT 可呈 target 或 sausage 外觀",
+      "找 lead point，並評估阻塞與缺血",
+      "短暫、無阻塞的腸套疊也可能被偶然發現"
+    ],
+    "source": "[Intussusception in Adults: The Role of MDCT in the Identification of the Site and Cause of Obstruction](https://pmc.ncbi.nlm.nih.gov/articles/PMC4706914/)；[Adult intussusception: A case series and review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5437388/)。",
+    "qualifier": "不將成人CT偶見短暫腸套疊與手術族群混為一談；不提供一律手術結論。",
+    "layout": "Simple telescoping bowel diagram, transverse concentric bowel-within-bowel rings, small optional lead point highlighted without cancer label, and clock icon for transient. No full bowel anatomy.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-a9dacae3-dc48-498a-8145-2386bb1c8b12.png",
+    "qa": "首版多出空白第五格，edit1已去除；4點、target／sausage與套疊示意正確，保留短暫偶見限定。"
+  },
+  "androgen-insensitivity-syndrome": {
+    "title": "完全型 AIS｜影像與臨床線索",
+    "points": [
+      "CAIS：46,XY，對 androgen 無反應",
+      "外生殖器通常呈女性表型",
+      "子宮缺如或僅有殘存 Müllerian 結構",
+      "睪丸可位於腹內、腹股溝或陰唇"
+    ],
+    "source": "Gottlieb B, Trifiro MA. [Androgen Insensitivity Syndrome, GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1429/?report=reader)；[Androgen insensitivity syndrome: a review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10118986/)。",
+    "qualifier": "本圖明確限於完全型CAIS，不能泛化PAIS；使用中性現代用語，子宮結構保留罕見殘存限定。",
+    "layout": "Only dignified nonsexual medical conceptual icons: chromosome 46,XY, receptor with blocked response, neutral person silhouette, reproductive-organ checklist and paired testis symbols separate from body. Do not draw external genitalia or a uterus as present.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-5ef7b35f-f272-4897-ac6d-d00d06faba6f.png",
+    "qa": "首版自行將AR畫成膜上受體，edit1移除為抽象無反應圖示；CAIS限定、46XY、Mullerian殘存及睪丸位置文字正確。"
+  },
+  "anomalous-pancreatobiliary-duct-union": {
+    "title": "胰膽管異常匯合｜PBM",
+    "points": [
+      "胰管與膽管在十二指腸壁外匯合",
+      "Oddi 括約肌無法有效控制匯合處",
+      "可出現胰液與膽汁逆流",
+      "可合併膽管囊腫；膽道癌風險增加"
+    ],
+    "source": "[Endoscopic diagnosis of pancreaticobiliary maljunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC3024475/)；[Reflux-Associated Cholecystopathy: Analysis of 76 Gallbladders](https://pmc.ncbi.nlm.nih.gov/articles/PMC8722026/)。",
+    "layout": "Very simple abstract Y-shaped two ducts joining ABOVE a clearly separate shaded band representing duodenal wall; junction outside wall. Use bidirectional reflux arrows in branches. Avoid complex realistic pancreas anatomy. No lengths or thresholds.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-d6dfb33d-be85-4680-8292-aa3b0c6ac803.png",
+    "qa": "讀回確認四項文字正確，胰膽管 Y 型匯合位於十二指腸壁外，以概念示意呈現；Oddi 控制、逆流與癌症風險均保留限定，未新增量測。"
+  },
+  "autoimmune-pancreatitis": {
+    "title": "Autoimmune pancreatitis｜典型影像",
+    "points": [
+      "胰臟可呈 sausage-like 腫大",
+      "Capsule-like rim：周邊包膜樣低訊號",
+      "延遲期強化是重要線索",
+      "典型徵象不一定齊全；須整合其他證據"
+    ],
+    "source": "[Autoimmune pancreatitis in the context of IgG4-related disease: Review of imaging findings](https://pmc.ncbi.nlm.nih.gov/articles/PMC4223252/)；[Autoimmune pancreatitis: A review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4205450/)。",
+    "qualifier": "未使用原稿將PSC與IgG4-related sclerosing cholangitis混同的敘述；rim敏感度有限，不聲稱必要條件。",
+    "layout": "Standalone smoothly swollen pancreas icon with thin dark external rim, two conceptual time-phase panels showing more even later color enhancement. No sausages or food metaphor, no steroid prescription.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-91177aae-749b-49cc-8a4b-5c6821768f3e.png",
+    "qa": "讀回 sausage-like、包膜樣低訊號及延遲強化正確；四點保留徵象不一定齊全與證據整合，未新增硬化性膽管炎分型或治療。"
+  },
+  "biliary-atresia": {
+    "title": "Biliary atresia｜US 辨識重點",
+    "points": [
+      "嬰兒膽汁鬱積：需考慮膽道閉鎖",
+      "Triangular cord：門脈前方高回音纖維組織",
+      "膽囊可偏小、形態不規則或不可見",
+      "正常膽囊或缺乏典型徵象不能排除"
+    ],
+    "source": "[Diagnostic Imaging of Biliary Atresia](https://pmc.ncbi.nlm.nih.gov/articles/PMC9574267/)；[Ultrasound findings in paediatric cholestasis: how to image the patient and what to look for](https://pmc.ncbi.nlm.nih.gov/articles/PMC7010886/)。",
+    "layout": "Four conceptual cards, infant icon, a blue portal-vein circle with a bright fibrous triangular patch placed anteriorly above it in an abstract schema, irregular small gallbladder icon, caution icon. NO real ultrasound or numeric thickness.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-57f1095a-27fc-4cc9-9e60-829f7ec3bb89.png",
+    "qa": "讀回 infant cholestasis、門脈前方纖維、膽囊異常及不能排除限定正確；纖維位於藍色門脈概念圓前上方，無錯誤量測線。"
+  },
+  "biliary-hamartoma": {
+    "title": "Biliary hamartomas｜von Meyenburg complexes",
+    "points": [
+      "肝內散在多發微小囊性病灶",
+      "CT：低密度，通常無明顯強化",
+      "MRI：T1 低、T2 高訊號",
+      "US 可見 comet-tail；膽管通常正常"
+    ],
+    "source": "[Imaging findings of biliary hamartomas](https://pmc.ncbi.nlm.nih.gov/articles/PMC4320340/). World Journal of Gastroenterology 2005；6例影像系列。",
+    "qualifier": "以6例系列及討論支持典型外觀，未將小樣本寫成固定效能；不以影像單獨保證診斷。",
+    "layout": "Standalone liver with many tiny scattered cyst dots. Conceptual dark/light circles for T1/T2 and small comet-tail glyph, no star-shaped calcifications, no fake CT or MRCP.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-b3950d76-44f5-417c-bf0f-3416c5850deb.png",
+    "qa": "初版 CT/T1 點狀病灶偏亮，edit1 修正為暗點；T2 亮點、US comet-tail 及通常正常膽管讀回正確。"
+  },
+  "budd-chiari-syndrome": {
+    "title": "Budd–Chiari syndrome｜肝靜脈流出阻塞",
+    "points": [
+      "直接線索：肝靜脈／IVC 阻塞或異常血流",
+      "肝實質可呈不均勻強化",
+      "尾狀葉可肥大，並伴腹水",
+      "慢性病程可形成肝內側枝"
+    ],
+    "source": "[Budd-Chiari Syndrome Imaging Diagnosis: State of the Art and Future Perspectives](https://pmc.ncbi.nlm.nih.gov/articles/PMC10341099/)；[Imaging and interventions in Budd-Chiari syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC3158894/)。",
+    "qualifier": "肝實質變化／尾狀葉肥大／腹水均非專一。定義排除心臟／心包疾病，見來源；圖僅呈現辨識線索。",
+    "layout": "Liver icon with hepatic venous outlet blocked above liver, do not block the portal vein entering inferiorly. Other cards: patchy color liver, standalone posterior liver schematic only if caudate location is reliable otherwise use text with simple organ icon, branching venous collaterals.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-4559460e-7511-4050-ae95-7dd0d47658f4.png",
+    "qa": "初版尾狀葉標色不可靠，edit1 移除局部分葉與簡化側枝流出；讀回肝靜脈/IVC 阻塞、不均勻強化、腹水及慢性側枝四點正確。"
+  },
+  "calcified-liver-metastases": {
+    "title": "鈣化肝轉移｜Calcified liver metastases",
+    "points": [
+      "常見來源：colorectal primary",
+      "Mucinous adenocarcinoma 可出現鈣化",
+      "CT 比 MRI 更易顯示鈣化",
+      "治療後也可出現；鈣化不等於腫瘤消失"
+    ],
+    "source": "[Malignant abdominal rocks: where do they come from?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3864229/)；[Liver metastases: The role of magnetic resonance imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC10600959/)。",
+    "layout": "Liver icon containing soft-tissue nodules with tiny white calcium specks, colon icon, CT scanner icon, before/after conceptual nodule retaining viable soft tissue despite calcium. No fake radiologic images or declaring cure.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-9e22683e-5437-4b7e-a4ec-a823928ad438.png",
+    "qa": "讀回 CRC、mucinous、CT 顯示鈣化及治療後不等於腫瘤消失四點正確；白色鈣化與保留腫瘤細胞概念一致。"
+  },
+  "candida-esophagitis": {
+    "title": "Candida esophagitis｜食道念珠菌感染",
+    "points": [
+      "背景：免疫抑制或食道滯留",
+      "症狀可有吞嚥疼痛",
+      "雙重對比：縱向排列的 plaque-like 缺損",
+      "嚴重時融合成 shaggy 外觀"
+    ],
+    "source": "[Dots, lines, contours, and ends: An image-based review of esophageal pathology](https://pmc.ncbi.nlm.nih.gov/articles/PMC8187835/)；[The Spectrum of Benign Esophageal Lesions: Imaging Findings](https://pmc.ncbi.nlm.nih.gov/articles/PMC2713885/)。",
+    "qualifier": "圖呈現鋇劑經典徵象，並非主張鋇劑優於內視鏡或能單獨確診；不使用過時的固定敏感度。",
+    "layout": "Simple longitudinal esophagus tube, discrete raised plaques along length then confluent ragged lining. Do not simulate endoscopy or barium radiographs; no drug treatment.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-90c79121-4c86-4d9f-aa51-1ed2b0f33b5b.png",
+    "qa": "讀回四項文案正確，縱向 plaque 與融合 shaggy 概念一致；第五欄僅食道全貌示意，未新增臨床主張。"
+  },
+  "cross-fused-renal-ectopia": {
+    "title": "Crossed fused renal ectopia｜交叉融合異位腎",
+    "points": [
+      "兩腎融合並位於同一側",
+      "異位腎的輸尿管通常跨過中線",
+      "回到原側膀胱入口引流",
+      "不同於 horseshoe kidney；須辨認各自集尿系統"
+    ],
+    "source": "[Crossed fused renal ectopia: case report and review of the literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC5698184/)；[Imaging of renal pseudotumors in children: a comprehensive review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12394270/)。",
+    "qualifier": "保留「通常」以容納罕見單輸尿管變異；不呈現六型排序或盛行率。",
+    "layout": "Frontal conceptual urinary tract: two kidney moieties fused vertically on viewer left of dashed central midline. Two independent ureters: one stays viewer left to left bladder corner, second crosses dashed midline to viewer right bladder corner. One bladder centered below. No kidney on viewer right; avoid left/right labels.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-1f302b90-2c6c-43ab-9b80-0a31e2f4f176.png",
+    "qa": "讀回兩腎位於同側且融合、兩集尿系統分開，各自膀胱入口；示意為上位交叉腎輸尿管跨中線，非宣稱最常見分型，通常限定保留。"
+  },
+  "congenital-adrenal-hyperplasia": {
+    "title": "CAH｜先天性腎上腺增生",
+    "points": [
+      "皮質類固醇合成酵素缺乏",
+      "US：腎上腺可瀰漫或結節性增大",
+      "Cerebriform：皮質呈腦回狀皺褶",
+      "皮髓質分化可保留；正常大小不能排除"
+    ],
+    "source": "[Ultrasound of the adrenal gland in children](https://pmc.ncbi.nlm.nih.gov/articles/PMC7844468/)；[Imaging of disorder of sex development](https://pmc.ncbi.nlm.nih.gov/articles/PMC6078506/)。",
+    "qualifier": "不沿用原稿的高固定效能／腫瘤盛行率；保留正常腎上腺不能排除CAH。",
+    "layout": "Standalone enlarged adrenal gland with lobulated cerebriform surface and preserved contrasting central medulla; small kidneys only as scale-free icons. Do not draw literal brains in adrenal location, no genital illustrations.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-4fb06369-7d93-4b5c-83be-c4ba6cc12328.png",
+    "qa": "edit1 移除放大腎上腺下兩腎的位置/比例暗示，酵素改齒輪圖示；讀回四點正確，皮髓分化與 cerebriform 為彩色示意非 US 訊號。"
+  },
+  "diverticulitis-vs-colon-cancer": {
+    "title": "憩室炎 vs 大腸癌｜CT 鑑別線索",
+    "points": [
+      "憩室炎：受累節段內可見發炎憩室",
+      "大腸癌：偏心增厚、突兀 shoulder 邊緣",
+      "區域淋巴結較支持腫瘤",
+      "兩者可重疊：壁增厚、周圍發炎皆可見"
+    ],
+    "source": "[What radiologists should know about tomographic evaluation of acute diverticulitis of the colon](https://pmc.ncbi.nlm.nih.gov/articles/PMC5397004/)；[Imaging findings of right colon diverticulitis that mimics colon cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC2740321/)。",
+    "qualifier": "均為傾向性線索；原稿halo sign非專一，本圖未把它當排癌依據。",
+    "layout": "Two columns of short colon segments. Left an inflamed outward diverticulum with surrounding pink fat. Right asymmetric intraluminal mass with abrupt shoulder and adjacent lymph-node circles. Shared warning at bottom. No realistic CT or diagnostic percentages.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-3850f042-d0e0-4f36-8a8b-819a23761b32.png",
+    "qa": "edit1 移除重複漏字條目；讀回發炎憩室、偏心腫瘤肩狀邊緣、淋巴結傾向及兩者重疊限定完整。"
+  },
+  "colon-volvulus": {
+    "title": "Colonic volvulus｜乙狀結腸 vs 盲腸",
+    "points": [
+      "Sigmoid：明顯擴張的閉鎖腸圈",
+      "Cecal：扭轉後盲腸可移至上腹／左上腹",
+      "共同徵象：whirl 與 bird-beak",
+      "須評估腸壁強化與穿孔徵象"
+    ],
+    "source": "[Acute Colonic Pseudo-obstruction and Volvulus: Pathophysiology, Evaluation, and Treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC8292003/)；[Diagnosis of colonic volvulus: findings on multidetector CT with three-dimensional reconstructions](https://pmc.ncbi.nlm.nih.gov/articles/PMC3473716/)。",
+    "qualifier": "「可」移位只描述常見loop torsion型，不聲稱所有cecal volvulus均在左上腹；不提供內視鏡／手術決策。",
+    "layout": "Two isolated conceptual colon loops without whole-body location: elongated sigmoid loop twisted at base, rounder distended cecum twisted at base. Separate whirl spiral and tapering beak diagrams. No mirrored full torso anatomy or fake CT.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-0ca463eb-7f3b-4b91-9eed-94a87a22300e.png",
+    "qa": "讀回乙狀結腸閉鎖腸圈、盲腸可移位、whirl/bird-beak 及腸壁/穿孔四點正確；使用獨立腸圈而非全腹部定位，不將盲腸移位寫成必然。"
+  },
+  "bladder-injury-ct-cystography": {
+    "title": "膀胱破裂｜腹膜內 vs 腹膜外",
+    "points": [
+      "Intraperitoneal：外滲對比劑可包繞腸圈",
+      "Extraperitoneal：外滲主要在膀胱周圍",
+      "兩種型態可能同時存在",
+      "逆行性 CT cystography 須充分膨脹膀胱"
+    ],
+    "source": "[Lower Urinary Tract Injuries Following Blunt Trauma: A Review of Contemporary Management](https://pmc.ncbi.nlm.nih.gov/articles/PMC3222924/)；[Kidney and uro-trauma: WSES-AAST guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC6886230/)。",
+    "qualifier": "僅比較破裂外滲型態，未涵蓋完整5型或處置；一般靜脈對比劑延遲CT不能取代適當逆行膀胱攝影。",
+    "layout": "Two simple conceptual bladder diagrams: IP leak from superior dome into space around a few bowel loops above; EP leak from side into perivesical space below and outside peritoneal boundary. Do not show EP fluid coating bowel. No catheter insertion instructions or fill volume.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-fdbc30d9-062c-4589-87c9-8403ddd6af39.png",
+    "qa": "讀回腹膜內外滲包繞腸圈、腹膜外膀胱周圍與混合型示意一致；逆行性及充分膨脹文字保留，未加入治療建議。"
+  },
+  "acute-pancreatitis-ultrasound": {
+    "title": "急性胰臟炎｜US 重點",
+    "points": [
+      "胰臟可腫大、低回音、邊界不清",
+      "US 可評估膽囊與膽管結石",
+      "腸氣可能遮蔽胰臟",
+      "需結合臨床與檢驗；US 有其限制"
+    ],
+    "source": "[Acute Pancreatitis (AP)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7120089/)；[Practical guide to the management of acute pancreatitis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583768/)。",
+    "qualifier": "未沿用原稿未核實的徵象頻率排序，亦不以US單獨判斷壞死或Atlanta嚴重度。",
+    "layout": "Exactly FOUR cards: swollen pancreas icon, gallbladder stone icon, bowel gas bubbles obscuring a faint pancreas icon, checklist. No fake US texture, no rankings or percentages.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-da84beff-ff39-49fc-83b5-c4ff758bbe65.png",
+    "qa": "讀回四項文字正確；膽囊及膽管結石、腸氣遮蔽為概念圖，未偽造 US 影像，保留臨床檢驗與限制。"
+  },
+  "adenoma-malignum": {
+    "title": "Adenoma malignum｜子宮頸多囊性病灶",
+    "points": [
+      "病灶位於子宮頸深部間質",
+      "MRI：複雜多囊性腫塊",
+      "可伴實質成分；需與良性囊腫鑑別",
+      "Peutz–Jeghers syndrome 為相關背景"
+    ],
+    "source": "[Adenoma Malignum Detected on a Trauma CT](https://pmc.ncbi.nlm.nih.gov/articles/PMC3661431/)；[MR Imaging of the Uterine Cervix: Imaging-Pathologic Correlation](https://pubs.rsna.org/doi/full/10.1148/rg.232025065)。",
+    "qualifier": "不把cosmos pattern或ADC不受限當作專一標記；僅呈現本輪實讀來源支持的深部多囊及實質成分。",
+    "layout": "Exactly FOUR cards. Small uterus icon, enlarged multicystic cervical stroma BELOW uterine body surrounding cervical canal. Focus isolated cervix cut-section with many tiny cysts and intervening solid tissue; do not put cysts in uterine fundus. No fake MRI, no intestine polyps unless separate icon.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-33e2d8b8-f65e-4b5f-84c8-20d89ca64dd8.png",
+    "qa": "讀回文字與子宮頸位置正確；深部多囊間質及實質區示意清楚，未新增 ADC 閾值或宣稱影像可確診。"
+  },
+  "ascites-malignant-imaging": {
+    "title": "惡性腹水｜CT 傾向性線索",
+    "points": [
+      "腹膜增厚與強化",
+      "網膜囊內液體可為線索",
+      "腸圈固定：tethered-bowel sign",
+      "屬間接徵象；不能單靠 CT 確認惡性"
+    ],
+    "source": "[Cirrhotic and malignant ascites: Differential CT diagnosis](https://www.sciencedirect.com/science/article/pii/S2211568412000873). Diagnostic and Interventional Imaging 2012;93:365–370. DOI 10.1016/j.diii.2012.02.008。",
+    "access": "出版者公開摘要，102例回溯研究",
+    "qualifier": "原稿loculation最佳判斷過度簡化；本圖取本輪公開摘要支持的間接徵象，未主張專一性，也未取得全文。",
+    "layout": "Exactly FOUR cards using abstract membrane thickening, fluid pocket, tethered bowel loops and uncertainty icon. NO full torso and NO precise omental bursa placement diagram; text states the location.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-683e3cbf-980a-4cb0-baa6-e53fdda89052.png",
+    "qa": "初版網膜囊圖可能誤認胃內液體，edit1 改單純水滴；讀回四項原文正確，腹膜與固定腸圈示意可辨，保留 CT 不能單靠確診的限制。"
+  },
+  "bilateral-enlarged-kidneys-ddx": {
+    "title": "雙側腎腫大｜DDx 形態線索",
+    "points": [
+      "PKD：多發囊腫與腎臟腫大",
+      "Lymphoma／leukemia：低強化浸潤或多發腫塊",
+      "Nephroblastomatosis：兒童、周邊皮質結節",
+      "形態可重疊；結合年齡與全身病史"
+    ],
+    "source": "NIDDK. [Acquired Cystic Kidney Disease 的 PKD 比較](https://www.niddk.nih.gov/health-information/kidney-disease/acquired-cystic-kidney-disease)；[Common and uncommon bilateral adult renal masses](https://pmc.ncbi.nlm.nih.gov/articles/PMC3390750/)；[US, CT and MR imaging characteristics of nephroblastomatosis](https://pubmed.ncbi.nlm.nih.gov/9634458/)。",
+    "access": "NIDDK網頁、renal masses公開索引文章段落、nephroblastomatosis 29例研究PubMed摘要",
+    "qualifier": "範圍為原概念之代表性影像模式，不宣稱完整DDx；年齡與系統性背景至關重要，未用徵象單獨排除惡性。",
+    "layout": "Three comparison columns plus one bottom caution. Two cystic kidneys; two kidneys with low-enhancing solid infiltrative patches; child icon and two kidneys with small peripheral cortical nodules. Keep cystic versus solid clearly distinct, no fake scans.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-741249f0-2d15-4bb7-b8d5-c1c9d42bf4b4.png",
+    "qa": "讀回三欄 PKD、浸潤病灶、兒童周邊皮質結節與底部限定正確；為形態比較，未列全 DDx 或宣稱可單靠影像區分。"
+  },
+  "bowel-rotational-abnormalities": {
+    "title": "腸旋轉異常｜Malrotation 線索",
+    "points": [
+      "檢查十二指腸路徑與 DJ junction",
+      "SMA／SMV 關係異常可提示 malrotation",
+      "Whirlpool：須注意 midgut volvulus",
+      "單看血管位置不足；正常變異可能模仿"
+    ],
+    "source": "[Malrotation and Midgut Volvulus in Children: Diagnostic Approach, Imaging Findings, and Pitfalls](https://pmc.ncbi.nlm.nih.gov/articles/PMC10864163/)；[Emergency ultrasonography of the gastrointestinal tract of children](https://pmc.ncbi.nlm.nih.gov/articles/PMC5494868/)；[Ultrasound for the Diagnosis of Malrotation and Volvulus in Children and Adolescents: A Systematic Review and Meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8526644/)。",
+    "qualifier": "whirlpool 判讀須整合腸管與臨床，counterclockwise血管變異可造成偽陽性；不將SMA/SMV倒置視為必要或充分條件。",
+    "layout": "Exactly FOUR concept cards. Stylized duodenal path icon without right/left map; SMA red and SMV blue circles labeled clearly with question mark; a spiral symbol for whirlpool WITHOUT directional arrow (avoid orientation errors); caution. Do not invent full abdominal anatomy.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-0b770931-6f17-4f4e-96a1-36162ac81cdc.png",
+    "qa": "初版 DJ junction 與 SMA/SMV 文字錯置，edit1 全部修正；讀回四點正確，概念路徑與 spiral 無左右或旋轉方向斷言。"
+  },
+  "choledochal-cyst": {
+    "title": "Choledochal cyst｜膽管囊腫辨識",
+    "points": [
+      "先天性膽管囊狀或梭狀擴張",
+      "Type I：肝外膽管擴張，最常見",
+      "Type IVA：肝內與肝外膽管皆受累",
+      "MRCP：評估範圍及胰膽管匯合"
+    ],
+    "source": "[Choledochal cysts: Part 1 of 3: Classification and pathogenesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC2769090/)；[Imaging Features of Adult Choledochal Cysts: a Pictorial Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2647175/)；[Diagnosis and Management of Choledochal Cysts](https://pmc.ncbi.nlm.nih.gov/articles/PMC3259169/)。",
+    "reason": "聚焦最常見Type I與重要Type IVA範圍差異；非完整Todani五型表。",
+    "qualifier": "沒有涵蓋Type II/III/IVB/V，醫師如欲完整分類應回原筆記；不混淆IVB與IVA。",
+    "layout": "Exactly FOUR cards. Minimal bile duct tree schematics: type I enlarged common extrahepatic duct with thin normal intrahepatic branches; type IVA both intrahepatic branches and extrahepatic duct dilated. Keep gallbladder separate and not mistaken for cyst. Last MRCP scanner icon, no fake MRCP.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-ab2f3e2d-c498-4823-a934-c97a83fa16b4.png",
+    "qa": "讀回 Type I 肝外擴張、IVA 肝內外擴張圖文一致，膽囊與擴張膽管分開；MRCP 文案完整，未自增其他分型。"
+  },
+  "chronic-cholecystitis": {
+    "title": "慢性膽囊炎｜Chronic cholecystitis",
+    "points": [
+      "膽囊常收縮，可能含結石",
+      "膽囊壁可增厚",
+      "MRI 壁強化可緩慢且持續",
+      "與急性膽囊炎可重疊；須結合臨床"
+    ],
+    "source": "[Benign gallbladder diseases: Imaging techniques and tips for differentiating with malignant gallbladder diseases](https://pmc.ncbi.nlm.nih.gov/articles/PMC7304100/)；[Disease of the Gallbladder and Biliary Tree](https://www.ncbi.nlm.nih.gov/books/NBK543797/)，Diseases of the Abdomen and Pelvis 2018–2021。",
+    "qualifier": "不用wall thickening單獨確診；不將慢性／急性描述成互斥。",
+    "layout": "Exactly FOUR cards. Contracted small gallbladder around stones, thick wall conceptual close-up, clock with gradually colored wall icon, clinical overlap caution. No genuine scans or mandatory numeric wall threshold.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-487fa90a-52f9-4d16-ab49-f5ce93ad0440.png",
+    "qa": "四項文字完整；收縮結石、增厚壁及時鐘對應緩慢持續強化，未加陰性排除或硬性急慢性區分。"
+  },
+  "cirrhosis-morphology-imaging": {
+    "title": "肝硬化｜形態重點",
+    "points": [
+      "肝表面可呈結節狀",
+      "右葉／內側段可萎縮",
+      "尾狀葉與左外側段可代償肥大",
+      "膽囊窩擴大、右後側切跡可為線索"
+    ],
+    "source": "[Multidetector computed tomography for assessment of hepatic fibrosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6385963/)；[Imaging Biomarkers of Hepatic Fibrosis: Reliability and Accuracy of Hepatic Periportal Space Widening and Other Morphologic Features on MRI](https://pmc.ncbi.nlm.nih.gov/articles/PMC8082345/)。",
+    "qualifier": "形態徵象非每例皆有；不使用固定C/R ratio或診斷效能。",
+    "layout": "Exactly FOUR cards using only ONE generic nodular liver icon plus conceptual shrink/expand icons for volume redistribution, and magnifier icon for morphologic landmarks. DO NOT invent precise liver segment boundaries or point arrows at a made-up caudate lobe/notch. Text carries locations.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-26184a0f-c37e-4ff4-b475-353758ac3db1.png",
+    "qa": "初版分葉標色與膽囊放大暗示不可靠，edit1 改抽象體積增減及查核圖示；四項形態文字完整，無錯誤尾狀葉定位。"
+  },
+  "colorectal-cancer-obstruction": {
+    "title": "大腸癌阻塞｜CT 判讀",
+    "points": [
+      "不規則壁增厚／腫塊造成管腔狹窄",
+      "尋找 transition point 與上游擴張",
+      "左側大腸癌較易引起阻塞",
+      "評估上游腸壁與穿孔等併發症"
+    ],
+    "source": "Kim SW, et al. [CT Findings of Colonic Complications Associated with Colon Cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC2827785/). Korean Journal of Radiology 2010;11:211–221. DOI 10.3348/kjr.2010.11.2.211。",
+    "qualifier": "保留方向：大腸癌可造成LBO，但多數大腸癌不以阻塞表現；不提供固定流行病學百分比。",
+    "layout": "Exactly FOUR cards. Simple short colon cutaway with irregular annular mass narrowing lumen and upstream dilation. Arrow along lumen points from dilated upstream to narrowed transition and collapsed downstream. No whole-body laterality map, no treatment.",
+    "generated_source": "C:/Users/jai16/.codex/generated_images/01a075b2-c880-7531-89f3-cf88e6b9383f/exec-47c709c6-b3b3-400b-bb36-e818087086d0.png",
+    "qa": "edit1 移除穿過阻塞的箭頭與額外標籤；四項主文完整，transition point 位於腫瘤狹窄處，上游較寬、左側腫瘤位置符合示意。"
+  }
+}

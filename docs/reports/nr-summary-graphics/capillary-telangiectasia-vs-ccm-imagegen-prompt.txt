@@ -1,0 +1,19 @@
+Edit the attached original capillary telangiectasia infographic. The user accepts this visual style and explicitly wants the Cavernous malformation comparison completed. Preserve the title, all large left diagrams, all five large right cards, palette and footer. ONLY improve the lower-right DDx 比較重點 panel, including a modest size increase if needed to keep text legible. It must contain two real side-by-side comparison columns, not blank placeholders.
+Left column header: Capillary telangiectasia
+Left column rows:
+部位：橋腦最常見
+組織：血管間夾正常腦實質
+臨床：多為無症狀偶見
+對比後 T1：淡淡點狀／花邊狀強化
+SWI／GRE：磁敏感訊號降低
+Right column header: Cavernous malformation
+Right column rows:
+部位：腦內各處皆可
+組織：血管腔間無正常腦實質
+臨床：可偶見，或癲癇／出血
+對比後 T1：可強化，非絕對無強化
+SWI／GRE：含鐵血黃素環＋blooming
+Above right rows replace generic berry drawing with a simple T2 educational diagram: popcorn-like mixed-signal core surrounded by a distinct dark hemosiderin rim. Exact small label: 典型 T2：popcorn 混雜核心
+Preserve left comparison illustration.
+Small shared panel note: 典型表現比較；兩者可共存
+No extra facts, percentages, diagnoses, treatments, arrows or claims of perfect differentiation. Every cell must contain the stated content with no dashes or placeholders. All text Traditional Chinese. Preserve existing correctly spelled terms.

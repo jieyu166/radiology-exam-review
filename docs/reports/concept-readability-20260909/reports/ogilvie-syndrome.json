@@ -1,0 +1,23 @@
+{
+  "id": "ogilvie-syndrome",
+  "source_sha256": "65324625573007fdd23f971a1015dd1041a05100a964b78d0c6909d922049604",
+  "draft": "vault/concept-rewrites/ogilvie-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 定義先抓住器官與阻塞性質",
+    "2. 影像要主動找真正阻塞的原因",
+    "3. 盲腸徑是警訊，不是自動處置開關",
+    "覆核範圍"
+  ]
+}

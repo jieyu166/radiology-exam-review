@@ -1,0 +1,62 @@
+{
+  "id": "mammography-dose-reduction-techniques",
+  "source_sha256": "31a551f4cb3a71e1937524d40dda45731146619bac12024208c013d5dbbcd6c7",
+  "draft": "vault/concept-rewrites/mammography-dose-reduction-techniques.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "本篇先限定傳統 screen-film 系統",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "本篇先限定傳統 screen-film 系統／Grid 的代價用 Bucky factor 描述",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "Grid 的代價用 Bucky factor 描述；提高感度會換來什麼影像代價；數位乳攝的優勢不能反證底片細節；待核對：唯一引用與歷史技術條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "唯一來源只有 AJR 2009 標題，缺作者、頁碼、DOI；需確認是否真的支持三種 screen-film 降劑量方法。Extended processing 對對比／latitude 的方向、脂肪乳房免 grid 條件與數位偵測率族群都尚未逐項核，不能作現代乳攝設備設定建議。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "mammography-dose-reduction-techniques"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "本篇先限定傳統 screen-film 系統／Grid 的代價用 Bucky factor 描述",
+      "Grid 的代價用 Bucky factor 描述；提高感度會換來什麼影像代價；數位乳攝的優勢不能反證底片細節；待核對：唯一引用與歷史技術條件；回顧",
+      "數位乳攝的優勢不能反證底片細節；待核對：唯一引用與歷史技術條件；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

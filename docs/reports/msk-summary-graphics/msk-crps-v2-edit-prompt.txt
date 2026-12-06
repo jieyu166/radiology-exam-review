@@ -1,0 +1,1 @@
+Edit ONLY the fourth panel. Remove the monitor image showing two fake bone scans entirely. Keep the generic bone-scan equipment and question mark, with no scan display and no patient anatomical image. Keep all four text headers, other three panels, title and footer unchanged.

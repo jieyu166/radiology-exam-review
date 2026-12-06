@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Desmoid tumor｜共用既有圖稿
+Print these exact fact sentences with their qualifiers:
+纖維母細胞腫瘤：局部侵犯
+MRI band sign：T1／T2 低訊號膠原帶
+強化程度隨組織成分而變化
+Band sign 非專屬：仍須整合病理
+Composition: Existing ABD image reused without generation.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

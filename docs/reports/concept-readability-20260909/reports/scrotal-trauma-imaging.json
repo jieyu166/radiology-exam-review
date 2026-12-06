@@ -1,0 +1,31 @@
+{
+  "id": "scrotal-trauma-imaging",
+  "source_sha256": "0a51abc26ef7d14dc17f3e48825feb66c718474f28edbfd5fef93268bdedcf72",
+  "draft": "vault/concept-rewrites/scrotal-trauma-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "rupture與fracture白膜條件衝突保留醫師D",
+    "2項規則與95%及10–15%分母待查",
+    "72小時不是等待期限",
+    "附睪扭轉名詞與首因排名待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "陰囊外傷：先確認白膜與灌流，再替損傷命名",
+    "先建立損傷的解剖概念",
+    "US 依序看四項，並與對側比較",
+    "血液在實質內，還是在鞘膜腔？",
+    "位置異常與其他模態",
+    "處置訊息：急迫性與歷史數字要分開",
+    "題目與鑑別：保留醫師修正，也保留疑義",
+    "回顧"
+  ]
+}

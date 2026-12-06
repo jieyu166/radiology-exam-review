@@ -1,0 +1,34 @@
+{
+  "id": "elbow-ossification-centers",
+  "source_sha256": "6de590b4622a5b6887272b6b3682a04a0b52723e03f8330d7ebf8b4fbb3a34f3",
+  "draft": "vault/concept-rewrites/elbow-ossification-centers.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "六中心年齡及變異集中"
+  ],
+  "uncertainties": [
+    "順序異常不等於撕脫",
+    "最常見R/I互換需原研究核對",
+    "對側影像非普遍必要"
+  ],
+  "coverage_notes": [
+    "六中心1–11年 → 表",
+    "內上髁嵌入與對照 → 第二段",
+    "421及1/4 1/3女童差異 → 變異段",
+    "最晚題選項條件 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

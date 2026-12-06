@@ -1,0 +1,82 @@
+{
+  "id": "bronchiectasis",
+  "source_sha256": "b5d6c518143a26e19976818b810bed9b42a462b0b1329585db5033364a035f6a",
+  "draft": "vault/concept-rewrites/bronchiectasis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "bronchiectasis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第二至四、六步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "診斷與收斂病因的核心判讀（詳見下方 HRCT 判讀骨架）",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "開頭、第六步"
+    },
+    {
+      "original_section": "HRCT 判讀骨架",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "診斷三大徵象",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "輔助徵象",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "型態分類（Reid 分型）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "分布定位鑑別",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "判讀陷阱",
+      "draft_destination": "第五步"
+    },
+    {
+      "original_section": "具名症候群（依層級）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "圖示參考",
+      "draft_destination": "原區塊逐字保留，含原PDF wikilink與所有Fig號"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "前後兩套HRCT清單整併一次，所有Reid、分布、3症候群與數值保留；原圖示區不改。"
+  ],
+  "uncertainties": [
+    "原稿「traction非真性破壞」「三徵任一支持不可逆」及「呼氣造成air trapping假象」過於概括，需分清影像機轉、病程與相位，不能將牽引型否定為支氣管擴張。",
+    "ABPA>70HU約1/5及鐵／錳機轉、上肺淋巴清除與分布的因果說法沿用原稿，需核對研究條件與直接來源。",
+    "圖示參考的本機PDF wikilink在本輪vault檔案盤點未找到，為原稿既有缺檔；原圖號、說明與連結原樣保留，未下載或聲稱重新讀過PDF。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

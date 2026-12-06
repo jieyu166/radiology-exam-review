@@ -1,0 +1,72 @@
+{
+  "id": "ovarian-tumors-imaging",
+  "source_sha256": "9e49a6b38d6f0a769ba626c0b85e61e468e18e983d83037251f40a17d88fe3c5",
+  "draft": "vault/concept-rewrites/ovarian-tumors-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先找可辨認成分，再分形態與組織類別",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先找可辨認成分，再分形態與組織類別／實質性不等於良性，分類軸要分開",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架",
+      "destination": "實質性不等於良性，分類軸要分開；上皮性腫瘤先比較單雙側與分房；待核對：病理名稱、PMP來源與分母；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "分類與形態補充（epithelial / serous vs mucinous / endometrioid・clear cell）",
+      "destination": "實質性不等於良性，分類軸要分開；上皮性腫瘤先比較單雙側與分房；待核對：病理名稱、PMP來源與分母；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原clear cell非「良性實質腫塊」的題意不能偷換為形態不實質。Serous／mucinous全類與各carcinoma的比例分母不同，2002舊數字不可當今日所有族群分布；mucinous破裂導PMP需排來源與原發／轉移問題。Endometriosis最常惡性與Lynch個別關聯亦需原來源，不能用未引證共識補確定性。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "chemical-shift-artifact"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先找可辨認成分，再分形態與組織類別／實質性不等於良性，分類軸要分開",
+      "實質性不等於良性，分類軸要分開；上皮性腫瘤先比較單雙側與分房；待核對：病理名稱、PMP來源與分母；回顧",
+      "上皮性腫瘤先比較單雙側與分房；待核對：病理名稱、PMP來源與分母；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

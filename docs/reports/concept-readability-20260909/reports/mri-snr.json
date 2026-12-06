@@ -1,0 +1,65 @@
+{
+  "id": "mri-snr",
+  "source_sha256": "fc031e65b5ec758b502ccef02e6f070b758a900e0bae506184e7458e3d11e2d9",
+  "draft": "vault/concept-rewrites/mri-snr.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問固定哪些條件，再比較SNR",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問固定哪些條件，再比較SNR／每個旋鈕都有影像代價",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "每個旋鈕都有影像代價；3T對1.5T是原理想模型題；待核對：固定voxel與理想場強不能省略；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "增加Ny同時縮小voxel時，不能只取√Ny就宣稱SNR一定升；原[^3]有固定voxel條件，需保留。場強signal/noise冪次、3D必較高與實務必低於兩倍都需設備／序列／噪訊來源範圍。本文不將這些簡式當實際protocol精準預測。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問固定哪些條件，再比較SNR／每個旋鈕都有影像代價",
+      "每個旋鈕都有影像代價；3T對1.5T是原理想模型題；待核對：固定voxel與理想場強不能省略；回顧",
+      "3T對1.5T是原理想模型題；待核對：固定voxel與理想場強不能省略；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

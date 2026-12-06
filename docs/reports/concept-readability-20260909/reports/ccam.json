@@ -1,0 +1,62 @@
+{
+  "id": "ccam",
+  "source_sha256": "5de7536832af6d3c43cb68b209a9e7b064f874d4daa266b472346c7fb5cf34d5",
+  "draft": "vault/concept-rewrites/ccam.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ccam",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "Stocker 分型影像對照(判讀骨架)",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "產前影像與預後(CVR)",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "產後 CXR／CT",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "Hybrid lesion 與體循環供血",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "鑑別診斷",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "惡性風險",
+      "draft_destination": "第五步與原考點"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "兩套分型頻率並列而不偷偷統一，產前、產後、血管、鑑別分步。"
+  ],
+  "uncertainties": [
+    "原CVR頭圍單位cm²不合量綱，≥0.84及水腫即需介入的適用族群需核對；產前US/CT是否把產後CT混入也待確認。",
+    "Stocker各頻率來源不同不應相加；分型非僅尺寸，體循環供血「只見BPS」需含hybrid語境。",
+    "原「CPAM中PPB約4%」、DICER1與Type IV關係、I型→BAC及支持所有完整切除，需核對是否混入誤分類、病例選擇及舊病名，不能直接推成個別癌變率或手術指令。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

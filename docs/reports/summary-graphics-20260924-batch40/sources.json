@@ -1,0 +1,411 @@
+[
+  {
+    "id": "appendix-anatomy",
+    "source": "vault/concepts/appendix-anatomy.md",
+    "source_sha256": "4cc1be458b435314217e0ae1ef1eba03901bc48bd7c2ec7e01e51a8e28b72a0a",
+    "references": [
+      "[^1]: 官方 2017 詳解；Radiology: Specialty Board Review, GI Section Ch.48, Section 4 GI tract, p.378：闌尾位置retrocecal(65-70%)>pelvic(25-30%)>pre/post-ileal(5%);根部位於迴盲瓣下方2-3cm;血供來自SMA;具漿膜層覆蓋。",
+      "[^2]: *Neoplasms of the Appendix: Pictorial Review with Clinical and Pathologic Correlation.* RadioGraphics 2017;37:page 1060（2018 交換考題詳解 p.79 引用；Tier 1）。闌尾NET常<1cm；75%位於遠端、25%位於根部（可致闌尾炎，約40%合併急性闌尾炎）；典型呈avid強化而非弱強化；<1cm闌尾切除術、1-2cm具爭議、>2cm需右半結腸切除。"
+    ]
+  },
+  {
+    "id": "enteric-nervous-system-plexuses",
+    "source": "vault/concepts/enteric-nervous-system-plexuses.md",
+    "source_sha256": "740789438345118980bcb6193dac668b64035416f849d556ba815e66b91074d8",
+    "references": [
+      "[^1]: **Radiopaedia**（公開）— Morgan M. *Myenteric plexus*. Reference article, Radiopaedia.org（rID **77882**，DOI [10.53347/rID-77882](https://doi.org/10.53347/rID-77882)；accessed 2026-07-10；同義詞 Auerbach plexus）。myenteric plexus（＝Auerbach plexus）為肌層固有膜兩層之間的神經網絡，協助調控 GI 蠕動；為 ENS 一部分並部分受迷走神經（CN X）調控；其障礙導致 GI 蠕動異常，典型如 achalasia 與 Hirschsprung disease（myenteric plexus 神經節細胞喪失）。",
+      "[^2]: ⚠️ 查無合格出處：submucosal plexus＝Meissner plexus 之眼名於 Radiopaedia（無 submucosal/Meissner 專頁）與可查之 Tier-1 未查得專門佐證；此點為標準解剖通識，暫予註明待補正式出處，不作為本題答案依據。（**更新**：此點現已由 [^3] Tier-1 RadioGraphics 逐字佐證，Meissner 眼名不再缺出處。）",
+      "[^3]: **Tier 1** Nehra AK, Sheedy SP, Wells ML, et al. *Imaging Review of Gastrointestinal Motility Disorders*. RadioGraphics 2022;42(7)（DOI [10.1148/rg.220052](https://doi.org/10.1148/rg.220052)；實際查證 accessed 2026-07-10）——RadioGraphics 綜論明文：「The enteric nervous system includes the **myenteric (Auerbach) plexus—located between the inner circular muscle layer and the outer longitudinal muscle layer**—and the **submucosal (Meissner) plexus**. The myenteric plexus coordinates the muscular contractions of peristalsis…」。逐字同時佐證本概念兩大考點——**myenteric＝Auerbach（位環肌與縱肌之間、主司蠕動）**與 **submucosal＝Meissner**（原 [^2] 待補之眼名於此獲 Tier-1 確認）。"
+    ]
+  },
+  {
+    "id": "hepatic-lymphatic-drainage",
+    "source": "vault/concepts/hepatic-lymphatic-drainage.md",
+    "source_sha256": "b8a71f5f1a7a07caf9bf2d6232dfff765e4c575bd0926571a09ecbdaffec3e4e",
+    "references": [
+      "[^1]: *Liver*（gross anatomy → Lymphatic drainage）. Radiopaedia.org, rID-5726. DOI: https://doi.org/10.53347/rID-5726（實查 2026-07-10）——「The majority of the lymph from the liver drains into nodes that lie in the porta hepatis. Drainage channels ... follow the hepatic artery to reach the retropyloric and then the celiac lymph nodes. The superior surface ... communicates with extraperitoneal lymphatics that perforate the diaphragm and drain into mediastinal lymph nodes.」——確認 hepatic hilar → celiac 為（深層）主幹、上表面經橫膈→縱膈為淺層路徑。",
+      "[^2]: 官方 2021 詳解（題目 2021-353，僅列 superficial/deep 標題、含未匯入影像 PDF p.371）＋標準肝臟解剖（深層沿門脈/肝靜脈：hepatic hilar、celiac、juxtaphrenic/pericaval；lateral diaphragmatic 屬橫膈表面淺層系統）。⚠️ 見下方 flag：juxtaphrenic 與 lateral diaphragmatic 之 deep/superficial 精確歸屬未能於 Radiopaedia 明文或可存取之 Tier-1 逐字確認。",
+      "[^3]: **同儕審查（非題目白名單）** *Liver lymphatic anatomy and role in systemic lymphatic disease.* Eur Radiol 2021（DOI [10.1007/s00330-021-08098-z](https://doi.org/10.1007/s00330-021-08098-z)；需登入未讀全文，citation 級 accessed 2026-07-12）——肝淋巴解剖之深／淺層路徑與系統性淋巴疾病關聯。⚠️ 屬非白名單來源，僅供框架佐證。",
+      "[^4]: **同儕審查（非題目白名單）** Tanaka M, Iwakiri Y. *The Hepatic Lymphatic Vascular System.* Cell Mol Gastroenterol Hepatol 2016;2(6):733-749（PMC5240041，全文 accessed 2026-07-12）——深層 periportal 約占肝淋巴 80%→肝門→celiac；沿肝靜脈匯 5–6 條大管沿 IVC 穿橫膈至後縱膈；肝占胸管淋巴 25–50%。屬非白名單來源。白名單（STATdx/Radiopaedia/RG/AJR/ClinicalKey）無此冷門解剖之專篇，故誠實退用 Radiopaedia（rID-5726）＋同儕審查佐證。"
+    ]
+  },
+  {
+    "id": "hepatic-hilum-anatomy",
+    "source": "vault/concepts/hepatic-hilum-anatomy.md",
+    "source_sha256": "398dbd1f6bbc575684c7a2569017573054abb376e56a66d98448dd228b4a0a12",
+    "references": [
+      "[^1]: Ahuja A. *Diagnostic Imaging: Ultrasound*. Salt Lake City, Utah: Amirsys; 2007. p 2-4（2018 交換考題詳解 p.178 引用；Tier 2 教科書）。肝門處由前至後排列順序為總膽管、肝動脈、主門脈。",
+      "[^2]: **Tier 1** Tirumani SH, Shanbhogue AKP, Vikram R, Prasad SR, Menias CO. *Imaging of the porta hepatis: spectrum of disease*. RadioGraphics 2014;34(1):73-92（據 PubMed，DOI [10.1148/rg.341125190](https://doi.org/10.1148/rg.341125190)；實際查證 accessed 2026-07-04）——肝門(porta hepatis)涵蓋 portal triad(main portal vein、common hepatic artery、common bile duct)及淋巴/神經/結締組織，走行於肝十二指腸韌帶內；US 為肝門血管與膽道病灶偵測之初始首選並能顯示解剖變異，CT/MRI 用於腫塊特徵化與鑑別。原「Amirsys 教科書」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "male-urethra-anatomy",
+    "source": "vault/concepts/male-urethra-anatomy.md",
+    "source_sha256": "15fe1d2e3626f90fae9cfcdf43762c38b14331b931fc6cfc4856670797260a54",
+    "references": [
+      "[^1]: *Problem Solving in Abdominal Imaging*, Chapter 19, p.530-565（2018 交換考題詳解 p.212 引用；Tier 2 教科書）。男性尿道順序：前列腺部→膜部→Pars Nuda→球部→陰莖部；Pars Nuda為球海綿體肌小型腱性吊帶，形成近端球部尿道對稱錐狀外觀，錐尖為球部尿道進入泌尿生殖膈延續為膜部尿道之交界。",
+      "[^2]: **Tier 1** Gallentine ML, Morey AF. *Imaging of the male urethra for stricture disease*. Urol Clin North Am 2002;29(2):361-372（據 PubMed，DOI [10.1016/s0094-0143(02)00028-9](https://doi.org/10.1016/s0094-0143(02)00028-9)；實際查證 accessed 2026-07-04）——同儕審查綜論，闡述男性尿道前/後分段（以膜部/泌尿生殖膈為界）及 RUG、VCUG、超音波尿道攝影與 MRI 於尿道狹窄評估與重建規劃之角色。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "meninges-anatomy",
+    "source": "vault/concepts/meninges-anatomy.md",
+    "source_sha256": "087fe8802b80c0e3f06d79f3547860596acb5377fb93b8f572e935d9c2a02ecf",
+    "references": [
+      "[^1]: *RadioGraphics*, Vol. 27, No. 2（2018 交換考題詳解 p.54 引用；Tier 1）。Pachymeninges 為 dura mater；leptomeninges 為 arachnoid 加 pia mater。"
+    ]
+  },
+  {
+    "id": "lenticulostriate-arteries",
+    "source": "vault/concepts/lenticulostriate-arteries.md",
+    "source_sha256": "21e3dc877c985f37e1146a75d543a3162da63b29b42e911d86dec0c9329aa5ce",
+    "references": [
+      "[^1]: *Lenticulostriate arteries*. Radiopaedia.org（輔助來源）。medial 群自 A1（ACA）、lateral 群自 M1（MCA）；供應 caudate/putamen/globus pallidus/internal capsule（實際查證 accessed 2026-06-15）。前穿質「外側進入」為標準神經解剖；高血壓性出血好發 putamen／LSA 領域。",
+      "[^2]: 豆紋動脈顯微解剖數據（數目 9–10.4、range 1–21；起始管徑 100–2200 μm）為題目所引解剖文獻之數值（Takahashi/Marinkovic 等顯微解剖；**未獨立逐字核實該數值來源**，依題目陳述）。",
+      "[^3]: 案例報告／全文（PubMed/PMC 開放全文）：Kim E, Kim MS, Kim Y. *Vessel Wall Magnetic Resonance Imaging in a Case of Post-traumatic Multifocal Striatocapsular Hemorrhagic Infarction*. Neurol Med Chir (Tokyo). 2019;59(5):191-195. PMC6527966。[DOI](https://doi.org/10.2176/nmc.cr.2018-0316)。引用內容：LSA 為功能性終末動脈、起源處與 MCA 成銳角且 lateral perforators 更銳更短、近端蜘蛛膜下腔段與遠端實質固定段之間中段易受剪力撕裂；多灶、沿各 LSA 領域互不融合的群聚型（出血性）梗塞；VWI 用於鑑別 MCA dissection vs 多條 LSA 直接損傷。",
+      "[^4]: 綜論（PubMed 摘要，文獻層級為 review）：Moon JU, Kim Y, Kim M, Kim MS. *Posttraumatic Basal Ganglia Infarction by Lenticulostriate Artery Injury in Adult Patients: A Review*. J Integr Neurosci. 2024;23(1):5. [DOI](https://doi.org/10.31083/j.jin2301005)。引用內容：非外傷性 striatocapsular 梗塞主因為近端動脈栓子、心因性栓子、近端 MCA 粥狀斑；病灶主要落在 LSA 遠端灌注區，與 MCA 顱內粥狀病變相似；VWI／MRA／超高解析 CT 可區分受傷機轉。（依摘要層級引用）",
+      "[^5]: 原始研究（PubMed/PMC）：Friedrich B, et al. *Distance to Thrombus in acute middle cerebral artery stroke predicts basal ganglia infarction after mechanical thrombectomy*. Oncotarget. 2016;7(52):85813-85818（PMC5349876）。[DOI](https://doi.org/10.18632/oncotarget.13280)。引用內容：MCA 阻塞點離主幹越近（DT 越短），LSA 受累與紋狀體-內囊梗塞機率越高，可術前影像預測（AUC LSA 0.903、striatocapsular 0.824）。",
+      "[^6]: 案例報告（PubMed 摘要）：Fredrickson VL, et al. *Microsurgical Excision of Ruptured Lenticulostriate Artery Aneurysm*. World Neurosurg. 2021;158:181. [DOI](https://doi.org/10.1016/j.wneu.2021.11.076)。引用內容：LSA 動脈瘤罕見、常以基底節腦實質出血表現；初次出血後 MRI/CTA/DSA 可陰性，需延遲（本例 4 個月）再影像方顯影。（依摘要層級引用）",
+      "[^7]: 原始研究（PubMed/PMC）：Ma SJ, et al. *Characterization of lenticulostriate arteries with high resolution black-blood T1-weighted turbo spin echo with variable flip angles at 3 and 7 Tesla*. NeuroImage. 2019;199:184-193（PMC6688958）。[DOI](https://doi.org/10.1016/j.neuroimage.2019.05.065)。引用內容：LSA 直徑數百微米、直接自高流量 MCA 發出故對高血壓特別易感；高解析黑血 3D T1w TSE-VFA（約 0.5 mm isotropic）可顯示／量化 LSA，7T 偵測分枝數多於 TOF MRA、起始段 CNR 優於 TOF；老化者 LSA 分枝數減少。"
+    ]
+  },
+  {
+    "id": "guillain-mollaret-triangle",
+    "source": "vault/concepts/guillain-mollaret-triangle.md",
+    "source_sha256": "a09de031e325cb07146280fba1bf2909c8b835628efb52c4ccbf14a459539253",
+    "references": [
+      "[^1]: 官方 2017 詳解：Guillain-Mollaret 三角＝red nucleus＋inferior olivary nucleus＋contralateral dentate nucleus。",
+      "[^2]: **全文已讀（醫師提供 PDF，accessed 2026-06-28）**。Goyal M, Versnick E, Tuite P, Saint Cyr J, Kucharczyk W, Montanera W, Willinsky R, Mikulis D. Hypertrophic olivary degeneration: meta-analysis of the temporal evolution of MR findings. *AJNR Am J Neuroradiol*. 2000;21(6):1073–1077.（亦見 [^1] 對應原始 meta-analysis 數據）",
+      "[^3]: **Tier 2（免費 PMC 全文，accessed 2026-06-29）**。Van Eetvelde R, Lemmerling M, Backaert T, et al. Imaging Features of Hypertrophic Olivary Degeneration. *J Belg Soc Radiol*. 2016;100(1):71. DOI: 10.5334/jbr-btr.1065. PMCID: PMC6100676.（三角解剖、CTT 不交叉／SCP 交叉之側別規則、三期訊號演化、DDx）",
+      "[^4]: **Tier 2（摘要／案例層級，accessed 2026-06-29）**。HOD 與顎肌震顫之臨床—影像對應綜整，參 AJNR Case Collection: Hypertrophic Olivary Degeneration（ajnr.org/ajnr-case-collections-diagnosis）及 Nature Sci Rep 2025（DOI: 10.1038/s41598-025-14912-1，腦幹／小腦出血後 HOD 臨床特徵）。",
+      "[^5]: **Tier 1** Kitajima M, Korogi Y, Takahashi M, et al. *Hypertrophic olivary degeneration: MR imaging and pathologic findings.* Radiology. 1994;192(2):539-543（DOI [10.1148/radiology.192.2.8029428](https://doi.org/10.1148/radiology.192.2.8029428)；PMID 8029428；摘要 accessed 2026-07-12）：側別規則——中央被蓋束病灶 → 同側 HOD、齒狀核／上小腦腳病灶 → 對側 HOD；T2 高訊號約 3 週先現、橄欖肥大約 5–15 個月；HOD 為跨突觸性神經元肥大。",
+      "[^6]: *Hypertrophic olivary degeneration*. Radiopaedia.org（rID 1478；DOI [10.53347/rID-1478](https://doi.org/10.53347/rID-1478)；搜尋摘要 accessed 2026-07-12）：Guillain-Mollaret 三角破壞後的下橄欖核跨突觸退化性肥大、T2 高訊號、不強化。"
+    ]
+  },
+  {
+    "id": "artery-of-adamkiewicz",
+    "source": "vault/concepts/artery-of-adamkiewicz.md",
+    "source_sha256": "34d37af11812bffe2cf8c3cab60eaa4b3236bfbf80378c5c88028c9f078fa173",
+    "references": [
+      "[^1]: *Artery of Adamkiewicz*. Radiopaedia.org（輔助來源，accessed 2026-06-17）：dominant thoracolumbar segmental medullary artery,加強前脊髓動脈;與前脊髓動脈吻合呈**「hairpin turn」**;**左側 77%、T9–T12 最常見**（T8–L1，範圍 T3–L4）。",
+      "[^2]: RadioGraphics（State of the Art 綜論）. Yoshioka K, et al. *MR Angiography and CT Angiography of the Artery of Adamkiewicz: State of the Art*. RadioGraphics. DOI: [10.1148/rg.26si065506](https://doi.org/10.1148/rg.26si065506)（摘要查證 2026-06-29）：ASA 與 AKA 連續形成 hairpin turn；CTA／MRA 可由主動脈至 ASA 清楚描繪血管解剖以利術前評估。",
+      "[^3]: StatPearls（教科書級, NCBI Bookshelf）. *Anatomy, Back, Artery of Adamkiewicz*. [NBK532971](https://www.ncbi.nlm.nih.gov/books/NBK532971/)（查證 2026-06-29）：ASA 供應前 2/3（接近前 75%）脊髓；AKA 最常左側 T9–T12，可右側（~17%）、範圍 T5–L4；閉塞致截癱＋痛溫觸覺喪失、括約肌失調，本體感覺／振動覺保留。",
+      "[^4]: 系統性回顧／meta-analysis（PMC 開放全文）. Tsitsopoulos PP, et al. *Artery of Adamkiewicz: a meta-analysis of anatomical characteristics*. Neuroradiology 2019. DOI: [10.1007/s00234-019-02207-y](https://doi.org/10.1007/s00234-019-02207-y)（PMC6620248，全文查證 2026-06-29）：AKA 出現率 84.6%；單一條 87.4%、雙重 11.3%；左側 76.6%／右側 23.4%；T8–L1 佔 89%，T9 ~22.2%、T10 ~21.7%、T11 ~18.7%；pooled mean 管徑 1.09 mm；與 ASA 連續 71.3%；CTA 偵測率 88.1%、MRA 88.3%、DSA（金標準）75.4%。",
+      "[^5]: AJR（原始研究, 摘要查證）. Boll DT, et al. *MDCT Angiography of the Spinal Vasculature and the Artery of Adamkiewicz*. AJR 2006;187:1054-1060. DOI: [10.2214/AJR.05.0562](https://doi.org/10.2214/AJR.05.0562)（摘要查證 2026-06-29）：curved MPR 將 AKA 辨識為自肋間／腰動脈口經前根髓質動脈至 ASA 的連續血管；本系列左側 63%、T10–T12 佔 74%、duplication 5%、縱向長度 40.1±13.5 mm。",
+      "[^6]: 臨床綜論／文獻彙整（摘要與教科書級查證）. 胸腹主動脈瘤修補脊髓保護相關文獻＋StatPearls：mid-thoracic 為分水嶺區易缺血；開放 TAAA 修補截癱／不全癱率 5–15%；脊髓保護含 AKA／肋間動脈重建、CSF 引流、低溫、運動誘發電位監測。對應 [NBK532971](https://www.ncbi.nlm.nih.gov/books/NBK532971/) 與 PMC10010729。",
+      "[^7]: 原始研究（PMC 開放全文, 判讀陷阱）. *Detection of the artery of Adamkiewicz using multidetector row CT in patients with spinal arteriovenous shunt disease*. Pol J Radiol（PMC7172874，全文查證 2026-06-29）：AKA 與 anterior radiculomedullary vein 形態相似，靠缺乏主動脈連續性／增強差異區分；AV shunt 病例擴張引流靜脈與 hairpin 並存使偵測困難；缺典型 hairpin 時真 AKA 與次要根動脈難辨。",
+      "[^8]: Kudo K, Terae S, Asano T, et al. *Anterior Spinal Artery and Artery of Adamkiewicz Detected by Using Multi-Detector Row CT*. AJNR Am J Neuroradiol. 2003;24(1):13-17. [PubMed PMID 12533320](https://pubmed.ncbi.nlm.nih.gov/12533320/)；[PMC8148952](https://pmc.ncbi.nlm.nih.gov/articles/PMC8148952/)（開放全文與圖說查證 accessed 2026-07-29）：AKA 與 ASA 交界遠端可見升支與降支，其中升支較窄、降支較寬，支持 hairpin 後小升支／主降支的方向性。",
+      "[^9]: Lindeire S, Hauser JM. *Anatomy, Back, Artery of Adamkiewicz*. StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2025 Mar 25. [NCBI Bookshelf NBK532971](https://www.ncbi.nlm.nih.gov/books/NBK532971/)（chapter 全文查證 accessed 2026-07-29）：典型起源為 T9–T11，但可高至 T3、低至 L4；左側優勢約 77–91.5%。"
+    ]
+  },
+  {
+    "id": "pterygopalatine-fossa",
+    "source": "vault/concepts/pterygopalatine-fossa.md",
+    "source_sha256": "df2d8f502a86c9a9037395c9e0578a783364dcac354be7ac0f5f458b152b0bc4",
+    "references": [
+      "[^1]: *Pterygopalatine fossa*. Radiopaedia.org（實際查證 accessed 2026-06-17）：連通 **inferior orbital fissure（眼眶）、foramen rotundum（中顱窩）、vidian canal、sphenopalatine foramen（鼻腔）、pterygomaxillary fissure（顳下窩）、palatine canals**;foramen ovale 未列（屬咀嚼肌間隙/V3）。",
+      "[^2]: 同行評審綜述(open-access 全文,實際查證 accessed 2026-06-29)。Khanduri S, et al. *The pterygopalatine fossa: imaging anatomy, communications, and pathology revisited*. Insights Imaging. 2016;7(4):589-599. PMC4956626. DOI [10.1007/s13244-016-0498-1](https://doi.org/10.1007/s13244-016-0498-1)。內含:PPF 邊界與內含物、8 條孔道/6 間隙連通、HRCT/MRI 取像與正常脂肪表現、PNS 徵象(脂肪消失、孔道擴大、神經增粗強化)、JNA/NPC/ACC/上頜竇癌之直接侵犯與 PNS 路徑、術後疤痕及發炎模擬之判讀陷阱。據 PubMed(PubMed Central 全文)。"
+    ]
+  },
+  {
+    "id": "superior-orbital-fissure",
+    "source": "vault/concepts/superior-orbital-fissure.md",
+    "source_sha256": "d9ce4f82827a95fd106ba97945532345812179c6de1a25bd743f5cd3e74f87e5",
+    "references": [
+      "[^1]: 2019 交換考詳解。",
+      "[^2]: **Tier 1** Cunnane ME. *Orbital Anatomy*. Radiol Clin North Am 2026;64(4):641-648（據 PubMed，DOI [10.1016/j.rcl.2026.03.007](https://doi.org/10.1016/j.rcl.2026.03.007)；實際查證 accessed 2026-07-04）——骨性眶經 SOF、inferior orbital fissure 與 optic canal 與海綿竇及顱內交通；外眼肌起源於 Zinn 總腱環，SOF 由此環分為環內／環外區，決定通過之神經血管結構；optic canal 為獨立孔道含視神經與眼動脈。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "retropharyngeal-space",
+    "source": "vault/concepts/retropharyngeal-space.md",
+    "source_sha256": "e46cb9d73cddf71efc908ef4df9c79f77bc61bd0a3766707545a426399a59024",
+    "references": [
+      "[^1]: **Tier 1** Vattoth S, Harnsberger HR. *Retropharyngeal Space*（Head and Neck, Anatomy）. STATdx，last updated 2023-12-20. Elsevier（實際查證 accessed 2026-07-03）：RPS＝咽後中線腔（顱底→縱膈）、alar fascia 分 true RPS 與 danger space；內容物 SHN 脂肪＋RPSLN（nodes of Rouvière 外側顱底/C1-C2、內側 C2-C3、<6–8 mm 正常）、**IHN 僅脂肪無淋巴結、無唾液腺**；**RPS 水腫病因＝內頸靜脈栓塞、SVC 症候群、化/放療、咽炎/鼻竇炎/牙源感染、血管性水腫、longus colli 肌腱炎**；非膿瘍積液＝壁不強化＋佔位輕；RPS 病灶壓平椎前肌（perivertebral 抬高）；CECT 感染首選、MR 腫瘤敏感；RPSLN 引流鼻咽/後咽 SCC；retropharyngeal fat stripe 對椎前侵犯有 NPV。",
+      "[^2]: 官方 2020 詳解（題目所引）；原引 AJR 2011;196:W426-432（含 Table I: Four-Step Interpretive Approach to Retropharyngeal Space Collection）——比較 edema／suppurative node／abscess 於 fluid distribution、configuration/mass effect、enhancing wall、ancillary findings 之鑑別，及 edema 可因鄰近發炎、內頸靜脈栓塞、放療引起，已由 [^1] STATdx 一手來源查核並補強解剖與定位鑑別。",
+      "[^3]: **Radiopaedia** — Jones J, Elfeky M, Escobar-Poni B, et al. *Retropharyngeal space*. Reference article, Radiopaedia.org（rID 10468，DOI 10.53347/rID-10468，實際查證 accessed 2026-07-11）：RPS 前界＝**深頸筋膜中層（buccopharyngeal fascia）**、後界＝alar fascia（與 danger space 分隔）、側界＝深頸筋膜深層、上界＝clivus、**下界＝alar fascia 與深頸筋膜中層之融合點**；內容物為 areolar fat、咽後淋巴結、小血管（舌骨下無淋巴結）。C6–T4 之融合層次為標準深頸筋膜解剖（Grodinsky–Holyoke），並與 [^1] STATdx／[^2] AJR Tier-1 交叉一致。"
+    ]
+  },
+  {
+    "id": "masticator-space",
+    "source": "vault/concepts/masticator-space.md",
+    "source_sha256": "5fa59aa40d48f6f762617be7ad2d241d1fefc8203649e5eda09dbe94d3686758",
+    "references": [
+      "[^1]: *Masticator space*. Radiopaedia.org（輔助來源,實際查證 accessed 2026-06-17）：MS 由深頸筋膜淺層包覆,含 **muscles of mastication（temporalis、masseter、pterygoids）、ramus/body of mandible、mandibular division of trigeminal nerve（V3）**;翼板為骨界非內容物;DDx 含牙源性感染／膿瘍、肉瘤、nerve sheath tumor、PNS、去神經肌變化。",
+      "[^2]: Paes FM, Singer AD, Checkver AN, et al. *Perineural spread in head and neck malignancies: clinical significance and evaluation with 18F-FDG PET/CT.* RadioGraphics. 2013;33(6):1717-36（review 級,期刊文章）. [DOI](https://doi.org/10.1148/rg.336135501)（PubMed PMID 24108559）：V3／V2 為頭頸 PNS 最常受累之三叉支;沿 V3 之 MS 不對稱、foramen ovale／Meckel cave、下頷內側面之異常 FDG 攝取或 MRI 強化為 PNS 線索;PNS 與存活下降、復發及轉移風險上升相關。",
+      "[^3]: Raz E, Saba L, Hagiwara M, et al. *Parotid gland atrophy in patients with chronic trigeminal nerve denervation.* AJNR Am J Neuroradiol. 2012;34(4):860-3（原著研究,PMC 開放取用 PMC7964499）. [DOI](https://doi.org/10.3174/ajnr.A3290)（PubMed PMID 23042921）：三叉神經損傷／功能障礙→V3 支配咀嚼肌去神經萎縮（慢性期脂肪取代）;26 名慢性咀嚼肌萎縮病人中 9 名（42.8%）合併同側腮腺萎縮,parotid 不對稱指數顯著低於對照（0.59±0.25 vs 0.92±0.03,P<.001）。",
+      "[^4]: Chauhan R, Singh V, Dahiya A, Mohan J. *Solitary fibrous tumor of temporal and infratemporal region: A case report and review of rare entity.* J Oral Biol Craniofac Res. 2025;15(2):402-405（個案報告,PMC 開放取用 PMC11880578）. [DOI](https://doi.org/10.1016/j.jobcr.2025.02.008)（PubMed PMID 40046841）：MS／infratemporal 區罕見間質性腫瘤（SFT）影像可貌似血管病灶,確診須病理＋免疫組化（CD34、STAT6 等）——佐證 MS 原發腫瘤之多樣性與影像非特異性。"
+    ]
+  },
+  {
+    "id": "coracoid-process",
+    "source": "vault/concepts/coracoid-process.md",
+    "source_sha256": "5c0b5b37e60367733f697f151e1d8ebe5893c0c5986e3836ba21162de192b816",
+    "references": [
+      "[^1]: Radiopaedia — *Coracoid process*（Gaillard F et al., radiopaedia.org，accessed 2026-07-05）。列出喙突肌肉附著（coracobrachialis 起於內側 apex、biceps brachii 短頭起於外側 apex、pectoralis minor 起於內側上部）與韌帶附著（coracohumeral、coracoclavicular、coracoacromial、superior transverse scapular、變異性 coracoglenoid）。",
+      "[^2]: **Tier 1** *Coracoid Process: The Lighthouse of the Shoulder.* RadioGraphics 2016;36(7):2084–2101，DOI [10.1148/rg.2016160039](https://doi.org/10.1148/rg.2016160039)（於 pubs.rsna.org 全文實際查證 accessed 2026-07-05，即考題原始出處 RadioGraphics 2016; 36:2084–2101）。原文明載：pectoralis minor 止於喙突上表面內側緣（起自第 3–5 肋）；coracobrachialis 與 biceps 短頭共同起於喙突尖端；喙突最常見原發骨腫瘤為 chondrosarcoma（一系列 18 例喙突腫瘤中 11 例為 chondrosarcoma）。"
+    ]
+  },
+  {
+    "id": "rotator-cuff-interval",
+    "source": "vault/concepts/rotator-cuff-interval.md",
+    "source_sha256": "2d0b821f53abda3513dc3bd2469d2a052af5a28057a6fdc3fd0a8b4642fc6e8b",
+    "references": [
+      "[^1]: Petchprapa CN, et al. *The Rotator Interval: A Review of Anatomy, Function, and Normal and Abnormal MRI Appearance.* AJR Am J Roentgenol. 2010 — 旋轉肌間隙邊界、CHL/SGHL/LHBT、sagittal 評估 CHL、adhesive capsulitis 之 CHL／關節囊增厚與脂肪三角消失。https://ajronline.org/doi/10.2214/AJR.10.4406（摘要層級／全文需訂閱）",
+      "[^2]: Radiopaedia — *Rotator cuff interval* / *Coracohumeral ligament*。間隙三角邊界、CHL 起止與內外側束、SGHL 與 CHL 合力防止 LHBT 半脫位。https://radiopaedia.org/articles/rotator-cuff-interval（免費）",
+      "[^3]: **Tier 1（全文已讀，via 個人訂閱 pubs.rsna.org，accessed 2026-07-01）** Nakata W, Katou S, Fujita A, Nakata M, Lefor AT, Sugimoto H. *Biceps Pulley: Normal Anatomy and Associated Lesions at MR Arthrography.* RadioGraphics 2011;31(3):791–810. https://doi.org/10.1148/rg.313105507。滑車由 SGHL＋CHL＋subscapularis 遠端附著構成；**屍體對照研究（32 肩）：一般 MRI 僅顯示 LHBT 關節外段＋部分關節內段，MR 關節攝影於全部病例完整顯示整條 LHBT**；**oblique coronal 不適合評估 interval，oblique sagittal（平行 glenoid fossa、垂直旋轉肌長軸）為最佳切面**，axial 評估 LHBT 位置，建議 <3 mm 高解析＋高矩陣；LHBT 內側／前方脫位機制；pulley lesion 可由退化、急性外傷、反覆微創傷或合併旋轉肌撕裂引起；內轉位顯示吊索。補充免費綜述 PMC5568533（*The Rotator Interval – A Link Between Anatomy and Ultrasound* — interval 三角邊界、CHL LCHL/MCHL 分束、內外側 pulley complex 防 antero-medial 脫位）。https://pmc.ncbi.nlm.nih.gov/articles/PMC5568533/（免費全文）",
+      "[^4]: Habermeyer 分類（biceps pulley injury）— Group 1：孤立 SGHL；2：＋supraspinatus 關節側部分撕裂、LHBT 前移；3：＋subscapularis 關節側部分撕裂、LHBT 脫入 subscapularis；4：supraspinatus＋subscapularis 皆受累、LHBT 完全脫出滑車。https://radiopaedia.org/articles/habermeyer-classification-of-biceps-pulley-injury（免費）;原始研究 PMC7256895（*Lesions of the biceps pulley: a prospective study and classification update* — 100 例中 Group 1/2/3/4 分別 3/20/6/35；LCHL 損傷 95%、MCHL-SGHL 損傷 64%）。https://pmc.ncbi.nlm.nih.gov/articles/PMC7256895/（免費全文）",
+      "[^5]: *An MRI Study of Symptomatic Adhesive Capsulitis* / ESR ECR 教學海報 — adhesive capsulitis 之 CHL 與 interval 關節囊增厚定量、interval 強化／水腫。https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474834/（免費全文）",
+      "[^6]: *Adhesive Capsulitis of the Shoulder: Current Concepts on the Diagnostic Work-Up and Evidence-Based Protocol for Radiological Evaluation.* PMC10670865 — CHL ≥4 mm（sp 95%、sn 59%）、interval 關節囊 ≥7 mm（sp 86%、sn 64%）、subcoracoid fat triangle 消失（sp 100%、sn 32%,早期 stage 1–2 較常見）、fluid-sensitive 高訊號＋注射後強化。https://pmc.ncbi.nlm.nih.gov/articles/PMC10670865/（免費全文）"
+    ]
+  },
+  {
+    "id": "talus-anatomy",
+    "source": "vault/concepts/talus-anatomy.md",
+    "source_sha256": "aa138f7802b97c7fe38e32ab9a1d30782308ec478637918e7d838b4295c9c3f3",
+    "references": [
+      "[^1]: **Tier 1/2** *Talus*. Radiopaedia.org（實際查證 accessed 2026-07-03）：距骨無肌腱附著、約 60% 表面關節軟骨；血供 posterior tibial（內側體與 sinus）／anterior tibial·dorsalis pedis（頭頸）／peroneal（外側體與 sinus），因缺乏肌肉附著故供血 tenuous；三部分＝head/neck/body、saddle 形；單一骨化中心約胎兒 6 個月出現、起自距骨頸。",
+      "[^2]: **Tier 1** Talus Fracture, Neck and Head. STATdx（Musculoskeletal, Dx），last updated 2026-02-09. Elsevier（實際查證 accessed 2026-07-03，13 references）：CT 應於所有距骨骨折執行、X 光約 75% 敏感；距骨頸骨折垂直長軸；**Hawkins 分類 I(22%)/II(43%)/III(31%)/IV(4%) → ON 風險 10/30/90/90%**（僅適用 X 光垂直距骨頸骨折，占距骨骨折約 5%）；**Hawkins sign（4–9 週軟骨下透亮帶）出現＝不會 ON、缺席不代表一定 ON**；移位性距骨頸骨折中斷距骨體血供。",
+      "[^3]: 官方 2020 詳解（題目所引）；原引 AJR 2010, Radiographic Assessment of Pediatric Foot Alignment——已由上述 [^1][^2] 一手來源查核取代並補強。"
+    ]
+  },
+  {
+    "id": "synovial-bursa-communication",
+    "source": "vault/concepts/synovial-bursa-communication.md",
+    "source_sha256": "fcc5d98abe391388d59267f6cc5bde013156c5eff557b337e87b080817add8d7",
+    "references": [
+      "[^1]: 期刊回顧（J Clin Imaging Sci）：suprapatellar plica 於胎兒第 5 月穿孔形成 suprapatellar bursa 與膝關節相通，發生於約 85% 成人。Chatra PS. *Imaging of the Bursae*. J Clin Imaging Sci. 2011;1:22.（accessed 2026-06-29，clinicalimagingscience.org/imaging-of-the-bursae/）",
+      "[^2]: 期刊/教科書級：gastrocnemio-semimembranosus 囊約 30–50% 成人與膝關節腔相通、呈單向球-閥機制（屈開伸閉），為 Baker（popliteal）囊形成基礎；常反映關節內病變，破裂可致 pseudothrombophlebitis。綜整自 *Imaging of the Bursae*（J Clin Imaging Sci. 2011;1:22）與 popliteal cyst 回顧（Frush TJ, Noyes FR. *Popliteal cysts: a current review*. Sports Health/相關回顧，PubMed PMID 25102502；accessed 2026-06-29）。",
+      "[^3]: 期刊級：iliopsoas（iliopectineal）bursa 為髖周最大滑囊（出現率約 98%），約 15% 正常經 pubofemoral-iliofemoral 韌帶間缺口與髖關節相通。Van Dyke JA, Holley HC, Anderson SD. *Review of iliopsoas anatomy and pathology*. RadioGraphics. 1987;7(1):53-84；交叉比對 *Imaging of the Bursae*（J Clin Imaging Sci. 2011;1:22）。",
+      "[^4]: 教科書/造影標準：SASD bursa 正常不與盂肱關節相通；關節造影或 MR-arthrography 上對比劑/液體由關節進入 SASD 囊＝旋轉肌袖全層撕裂之傳統診斷標準（須注意 SASD 與 subcoracoid 囊相通之偽陽性陷阱）。綜整自肩部 CT/MR 關節造影回顧與 *Imaging of the Bursae*（J Clin Imaging Sci. 2011;1:22；accessed 2026-06-29）。",
+      "[^5]: 標準 MSK 解剖：olecranon bursa 為皮下獨立滑囊、正常不通肘關節；pes anserine bursa 正常不與膝關節相通（與 suprapatellar/腓腸-半膜囊不同）。依標準解剖與 *Imaging of the Bursae*（J Clin Imaging Sci. 2011;1:22）判定。",
+      "[^6]: University of Michigan Medical School, musculoskeletal quiz（2018 交換考題詳解 p.267 引用；Tier 2/3 教學資源）。subscapular bursa為盂肱關節腔之正常延伸，經關節囊纖維層開口與關節腔相通；肩關節造影對比劑流入此囊屬正常，非cuff tear徵象。"
+    ]
+  },
+  {
+    "id": "subtle-fracture-radiographic-signs",
+    "source": "vault/concepts/subtle-fracture-radiographic-signs.md",
+    "source_sha256": "fe66604ce5d0c145db9669d442d15483d26f4d5ffbc761362526a5cf3ec238c6",
+    "references": [
+      "[^1]: Radiopaedia — *Lipohemarthrosis*（rID 1358；DOI 10.53347/rID-1358；accessed 2026-07-10）。關節內骨折使骨髓脂肪與血滲入關節，脂肪浮於水上；水平射束 X 光見 fat-fluid level（FBI sign），可有 double fat-fluid level；最常見脛骨平台/髕骨/遠端股骨/髖；CT/MRI 更敏感、脂肪層 fat-sat 被壓制；DDx：hematocrit/parfait 效應、suprapatellar fat pad。",
+      "[^2]: Lee JH, Weissman BN, Nikpoor N, Aliabadi P, Sosman JL. *Lipohemarthrosis of the knee: a review of recent experiences*. Radiology. 1989;173(1):189-91. DOI 10.1148/radiology.173.1.2781006（Tier-1，pubs.rsna.org 正文/摘要 accessed 2026-07-10）。268 例膝創傷回顧：**見脂肪-液平者全部為關節內骨折；但無脂肪-液平不能排除關節內骨折**（另有僅見關節積液者亦為骨折）。",
+      "[^3]: Radiopaedia — *Periosteal reaction*（rID 1860；DOI 10.53347/rID-1860；accessed 2026-07-10）。骨膜反應為一般性徵象，成因廣泛（創傷、感染、關節病、腫瘤、藥物、血管性等）；創傷/癒合可致骨膜反應，於隱匿骨折可作間接線索。",
+      "[^4]: 官方詳解（2021）依據＋一般 MSK 影像學：雙皮質線提示壓陷性骨折之皮質嵌插；**不規則骨骺角非隱匿性骨折徵象**，多與骨壞死/骨梗塞、感染或代謝性/發育性病變相關（如壞血病 corner/Pelkan 徵、佝僂病干骺端變化、AVN、骨骺發育不良）。⚠️ 「double cortical line」與「irregular epiphyseal corners」未見於單一合格 Tier-1 專文獨立定義，係綜整官方詳解與標準 MSK 教材判定；核心可靠徵象（脂肪-液平＝關節內骨折、骨膜反應）已由 [^1][^2][^3] 佐證。"
+    ]
+  },
+  {
+    "id": "bone-age-assessment",
+    "source": "vault/concepts/bone-age-assessment.md",
+    "source_sha256": "7b6c4bbd34ce8c564465ad74c6cb911367558a47f610f5ba3fea82938f50c5d9",
+    "references": [
+      "[^1]: **Tier 1** Crim J. *Bone Maturation*（Musculoskeletal, Anatomy）. STATdx, Elsevier, updated 04/29/26（7 refs；實際查證 accessed 2026-07-03）——軟骨內 vs 膜內骨化；diaphysis 初級/epiphysis 次級/physis/apophysis；骨化中心依序出現增大融合為骨齡基礎；**Greulich-Pyle atlas 用手腕、基於白人北美兒童、非普遍適用**；正常變異陷阱（pseudoepiphysis、生長板波浪、FOPE、殘存紅骨髓島）。",
+      "[^2]: **Tier 1** Davis KW, Petersilge CA, Roberts CC. *Bone Age, Delayed*（Musculoskeletal, DDx）. STATdx, Elsevier, updated 06/14/23（實際查證 accessed 2026-07-03）——延遲骨齡＝成熟度低於平均 >2 SD、序列左手 PA 片、GP 標準；病因含 constitutional delay（排除診斷）、慢性病/營養不良、皮質類固醇、甲低、GH 缺乏/hypopituitarism、性腺低下（Turner/Klinefelter）、Down、鉛中毒；stippled epiphyses DDx（甲低/warfarin embryopathy/chondrodysplasia punctata/MED/trisomy 21/18/Morquio）。",
+      "[^3]: *Bone age / skeletal maturity*. Radiopaedia.org（輔助來源）——骨齡兩大法：Greulich-Pyle（手腕對圖譜）與 Tanner-Whitehouse（逐骨評分 RUS/carpal）；皆用左手腕。佐證 [^1] 之 GP 方法並補 TW 法。"
+    ]
+  },
+  {
+    "id": "carpal-instability",
+    "source": "vault/concepts/carpal-instability.md",
+    "source_sha256": "17c9862853a214cdc380c4ac19ce29fe98114ee2ee01f0abe6c4df86604cdadd",
+    "references": [
+      "[^1]: 2019 交換考詳解。",
+      "[^2]: **Tier 1** Shahabpour M, Abid W, Van Overstraeten L, De Maeseneer M. *Wrist Trauma: More Than Bones*. J Belg Soc Radiol 2021;105(1):90（據 PubMed，DOI [10.5334/jbsr.2709](https://doi.org/10.5334/jbsr.2709)；實際查證 accessed 2026-07-04）——腕部外傷影像綜述：初始平片常漏骨折與韌帶損傷，CT 助偵測細微骨折、MRI 為隱匿骨折與內外在韌帶（含 scapholunate 複合體）撕裂之首選；漏診可致腕骨不穩定與退化性關節炎。原「官方詳解」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "dbt-artifact",
+    "source": "vault/concepts/dbt-artifact.md",
+    "source_sha256": "a01a6f0afab14884b2d78e42e89732dcfba1dc209b7045f9c27c46082a522e6e",
+    "references": [
+      "[^1]: Tirada N, et al. Digital Breast Tomosynthesis: Physics, Artifacts, and Quality Control Considerations. RadioGraphics. 2019;39(2):413-426. 據 PubMed，[DOI](https://doi.org/10.1148/rg.2019180046)（原文：「Motion artifacts are difficult to recognize because of inherent out-of-plane blurring」）。",
+      "[^2]: Sujlana PS, et al. Digital breast tomosynthesis: Image acquisition principles and artifacts. Clin Imaging. 2018;55:188-195. 據 PubMed，[DOI](https://doi.org/10.1016/j.clinimag.2018.07.013)（DBT 有限角度取樣造成之偽影物理與辨識）。"
+    ]
+  },
+  {
+    "id": "mammography-artifact",
+    "source": "vault/concepts/mammography-artifact.md",
+    "source_sha256": "5d557621c7ebc00b01ad0ccbcf00ecf91713fd39b09381dfd5ed67f22a8762c6",
+    "references": [
+      "[^1]: Clinical Breast Imaging: The Essentials, P166.",
+      "[^2]: **Tier 1** Geiser WR, Haygood TM, Santiago L, et al. *Challenges in mammography: part 1, artifacts in digital mammography*. AJR Am J Roentgenol 2011;197(6):W1023-30（據 PubMed，DOI [10.2214/AJR.10.7246](https://doi.org/10.2214/AJR.10.7246)；Journal Article, Review；實際查證 accessed 2026-07-04）——系統回顧數位乳攝各類假影之外觀、成因與消除方法，佐證高密度外源性假影可模擬病灶、須辨識與排除之考點。原「官方/Radiopaedia」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "breast-normal-anatomy",
+    "source": "vault/concepts/breast-normal-anatomy.md",
+    "source_sha256": "229ee19ee805428a01ab939535ee95ad657398b06e07a8e4eab417acfe8ac807",
+    "references": [
+      "[^1]: 官方2016詳解；Breast Imaging (Bassett LW et al.), p.224-226（題目所引）——乳房由15-25個腺葉組成（非5-10個）各自匯入獨立主乳管終於乳頭；Cooper氏韌帶定義；小葉為功能單位（終末導管+腺泡）；組織組成與乳攝偵測敏感度關聯。",
+      "[^2]: Bell D, et al. *Breast*. Radiopaedia, rID-25714, DOI 10.53347/rID-25714（輔助來源）——乳房為 apocrine 腺、主要由脂肪與腺體組成，**成人乳房約 14-18 個 lactiferous lobes、各 lobe 由數個 lobule、各 lobule 由數個 acinus 組成、匯入分支導管收斂至單一主乳管**；Cooper's ligaments 為結締組織支持——佐證腺葉數遠多於「5-10」（文獻分歧 14-18 至 15-25）。",
+      "[^3]: **Tier 1** Ramsay DT, Kent JC, Hartmann RA, Hartmann PE. *Anatomy of the lactating human breast redefined with ultrasound imaging*. J Anat 2005;206(6):525-34（據 PubMed，DOI [10.1111/j.1469-7580.2005.00417.x](https://doi.org/10.1111/j.1469-7580.2005.00417.x)；PMC1571528；實際查證 accessed 2026-07-04）——以超音波重新界定哺乳期乳房解剖（21 名哺乳婦）：**主乳管數約 9.6±2.9（左）/9.2±2.9（右）、管徑約 1.9 mm、乳管於乳暈半徑內即分支（首支距乳頭 8.0±5.5 mm）、無典型集乳竇（sinus）**；乳管淺表易壓、管內回音為乳汁脂肪球；腺體/脂肪分布個體間差異大但同人兩側相近；指出**舊解剖文獻之不一致影響乳房生理、哺乳管理與超音波判讀**。佐證乳管數與型態之現代修訂（對照經典 15-25 腺葉之說）。原「官方/Radiopaedia」弱來源已由本次 J Anat DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "breast-cancer-molecular-subtypes",
+    "source": "vault/concepts/breast-cancer-molecular-subtypes.md",
+    "source_sha256": "a3f060ffe271d95b4d14497423a33ff963b4ceb33253d3b409f366d277b71296",
+    "references": [
+      "[^1]: *Triple receptor negative breast cancer*（TNBC／basal-like）. Radiopaedia.org（實際查證 accessed 2026-07-05）：TNBC 佔所有乳癌約 15–20%，好發較年輕、非裔／西語裔及 BRCA1 突變者；乳房攝影較常呈 round／oval／lobulated 腫塊、**較少伴鈣化**、較少呈不規則或毛刺邊緣，合併 DCIS 比率較 HER2+／ER+ 低；小型 TNBC 超音波常呈邊界清楚、後方回音增強之良性樣表現，與 fibroadenoma 鑑別在於 TNBC 更圓。",
+      "[^2]: **Tier 1** Johnson KS, Conant EF, Soo MS. *Molecular Subtypes of Breast Cancer: A Review for Breast Radiologists*. Journal of Breast Imaging 2021;3(1):12-24（DOI [10.1093/jbi/wbaa110](https://doi.org/10.1093/jbi/wbaa110)；據 Oxford Academic 摘要實際查證 accessed 2026-07-05）——基因表現分四亞型 luminal A／luminal B／HER2-enriched／basal-like，於發生率、治療反應、疾病進展、存活與影像表現有關鍵差異；luminal 型最常見(60–70%，ER 表現)，luminal A 預後最佳，luminal B 之整體與無病存活顯著較短。"
+    ]
+  },
+  {
+    "id": "breast-cancer-genetics",
+    "source": "vault/concepts/breast-cancer-genetics.md",
+    "source_sha256": "cc0ab3d8ba2a80ce6af450a3fede3eae9d987439cadc437760767ebbdf7c4d16",
+    "references": [
+      "[^1]: 官方2020詳解；Ref: Grainger & Allison's Diagnostic Radiology Essentials, 2nd ed., p.676-689; RadioGraphics DOI:10.1148/rg.2020190181; cancer.org 乳癌風險因子頁面（題目所引）——高風險基因BRCA1/BRCA2/TP53/PTEN/CDH1/STK11；中度風險基因ATM/CHEK2/PALB2；TP53胚系突變致Li-Fraumeni syndrome，為乳癌之罕見成因。",
+      "[^2]: 據 PubMed，Vegunta S, Bhatt AA, Choudhery SA, Pruthi S, Kaur AS. *Identifying women with increased risk of breast cancer and implementing risk-reducing strategies and supplemental imaging.* Breast Cancer. 2021;29(1):19-29. [DOI](https://doi.org/10.1007/s12282-021-01298-x)（綜述）。乳癌風險受基因（含 BRCA）、乳房密度、生活型態、生育荷爾蒙等影響；高風險（終生風險 ≥20%）者應加做輔助性乳房 MRI 篩檢；篩檢與預防須個別化並經共享決策。",
+      "[^3]: **Tier 1** 染色體位置與終生風險：Radiopaedia《Hereditary breast and ovarian cancer syndrome》逐字載「the tumor suppressor genes BRCA1 and BRCA2 are located on chromosomes 17 and 13, respectively」（實際查證 accessed 2026-07-10）；終生風險數據見官方 2021 詳解引 **RadioGraphics 2017;37:1005-1023**——BRCA1 帶原者 55–65%、BRCA2 約 45% 至 70 歲發病，一般族群平均終生風險約 12.3%。綜述／參考文章級。"
+    ]
+  },
+  {
+    "id": "breast-premalignant-lesions",
+    "source": "vault/concepts/breast-premalignant-lesions.md",
+    "source_sha256": "6fc05a2c24427b261b989abd1c753b444dc8c509edd3722e394bc1710271bc9e",
+    "references": [
+      "[^1]: *American Journal of Roentgenology*. June 2014;202:1389-1394（2018 交換考題詳解 p.145 引用；Tier 1 影像期刊）。ADH與DCIS為相近病理實體；ADH影像表現為鈣化群非腫塊；取樣不完整為低估主因；VAB重新切片可能降低upgrade率；MG/US無法有效預測ADH upgrade。",
+      "[^2]: *AJR* 2012;198(2):246-248（2018 交換考題詳解 p.146 引用；Tier 1 影像期刊）。LCIS診斷標準>50%小葉腺泡侵犯(<50%為ALH)；PLCIS近似DCIS；LCIS無症狀、常多發多中心可達1/3雙側；小葉贅生可與DCIS/IDC/ILC並存；RS/CSL為良性增生病灶(纖維彈性核心+完整肌上皮+放射狀小管)；CSL定義為RS>1cm；不具異型性RS僅需保守追蹤(14G NCB upgrade率5%，VAB重新評估後降至1%；MRI導引9G VAB upgrade率24%)；可合併囊腫/硬化性腺病/異型增生/DCIS/早期侵襲癌(風險18-28%)。",
+      "[^3]: *AJR* 2012;198(2):246-248（2018 交換考題詳解 p.147 引用；Tier 1 影像期刊）。單發性乳突瘤源自大中央導管、好發停經前後、血性/清澈分泌物；多發性乳突瘤源自終末導管小葉單位、周邊病灶、好發較年輕女性、以腫塊表現；異型性於周邊型較中央型常見；合併異型性者upgrade為惡性比例達67%。",
+      "[^4]: **Radiopaedia（snippet/403）** *Atypical ductal hyperplasia*（rID 12683, DOI 10.53347/rID-12683）;*Lobular carcinoma in situ*（rID 12685, DOI 10.53347/rID-12685）. Radiopaedia.org（搜尋摘要 accessed 2026-07-12）——ADH 為高風險、與 low-grade DCIS 共享特徵，粗針切片低估 DCIS 故建議手術切除;LCIS 為未來侵襲癌之雙側整體風險標記。"
+    ]
+  },
+  {
+    "id": "vacuum-assisted-breast-biopsy",
+    "source": "vault/concepts/vacuum-assisted-breast-biopsy.md",
+    "source_sha256": "359ce5889428d79d1f7189239e1cc9d6f466df64ae4c78ff01e6672723f96909",
+    "references": [
+      "[^1]: 官方 2017 詳解；Diagnostic Imaging: Breast (Berg et al. 2006) V-2-27~95：Liberman et al. 報告 VABB 完全移除微鈣化後,手術時仍約 **80%** 有殘餘癌。",
+      "[^2]: **Tier 1** Rageth CJ, O'Flynn EA, Comstock C, et al. *First International Consensus Conference on lesions of uncertain malignant potential in the breast (B3 lesions)*. Breast Cancer Res Treat 2016;159(2):203-13（據 PubMed，DOI [10.1007/s10549-016-3935-4](https://doi.org/10.1007/s10549-016-3935-4)；PMC5012144；Consensus；實際查證 accessed 2026-07-04）——B3 病灶（ADH、FEA、classical LN、papillary lesion、benign phyllodes、radial scar）處置共識：**FEA/LN/PL/RS 於 core/VAB 診斷後建議以治療性 VAB 切除影像可見病灶（不再逕行開刀）＋5 年追蹤影像；ADH 與 phyllodes 原則上仍首選開刀切除**；精選 B3 以治療性 VAB 取代第一線手術為可接受替代。佐證本卡 ADH 殘餘須開刀、classic LN 可追蹤、DCIS 須手術之 B3 處置邏輯。原「官方詳解」引用已由本次 Breast Cancer Res Treat DOI Tier 1 補全。",
+      "[^3]: 2019 交換考詳解；Liberman L, Berg WA. In: Breast MRI. 2005. Chapter 15, p.238-255；Berg WA, Birdwell RL, et al. Diagnostic Imaging: Breast. Part V, section 2, V2-2~2-45. 2006。",
+      "[^4]: Weerakkody Y, et al. *Stereotactic breast biopsy*. Radiopaedia, rID-15231, DOI 10.53347/rID-15231——**以乳攝導引經皮取樣，為病灶最佳見於乳攝時之首選切片法（微鈣化最常見、亦含 architectural distortion／無超音波對應之 asymmetry/mass）、用於 BI-RADS 4/5**；設備含 vacuum-assisted core needle、俯臥或坐姿——佐證 VAB 針對乳攝鈣化之立體定位切片。"
+    ]
+  },
+  {
+    "id": "radiology-diagnostic-error-types",
+    "source": "vault/concepts/radiology-diagnostic-error-types.md",
+    "source_sha256": "6f7ff3fd31214236674781463f4a903c5b4172b6f5eccadb2966a4957b9e646c",
+    "references": [
+      "[^1]: *Errors in diagnostic radiology (classification)*. Radiopaedia.org，rID 31221，DOI [10.53347/rID-31221](https://doi.org/10.53347/rID-31221)（實際查證 accessed 2026-07-10）：採 Renfrew（1992）／Kim–Mansfield（2014）分類；其中 **type 4 under-reading（回溯可見的漏看）為最常見錯誤**，對應 perceptual/知覺型錯誤。",
+      "[^2]: **Tier 1** *Breast MRI: False-Negative Results and Missed Opportunities*. RadioGraphics 2021;41(3):645-664. DOI [10.1148/rg.2021200145](https://doi.org/10.1148/rg.2021200145)（實際查證正文 accessed 2026-07-10）：診斷放射學錯誤分 perceptual 與 cognitive(interpretive) 兩類；**perceptual error 最常見、占 60%–80%**；perceptual＝異常僅回溯可見、前瞻未偵測，成因為 subtle findings、satisfaction of search、workplace distractions、radiologist fatigue、poor lesion conspicuity；cognitive＝異常已偵測但意義誤判，成因為 lack of medical knowledge、radiologist bias、incorrect/incomplete clinical information。"
+    ]
+  },
+  {
+    "id": "hrct-lung-technique",
+    "source": "vault/concepts/hrct-lung-technique.md",
+    "source_sha256": "d0af201971292a4f64bd0a962fcd5f420957c1ccdfec31adb4a58230acdbc390",
+    "references": [
+      "[^1]: 官方 2017 詳解；Elicker BM, Webb WR. *Fundamentals of High-Resolution Lung CT*, p.10：HRCT 用 sharp/hard 重組 kernel 凸顯肺與骨等小而離散特徵(代價噪訊高),軟組織用 soft kernel 降噪;薄切、吸／吐氣相、主評估瀰漫性肺病。",
+      "[^2]: Weerakkody Y, et al. *HRCT chest (protocol)*. Radiopaedia, rID-68126, DOI 10.53347/rID-68126（輔助來源）——**現代掃描器以 0.5–0.625 mm 薄切 + sharp reconstruction algorithm 取得 HRCT**；ILD 時另加**吐氣相、俯臥相**輔助——佐證 HRCT 用 sharp（非 smooth）kernel、薄切、吐氣相。",
+      "[^3]: **Tier 1** Kazerooni EA. *High-resolution CT of the lungs*. AJR Am J Roentgenol 2001;177(3):501-19（據 PubMed，DOI [10.2214/ajr.177.3.1770501](https://doi.org/10.2214/ajr.177.3.1770501)；Review；實際查證 accessed 2026-07-04）——肺 HRCT 技術與判讀之經典綜述：**薄切（≤1–1.5 mm）＋high-spatial-frequency（sharp/bone）重組演算法**以顯示次級肺小葉層級結構，**吐氣相偵測 air trapping、俯臥相區分墜積性變化與早期纖維化**；並討論 sharp kernel 之高雜訊代價與呼吸/dependent opacity 等假影陷阱。佐證 HRCT 用 sharp（非 smooth）kernel、薄切、吐/俯臥相之技術要點。原「官方/Radiopaedia」弱來源已由本次 AJR DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "lung-disease-distribution",
+    "source": "vault/concepts/lung-disease-distribution.md",
+    "source_sha256": "8b96f65d012278cf4b3589c71b855d215614493d2a5193110c3c1446da032ffe",
+    "references": [
+      "[^1]: 官方 2017 詳解；Primer of Diagnostic Imaging 5th ed., p.31-33,65：上肺＝sarcoidosis/silicosis/CWP;下肺周邊＝asbestosis/IPF。",
+      "[^2]: Gaillard F, et al. *Asbestosis*. Radiopaedia, rID-5017, DOI 10.53347/rID-5017（輔助來源）——石綿纖維吸入相關之纖維化肺病，**纖維化為下肺葉（lower lobe）為主、可進展**，肺癌風險增加，胸膜斑塊表現不定——佐證 asbestosis 屬下肺分布（非上肺）。",
+      "[^3]: **Tier 1** Zompatori M, Sverzellati N, Poletti V, et al. *High-resolution CT in diagnosis of diffuse infiltrative lung disease*. Semin Ultrasound CT MR 2005;26(5):332-47（據 PubMed，DOI [10.1053/j.sult.2005.07.004](https://doi.org/10.1053/j.sult.2005.07.004)；Review；實際查證 accessed 2026-07-04）——**胸片為第一線、HRCT 為評估肺間質與診斷瀰漫性浸潤肺病（DILD）之最佳工具**；**以 HRCT 之 signs/patterns/distributions + 臨床綜合判讀之實務途徑**——上/下肺與中央/周邊分布為縮小 DDx 之關鍵軸（上肺 sarcoid/silicosis/CWP/PLCH/TB、下肺周邊 asbestosis/UIP）。原「官方/Radiopaedia」弱來源已由本次 Semin Ultrasound CT MR DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "pulmonary-nodule-classification",
+    "source": "vault/concepts/pulmonary-nodule-classification.md",
+    "source_sha256": "12e975606e00ffccdfb768020e4e28f117f75c6fd29b5101d657bd1cf676fe33",
+    "references": [
+      "[^1]: MacMahon H, et al. Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017. Radiology. 2017;284(1):228-243（據 PubMed；[DOI](https://doi.org/10.1148/radiol.2017161659)）。結節/腫塊定義、subsolid（pure GGN + part-solid）分類、solid component 量測、追蹤門檻。"
+    ]
+  },
+  {
+    "id": "chest-radiographic-signs",
+    "source": "vault/concepts/chest-radiographic-signs.md",
+    "source_sha256": "3eb18c45cd1ae8ce2a92035c016b537a896b7f7655a7f828f1cb8eb4e514f0a0",
+    "references": [
+      "[^1]: Rosado-de-Christenson ML. *Diagnostic Imaging: Chest*, 2nd ed. Philadelphia PA: Lippincott Williams & Wilkins, 2012, p.71-83（2018 交換考題詳解 p.365 引用；Tier 2 教科書）。hilum convergence sign 區分擴大肺動脈 vs 縱膈腫塊（對應肺動脈擴大，非 sarcoidosis）；Luftsichel sign＝LUL collapse；cervicothoracic sign＝胸廓入口定位（intrathoracic goiter）；comet tail sign＝round atelectasis。",
+      "[^2]: **Tier 1** George PP, Irodi A, Nidugala Keshava S, Lamont AC. *'Felson Signs' revisited*. J Med Imaging Radiat Oncol 2013;58(1):64-74（據 PubMed，DOI [10.1111/1754-9485.12031](https://doi.org/10.1111/1754-9485.12031)；實際查證 accessed 2026-07-04）——以影像回顧 Felson《Chest Roentgenology》所載經典胸片徵象，逐一說明其成因、用途與鑑別診斷，並以 CT 對照佐證徵象之解剖基礎（涵蓋 Luftsichel、cervicothoracic sign、hilum convergence 等）。原「官方/教科書」弱來源已由本次 DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "pe-cta-pitfalls",
+    "source": "vault/concepts/pe-cta-pitfalls.md",
+    "source_sha256": "8776e4a62faff200ae2f5c28d99c95892bbd8d186adce73fbaa544aac97bd37c",
+    "references": [
+      "[^1]: Wittram C, Maher MM, Yoo AJ, Kalra MK, Shepard JO, McLoud TC. *CT Angiography of Pulmonary Embolism: Diagnostic Criteria and Causes of Misdiagnosis*. RadioGraphics. 2004;24(5):1219-1238. https://doi.org/10.1148/rg.245045008 （Tier 1 RadioGraphics；本機原文 PDF 已讀，accessed 2026-06-29）。",
+      "[^2]: 急性 PE 充盈缺損與管壁夾銳角、慢性夾鈍角且血管萎縮之判讀準則，Radiology Key《Imaging of Acute Pulmonary Embolism》章節（教科書摘錄，依開放網頁摘要查證、未讀全章紙本）。https://radiologykey.com/imaging-of-acute-pulmonary-embolism/ （accessed 2026-06-29）。",
+      "[^3]: Leng S, et al. *Prediction of chronic thromboembolic pulmonary hypertension with standardised evaluation of initial CTPA*（CTEPH 六項 CT 預測徵象：webs、arterial retraction、dilated bronchial arteries、pulmonary trunk dilatation、RV wall hypertrophy、flattened septum）. PMC8921171（Tier 2，開放全文已讀）. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921171/ （accessed 2026-06-29）。",
+      "[^4]: Contrast opacification on thoracic CT angiography: challenges and solutions（transient interruption of contrast 機轉—深吸氣使 IVC 未顯影血優先回右心；與真栓子鑑別—同層多血管同步低顯影且管腔不膨脹；呼吸指令建議）. PMC5265191（Tier 2，開放全文已讀）. https://pmc.ncbi.nlm.nih.gov/articles/PMC5265191/ （accessed 2026-06-29）。"
+    ]
+  },
+  {
+    "id": "cardiac-ct-contrast-injection",
+    "source": "vault/concepts/cardiac-ct-contrast-injection.md",
+    "source_sha256": "8bcbb4af7c41bf478857bf6b9c9e17c1b1da29947d5afb58440a03e21f72ded1",
+    "references": [
+      "[^1]: 官方 2017 詳解；Desai MY, Schoenhagen P (eds). Cardiac Computed Tomography: Problem-Based Learning, 2011, p.20：心臟 CT 對比劑注射典型流速約 4-7 cc/秒;配合 saline chaser 與 bolus tracking/test bolus 計時。",
+      "[^2]: Moore C, et al. *Coronary CT angiography (protocol)*. Radiopaedia, rID-88070, DOI 10.53347/rID-88070（輔助來源）——**高碘濃度對比劑（270-400 mg I/mL）、三相注射常 50-70 mL @ 5-7 mL/s + saline chaser、以升主動脈 bolus tracking 或 test bolus（10-20 mL @ 5-6 mL/s）計時**——佐證 4-7 cc/s 流速、生理食鹽水追注與計時法。",
+      "[^3]: **Tier 1** Bae KT. *Intravenous contrast medium administration and scan timing at CT: considerations and approaches*. Radiology 2010;256(1):32-61（據 PubMed，DOI [10.1148/radiol.10090908](https://doi.org/10.1148/radiol.10090908)；Review；實際查證 accessed 2026-07-04）——CT 對比劑注射與掃描計時之權威綜述：**血管/實質峰值強化由碘輸入率（流速×碘濃度）與病人心輸出量決定；因對比到達時間個別差異大須以 bolus tracking 或 test bolus 計時；saline chaser 推進團注、提升碘利用並減少 SVC/右心條紋偽影；低 kVp 提升碘對比可減量；對比劑用量/流速須依體重/心輸出量/kVp/掃描時間個別化**。佐證冠脈 CTA 高流速（4-7 mL/s）、計時法、saline chaser 與個別化之物理與生理基礎。原「官方/Radiopaedia」弱來源已由本次 Radiology DOI Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "contrast-enhanced-mra",
+    "source": "vault/concepts/contrast-enhanced-mra.md",
+    "source_sha256": "a6d7eca671106cb97258730c1adfec485aa6222181503677ce479df97e57d479",
+    "references": [
+      "[^1]: MR 血管攝影技術（Radiopaedia *MR angiography*／心血管 MR 教科書）：CE-MRA 與 time-resolved MRA（TRICKS/TWIST）需釓;TOF（inflow）、cine SSFP、navigator-gated 3D whole-heart（SSFP 血池）為非對比技術。（輔助層級）",
+      "[^2]: IMAIOS e-MRI, *Contrast-enhanced MR Angiography*（教學章節，Tier 2）：3D T1 SPGR 序列、釓縮短 T1、約 0.1 mmol/kg 劑量＋saline chaser、脂肪抑制與減影、bolus-chase 與時間解析法、應用部位。https://www.imaios.com/en/e-mri/mra-and-flow-mri/contrast-enhanced-mra",
+      "[^3]: Maki JH 等, *Contrast-enhanced MR Angiography*（CME tutorial／MRI Questions, Tier 2）：3D spoiled GRE、釓 T1 縮短、centric/elliptic-centric k-space 排序、test bolus 與 MR fluoroscopy 觸發、團注傳輸時間個體差異（腎動脈 10 vs ≥50 秒）、ringing/Maki 假象、靜脈污染機轉。https://mriquestions.com/contrast-enhanced-mra.html",
+      "[^4]: Wang Y 等／Saloner 等綜述（*Magnetic Resonance Angiography: Technique*, Radiology Key 章節，Tier 2）：k-space 中央決定對比、centric 排序對 timing 敏感、Maki/ringing 與 truncation（Gibbs）假象、減影配準失準殘影。https://radiologykey.com/magnetic-resonance-angiography-technique/",
+      "[^5]: Edelman RR 等, *Noncontrast MRA for the Diagnosis of Peripheral Vascular Disease*（**Circulation: Cardiovascular Imaging**, Tier 1）：QISS 較 TOF 不易高估狹窄、狹窄後訊號流失較少；非對比法在 CKD 之角色。https://www.ahajournals.org/doi/10.1161/CIRCIMAGING.118.008844",
+      "[^6]: *Nonenhanced Methods for Lower-Extremity MRA: A Phantom Study*（PMC, Tier 2）：TOF 因 in-plane 飽和與狹窄後亂流去相位造成訊號流失而誇大狹窄；QISS 在高流速下訊號較一致。https://pmc.ncbi.nlm.nih.gov/articles/PMC3210566/",
+      "[^7]: *Contrast material–enhanced MRA overestimates severity of carotid stenosis, compared with 3D time-of-flight MRA*（**Journal of Vascular Surgery**, Tier 1/PubMed 12844086）：CE-MRA 相對 3D TOF 傾向高估頸動脈狹窄嚴重度。https://pubmed.ncbi.nlm.nih.gov/12844086/",
+      "[^8]: ACR Manual on Contrast Media（2024/2025）與腎功能不全釓劑投予指引 v3（PMC12052744, Tier 2）：group II（多大環狀）釓劑在 CKD 4/5（含洗腎）NSF 風險可忽略、門診不強制先驗 eGFR；釓沉積無證實臨床後果。https://pmc.ncbi.nlm.nih.gov/articles/PMC12052744/"
+    ]
+  },
+  {
+    "id": "xenon-ct-perfusion",
+    "source": "vault/concepts/xenon-ct-perfusion.md",
+    "source_sha256": "b6db5104d0127d9c16558bf444c2d877b34b7b6aa7e247306076f3ce971d21ec",
+    "references": [
+      "[^1]: *Neurosurg Clin N Am*. 1996 Oct;7(4):605-16（2018 交換考題詳解 p.60 引用；Tier 2）。Xe/CT 吸入標準為氙氣與氧氣混合（常見比例約 28%氙+40%氧+32%室內空氣）；氙為快速擴散惰性氣體，不需動脈導管取樣；用於定量腦血流、缺血範圍、側枝循環與腦血管儲備評估。"
+    ]
+  },
+  {
+    "id": "mri-vessel-wall-imaging",
+    "source": "vault/concepts/mri-vessel-wall-imaging.md",
+    "source_sha256": "bfaadb1c0eb0dd99f8c94b0ad94f03065687763f87e7497f497781d98e6c2209",
+    "references": [
+      "[^1]: *MR vessel wall imaging*. Radiopaedia.org（rID 72016；實際查證 accessed 2026-07-05）：VW-MRI 用於評估管壁疾病、鑑別管腔狹窄成因。**動脈粥狀硬化（ICAD）：偏心管壁增厚、常不均勻強化；血管炎：同心圓管壁增厚、均勻強化；RCVS：不強化或極輕微強化；動脈剝離：T2 內膜瓣、T1 壁內血腫；顱內囊狀動脈瘤：未破裂者無管壁強化預測穩定；顱外頸動脈斑塊：偵測薄／破裂纖維帽、大脂質壞死核、斑塊內出血等高風險特徵。** 首選 3.0 T、3D 等向 0.4–0.7 mm。",
+      "[^2]: **Tier 1** Baradaran H, McNally JS. *Vessel Wall Abnormalities*. STATdx（Brain, DDx, updated 02/22/23）Elsevier（實際查證 accessed 2026-07-05）：vwMR 3T、次毫米 3D 黑血；**顱內動脈粥狀硬化**強化＝不穩定活性斑塊、T2 高＝脂質核、T1 高＝斑塊內出血、好發分支起源；**血管炎**呈 avid wall enhancement、no/mild T2；**RCVS** 陰性（無 T2、無／輕微強化）；**剝離** T1 高訊號壁內血腫（亞急性）；**動脈瘤**壁強化＝不穩定；**顱外頸動脈斑塊** LRNC（T2 高、DANTE T1 SPACE 不強化）、纖維帽薄／破裂、斑塊內出血（MPRAGE）為高風險特徵。"
+    ]
+  },
+  {
+    "id": "cranial-nerve-muscle-atrophy",
+    "source": "vault/concepts/cranial-nerve-muscle-atrophy.md",
+    "source_sha256": "171e03f5d952478c272ba718744336ba38d586fcb2b0635f7ef8e2639136823e",
+    "references": [
+      "[^1]: 2019 交換考詳解；*Cranial nerves*, Radiopaedia.org（輔助來源）——去神經化萎縮需該神經含運動纖維；CN VIII 純感覺（聽覺＋平衡）無運動成分；CN V（咀嚼肌）、CN VII（表情肌）、CN XII（舌肌）損傷可致萎縮。與 [^2] STATdx 一致。",
+      "[^2]: **Tier 1** Lee J, Wiggins RH. *Hypoglossal Nerve Motor Denervation*（Head and Neck, Dx）. STATdx, Elsevier, updated 06/25/25（85 refs；實際查證 accessed 2026-07-03）——去神經影像時序：**急性 <1 月（腫脹水腫、↑T2、變強化）→ 亞急性 1–20 月（脂肪置換、↑T1、↓強化）→ 慢性 >20 月（脂肪萎縮、無強化）**；關鍵＝單側變化之銳利分界線；LMN 舌偏患側/UMN 偏對側（雙側支配故短暫）；palatoglossus 由 CN X 支配；易誤為腫瘤（flaccid hemitongue、FDG 攝取）；病因（顱底/術後/血管/放射）；多顱神經症候群（Tapia/Collet-Sicard/Villaret/Guillain-Alajouanine-Garcin）；對比 MR 評神經全程；去神經不可逆必進展。原「2019 交換考詳解/Radiopaedia only」弱來源已由本次 STATdx Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "spinal-metastasis-pathways",
+    "source": "vault/concepts/spinal-metastasis-pathways.md",
+    "source_sha256": "a3e7300a637052721de6093d0de635f261968470f7d5f39893995e98a39a62e6",
+    "references": [
+      "[^1]: 官方 2017 詳解（題目所引，Diagnostic Imaging: Spine, 2004, IV:1-p3）——脊椎/脊髓轉移途徑含血行（最常見，Batson 靜脈叢）、CSF 擴散、直接侵犯、淋巴（因缺典型淋巴引流最少見）。與 [^3] STATdx 一致。",
+      "[^2]: *Spinal metastasis*. Radiopaedia.org, rID-13677, DOI 10.53347/rID-13677（輔助來源）——擴散途徑：haematogenic（arterial/venous、Batson venous plexus）、direct invasion、lymphatic（沿 root sleeves）、CSF；可硬膜外延伸。",
+      "[^3]: **Tier 1** Ross JS. *Spread of Neoplasms*（Spine, Overview）. STATdx, Elsevier, updated 02/12/25（19 refs；實際查證 accessed 2026-07-03）——四途徑：直接侵犯（肺→胸壁→椎旁、攝護腺/膀胱/腸→presacral、鼻咽→clivus/顱神經；**多由椎體經後縱韌帶進硬膜外，前縱韌帶/椎間盤較耐侵犯→腫瘤 spares disc、以椎體為中心，與感染以椎間盤為中心區分**）；淋巴（相對次要、脊柱缺典型淋巴）；**血行為主力，Batson plexus 無瓣膜、與 vena cava/spinal/portal/azygos/intercostal/pulmonary/renal 相通、血流隨胸腹壓變化；攝護腺經 Batson、乳癌經 azygos→Batson；僅 5–10% 門脈分流至 Batson 解釋 GI/GU 低頻**；CSF（原發 CNS medulloblastoma/ependymoma/pineal/astrocytoma/lymphoma/choroid plexus/retinoblastoma，或繼發肺乳癌軟腦膜）；40% 癌症發生轉移、脊柱最常見骨轉移、胸 70%>腰 20%>頸 10%、M:F 3:2、攝護腺/肺/乳；臨床持續背痛、硬膜外延伸致背痛無力、感覺平面低於壓迫 1–2 節段。原「官方/Radiopaedia」弱來源已由本次 STATdx Tier 1 查核升級。"
+    ]
+  },
+  {
+    "id": "renal-donor-vascular-evaluation",
+    "source": "vault/concepts/renal-donor-vascular-evaluation.md",
+    "source_sha256": "0bf35a75099d32e4aca199bf5f53fbe2c8cbd5d2a3278bbab8a0e3a1bce7aa7d",
+    "references": [
+      "[^1]: **Tier 1** 據 PubMed，Kawamoto S, Montgomery RA, Lawler LP, Horton KM, Fishman EK. *Multi-detector row CT evaluation of living renal donors prior to laparoscopic nephrectomy*. RadioGraphics 2004;24(2):453-66. [DOI](https://doi.org/10.1148/rg.242035104)（實際查證 accessed 2026-07-06）：腹腔鏡取腎視野受限，術前需以 CTA 精確評估腎動脈、腎靜脈、集尿系統與腎實質及腎外變異；雙期 MDCT＋3D 重建可微創、高準確描繪捐贈者解剖；辨識血管與腎／腎外變異對腹腔鏡取腎至關重要。",
+      "[^2]: *Renal transplantation (donor and recipient evaluation)* 相關條目。Radiopaedia.org（實際查證 accessed 2026-07-06）：活體腎捐贈術前以 CT 血管攝影評估腎動脈數目與變異、腎靜脈解剖及集尿系統；多條腎動脈與複雜血管解剖影響取腎術式與可行性。"
+    ]
+  }
+]

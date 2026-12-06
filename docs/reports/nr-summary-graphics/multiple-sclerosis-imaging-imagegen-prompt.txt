@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Multiple sclerosis：影像辨識
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 分布：可見幕上白質斑塊。
+- Dawson fingers：腦室旁T2高訊號斑塊，沿深髓靜脈垂直排列。
+- 活動性病灶：可有短暫強化。
+- 臨床：optic neuritis為常見表現。
+Layout guidance: 腦室旁Dawson fingers示意＋活動病灶強化小圖。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

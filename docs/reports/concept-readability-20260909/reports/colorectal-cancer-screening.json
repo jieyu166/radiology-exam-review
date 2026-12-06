@@ -1,0 +1,70 @@
+{
+  "id": "colorectal-cancer-screening",
+  "source_sha256": "b1cd412ec9df7f80e17e0a6ce15c6d533366322fee4495f08f268ac58b501ca1",
+  "draft": "vault/concept-rewrites/colorectal-cancer-screening.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分辨篩檢、監測與診斷，才討論起始年齡",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分辨篩檢、監測與診斷，才討論起始年齡／第一步：把 2017 題與原稿引用的 2021 美國建議分開",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：把 2017 題與原稿引用的 2021 美國建議分開；第二步：先問是否屬一般風險；第三步：了解工具與放射科的角色；待核對與回顧：不要用「最新」掩蓋地區、版本及人群",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第二步：先問是否屬一般風險；第三步：了解工具與放射科的角色；待核對與回顧：不要用「最新」掩蓋地區、版本及人群",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿稱 heme-positive stools 是「症狀性」且需立即檢查；糞潛血陽性也可能來自無症狀篩檢，陽性後轉診斷性評估與是否有症狀應分開。家族史的 40 歲／早 10 年規則，以及抗凝即改 CTC 的敘述，均缺少完整條件。[^1][^2]\n\n正文仍保留 2017 題 50 歲、USPSTF 2021 45 歲及全部工具間隔，但本輪未更新指引、未核對台灣制度，亦不把原稿「立即」當所有狀況同樣緊急的時間指示。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分辨篩檢、監測與診斷，才討論起始年齡／第一步：把 2017 題與原稿引用的 2021 美國建議分開",
+      "第一步：把 2017 題與原稿引用的 2021 美國建議分開；第二步：先問是否屬一般風險；第三步：了解工具與放射科的角色；待核對與回顧：不要用「最新」掩蓋地區、版本及人群",
+      "第二步：先問是否屬一般風險；第三步：了解工具與放射科的角色；待核對與回顧：不要用「最新」掩蓋地區、版本及人群"
+    ],
+    "clinical_approval": false
+  }
+}

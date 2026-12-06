@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Ovarian dermoid：脂肪辨識
+圖中文字逐字：
+Mature cystic teratoma：注意囊內脂肪。
+US 可見高回音 Rokitansky nodule。
+CT 可見脂肪衰減與鈣化。
+MRI 脂肪抑制有助區分脂肪與出血。
+構圖：四卡局部囊腫，黃色脂肪層；附壁高回音結節符號；黃色脂肪加白色小鈣點；黃色脂肪→淡色脂抑概念。禁止假MRI、CT、US。
+頁腳逐字：示意圖｜內容待醫師覆核

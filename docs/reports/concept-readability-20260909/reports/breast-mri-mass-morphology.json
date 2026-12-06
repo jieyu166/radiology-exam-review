@@ -1,0 +1,21 @@
+{
+  "id": "breast-mri-mass-morphology",
+  "source_sha256": "1bdae823ea5e9d5ebd1459c4af2bcee8b45cf9f9ad6d860946201fdcab8d259f",
+  "draft": "vault/concept-rewrites/breast-mri-mass-morphology.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註定義、題目及Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary、判讀及考點重複敘述整併"
+  ],
+  "uncertainties": [
+    "舊版術語與統計適用條件、原稿矛盾及來源涵蓋範圍已在正文分別標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Summary→mass/NME分類與病理對照",
+    "判讀→DDx及兩句待核對主張",
+    "臨床五句→臨床補充段"
+  ]
+}

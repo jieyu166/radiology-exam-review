@@ -1,0 +1,19 @@
+{
+  "id": "breast-cancer-molecular-subtypes",
+  "source_sha256": "a3f060ffe271d95b4d14497423a33ff963b4ceb33253d3b409f366d277b71296",
+  "draft": "vault/concept-rewrites/breast-cancer-molecular-subtypes.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "basal-like不等於TNBC、少鈣化非無鈣化、治療為舊概括"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "四亞型、所有比例/尺寸/影像/受體治療與原題OCR警示保留"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "cardiac-mediastinal-contours-cxr",
+  "source_sha256": "c87c6b8a954ba10b5abe45512b090a67aa669ce8870c3e665b88ec8a64945952",
+  "draft": "vault/concept-rewrites/cardiac-mediastinal-contours-cxr.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-mediastinal-contours-cxr",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "影像診斷",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "正面（PA/AP）胸片",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "側面（lateral）胸片",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "CT 對照",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "第三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "左右正常輪廓只完整列一次，異常意義與側位另行解釋。"
+  ],
+  "uncertainties": [
+    "原稿將氣管旁條紋直接等同鄰近血管構成，左右條紋的解剖定義與約2/3可見率需回原來源核對；不把鄰近結構與真正形成條紋的介面混為一談。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

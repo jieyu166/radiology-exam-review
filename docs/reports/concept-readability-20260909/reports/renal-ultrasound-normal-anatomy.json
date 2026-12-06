@@ -1,0 +1,24 @@
+{
+  "id": "renal-ultrasound-normal-anatomy",
+  "source_sha256": "f62107d26fecdf469369cd7c324fc036ed2ff16da9204799bb405f72f254ce40",
+  "draft": "vault/concept-rewrites/renal-ultrasound-normal-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "來源分母、絕對語句與版本差異已在正文說明"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 竇、皮質、錐體的回音層次",
+    "2. 尺寸是參考範圍，還要看皮質",
+    "3. 肝腎對比需要可靠的參照",
+    "4. 中央液體與腎竇脂肪要分開",
+    "覆核範圍"
+  ]
+}

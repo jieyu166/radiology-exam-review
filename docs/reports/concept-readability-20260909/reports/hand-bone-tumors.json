@@ -1,0 +1,33 @@
+{
+  "id": "hand-bone-tumors",
+  "source_sha256": "24273082bf1bec14d3a5b4df838c170cded728184691a7631412c49fcfdf797c",
+  "draft": "vault/concept-rewrites/hand-bone-tumors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "影像Summary與題尾5句臨床完整整併，題尾只移除已重寫臨床段。"
+  ],
+  "uncertainties": [
+    "硬化緣非典型與開頭絕對沒有不同；深部scalloping>2/3長骨門檻套手部需核對。",
+    "BPOP髓腔連續不常見與完全缺乏措辭需區分。"
+  ],
+  "coverage_notes": [
+    "最常見排名比較與短骨基質/透亮/scalloping→第一步。",
+    "所有惡性警訊、病理骨折偶見、Ollier/Maffucci追蹤→第二步。",
+    "BPOP全名本質部位/症狀增大/連續性/復發手術→第三步。",
+    "原3題3note引用圖查詢保留，題後臨床已全入正文。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

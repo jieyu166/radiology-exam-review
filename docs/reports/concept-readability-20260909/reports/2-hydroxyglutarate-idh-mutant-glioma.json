@@ -1,0 +1,35 @@
+{
+  "id": "2-hydroxyglutarate-idh-mutant-glioma",
+  "source_sha256": "1605807617b215656831c2c84756710f28a89cedf4e92015694a5b13d230060f",
+  "draft": "vault/concept-rewrites/2-hydroxyglutarate-idh-mutant-glioma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "開頭、Summary與判讀段重複的2.25 ppm與體素選擇整併",
+    "WHO命名與臨床意義整併"
+  ],
+  "uncertainties": [
+    "wild-type無峰與偽陽性相互矛盾，生物學與量測層級待核對",
+    "optimized TE／2D correlation技術分類待核對",
+    "T2-FLAIR mismatch接近100%與幾可確診之適用族群待核對"
+  ],
+  "coverage_notes": [
+    "原開頭／Summary代謝與腫瘤分類→代謝導讀及第二步",
+    "MRS峰位置、Glx/GABA、21%／50%／20%及取樣→第一步",
+    "一般MRI、mismatch與臨床意義→第二、三步",
+    "所有絕對主張→待核對區；兩題與4項footnotes完整保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

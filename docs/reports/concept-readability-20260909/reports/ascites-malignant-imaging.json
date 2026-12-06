@@ -1,0 +1,20 @@
+{
+  "id": "ascites-malignant-imaging",
+  "source_sha256": "ab0d73d9fd02878fb35389f686d99ef25a2dbcc60b08f82049288338d5113ab6",
+  "draft": "vault/concept-rewrites/ascites-malignant-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原研究門檻與族群、題目及管理版本詳列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整保留原獨特資料，變更閱讀順序",
+    "未新增處置或研究數值"
+  ]
+}

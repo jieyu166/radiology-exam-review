@@ -1,0 +1,22 @@
+{
+  "id": "cirrhosis-ultrasound",
+  "source_sha256": "eafadd031f56f453f4b7a4b873f34d0866244999b6a9f8bbe9c49c597b3f96f0",
+  "draft": "vault/concept-rewrites/cirrhosis-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "形態全部比值數字與技術→第一節",
+    "門脈全部閾值→第二節",
+    "再生結節與RI→第三節",
+    "臨床病程監測治療→第四節"
+  ]
+}

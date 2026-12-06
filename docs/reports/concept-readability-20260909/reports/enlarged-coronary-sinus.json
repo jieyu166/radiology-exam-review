@@ -1,0 +1,44 @@
+{
+  "id": "enlarged-coronary-sinus",
+  "source_sha256": "f671a906622fdbffbb0d7d639422be48154bd01cb23717d30ea213da79335765",
+  "draft": "vault/concept-rewrites/enlarged-coronary-sinus.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "enlarged-coronary-sinus",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至三步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "清楚分整體與先天最常見，PAPVR冠狀竇型與左上葉vertical vein分開。"
+  ],
+  "uncertainties": [
+    "原導讀「冠狀竇擴大但右心房不亮且L→R＝unroofed」缺注射端／時相及交通條件，保留疑義，不作確診準則；原「合併ASD則R→L」也不可概括所有壓力狀況。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

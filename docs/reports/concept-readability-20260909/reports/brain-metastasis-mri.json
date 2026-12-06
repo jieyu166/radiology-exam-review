@@ -1,0 +1,38 @@
+{
+  "id": "brain-metastasis-mri",
+  "source_sha256": "9351f055f9ea867aa604f4414cca7f0ecc0cdbbf8dc45ff89b2b28e66b243837",
+  "draft": "vault/concept-rewrites/brain-metastasis-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "合併高劑量、MT、SPGR 與 DWI 的重複 Summary／判讀敘述"
+  ],
+  "uncertainties": [
+    "<3 mm 與次毫米不等同",
+    "對比劑／MT／治療的年代及適用條件待核對",
+    "淋巴瘤被列為轉移的分類待核對",
+    "不強化排除轉移的絕對說法待核對",
+    "腦膜敏感度、LP 及治療條件待核對"
+  ],
+  "coverage_notes": [
+    "偵測策略 → protocol 表及 BTIP-BM 補充",
+    "實質分布、數字、訊號 → 第二步",
+    "腦膜／顱骨／細胞學 → 第三步",
+    "所有 DDx → 第四步",
+    "流行病學、病原癌別、症狀、治療、預後數字 → 臨床背景",
+    "原 footnote 中復發 rCBV 與 BTIP-BM 證據亦於正文交代"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "polyposis-syndromes-gi",
+  "source_sha256": "2a8385cda75d9d9cdbcf7d9be8a7ce6d680a0240131ff5b3bedebce1592f82b0",
+  "draft": "vault/concept-rewrites/polyposis-syndromes-gi.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "反覆小腸套疊，先把息肉類型與分布分開",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "組織學分类／PJS與腸外線索",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "分布比例、各症候群表、模態及DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "遺傳/風險數字、外胚層表現／CCS與基因等待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- **CCS「不伴惡性風險增加」**在舊教科書與原考點重複，但後段只說風險不同，需回現行原始來源核對；不能拿它作免篩檢或無風險保證。[^1][^4]\n- 原稿寫 **PTEN（10q21）**、**SMAD4／BMPR1A（18q21）**，將不同基因並列位置需逐一核對；本篇不自行改成未查證座標。[^4]\n- Cowden 的「**甲狀腺 65%**」未說是任何甲狀腺病變或癌症；glycogenic acanthosis 被稱 **pathognomonic**、FAP 的 **CRC 100%**、JP 診斷 ≥5 顆與 25% 遺傳、BRRS 較少癌變均需核對限定條件。[^4]\n- PJS「息肉本身非癌前」與 Turcot 僅列 glioblastoma 是原稿概括，需保留分型與病理限制，不把它當全部病理演進或所有 Turcot 的唯一表現。[^2][^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "組織學分类／PJS與腸外線索",
+      "分布比例、各症候群表、模態及DDx",
+      "遺傳/風險數字、外胚層表現／CCS與基因等待核對"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cpam-congenital-pulmonary",
+  "source_sha256": "1235e4df4d37b543dfd92585ccbe11d3b4ac1111a44d1621aa87491101d84e8d",
+  "draft": "vault/concept-rewrites/cpam-congenital-pulmonary.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cpam-congenital-pulmonary",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "導讀及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "三型保留原範圍，產前後與血供流程替代重複臨床句。"
+  ],
+  "uncertainties": [
+    "原CPAM標題adenomatoid與現用名稱、PPB稱惡性轉化的病理關係需核對；3–6個月延後僅原文無症狀情境，不能套用呼吸窘迫病人。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

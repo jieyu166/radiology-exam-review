@@ -1,0 +1,36 @@
+{
+  "id": "developmental-dysplasia-hip",
+  "source_sha256": "ba9fa8ad3f5e2782be49213e19119d4235581666ee5c1fc0bb503a379f342fed",
+  "draft": "vault/concept-rewrites/developmental-dysplasia-hip.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "風險與模態時機集中"
+  ],
+  "uncertainties": [
+    "重複footnote3原文保留需整理",
+    "6F內容非六F",
+    "beta77/alpha60年齡正常定義",
+    "Graf與動態分類及舊篩檢政策"
+  ],
+  "coverage_notes": [
+    "全部風險1:8與左右 → 開頭",
+    "4–6月三模態/篩檢 → 第一節",
+    "全部US數值 → 表",
+    "全部X光量測Meary與Trendelenburg → 第三節",
+    "早期介入與重複引用 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,11 @@
+Use case: scientific-educational. Create ONE finished 16:9 landscape Traditional Chinese radiology infographic, clean white background, large navy title, teal panels, clear labeled ORIGINAL conceptual educational illustrations, NO real or imitation CT/MRI/US. Title: Endometrioma：MRI 指紋
+Print EXACTLY these facts, preserve qualifiers:
+T1 高訊號：反覆出血的內容物。
+T1 抑脂後仍高訊號，與脂肪區分。
+T2 shading：囊內訊號下降。
+血塊可形成不強化的壁結節。
+新出現強化壁結節須評估惡性轉化。
+孕期蛻膜化亦可有強化結節，勿直接等同癌。
+Composition: Three cyst schematic circles: T1 bright, T1 FS stillbright, T2 dark shaded; two small clotted vs enhancing nodule inset schematics with blood clot dark/nonenhancing, mural nodule orange. All labels from facts only.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No extra diagnoses, facts, treatments, thresholds, percentages, logos or source text. Clear Traditional Chinese typography. 4–6 fact cards, ample space, illustrations anatomically correct or explicitly conceptual.

@@ -1,0 +1,82 @@
+{
+  "id": "medulloblastoma-subtypes",
+  "source_sha256": "e66ab8af19ad24890ef27e21750d5ca59605e4004d27e2423a52b9e941651af5",
+  "draft": "vault/concept-rewrites/medulloblastoma-subtypes.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "位置可以提示亞群，不能取代分子分類",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "位置可以提示亞群，不能取代分子分類／DWI 與播散各回答不同問題",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "DWI 與播散各回答不同問題；與其他兒童後顱窩腫瘤比較；臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "以「位置」提示分子亞型（判讀主軸）",
+      "destination": "DWI 與播散各回答不同問題；與其他兒童後顱窩腫瘤比較；臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "增強、播散與 DDx 陷阱",
+      "destination": "DWI 與播散各回答不同問題；與其他兒童後顱窩腫瘤比較；臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "陷阱",
+      "destination": "DWI 與播散各回答不同問題；與其他兒童後顱窩腫瘤比較；臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 WHO 四型與分子正式命名／TP53 等細分需依版本核對；>90% 未列存活年限、Group 4 35% 及影像型態不是每例必有。單一 RadioGraphics 年卷頁缺作者標題，無法以此重新認證全部位置、年齡與治療條件；尤其嬰幼兒不可直接套一律顱脊放療。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "medulloblastoma-molecular-subgroups"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "位置可以提示亞群，不能取代分子分類／DWI 與播散各回答不同問題",
+      "DWI 與播散各回答不同問題；與其他兒童後顱窩腫瘤比較；臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧",
+      "臨床背景與治療版本；待核對：WHO 2016 簡表不是目前完整分類；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

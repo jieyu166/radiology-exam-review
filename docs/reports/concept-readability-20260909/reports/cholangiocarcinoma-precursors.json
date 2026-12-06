@@ -1,0 +1,24 @@
+{
+  "id": "cholangiocarcinoma-precursors",
+  "source_sha256": "d34329950701743b3f4f97aefec8fbdfbec8219561de801b463a2eea352edb2d",
+  "draft": "vault/concept-rewrites/cholangiocarcinoma-precursors.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [
+    "PMID33317146; PMC7763595 Abstract/Introduction"
+  ],
+  "coverage_notes": [
+    "BilIN與IPNB前驅範圍→第一節",
+    "所有影像及分型→第二至四節",
+    "全部族群預後數字與治療→第五節",
+    "原題疑義與補充來源→第六節"
+  ]
+}

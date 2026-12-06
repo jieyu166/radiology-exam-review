@@ -1,0 +1,17 @@
+Use case: scientific-educational. Create one polished landscape radiology teaching infographic, 16:9, high resolution. Audience: Taiwan radiology residents. Topic: pyogenic brain abscess. Visual style: clean textbook schematic, white background, navy headings, teal accent, rounded white information cards with thin colored borders. Strong readable Traditional Chinese with English medical terms. This is a visual summary, not a screenshot of a markdown note. Include a large conceptual axial brain diagram and small labeled DWI/ADC/SWI diagram insets, clearly labeled 示意圖. No fake clinical scans, no patient identifiers. Diagram anatomy and ring geometry accurate. For the SWI inset, outer ring dark, inner ring brighter relative to outer ring. On DWI lesion center bright; ADC center dark.
+Exact display text, do not add medical facts:
+Title: 化膿性腦膿瘍
+Subtitle: Pyogenic brain abscess
+Top takeaway: 中央擴散受限 ＋ 平滑強化環 → 支持膿瘍
+Card 1 title: T1 + C
+Card 1: 常見薄、平滑且完整的強化環
+Card 2 title: DWI / ADC
+Card 2: 膿腔中央 DWI 高、ADC 低
+Card 3 title: SWI：dual rim sign
+Card 3: 外環低訊號；內環相對高訊號
+Card 3 small qualifier: 小型研究：9/12 膿瘍可見；不是必備徵象
+Card 4 title: 判讀陷阱
+Card 4: 擴散受限並非膿瘍專屬；須整合強化型態與臨床
+Footer: Toh et al. AJNR 2012 · doi:10.3174/ajnr.A2986
+Footer small: 教學摘要・示意圖・醫師覆核前草稿
+Do not show statistics as universal diagnostic guarantees. Keep hierarchy crisp and ample whitespace; no dense paragraphs, no invented age or treatment recommendations.

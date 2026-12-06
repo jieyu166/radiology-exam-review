@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "adrenoleukodystrophy",
+    "image": "vault/summary-graphics/images/adrenoleukodystrophy-v1.png",
+    "sha256": "db1f08190b6dc9174abd20419ab4a7133866225fd5614d3e0a3a9ca2dee2cc13",
+    "qa": "文字五點一致；T2後部對稱白質與T1+C周邊強化分框呈現，均標概念示意；仍待醫師核對。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "cerebral-amyloid-angiopathy",
+    "image": "vault/summary-graphics/images/cerebral-amyloid-angiopathy-v2.png",
+    "sha256": "83bc149cbcf832423c51f099b968556b4cd0c3527e50cd1b42fae27d8a7786e6",
+    "qa": "五點文字一致，CAA皮質皮質下對比深部核團；v2移除不合理中線黑點，保留基底核示意。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "clippers",
+    "image": "vault/summary-graphics/images/clippers-v1.png",
+    "sha256": "3ac015e43ad554927494b6c2c476bc6b9e2b13de7d52d5615aa2a93c8ca9ac27",
+    "qa": "文字四點一致，橋腦及小腦腳點狀曲線狀強化示意，沒有額外處置或診斷閾值。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "cns-germinoma",
+    "image": "vault/summary-graphics/images/cns-germinoma-v1.png",
+    "sha256": "1ce24dad84dde358390c0aefd882834ece1f4971b7cae829bb4eca07837e1522",
+    "qa": "五點文字一致；均勻強化限定松果體型，DWI亮／ADC低分框，bifocal為可能而非必有，所有影像均為生成示意。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "corpus-callosum-agenesis-signs",
+    "image": "vault/summary-graphics/images/corpus-callosum-agenesis-signs-v1.png",
+    "sha256": "9cf8dc62ffb40378a9ff7ab569bbb5e18a92764f15ec64ab0b500044d0c5c575",
+    "qa": "五點影像文字正確，平行側腦室與枕角擴大、冠狀上翹額角分框；無把molar tooth混入。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "ependymoma",
+    "image": "vault/summary-graphics/images/ependymoma-v2.png",
+    "sha256": "2054ea37094e3125bbca1e97d9e1cae74db9157a99fce8924dfd46443dcd87cf",
+    "qa": "文字五點一致；v2去除錯誤腦室背景，改用清楚Luschka至CPA及Magendie向下的延伸路徑圖，未新增型態。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "gbm",
+    "image": "vault/summary-graphics/images/gbm-v2.png",
+    "sha256": "c292f3b4f8321ef84ce60251b60a272c1c844039bedd44b773f747a4ad13c53d",
+    "qa": "文字四點一致；v2將跨中線腫瘤移至額角前方的胼胝體膝部與雙側額葉白質，避免原圖錯跨深灰質／腦室。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "glomus-jugulare",
+    "image": "vault/summary-graphics/images/glomus-jugulare-v1.png",
+    "sha256": "790149e0bc7a858742ae72de7278fd6df0d501a7e5a7d4e4a7804de593eaa11e",
+    "qa": "五點文案一致；局部骨破壞與salt-and-pepper視覺化，均為生成示意，細部顱底定位仍須醫師覆核。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "hemangioblastoma",
+    "image": "vault/summary-graphics/images/hemangioblastoma-v3.png",
+    "sha256": "b8965ef06ecd96e5a55607093489fe412ff808a7525f6744c815404fabb3a91b",
+    "qa": "五點文案一致；v1/v2壁結節未接觸表面且箭頭偏移，v3改局部結構示意，結節位囊壁並接觸pial弧線，箭頭指向正確。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "lipomyelomeningocele",
+    "image": "vault/summary-graphics/images/lipomyelomeningocele-v2.png",
+    "sha256": "a5ca95953f8703d1329e8bbad1641af6d0dbd0f832afe7827f20d7b8eb56df84",
+    "qa": "v1交界面位置錯誤已淘汰；v2以幾何示意清楚比較左管外與右管內，CSF擴大與第3點放左欄，文字四點正確。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "methanol-toxicity",
+    "image": "vault/summary-graphics/images/methanol-toxicity-v1.png",
+    "sha256": "f6642c47cb3028c4fdf979121766edaa48ad0846e35f452eb890ec606efd552b",
+    "qa": "四條文字正確；雙側外側殼核示意與視覺障礙相符；保留影像非專一及病史檢驗限制。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "mucopolysaccharidosis-imaging",
+    "image": "vault/summary-graphics/images/mucopolysaccharidosis-imaging-v1.png",
+    "sha256": "f062dc32c48bb4a6bd64e0a0389f3ea00412b9fd3e37cdaf5308660c3bb8ee1b",
+    "qa": "四條文字正確；腦內擴大 PVS、增厚硬腦膜壓迫脊髓與前側椎體 beaking 示意相符；不宣稱特定亞型。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  },
+  {
+    "slug": "pres",
+    "image": "vault/summary-graphics/images/pres-v1.png",
+    "sha256": "4b979c6ab03b540520163c3d191dcf539ca56cc56f0c527e3020cab1a8b6e464",
+    "qa": "頂枕皮質下對稱 FLAIR 高訊號位置、前後方向與五條文字正確；血管源性水腫示意為細胞間水分；保留通常無限制擴散及不能由名稱判預後。",
+    "physician_review": "pending",
+    "tool": "built-in imagegen"
+  }
+]

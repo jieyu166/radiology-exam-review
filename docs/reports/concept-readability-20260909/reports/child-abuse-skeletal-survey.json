@@ -1,0 +1,37 @@
+{
+  "id": "child-abuse-skeletal-survey",
+  "source_sha256": "3c632870600bf96cfe4a17e62c714132e80c8dcdd7d66c054010c36e9e234d75",
+  "draft": "vault/concept-rewrites/child-abuse-skeletal-survey.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "完整survey/2週/高特異清單重複集中"
+  ],
+  "uncertainties": [
+    "每例複查必要與精確dating適用範圍",
+    "CML近乎確診仍需鑑別",
+    "1/8流行國別及強制通報現行地域條件未核實",
+    "來源4摘要403限制保留"
+  ],
+  "coverage_notes": [
+    "<2/2週及死亡協定 → 初複查",
+    "全高特異骨折與機轉/四觸發情境 → 骨折段",
+    "OI/代謝與AJR爭議 → 保留原DOI",
+    "CTMRI核醫優劣 → 模態",
+    "18歲1/8及通報社工 → 後段",
+    "兩原題及note保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

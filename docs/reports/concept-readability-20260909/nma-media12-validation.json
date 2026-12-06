@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "brain-abscess",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3420,
+      "draft_characters": 3693,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "brain-herniation-syndromes",
+      "source_hash_unchanged": true,
+      "status": "needs-physician-review",
+      "original_characters": 1978,
+      "draft_characters": 2158,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "brain-metastasis-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5319,
+      "draft_characters": 5434,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "brain-tumor-imaging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6273,
+      "draft_characters": 5581,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "brodie-abscess",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3446,
+      "draft_characters": 3114,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "brown-tumor",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6852,
+      "draft_characters": 5316,
+      "footnote_definitions": 7
+    },
+    {
+      "id": "buford-complex",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3534,
+      "draft_characters": 3206,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "calcific-tendinitis",
+      "source_hash_unchanged": true,
+      "status": "needs-physician-review",
+      "original_characters": 2583,
+      "draft_characters": 2727,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "capillary-telangiectasia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2923,
+      "draft_characters": 2951,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cardioembolic-stroke",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4556,
+      "draft_characters": 3736,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "carotid-cavernous-fistula",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4945,
+      "draft_characters": 5024,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "carotid-vertebrobasilar-anastomoses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 7747,
+      "draft_characters": 7194,
+      "footnote_definitions": 7
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bladder-injury-ct-cystography",
+  "source_sha256": "cf2f94c72bceff01ed8b9fc8110b089c2397f5a54045c174c912ae83bc3e7931",
+  "draft": "vault/concept-rewrites/bladder-injury-ct-cystography.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀/臨床整併"
+  ],
+  "uncertainties": [
+    "4B治療概括、CT適應症與100%敏感度需原條件"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部Sandler型別、比例/分母、技術與三組考點保留"
+  ]
+}

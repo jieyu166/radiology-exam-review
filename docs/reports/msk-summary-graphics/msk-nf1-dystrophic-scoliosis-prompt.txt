@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：NF1 dystrophic scoliosis｜組合辨識
+圖中文字逐字：
+短節段、尖銳角度的側彎
+椎體楔形與明顯旋轉
+椎體 scalloping
+肋骨 penciling／椎間孔擴大
+多項徵象合併判讀；單一徵象不足
+構圖：五卡，獨立的簡單骨形態小示意，不畫完整精密脊柱解剖。Scalloping僅椎體後緣光滑內凹，penciling用肋骨變細圖。最後文字卡強調組合判讀。
+頁腳逐字：示意圖｜內容待醫師覆核

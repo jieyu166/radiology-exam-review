@@ -1,0 +1,56 @@
+{
+  "id": "pulmonary-venous-hypertension",
+  "source_sha256": "02e7eec287881f4bfaa2de5458abba842b8581c3e5827d519ba8896948530466",
+  "draft": "vault/concept-rewrites/pulmonary-venous-hypertension.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-venous-hypertension",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "三期水腫與慢性第四期"
+    },
+    {
+      "original_section": "分期骨架（題目用 mitral stenosis 四期；心因性肺水腫慣用三期，對應如下）",
+      "draft_destination": "期別、近似PCWP及慢性區別"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "CXR／CT、量測與ARDS"
+    },
+    {
+      "original_section": "CXR 判讀重點徵象",
+      "draft_destination": "cephalization、Kerley、CTR／VPW"
+    },
+    {
+      "original_section": "CT 徵象",
+      "draft_destination": "smooth septa、中央GGO及梯度"
+    },
+    {
+      "original_section": "判讀分水嶺：心因性 vs 非心因性（ARDS/急性肺損傷）",
+      "draft_destination": "多線索比較與重疊"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原Kerley B「<2 mm短線」可能混淆厚度與長度單位，保留原數值待核對，不直接改成另一單位。",
+    "原開頭I→IV壓力時間軸與正文IV是慢性MS特有並不等同；已分開教學，不能視IV為急性水腫必然終點。",
+    "原VPW／CTR組合與三倍機率缺完整來源且受投照影響；各PCWP與心因性／ARDS形態僅比較，未本輪實讀。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

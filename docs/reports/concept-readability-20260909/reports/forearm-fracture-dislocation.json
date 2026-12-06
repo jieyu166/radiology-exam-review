@@ -1,0 +1,34 @@
+{
+  "id": "forearm-fracture-dislocation",
+  "source_sha256": "53b8b900ff5d84835974e7c1491eedb0551abb731f2d1e04e9e0d6494748dd2d",
+  "draft": "vault/concept-rewrites/forearm-fracture-dislocation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "DRUJ定義與三型集中"
+  ],
+  "uncertainties": [
+    "Monteggia與DRUJ絕無關係",
+    "RCL任何投照即確診過度概括",
+    "比較研究併發不能普遍化"
+  ],
+  "coverage_notes": [
+    "三型1/3TFCC → 開頭",
+    "全長RCLDRUJ尺骨變異 → 第一節",
+    "terribletriad三要素併發 → 第二節",
+    "成人兒童及PIN所有臨床 → 第三節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

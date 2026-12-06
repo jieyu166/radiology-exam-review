@@ -1,0 +1,37 @@
+{
+  "mr-spectroscopy-brain": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-c5623a91-fce1-4670-b0f1-77a3e82f5b27.png",
+    "qa": "約 2.02 ppm NAA 與約 1.3 ppm lactate doublet 可讀；移除不準確的數值座標，保留 TE 與訊號重疊限制。",
+    "edit_prompt": "Keep the two peaks and all text. Remove ALL numerical ticks and tick marks from both horizontal axes. Replace the axis label with「譜峰示意，非比例座標」. Preserve labels 約 2.02 ppm and 約 1.3 ppm and footer. This avoids inaccurate peak positioning on numbered axes."
+  },
+  "breast-asymmetry": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-04474cef-3def-4fe1-a2a3-68bf83dd7cd2.png",
+    "qa": "四類不對稱以投影與時間比較；已改抽象組織圖塊，避免不準確乳攝解剖。",
+    "edit_prompt": "Preserve all text and four columns. Replace the breast-shaped anatomical images with abstract rectangular gray tissue patches with pale irregular asymmetry areas, and label them「投影示意」. No breast outlines, no pectoral muscles. Keep one patch for single-view, paired patches for two-view, broad patch for global, before/after patches for developing. Preserve footer."
+  },
+  "breast-mri-enhancement-patterns": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-30e58eab-1893-4fd3-b44c-98dc3d68bf20.png",
+    "qa": "暗色不強化內隔已修正為亮色腫塊中的暗隔，與周邊環狀／成簇 NME 分開；不以單型態確診。",
+    "edit_prompt": "Correct LEFT diagram only: draw a bright uniformly enhancing oval mass on black background, divided by several thin DARK non-enhancing septa. The lobules must be bright and septa dark, not dark cysts with bright walls. Use clean flat schematic shapes and add「訊號示意」under the three panels. Preserve middle rim and right clumped patterns, all text and footer."
+  },
+  "radiation-deterministic-effects": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-003102f2-5844-492c-8e59-78426ab0301d.png",
+    "qa": "閾值後反應嚴重度上升；無臨床數值門檻，刪除易誤解的內照射箭頭。",
+    "edit_prompt": "Keep threshold curve and text. In 照射方式 panel replace all three radiation drawings and their labels with one simple clock-and-beam icon labeled「照射條件影響反應」. No internal irradiation arrow diagram. Add「低於閾值：無此組織反應」under left graph. Preserve footer."
+  },
+  "renal-vascular-anatomy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-35b41091-34fe-4f64-aa3b-79bb4c8105a4.png",
+    "qa": "節段→葉間→弓形→小葉間順序；改抽象分支及位置文字，避免錯置髓質內血管。",
+    "edit_prompt": "Replace all kidney anatomy pictures with four simple red branching vessel icons, not placed in organs. Preserve sequence 節段動脈 → 葉間動脈 → 弓形動脈 → 小葉間動脈. Under second show「錐體之間」, third「皮髓質交界」, fourth「向皮質分支」. Footer and title unchanged. This is a topology chart, no actual anatomy implied."
+  },
+  "hepatic-vein-variants": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-8b860c69-2346-4524-befc-dd580a5aa914.png",
+    "qa": "RHV 與 RIHV 改為獨立引流至 IVC 的關係圖；存在 RIHV 不代表 RHV 缺如。",
+    "edit_prompt": "Replace entire liver organ and vessels with two independent abstract flow paths. Top: box「肝右葉」→ box「右肝靜脈 RHV」→ shared box「IVC」. Bottom: box「右葉後下部」→ box「右下肝靜脈 RIHV」→ same IVC box. No connection between RHV and RIHV upstream, no liver anatomy picture. Preserve title and bottom caveat and footer. Label「引流路徑示意」."
+  },
+  "prostate-zonal-anatomy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-ae353c0a-c825-4c7a-b4cf-f74f49964cc9.png",
+    "qa": "PZ 後外側、TZ 尿道周圍、CZ 射精管周圍改為各別關係圖示；保留癌／BPH 好發而非排他條件。",
+    "edit_prompt": "Replace all three anatomical cross-section drawings with conceptual icons only: PZ show a simple blue crescent labeled「後外側」; TZ show a yellow ring around an abstract tube labeled「尿道周圍」; CZ show a purple region around TWO small abstract tubes labeled「射精管周圍」. These are separated icons NOT an anatomical cross-section, label「位置關係示意，非解剖切面」. Preserve all headings, PZ cancer / TZ BPH text and footer."
+  }
+}

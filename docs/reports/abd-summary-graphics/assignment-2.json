@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "duplex-collecting-system",
+    "sha256": "61dcd91157e68432ab2a4e6d6fb7d8321d6c278ae8071b3b8979ead56c54e1f6"
+  },
+  {
+    "slug": "ectopic-pregnancy",
+    "sha256": "2fe4aa65eee89d87df97634f5ba367cc4c43a03b59b297d1ce1048171944e7e2"
+  },
+  {
+    "slug": "ectopic-ureter",
+    "sha256": "2bf729328d64112a58dbc6dc92fb9c910e084ae71fb70b1fbf3816fe56b8eafc"
+  },
+  {
+    "slug": "endometrial-cancer-mri",
+    "sha256": "d178d124651181a65c76c6be82707a8a89e9e657f5e7fed626d811648edc6c43"
+  },
+  {
+    "slug": "endometrioma",
+    "sha256": "7ad7a2c857fc698eae38888441116b15dfff3bbb7f3d68b52803dabc451184d6"
+  },
+  {
+    "slug": "endometriosis-extragenital-sites",
+    "sha256": "aa75c5f54898f7c18b551aa09e5f3e81f1336b407e2891d3d257313472f2eea3"
+  },
+  {
+    "slug": "endometriosis-malignant-transformation",
+    "sha256": "f00b4886c3e782824fe3eeceed4d17809d10e8354ae3fc183f60b0abb99da487"
+  },
+  {
+    "slug": "enteric-nervous-system-plexuses",
+    "sha256": "740789438345118980bcb6193dac668b64035416f849d556ba815e66b91074d8"
+  },
+  {
+    "slug": "epiploic-appendagitis",
+    "sha256": "b0d52f7456505f9e0ba7a95907c453982c07ef3ad9af09189845f1a723b01f12"
+  },
+  {
+    "slug": "esophageal-atresia",
+    "sha256": "946a92f24110077edaf3dd04acda07c50e3868586b0841bea820250b3e933adb"
+  },
+  {
+    "slug": "esophageal-cancer-staging",
+    "sha256": "a15c6168206326612459a01971479005517b6eb73ab45318b863f226fe23fc62"
+  },
+  {
+    "slug": "esophageal-diverticula",
+    "sha256": "5d2bb11751bb9fefa5e53826472bc27be828016f083ebffc01a6cbebedc8288c"
+  },
+  {
+    "slug": "esophageal-stricture-etiology",
+    "sha256": "ff0b28e2abd3727441416faa038565740719aa338b7e7153eec7b71deda2ffa2"
+  },
+  {
+    "slug": "extraadrenal-paraganglioma",
+    "sha256": "be949d483392b6746e831d17bb94b46f831cc818e64fc1dc273a6914e31cfb1f"
+  },
+  {
+    "slug": "extratesticular-scrotal-mass-ddx",
+    "sha256": "2b01bc8b2b38f10d42bedc0f5709e93e63a4478826f3aed1247b066daf5616e5"
+  },
+  {
+    "slug": "fatty-liver",
+    "sha256": "7d112b5ba329e25b71ec6e931df35e6a500ca651e587bb13552c9133728cab48"
+  },
+  {
+    "slug": "female-pelvis-cystic-lesions-location",
+    "sha256": "dfafa77b8538109e9791d177ad9e6240254fc5648e3a2e3f9e665b3df1ff926f"
+  },
+  {
+    "slug": "fibromuscular-dysplasia",
+    "sha256": "65d77fccdea4929b8ce6624323d0e07cb31981e9b551824e68b9bbdc57e6445e"
+  },
+  {
+    "slug": "fitz-hugh-curtis-syndrome",
+    "sha256": "f5ff5dd1ff8c61e7806b85e79a5a1daefdb9067112e0c81728a51d06b2fe404c"
+  },
+  {
+    "slug": "fnh",
+    "sha256": "6ac314593c0d09d8dcdcb9f2242cbec53bb139c0363bfc372668d1300a4232a3"
+  },
+  {
+    "slug": "fournier-gangrene",
+    "sha256": "e3762c79a3cd852fc1d475a4de8ccfd356126cfa70e6b4a42835d5a4a05e3779"
+  },
+  {
+    "slug": "gallbladder-adenomyomatosis",
+    "sha256": "8d1be46adcc47e7124ef2c67cbee34b5fda662251e2b053117bed8e960a63636"
+  },
+  {
+    "slug": "gallbladder-ivc-anatomy",
+    "sha256": "6fc1addc9e131d97676e377d90227a38bd05f957468ce993ffc1ca4d8fcb1065"
+  },
+  {
+    "slug": "gastric-adenocarcinoma",
+    "sha256": "a44325f82d1d31681ade733cced35bc07c397f3037621b2134437ece49b8d57f"
+  },
+  {
+    "slug": "gastric-carcinoid-tumor-classification",
+    "sha256": "097748e094e5c9c28b24c04cf70c8536bff42f662835407c68c1c054cadff080"
+  },
+  {
+    "slug": "gastric-target-lesions",
+    "sha256": "69d3ddec32ca6a049e0aa96b222b1388d7cfeef398e4440e75aedf89bb315a29"
+  },
+  {
+    "slug": "gastrocolic-fistula",
+    "sha256": "e5fd24364a4ceb0c08e51be4b8ada13fa90609fdb3d513e8718205cf8e10e119"
+  },
+  {
+    "slug": "gestational-trophoblastic-disease",
+    "sha256": "5602f245eae0088c1b7cb191d9dfb19a8badad561102ad7fad0655f1463bd6a3"
+  },
+  {
+    "slug": "gi-contrast-media-adverse-reactions",
+    "sha256": "8a60d47a10a1d67c08e7b4bd867c9725bee8e87f75ebe7d4f1dbbb5c44bf98f0"
+  },
+  {
+    "slug": "gi-infection-location-pattern",
+    "sha256": "c05b5bbe6b42ad1e6b51c7cdb192aa4439008c517dc1991956246704d91dfef6"
+  },
+  {
+    "slug": "gi-villous-lesions",
+    "sha256": "1f0208d2bcffc67ee04271a603ab6eb90e9f4882d264ee2e18e4e84b6245b78c"
+  },
+  {
+    "slug": "giant-gastric-folds",
+    "sha256": "ce1f049b3ad02cd2017efafafaca7943b16bf9fc800d1f201ff62c8bc7d07cf1"
+  },
+  {
+    "slug": "gist-imaging",
+    "sha256": "f779a1106ac8be7efaf73d6990662e10a769e72d644205634ff84de4847d8829"
+  },
+  {
+    "slug": "groin-hernia",
+    "sha256": "ff15ad9150a8ce2f0dafc0fb3d6b03ac5c20f98e8a45fcf7d6905e3917acb5dd"
+  },
+  {
+    "slug": "gynecologic-thoracic-metastases",
+    "sha256": "bce6bb8b0fb51fb1a966bc72bb07ad4c0282edf9debd0145c7da3b466bdb2603"
+  },
+  {
+    "slug": "hcc-bone-metastasis",
+    "sha256": "22da59437c9e53f85bb3a7655b42e581b591bb00f85057197ab8cbfc452dc338"
+  },
+  {
+    "slug": "hcc-imaging-diagnosis",
+    "sha256": "5fb3901a9612a0003f7dd436878f70bd98e6a168719f1e8b319fdfe7894cd770"
+  },
+  {
+    "slug": "hcc-tace-collateral",
+    "sha256": "e4a224d252bc75f819f6d6aa24bea1ec2980ed9b170008777b000f1013712811"
+  },
+  {
+    "slug": "hemochromatosis-mri",
+    "sha256": "a6d91b689a20a170a0327f16636ecde4e7f3f56b70b2f994d3f49cd62066734c"
+  },
+  {
+    "slug": "henoch-schonlein-purpura",
+    "sha256": "b44c52f0d5fe3d495fdcdb76cb3026656d2378260b657d04bd589e4dfb97f170"
+  },
+  {
+    "slug": "hepatic-carcinoid-tumor",
+    "sha256": "cea4f38cfd5a15fea5f28baec67f6c939a4463368f1de431b9b3c6d1e4384db2"
+  },
+  {
+    "slug": "hepatic-hemangioma",
+    "sha256": "2a03d36c7608a085c8121b184ae15881fb1a2776859bfebe5572450783d4c3c2"
+  },
+  {
+    "slug": "hepatic-hilum-anatomy",
+    "sha256": "398dbd1f6bbc575684c7a2569017573054abb376e56a66d98448dd228b4a0a12"
+  },
+  {
+    "slug": "hepatic-hydatid-cyst",
+    "sha256": "97f34a173515ac4203ff80c8d9f2216ecf704ccd8ff5cf1cc7b61c3bc4380eea"
+  },
+  {
+    "slug": "hepatic-iron-overload-mri",
+    "sha256": "a4c0fb9604baadcce77326f4d40c9e013d344a3c3f585578febba8b23c237afb"
+  },
+  {
+    "slug": "hepatic-ligaments-fetal-remnants",
+    "sha256": "a960a7f883971848d7525a2d373ddf13e5954c1d8485d359a6bc758dd1162288"
+  },
+  {
+    "slug": "hepatic-lymphatic-drainage",
+    "sha256": "b8a71f5f1a7a07caf9bf2d6232dfff765e4c575bd0926571a09ecbdaffec3e4e"
+  },
+  {
+    "slug": "hepatic-lymphoma-myeloma",
+    "sha256": "c7d32db0494982b5cc21fd29501eeb3779cf303685fc83f87d75444c2625db76"
+  },
+  {
+    "slug": "hepatic-metastasis-vascularity",
+    "sha256": "4026eac5f04c5707a7bbf05768180aa4f8dbf811c38aff6d090396a5d7f15552"
+  },
+  {
+    "slug": "hepatic-neoplasm-pediatric",
+    "sha256": "9b9a4f8bb64f0733cef2ad4db2b1f1cc98cd06fef2755bc5b243586ec6c3ea15"
+  },
+  {
+    "slug": "hepatic-schistosomiasis",
+    "sha256": "9c84401f6e1399e5f180b7c2b4b8186944e5a0f951ad9952d3a61f1a968ad0d4"
+  },
+  {
+    "slug": "hepatic-tumor-blood-supply-embolization",
+    "sha256": "eba517d7c1565849cb449ef83817f9f878a48d505023ba5ba34987b8427f106a"
+  },
+  {
+    "slug": "hepatic-vein-variants",
+    "sha256": "35874fcd3441e2af6b5a353220294aa7e93b95e593c31750a09a4046659b695b"
+  },
+  {
+    "slug": "hepatobiliary-mri-contrast",
+    "sha256": "43080fbba7a476bf4f2a4b87bd673117cf60ceabcbd1b74a251d811f6646e9ce"
+  },
+  {
+    "slug": "hepatoblastoma-imaging",
+    "sha256": "27337972ac2e20396bbdc80ff60eadb334078064ad3f3c4f68a3fd100ceb2995"
+  },
+  {
+    "slug": "hepatocellular-adenoma",
+    "sha256": "c9a59394f6e6738f88716b4ad59aad59de61d2dcf0df4861337e0300258540ba"
+  },
+  {
+    "slug": "hernia-incarceration-risk",
+    "sha256": "8400e0e141ca4c6266351c1408166e462e7ce552ae045b0b0b026bd54648ad52"
+  },
+  {
+    "slug": "heterotopic-pancreas",
+    "sha256": "b2beba351ba99209e6040bd99cf41d8554a5c6414afeb940c2fc55000dee0b84"
+  },
+  {
+    "slug": "hydronephrosis-mimics",
+    "sha256": "40acada12a9eb510930bea5071cab12cf6940ce7e038e90ed01cb302de5d9690"
+  },
+  {
+    "slug": "hypervascular-liver-metastases",
+    "sha256": "3d7587a755ad37913518bffecb9423c799c4815f3c9cd4ff7c5e3b79dbca0ed2"
+  },
+  {
+    "slug": "hypervascular-liver-tumor-mr",
+    "sha256": "0fdd13b5524dd670050bf4932416092d6843eb3016c28cd5a0c24c9c24966a87"
+  },
+  {
+    "slug": "igg4-related-disease",
+    "sha256": "d7d62f68bec3ac5c64ce6ec719e3c326d0cf46d5810e316f7da4c17db40e20dd"
+  },
+  {
+    "slug": "infiltrative-hcc",
+    "sha256": "8af826f5b7b1ea7caa23b2d38d85da13bb920d632a2cfa205dcc2e0862149bc5"
+  }
+]

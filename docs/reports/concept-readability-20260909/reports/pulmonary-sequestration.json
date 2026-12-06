@@ -1,0 +1,72 @@
+{
+  "id": "pulmonary-sequestration",
+  "source_sha256": "f1cfdac07dff031579f3bd74212176cfbc1132edf94bba9ecbbbfa1d0579b0ee",
+  "draft": "vault/concept-rewrites/pulmonary-sequestration.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-sequestration",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "診斷、分型與術前路線"
+    },
+    {
+      "original_section": "定義與分型",
+      "draft_destination": "胸膜包覆與年齡頻率"
+    },
+    {
+      "original_section": "供血動脈與靜脈引流（CTA/MRA 為診斷核心）",
+      "draft_destination": "血管起終點與ELS例外"
+    },
+    {
+      "original_section": "各模態表現",
+      "draft_destination": "CT、CXR、prenatal US／MRI"
+    },
+    {
+      "original_section": "好發部位與合併畸形（hybrid lesion）",
+      "draft_destination": "左側、畸形與CPAM共存"
+    },
+    {
+      "original_section": "鑑別診斷（DDx）",
+      "draft_destination": "感染、發育與腫瘤DDx"
+    },
+    {
+      "original_section": "判讀陷阱",
+      "draft_destination": "不只按靜脈、血管圖與出血"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "四層描述整合"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "年齡、手術情境及原系列"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原開頭／部分段落說靜脈決定分型，正文卻以pleural envelope定義並列ELS約1/4入PV；本稿明示典型引流不是定義本身。",
+    "原「contrast-enhanced MR產前尤佳」需區分無造影fetal MRI與造影MRA，未據此建議孕期使用顯影劑。",
+    "ELS四分之一PV引流、90%左側等來源含snippet，需實讀全文核對，原考題典型說法保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cerebral-pseudoaneurysm",
+  "source_sha256": "29a7d4ec4f0b4c3303152ab14b78c4bca65cc705d80f96d0e405904406ff83c2",
+  "draft": "vault/concept-rewrites/cerebral-pseudoaneurysm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "delayedwashout與定義合併",
+    "可消退或破裂與治療段合併"
+  ],
+  "uncertainties": [
+    "MMA病例回顧對全體比例位置治療的範圍",
+    "真假動脈瘤速度與瘤頸對照不可絕對",
+    "高血流背景來源待核對"
+  ],
+  "coverage_notes": [
+    "<1%外傷與MMA骨折EDH → 定位",
+    "所有DSA特徵含遠端慢流 → 造影",
+    "CTA漏診與遲發出血 → 第三段",
+    "所有治療與自然史 → 後半"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

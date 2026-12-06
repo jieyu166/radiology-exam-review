@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate ONE finished high-resolution 16:9 landscape radiology educational summary infographic. White background, navy title, teal accents, restrained warm warning accent; crisp vector-like original simplified anatomical diagrams, ample whitespace, clear Traditional Chinese typography with English medical terms. NOT a screenshot, no real patient scans. Meaningful accurate anatomic shapes and correctly anchored arrows only. Title verbatim: Dural arteriovenous fistula
+The only factual text to print, verbatim, grouped in 3–6 legible cards without duplicating sentences:
+- 本質：通常為後天性硬腦膜動靜脈分流。
+- 常見位置：transverse–sigmoid sinus。
+- 臨床線索：pulsatile tinnitus（搏動性耳鳴）。
+- 危險徵象：cortical venous reflux（皮質靜脈逆流）。
+- 意義：有皮質靜脈逆流時，出血與神經功能惡化風險升高。
+Composition instructions: 硬腦膜動脈至靜脈竇分流箭頭，皮質逆流以獨立紅箭頭。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Mandatory footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+No additional medical claims, labels, percentages, diagnostic performance, treatments, differential diagnoses, empty table rows, decorative fake scans, sources, or citations. Only add anatomical labels already named in the supplied facts. Anatomic arrows must terminate in named structure, never nearby empty space. A single-disease image has no unsolicited differential comparison. Use clean simple stylized anatomy; prioritize accurate information and readable supplied text over decorative complexity. Render all text accurately in Traditional Chinese. Do not clip or merge words.

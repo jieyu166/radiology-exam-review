@@ -1,0 +1,75 @@
+{
+  "id": "gi-infection-location-pattern",
+  "source_sha256": "c05b5bbe6b42ad1e6b51c7cdb192aa4439008c517dc1991956246704d91dfef6",
+  "draft": "vault/concept-rewrites/gi-infection-location-pattern.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "用部位縮小方向，再以其他線索確認",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "用部位縮小方向，再以其他線索確認／把原稿較細的分布表保留下來",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "把原稿較細的分布表保留下來；先讀共同炎症，再找較有提示性的模式；臨床與併發症保留病原範圍；腹腔 TB：從傳播走到腹膜分型；待核對：分布、治療與 TB 範圍有衝突；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "腹腔 TB：從傳播走到腹膜分型；待核對：分布、治療與 TB 範圍有衝突；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "腹腔結核／結核性腹膜炎（abdominal / tuberculous peritonitis，enrich）",
+      "destination": "把原稿較細的分布表保留下來；先讀共同炎症，再找較有提示性的模式；臨床與併發症保留病原範圍；腹腔 TB：從傳播走到腹膜分型；待核對：分布、治療與 TB 範圍有衝突；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "Shigella 原表同列右與左、Campylobacter 右與全結腸，不可當互斥定位。Accordion 不能稱為 C. difficile 專一；血球類別不能單獨診病原。C. difficile 舊療法、TB 一概不類固醇與 CMV 只寫治療 AIDS 都需查現行指引。原稱肝臟是常見侵犯型與 [^5] 肝實質罕見也須核對分母；兩個 90% 分別為 wet 腹膜型與迴盲腸型，不能互換。所有歷史百分比未重新查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 5,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "用部位縮小方向，再以其他線索確認／把原稿較細的分布表保留下來",
+      "把原稿較細的分布表保留下來；先讀共同炎症，再找較有提示性的模式；臨床與併發症保留病原範圍；腹腔 TB：從傳播走到腹膜分型；待核對：分布、治療與 TB 範圍有衝突；回顧",
+      "腹腔 TB：從傳播走到腹膜分型；待核對：分布、治療與 TB 範圍有衝突；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

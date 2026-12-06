@@ -1,0 +1,55 @@
+{
+  "id": "sclerosing-pneumocytoma",
+  "source_sha256": "1332037aa26a89a57a793d088327b923bced35935eeaadcd69174871f122fde6",
+  "draft": "vault/concept-rewrites/sclerosing-pneumocytoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "sclerosing-pneumocytoma",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "典型形態、組成與預後"
+    },
+    {
+      "original_section": "影像表現",
+      "draft_destination": "結節、鈣化、air-meniscus及強化"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "dynamic CT病理對照與DDx"
+    },
+    {
+      "original_section": "鑑別與報告要點",
+      "draft_destination": "形態非絕對與組織確認"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "來源、族群、慢生長及例外"
+    },
+    {
+      "original_section": "圖示參考",
+      "draft_destination": "原來源與圖示文字原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原「非不規則／毛刺」「良性手術根治」的絕對語句與原另列極罕轉移有張力；典型影像不作無例外排除。",
+    "原type II起源、族群與成分來源未本輪實讀，保留既有引用日期非本輪查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

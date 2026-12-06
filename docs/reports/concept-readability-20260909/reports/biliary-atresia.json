@@ -1,0 +1,25 @@
+{
+  "id": "biliary-atresia",
+  "source_sha256": "ef6b09ecbaba1f9d93e4c9c2166be1a7877a042671ff40a1de2c09949cd4a346",
+  "draft": "vault/concept-rewrites/biliary-atresia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "Summary/判讀/臨床重複整併"
+  ],
+  "uncertainties": [
+    "HIDA非排泄不能單獨確診；原Kasai百分比與US切點待核對"
+  ],
+  "new_sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23519699/",
+      "scope": "實读摘要；僅HIDA效能與前處理",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "US結構、HIDA、BASM、鑑別與時效分層"
+  ]
+}

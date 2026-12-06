@@ -1,0 +1,92 @@
+{
+  "date": "2026-09-06",
+  "count": 11,
+  "all_assigned_briefs_checked": 32,
+  "wikilinks_checked": 65,
+  "errors": [],
+  "images": [
+    {
+      "slug": "intraventricular-tumors",
+      "selected_image": "vault/summary-graphics/images/intraventricular-tumors-v1.png",
+      "sha256": "32d1a3be2a4e2051f2793a62ab92f65c997ab46ad2884fb26635f0dfe4901b73",
+      "source_sha256": "b14f488749f0f9ce9d30f9559fd8eafea1629a41c9ed5e6f00d97cc76c33ed53",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "perimesencephalic-sah",
+      "selected_image": "vault/summary-graphics/images/perimesencephalic-sah-v1.png",
+      "sha256": "9730d9be08e52eb27a6ca68d307410e91208ac22af8c4c297bf2aa4e444f4fc7",
+      "source_sha256": "7b6b4424591d39dfcf4a05e75ee0fa21a4d7ddf65f7958fdea3292966ad9b68f",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "rhombencephalosynapsis",
+      "selected_image": "vault/summary-graphics/images/rhombencephalosynapsis-v1.png",
+      "sha256": "6b7d8927b3fd088cb064eb53f9a3b9d20837ad78fc8017d1617174d8a35f890d",
+      "source_sha256": "81c22875ef22dea36b51b79e489cf08ee6f2e86c6b95e8bd48015d0a502c33d0",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "spinal-avm",
+      "selected_image": "vault/summary-graphics/images/spinal-avm-v2.png",
+      "sha256": "0b93a56cb64349c33f8012b07d5a6c272b4e5b23c85081252d0ad0c5896b2975",
+      "source_sha256": "88df01fbb7e14196431b955eb26a161e4f93f974ce997ab5c366325ba575fd9a",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "sturge-weber-syndrome",
+      "selected_image": "vault/summary-graphics/images/sturge-weber-syndrome-v1.png",
+      "sha256": "56ab08ca042da7b0ea559e9b9813db2813bf39f2c3829bfd1930cac3e5fc7abb",
+      "source_sha256": "93b74058b4277396547a66d9c28e09d5b81ae1c60f874d1daa840d550705da71",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "subacute-combined-degeneration",
+      "selected_image": "vault/summary-graphics/images/subacute-combined-degeneration-v1.png",
+      "sha256": "49ab4f4a0377d269e5673530794c9afe68c10bc5f76bc0f977444c75762f6225",
+      "source_sha256": "173d7b2d44dca47f1e448789f2817056870a41e4ee58aada41988a2459b172c1",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "superficial-siderosis",
+      "selected_image": "vault/summary-graphics/images/superficial-siderosis-v1.png",
+      "sha256": "e920446b2434a43ff533acd949c8e375d05eef9185a6cadaed20707e72f5b83f",
+      "source_sha256": "feda5b7002add2cc9f88406bc75f3bf0ac796d14c706411b7b97a868e5fdd79a",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "temporal-bone-inflammatory",
+      "selected_image": "vault/summary-graphics/images/temporal-bone-inflammatory-v2.png",
+      "sha256": "b6abca48a7ec2249f64a110f8175650d265ca737b744964ccac335b517f573de",
+      "source_sha256": "33f76fec838802a25dbf80c35f8ef7f64bf1138ad998d81534313d67ca12d69f",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "tuberous-sclerosis",
+      "selected_image": "vault/summary-graphics/images/tuberous-sclerosis-v3.png",
+      "sha256": "ff6db260e11886126bdeba8db46d234b6acf4142a2421cab55ca2284da4f8acd",
+      "source_sha256": "4ed2885a7f2a54a2c183ee183f8f436303ee4cb3ad6f20563fdf6a6c66fad9eb",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "takayasu-arteritis",
+      "selected_image": "vault/summary-graphics/images/takayasu-arteritis-v1.png",
+      "sha256": "748faef5f6d2832a35cf98a7439c5fe7d10a9e00d1586a2e3416f25da3b8e45e",
+      "source_sha256": "8f886a26e628c99083d4010ca532ec52c3684365160912d8d9da00c44f527d16",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    },
+    {
+      "slug": "vertebrobasilar-dolichoectasia",
+      "selected_image": "vault/summary-graphics/images/vertebrobasilar-dolichoectasia-v1.png",
+      "sha256": "a498fb34f4d5acb61bb153dc6955adb2ba232db5955817328bcf232d0726043f",
+      "source_sha256": "3bd00ec9e56078bf87311a1ad9eb6d551e94371d9218b0cbe291e2e49f6e52d4",
+      "visual_qa": "AI source and visual readback completed; physician pending"
+    }
+  ],
+  "rejected_images": [
+    "vault/summary-graphics/images/spinal-avm-v1.png",
+    "vault/summary-graphics/images/temporal-bone-inflammatory-v1.png",
+    "vault/summary-graphics/images/tuberous-sclerosis-v1.png",
+    "vault/summary-graphics/images/tuberous-sclerosis-v2.png"
+  ]
+}

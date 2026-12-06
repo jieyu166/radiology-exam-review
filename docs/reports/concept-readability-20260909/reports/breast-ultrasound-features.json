@@ -1,0 +1,23 @@
+{
+  "id": "breast-ultrasound-features",
+  "source_sha256": "ca1dd26b2a5ca77d99c43844922e0e4092780f57204207bfc523cd41adc438e8",
+  "draft": "vault/concept-rewrites/breast-ultrasound-features.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/原腳註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "各重複Summary及臨床重點分流整併"
+  ],
+  "uncertainties": [
+    "正文分段標示引用涵蓋、原絕對主張及資料來源適用限制"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Stavros原全部徵象→第一節表",
+    "高回音条件→第二節",
+    "壓迫與聲影→第三節",
+    "750例NPV/敏感度→第四節",
+    "原臨床五點→第五節"
+  ]
+}

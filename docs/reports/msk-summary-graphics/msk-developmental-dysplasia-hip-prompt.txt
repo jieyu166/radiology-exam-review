@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: DDH｜共用骨盆正位定位圖
+Print these exact fact sentences with their qualifiers:
+Hilgenreiner line：通過兩側 triradiate cartilage
+Perkin line：髖臼外緣，垂直 Hilgenreiner line
+正常股骨頭位於內下象限；脫位可向外上移
+Shenton arc 正常平順；脫位可中斷
+Composition: Reuse ddh-hip-lines selected image after QA; do not generate a second image.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

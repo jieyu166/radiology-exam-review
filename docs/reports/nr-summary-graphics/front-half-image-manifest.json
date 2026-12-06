@@ -1,0 +1,143 @@
+{
+  "date": "2026-09-06",
+  "count": 18,
+  "errors": [],
+  "images": [
+    {
+      "slug": "aicardi-syndrome",
+      "selected_image": "vault/summary-graphics/images/aicardi-syndrome-v1.png",
+      "sha256": "ed63a5abfc562fb98707bb0f8ba2ec174977e6d73d0a862ceb0eb630bf2c2935",
+      "source_sha256": "7bb5af538ac17eeb1407130af081a4f3dc799e0422e55fb4c6de2ccf5878410d",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "als-imaging",
+      "selected_image": "vault/summary-graphics/images/als-imaging-v1.png",
+      "sha256": "e918a170370ac31b2fea21efdd221d151d928ddb8b2ffcba8c1f0c574149843b",
+      "source_sha256": "63efb5eaddd4a0a74c1b5f56bf6686238ec0455bb053d615f287943be3b4a1c3",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "anti-nmda-encephalitis",
+      "selected_image": "vault/summary-graphics/images/anti-nmda-encephalitis-v1.png",
+      "sha256": "fee88b1ed00b7c7b0daf55b55b7561b3305e21a0fb1a9feaa5c2ef3ff49a39b4",
+      "source_sha256": "f95cc8516d90d8c24e611e5412184fa5126f0bb0fe3330737e4f1f5ada81b087",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "arterial-dissection-mri",
+      "selected_image": "vault/summary-graphics/images/arterial-dissection-mri-v1.png",
+      "sha256": "502e8e76ba60ab889cb05577b14f65a6a5f4e6bcc5fc76d461f504605639533b",
+      "source_sha256": "e2c9713782978f401d7d1acbd2e0b3bb48818e3fea2716a77a26aebaca21eddc",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "atypical-teratoid-rhabdoid-tumor",
+      "selected_image": "vault/summary-graphics/images/atypical-teratoid-rhabdoid-tumor-v1.png",
+      "sha256": "0f82164d9277d1a6c8270e7bb341e592a99890f3c8545e4d65f9ef92082a36c8",
+      "source_sha256": "ed53acb5d56f1cd84c6573fe9d5c601580483c96d85838f5f4d2e1e766fffbd5",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "angioinvasive-aspergillosis",
+      "selected_image": "vault/summary-graphics/images/angioinvasive-aspergillosis-v1.png",
+      "sha256": "d883794e394860ef564da1b7dc23c312a32588c40887a5203bd1e23bece19956",
+      "source_sha256": "bf2143c72cddc1bffe512c38bd52e24d834b7e012a66514c8da7775d0f1d52cf",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "carotid-cavernous-fistula",
+      "selected_image": "vault/summary-graphics/images/carotid-cavernous-fistula-v1.png",
+      "sha256": "4ea3b9b99e4e26a6cc43433a6dc72d0991d02a8433f5947a1daec1d012d45f32",
+      "source_sha256": "2a81803475a9f92bbc4ce5211af1b280083a262c6df2402925cf8958346a6979",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "cerebral-microbleeds",
+      "selected_image": "vault/summary-graphics/images/cerebral-microbleeds-v1.png",
+      "sha256": "bbfdb11a0b8965b253ca9090659d471d12f747d2f8f8aab4aa8447513aa1da85",
+      "source_sha256": "85a91a1a402234368bc11a758a6d5afc1571d21cc64c9cf6259a96adb6d65cc7",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "cerebral-proliferative-angiopathy",
+      "selected_image": "vault/summary-graphics/images/cerebral-proliferative-angiopathy-v1.png",
+      "sha256": "63633d0982c430eaaec85505eaf75cfcd9a1b57c03853efb35cd6701388dd97c",
+      "source_sha256": "7d33a426145cc96e767f82bf03c858cf0908d445636fd538187fef12716f9cf7",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "corpus-callosum-dysgenesis",
+      "selected_image": "vault/summary-graphics/images/corpus-callosum-dysgenesis-v1.png",
+      "sha256": "af263f155935ef872b3771c5c9dc185bedb273aa08e1ebc98b18b779b3da41a6",
+      "source_sha256": "1a59039668813a2d36e7f303fc63e306bd7d9d0dd768246574c4f1281c2f6b80",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "dural-avf",
+      "selected_image": "vault/summary-graphics/images/dural-avf-v1.png",
+      "sha256": "bf87d94257769d47dfe41114428c050d48dbbdd1abb1bb13afeb653df1ae1374",
+      "source_sha256": "1e71307540b9542d39be01b9cd75aa87abeb1dea1de767e5acff023b53ad637e",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "ev71-cns-complications",
+      "selected_image": "vault/summary-graphics/images/ev71-cns-complications-v1.png",
+      "sha256": "d28b747cd6a3750a21fb08c717fbfe208c9513caa520b4576ef172fa8835d860",
+      "source_sha256": "82b3c9766a2662e37b9189ab1bd99c72bccfd35b9a75de51c4e2e79900d89092",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "facial-fracture-complications",
+      "selected_image": "vault/summary-graphics/images/facial-fracture-complications-v1.png",
+      "sha256": "3763a74d8903d5c66e62aec625744dc0b9c71dfdefcbf5075d6b60eabf203e45",
+      "source_sha256": "219011f5cadecc704d415b61791295c59bd5310d6b136559375c13ea885bed7f",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "facial-nerve-schwannoma",
+      "selected_image": "vault/summary-graphics/images/facial-nerve-schwannoma-v1.png",
+      "sha256": "b21511fb14ee2d7ffd80b0ac98bf1a2a0b629ab60e9ecc13f16d08d5da742b68",
+      "source_sha256": "f5ca5a08aa9abc4400a805fde705061a1af92eba8aaef640f804fb812e720799",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "gbm-vs-pcnsl",
+      "selected_image": "vault/summary-graphics/images/gbm-vs-pcnsl-v1.png",
+      "sha256": "16c634b783d97a03fcb478ac6cbb45cf9e1c8ab08c6d7ae707f9d0b65e3f02ec",
+      "source_sha256": "b22d60ead78b9749ffc3c6f1487147801b035905d9c95ccaaaafb9dbe64500c9",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "glutaric-aciduria-type1",
+      "selected_image": "vault/summary-graphics/images/glutaric-aciduria-type1-v1.png",
+      "sha256": "6eb53d14020f89d79d5f671f24a3eb3a1394fe0c75617d39e21e60a872d504a5",
+      "source_sha256": "7b0bf3c6c3105f90fca8b3ad09ef8f7d0108fb1308497f6a222fa8f7143fa438",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "hemimegalencephaly",
+      "selected_image": "vault/summary-graphics/images/hemimegalencephaly-v1.png",
+      "sha256": "55e2bfe28ca30afec05f721e54d8b40976d503bac58725ab72ac8791d8b30907",
+      "source_sha256": "40c2988feb75c4a004c478b91060579775f35c77ca9ce10dc34e72ad4babbc43",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    },
+    {
+      "slug": "fahr-disease",
+      "selected_image": "vault/summary-graphics/images/fahr-disease-v3.png",
+      "sha256": "8c12b767cf5b315f1a38bce2abf3cbb39225bb081588af0b391c54bfc3e334d2",
+      "source_sha256": "f8852d5c01e5b076f569cb96e58914a7b274a2fa857a827ecd0139d6a230228a",
+      "visual_qa": "AI readback completed 2026-09-06; physician review pending"
+    }
+  ],
+  "rejected_images": [
+    "vault/summary-graphics/images/fahr-disease-v1.png",
+    "vault/summary-graphics/images/fahr-disease-v2.png"
+  ],
+  "notes": [
+    "AI visual readback does not replace physician review.",
+    "Concept sources were not modified.",
+    "Microbleeds uses schematic distribution across levels, not one MRI slice.",
+    "Corpus callosum lipoma panel is an associated lesion schematic, not a complete agenesis MRI depiction."
+  ]
+}

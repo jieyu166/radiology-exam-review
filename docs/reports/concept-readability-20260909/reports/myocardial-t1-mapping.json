@@ -1,0 +1,59 @@
+{
+  "id": "myocardial-t1-mapping",
+  "source_sha256": "df8b02fbe50ba06016170da06bd3ef54ac724be97d1c9cf2e30841b29e7520bd",
+  "draft": "vault/concept-rewrites/myocardial-t1-mapping.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "myocardial-t1-mapping",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary（Native T1）",
+      "draft_destination": "細胞內外方向"
+    },
+    {
+      "original_section": "Summary（Postcontrast T1 與 T1 Shortening）",
+      "draft_destination": "ECV與劑量時間"
+    },
+    {
+      "original_section": "Summary（心肌水腫對T1/T2之影響）",
+      "draft_destination": "開頭與非特異性"
+    },
+    {
+      "original_section": "Summary（T1 Mapping 於心肌纖維化之應用）",
+      "draft_destination": "纖維化與本地範圍"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "mapping軸、公式與限制"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "非顯影、標準化與臨床整合"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原3T native1159–1286 ms附0.15 mmol/kg釓劑，需核對原研究序列／數值與顯影前後，不能當普適正常值。",
+    "10–15分鐘平衡條件、ECV優於native與預後等同LVEF的比較適用範圍未重查；ECV與T1升高均非纖維化專屬。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

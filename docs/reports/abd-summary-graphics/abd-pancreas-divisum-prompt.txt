@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Pancreas divisum：引流路徑
+圖中文字逐字：
+背側與腹側胰管未正常融合。
+大部分胰臟經 dorsal duct 引流。
+Dorsal duct → minor papilla。
+Ventral duct → major papilla，與 CBD 同處開口。
+構圖：純引流流程圖不是完整胰臟解剖：上方大部分胰臟圖標→dorsal duct→minor papilla；下方小部分胰臟→ventral duct→major papilla，CBD獨立綠線也通major。dorsal與ventral絕無連線。
+頁腳逐字：示意圖｜內容待醫師覆核

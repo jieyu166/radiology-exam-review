@@ -1,0 +1,27 @@
+{
+  "selected_images": 141,
+  "ABD_assets_in_catalog": 141,
+  "selected_images_listed": true,
+  "image_responses": [
+    {
+      "path": "vault/summary-graphics/images/abd-portal-vein-thrombosis-cirrhosis-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/abd-pancreatic-cystic-lesions-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    },
+    {
+      "path": "vault/summary-graphics/images/abd-groin-hernia-v1.png",
+      "status": 200,
+      "mime": "image/png",
+      "matches_local_bytes": true
+    }
+  ],
+  "mutations": 0,
+  "browser_ui_tested": false
+}

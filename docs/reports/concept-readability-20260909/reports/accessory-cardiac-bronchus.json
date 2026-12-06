@@ -1,0 +1,42 @@
+{
+  "id": "accessory-cardiac-bronchus",
+  "source_sha256": "c06c966913ea099b4c9d3fa2b3edb68768e6e724694c927ce8540a7fbb54906c",
+  "draft": "vault/concept-rewrites/accessory-cardiac-bronchus.md",
+  "status": "needs-physician-review",
+  "preserved_sections": [
+    {
+      "original_section": "accessory-cardiac-bronchus",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第二與第四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "典型起源和盲端型態只詳述一次；無症狀與反覆感染的臨床句整併至併發症。"
+  ],
+  "uncertainties": [],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

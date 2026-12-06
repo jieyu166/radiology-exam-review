@@ -1,0 +1,70 @@
+{
+  "id": "cardiac-mri-function",
+  "source_sha256": "3d5911c0fc44b0e8f05de0eb0b025c06c8ae2c2db586245bfd6a80442fd51762",
+  "draft": "vault/concept-rewrites/cardiac-mri-function.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-mri-function",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀"
+    },
+    {
+      "original_section": "一般放射科判讀骨架",
+      "draft_destination": "第一至四步及品質檢查"
+    },
+    {
+      "original_section": "主力序列：cine balanced SSFP",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "量測：容積、EF 與心肌質量",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "正常參考值（依性別、以體表面積標準化）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "其他判讀向度",
+      "draft_destination": "第三至四步"
+    },
+    {
+      "original_section": "與組織特徵序列分工（本檔聚焦 function,組織特徵帶過）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "技術陷阱",
+      "draft_destination": "最後：先排除量測與影像假象"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "由採集、描線、正常值、其他功能、偽影串起原分節，數字與序列完整保留。"
+  ],
+  "uncertainties": [
+    "原前言「只有CMR不做幾何假設」及echo／CT整體優劣過於絕對，需限定原比較技術，不能涵蓋所有現代量測方法。",
+    "原6–8 mm稱「含gap」，計算又用層厚加gap；應核對這是厚度或層間距，避免重複加總。",
+    "原「LV SV−前向流」間接逆流式未區分淨流量、總前向流及適用瓣膜，需核對後才可作操作公式；EF參考範圍與乳頭肌約6%差異也須限定族群及方法。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

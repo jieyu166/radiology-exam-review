@@ -1,0 +1,1 @@
+Edit only the lower right 鑑別 card body text. It currently wrongly says 甲狀腺低下. Replace entire body verbatim with: 鑑別：需排除年齡相關及副甲狀腺低下等次發性鈣化。 Crucially retain 副 in 副甲狀腺低下 (hypoparathyroidism). Keep title, diagram, all other cards, layout, colours and footer unchanged. No other changes.

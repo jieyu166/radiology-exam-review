@@ -1,0 +1,70 @@
+{
+  "id": "placenta-accreta-spectrum",
+  "source_sha256": "1bcc0d9a17acb0920ea876f25a7b26d244c4f55a8e44aec6c29c248da395ca03",
+  "draft": "vault/concept-rewrites/placenta-accreta-spectrum.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先理解侵犯層次，再看影像能描述到哪裡",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先理解侵犯層次，再看影像能描述到哪裡／三個名稱各指不同深度",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "三個名稱各指不同深度；US 先找界面與血管，再用 MRI 補範圍；待核對：舊比例與手術規劃範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "US 先找界面與血管，再用 MRI 補範圍；待核對：舊比例與手術規劃範圍；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿引 2008 卷頁，75–78／17／5% 與「至漿膜」分界需核原分類，不能當現行所有 PAS 定義。MRI「優於 US」需限定後壁或深部評估條件，而非全面優越。原文第三孕期 MDT 計畫剖腹產、常合併子宮切除、膀胱鏡與介入備援，屬處置概要，未本次更新，不能由單一 MRI 徵象直接推定手術。本稿保留產後大出血、母體風險及產前辨識有助規劃的原重點。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先理解侵犯層次，再看影像能描述到哪裡／三個名稱各指不同深度",
+      "三個名稱各指不同深度；US 先找界面與血管，再用 MRI 補範圍；待核對：舊比例與手術規劃範圍；回顧",
+      "US 先找界面與血管，再用 MRI 補範圍；待核對：舊比例與手術規劃範圍；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

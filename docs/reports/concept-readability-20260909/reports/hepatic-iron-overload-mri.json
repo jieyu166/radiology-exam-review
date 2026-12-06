@@ -1,0 +1,70 @@
+{
+  "id": "hepatic-iron-overload-mri",
+  "source_sha256": "abe5578c263943843cbf05b181136cedf5ec5537b45e5e197c3204d89c1e3e13",
+  "draft": "vault/concept-rewrites/hepatic-iron-overload-mri.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問哪個序列對磁化率更敏感",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問哪個序列對磁化率更敏感／CT 先提供線索，MRI 再看分布與定量",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "CT 先提供線索，MRI 再看分布與定量；用分布解釋來源與嚴重程度；定量的問題是衰減多快；待核對：定量校正與時序不可省略；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "定量的問題是衰減多快；待核對：定量校正與時序不可省略；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原「R2* 線性」須限定校正方法、量測範圍及共存脂肪等條件，不能從任意序列直接算肝鐵。IP 是否較長 TE、延長 TE 的好處、胰心受累必定晚期、CT 固定 HU 皆須保留條件。原發 HFE 與續發 thalassemia 的二分不涵蓋全部原因，本次未擴增原因清單，也未重新核對方法標準。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問哪個序列對磁化率更敏感／CT 先提供線索，MRI 再看分布與定量",
+      "CT 先提供線索，MRI 再看分布與定量；用分布解釋來源與嚴重程度；定量的問題是衰減多快；待核對：定量校正與時序不可省略；回顧",
+      "定量的問題是衰減多快；待核對：定量校正與時序不可省略；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "retroperitoneal-fibrosis",
+  "source_sha256": "77509690fd740aef555c55dd5d2c500a8ef19cf3a0e3e5b99c8a588058c16b9c",
+  "draft": "vault/concept-rewrites/retroperitoneal-fibrosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原來源警示"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文過度概括、分母／物件及治療條件待核已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 包繞的是哪些構造？",
+    "2. 形態線索與例外一起保留",
+    "3. MR與PET評估活動性，不代替病理",
+    "4. IgG4與原比例各有分母",
+    "5. 症狀與原題疑義",
+    "覆核範圍"
+  ]
+}

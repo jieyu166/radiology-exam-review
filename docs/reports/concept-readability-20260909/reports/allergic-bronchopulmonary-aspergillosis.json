@@ -1,0 +1,49 @@
+{
+  "id": "allergic-bronchopulmonary-aspergillosis",
+  "source_sha256": "4209f059e0c0f12508e1e1420114b81ea0be635a60ba2744c8febf35aec7fff1",
+  "draft": "vault/concept-rewrites/allergic-bronchopulmonary-aspergillosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "allergic-bronchopulmonary-aspergillosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步及第四步兒童資料"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "中央性分布的重複句集中第一步，黏液形狀／密度與病程變化各分一節。"
+  ],
+  "uncertainties": [
+    "原稿稱中央性擴張近乎 pathognomonic、周邊擴張為錯；需核對是否為考題典型分布而非所有個案的絕對排除，且原引用是兒童系列。",
+    "原稿將機化性肺炎列為「固定病灶」以對比移行浸潤，其措辭需核對；HAM 高衰減歸因鈣／金屬及嚴重度的支持位置也未本輪實讀。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

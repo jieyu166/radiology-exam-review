@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "discoid-meniscus",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-discoid-meniscus.md",
+    "image": "vault/summary-graphics/images/msk-discoid-meniscus-v1.png"
+  },
+  {
+    "slug": "dish",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-dish.md",
+    "image": "vault/summary-graphics/images/msk-dish-v1.png"
+  },
+  {
+    "slug": "do-not-touch-bone-lesions",
+    "status": "hold",
+    "reason": "涵蓋多種骨病灶與處置條件，不能把 do-not-touch 標籤直接套用全部表現；保留分疾病筆記覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-do-not-touch-bone-lesions.md",
+    "image": null
+  },
+  {
+    "slug": "elbow-ossification-centers",
+    "status": "hold",
+    "reason": "骨化中心時序與年齡變異的解剖教材，非單一疾病／常見 DDx；需多年齡正常圖譜。",
+    "brief": "vault/summary-graphics/briefs/msk-elbow-ossification-centers.md",
+    "image": null
+  },
+  {
+    "slug": "elbow-us-anatomy",
+    "status": "hold",
+    "reason": "多區域超音波定位與探頭切面，需真實標準切面對照，不適合單張疾病圖。",
+    "brief": "vault/summary-graphics/briefs/msk-elbow-us-anatomy.md",
+    "image": null
+  },
+  {
+    "slug": "enchondromatosis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-enchondromatosis.md",
+    "image": "vault/summary-graphics/images/msk-enchondromatosis-v1.png"
+  },
+  {
+    "slug": "epiphyseal-bone-tumors",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-epiphyseal-bone-tumors.md",
+    "image": "vault/summary-graphics/images/msk-epiphyseal-bone-tumors-v1.png"
+  },
+  {
+    "slug": "erosive-osteoarthritis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-erosive-osteoarthritis.md",
+    "image": "vault/summary-graphics/images/msk-erosive-osteoarthritis-v2.png"
+  },
+  {
+    "slug": "ewing-sarcoma-family",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-ewing-sarcoma-family.md",
+    "image": "vault/summary-graphics/images/msk-ewing-sarcoma-family-v1.png"
+  },
+  {
+    "slug": "facet-joint-osteoarthritis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-facet-joint-osteoarthritis.md",
+    "image": "vault/summary-graphics/images/msk-facet-joint-osteoarthritis-v1.png"
+  },
+  {
+    "slug": "femoroacetabular-impingement",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-femoroacetabular-impingement.md",
+    "image": "vault/summary-graphics/images/msk-femoroacetabular-impingement-v1.png",
+    "qa": "股骨頭頸凸起與髖臼過度覆蓋分別畫於股骨側／髖臼側；4段形態與syndrome限制已讀回。"
+  },
+  {
+    "slug": "fibrous-dysplasia",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-fibrous-dysplasia.md",
+    "image": "vault/summary-graphics/images/msk-fibrous-dysplasia-v1.png"
+  },
+  {
+    "slug": "foot-ankle-soft-tissue-masses",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-foot-ankle-soft-tissue-masses.md",
+    "image": "vault/summary-graphics/images/msk-foot-ankle-soft-tissue-masses-v1.png"
+  },
+  {
+    "slug": "forearm-fracture-dislocation-eponyms",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-forearm-fracture-dislocation-eponyms.md",
+    "image": "vault/summary-graphics/images/msk-forearm-fracture-dislocation-eponyms-v1.png"
+  },
+  {
+    "slug": "forearm-fracture-dislocation",
+    "status": "shared",
+    "reason": "與 eponyms 原稿重複的 Monteggia／Galeazzi／Essex-Lopresti 核心比較；共用成品，各保留題目連結。",
+    "brief": "vault/summary-graphics/briefs/msk-forearm-fracture-dislocation.md",
+    "image": "vault/summary-graphics/images/msk-forearm-fracture-dislocation-eponyms-v1.png"
+  },
+  {
+    "slug": "fracture-terminology",
+    "status": "hold",
+    "reason": "跨形態、機轉、開放性等不同分類軸的名詞總論，單張易混淆分類層級。",
+    "brief": "vault/summary-graphics/briefs/msk-fracture-terminology.md",
+    "image": null
+  },
+  {
+    "slug": "gamekeeper-thumb",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-gamekeeper-thumb.md",
+    "image": "vault/summary-graphics/images/msk-gamekeeper-thumb-v2.png"
+  },
+  {
+    "slug": "giant-cell-tumor-tendon-sheath",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-giant-cell-tumor-tendon-sheath.md",
+    "image": "vault/summary-graphics/images/msk-giant-cell-tumor-tendon-sheath-v1.png"
+  },
+  {
+    "slug": "giant-cell-tumor",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-giant-cell-tumor.md",
+    "image": "vault/summary-graphics/images/msk-giant-cell-tumor-v2.png"
+  },
+  {
+    "slug": "glenoid-labral-lesions",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-glenoid-labral-lesions.md",
+    "image": "vault/summary-graphics/images/msk-glenoid-labral-lesions-v2.png",
+    "qa": "v1 en-face混入內外側標籤，v2移除並補Perthes裂隙示意；骨膜破裂／完整與ALPSA內移、Buford前上缺如及MGHL已讀回。"
+  },
+  {
+    "slug": "gout-imaging",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-gout-imaging.md",
+    "image": "vault/summary-graphics/images/msk-gout-imaging-v1.png"
+  },
+  {
+    "slug": "hand-bone-tumors",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hand-bone-tumors.md",
+    "image": "vault/summary-graphics/images/msk-hand-bone-tumors-v1.png"
+  },
+  {
+    "slug": "hand-wrist-soft-tissue-masses",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-hand-wrist-soft-tissue-masses.md",
+    "image": "vault/summary-graphics/images/msk-hand-wrist-soft-tissue-masses-v1.png",
+    "qa": "囊性／腱鞘旁實質／皮下角質／脂肪四種局部示意與5段限定文字已讀回；未畫成MRI真實病例。"
+  },
+  {
+    "slug": "hcc-bone-metastasis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hcc-bone-metastasis.md",
+    "image": "vault/summary-graphics/images/msk-hcc-bone-metastasis-v2.png"
+  },
+  {
+    "slug": "hemophilic-arthropathy",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hemophilic-arthropathy.md",
+    "image": "vault/summary-graphics/images/msk-hemophilic-arthropathy-v1.png"
+  },
+  {
+    "slug": "hemorrhagic-mass-vs-hematoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hemorrhagic-mass-vs-hematoma.md",
+    "image": "vault/summary-graphics/images/msk-hemorrhagic-mass-vs-hematoma-v1.png"
+  },
+  {
+    "slug": "hereditary-multiple-exostoses",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hereditary-multiple-exostoses.md",
+    "image": "vault/summary-graphics/images/msk-hereditary-multiple-exostoses-v2.png"
+  },
+  {
+    "slug": "hip-labral-tear",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hip-labral-tear.md",
+    "image": "vault/summary-graphics/images/msk-hip-labral-tear-v1.png"
+  },
+  {
+    "slug": "hypertrophic-osteoarthropathy",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-hypertrophic-osteoarthropathy.md",
+    "image": "vault/summary-graphics/images/msk-hypertrophic-osteoarthropathy-v1.png"
+  },
+  {
+    "slug": "infectious-myositis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-infectious-myositis.md",
+    "image": "vault/summary-graphics/images/msk-infectious-myositis-v1.png"
+  },
+  {
+    "slug": "intramuscular-myxoma",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-intramuscular-myxoma.md",
+    "image": "vault/summary-graphics/images/msk-intramuscular-myxoma-v1.png"
+  },
+  {
+    "slug": "kienbock-disease",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-kienbock-disease.md",
+    "image": "vault/summary-graphics/images/msk-kienbock-disease-v1.png"
+  },
+  {
+    "slug": "knee-bone-contusion-patterns",
+    "status": "hold",
+    "reason": "原稿外翻／內翻、過伸與內外側挫傷分布對應有疑義，須先逐題核對受力方向後再製圖。",
+    "brief": "vault/summary-graphics/briefs/msk-knee-bone-contusion-patterns.md",
+    "image": null
+  },
+  {
+    "slug": "kummell-disease",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-kummell-disease.md",
+    "image": "vault/summary-graphics/images/msk-kummell-disease-v1.png"
+  },
+  {
+    "slug": "langerhans-cell-histiocytosis",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-langerhans-cell-histiocytosis.md",
+    "image": "vault/summary-graphics/images/msk-langerhans-cell-histiocytosis-v1.png"
+  },
+  {
+    "slug": "lateral-ankle-ligaments",
+    "status": "hold",
+    "reason": "多韌帶三維走行與損傷順位的解剖筆記，需與實際切面核對；本輪暫緩。",
+    "brief": "vault/summary-graphics/briefs/msk-lateral-ankle-ligaments.md",
+    "image": null
+  },
+  {
+    "slug": "leukemia-skeletal-manifestations",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-leukemia-skeletal-manifestations.md",
+    "image": "vault/summary-graphics/images/msk-leukemia-skeletal-manifestations-v1.png"
+  },
+  {
+    "slug": "lisfranc-injury",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-lisfranc-injury.md",
+    "image": "vault/summary-graphics/images/msk-lisfranc-injury-v1.png"
+  },
+  {
+    "slug": "maisonneuve-fracture",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-maisonneuve-fracture.md",
+    "image": "vault/summary-graphics/images/msk-maisonneuve-fracture-v1.png",
+    "qa": "粗脛骨在內側、細腓骨在外側；骨折確在近端腓骨，遠端聯合與內側三角韌帶及全長片提醒讀回。"
+  },
+  {
+    "slug": "marfan-syndrome",
+    "status": "hold",
+    "reason": "原稿混用 1996 major/minor 與 2010 revised Ghent、手術門檻亦需更新；須先釐清診斷版本與跨器官範圍。",
+    "brief": "vault/summary-graphics/briefs/msk-marfan-syndrome.md",
+    "image": null
+  },
+  {
+    "slug": "mccune-albright",
+    "status": "generated",
+    "reason": "單一疾病；來源核對後生成，待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-mccune-albright.md",
+    "image": "vault/summary-graphics/images/msk-mccune-albright-v2.png"
+  },
+  {
+    "slug": "medial-epicondyle-avulsion",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-medial-epicondyle-avulsion.md",
+    "image": "vault/summary-graphics/images/msk-medial-epicondyle-avulsion-v2.png",
+    "qa": "v1漏外側capitellum，v2補其與橈骨頭對位，滑車移至尺骨側；內上髁原位空缺與肱尺間碎片、4段文字讀回。"
+  },
+  {
+    "slug": "medial-meniscus-attachment",
+    "status": "hold",
+    "reason": "深淺層 MCL、root、meniscotibial 與三聯徵混合；需分切面解剖教材，且原稿簡化活動度／受傷關係待覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-medial-meniscus-attachment.md",
+    "image": null
+  },
+  {
+    "slug": "meniscal-tear-mri-signs",
+    "status": "generated",
+    "reason": "已讀回来源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-mri-signs.md",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-mri-signs-v1.png",
+    "qa": "桶柄中央移位與兩端連續示意、矢狀面碎片在PCL前下方，方向前左後右及ACL限制已讀回。"
+  }
+]

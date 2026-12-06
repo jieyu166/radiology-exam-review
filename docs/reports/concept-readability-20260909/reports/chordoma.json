@@ -1,0 +1,33 @@
+{
+  "id": "chordoma",
+  "source_sha256": "0264104e013da902f61e143effb38c92f8b42c81130df26a27455322a92087b1",
+  "draft": "vault/concept-rewrites/chordoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "中線來源與復發/手術影像角色合併"
+  ],
+  "uncertainties": [
+    "整體薦骨最多vs顱底來源斜坡最多範圍衝突",
+    "10年50%與治療不可外推全部位"
+  ],
+  "coverage_notes": [
+    "三比例及頸胸腰排序 → 頻率",
+    "所有CTMR組織與強化 → 模態",
+    "兩部位所有DDx → 鑑別",
+    "局部侵犯術前後與治療10年 → 臨床"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

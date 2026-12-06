@@ -1,0 +1,70 @@
+{
+  "id": "medical-exposure-quality-assurance",
+  "source_sha256": "d674c73a2d208b3f451d233912c18176e8956761f0abb5694ec066d3b4ba6c90",
+  "draft": "vault/concept-rewrites/medical-exposure-quality-assurance.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看版本，再讀設備清單",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看版本，再讀設備清單／原十二項可以分組讀，但名稱不能省略",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師實務重點",
+      "destination": "原十二項可以分組讀，但名稱不能省略；舊題與原稿所稱更新版分開保留；計畫內容連到品質與改善；待核對：這是法規歷史底稿，不能稱今日現行；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床/考試重點（5 句）",
+      "destination": "計畫內容連到品質與改善；待核對：這是法規歷史底稿，不能稱今日現行；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原「現行112年12項」只代表原稿查閱時的紀錄，本次未查法規新修正、施行日期及適用條款，因此不能用作當前合規依據。近年新增哪些設備、雙主管機關與核准流程應逐條核原文；「MRI 永遠不列」也不宜將歷史法條寫成永遠不變的立法預測。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看版本，再讀設備清單／原十二項可以分組讀，但名稱不能省略",
+      "原十二項可以分組讀，但名稱不能省略；舊題與原稿所稱更新版分開保留；計畫內容連到品質與改善；待核對：這是法規歷史底稿，不能稱今日現行；回顧",
+      "計畫內容連到品質與改善；待核對：這是法規歷史底稿，不能稱今日現行；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

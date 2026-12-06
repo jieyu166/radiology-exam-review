@@ -1,0 +1,28 @@
+{
+  "id": "salivary-gland-ultrasound",
+  "source_sha256": "5ddd14728b04c01047a868f340ade699697daddd20335694c51db37d38e959ae",
+  "draft": "vault/concept-rewrites/salivary-gland-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "Sialosis 無血流與無增加不同",
+    "Warthin雙側或多發10–60%分母待查",
+    "Sjögren約4%風險族群未重查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "先決定問題：整個腺體異常，還是腺內一顆腫塊？",
+    "第一步：比較腮腺與下頜下腺",
+    "第二步：把瀰漫性變化放在同一張比較表",
+    "第三步：局部病灶依囊實性、形態與血流比較",
+    "題目數字怎麼記，才不會擴張成通則？",
+    "回顧：每一個徵象要回答哪個問題？"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "renal-anatomy-imaging",
+  "source_sha256": "09564cca23cd7d6dd8e256b6b73ca3ab160bcdf254f2bca343fbacbfe019b84e",
+  "draft": "vault/concept-rewrites/renal-anatomy-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原數字分母、量測物件、傳統介入門檻與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 用方向與尺寸建立基準",
+    "2. 皮質向內延伸，不一定是腫塊",
+    "3. 平片與IVP考點在投影及對比",
+    "4. 檢查應跟著問題選",
+    "覆核範圍"
+  ]
+}

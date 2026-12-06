@@ -1,0 +1,8 @@
+{
+  "femoroacetabular-impingement": {"version": 1, "note": "股骨頭頸凸起與髖臼過度覆蓋分別畫於股骨側／髖臼側；4段形態與syndrome限制已讀回。"},
+  "glenoid-labral-lesions": {"version": 2, "note": "v1 en-face混入內外側標籤，v2移除並補Perthes裂隙示意；骨膜破裂／完整與ALPSA內移、Buford前上缺如及MGHL已讀回。"},
+  "hand-wrist-soft-tissue-masses": {"version": 1, "note": "囊性／腱鞘旁實質／皮下角質／脂肪四種局部示意與5段限定文字已讀回；未畫成MRI真實病例。"},
+  "maisonneuve-fracture": {"version": 1, "note": "粗脛骨在內側、細腓骨在外側；骨折確在近端腓骨，遠端聯合與內側三角韌帶及全長片提醒讀回。"},
+  "medial-epicondyle-avulsion": {"version": 2, "note": "v1漏外側capitellum，v2補其與橈骨頭對位，滑車移至尺骨側；內上髁原位空缺與肱尺間碎片、4段文字讀回。"},
+  "meniscal-tear-mri-signs": {"version": 1, "note": "桶柄中央移位與兩端連續示意、矢狀面碎片在PCL前下方，方向前左後右及ACL限制已讀回。"}
+}

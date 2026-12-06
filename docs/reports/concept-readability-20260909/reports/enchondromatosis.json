@@ -1,0 +1,37 @@
+{
+  "id": "enchondromatosis",
+  "source_sha256": "e5022414537744fa8bbe92c4bd695b9e43905ec8700415ade7d717bb6fe007a1",
+  "draft": "vault/concept-rewrites/enchondromatosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "分型與靜脈石集中",
+    "各惡變研究並列"
+  ],
+  "uncertainties": [
+    "軟骨帽增厚不合髓腔病灶",
+    "不同惡變數值分母及90%外推",
+    "不跨骨骺絕對敘述",
+    "來源實讀層級保持"
+  ],
+  "coverage_notes": [
+    "所有定義尺寸數量年齡基因/8.5% → 第一節",
+    "全部模態及變形 → 第一二節",
+    "2/3 90%全部高低級手足限制 → 第三節",
+    "全部率年齡部位存活與WBMRMRA → 第四節",
+    "原題生長板與變異 → 末段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

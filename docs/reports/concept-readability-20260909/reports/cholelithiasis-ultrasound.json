@@ -1,0 +1,22 @@
+{
+  "id": "cholelithiasis-ultrasound",
+  "source_sha256": "03483cd742165d8db1dad8af1d03cbee090c0b70aeac2ceb67cd554b98edb476",
+  "draft": "vault/concept-rewrites/cholelithiasis-ultrasound.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "三聯及技巧→第一節",
+    "WES與所有鑑別→第二節",
+    "壁內病灶→第三節",
+    "流病成分風險治療→第四節"
+  ]
+}

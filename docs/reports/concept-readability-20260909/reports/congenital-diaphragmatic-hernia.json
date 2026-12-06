@@ -1,0 +1,49 @@
+{
+  "id": "congenital-diaphragmatic-hernia",
+  "source_sha256": "b06f40222e3dfb7277d640b302ac23176bf78c4c5ade354c175b0d34216464e1",
+  "draft": "vault/concept-rewrites/congenital-diaphragmatic-hernia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "congenital-diaphragmatic-hernia",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀與第一、四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一、四步及治療回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "數值整理成預後表，定位與產前內容物分步，治療另列限制。"
+  ],
+  "uncertainties": [
+    "原liver up85%、各異常比例、Morgagni大網膜最多與橫結腸60%等分母／族群需核對，不能把Bochdalek與整體CDH側別比例互換。",
+    "原LHR及O:E生存率、FETO<45%／34週前移除、常規surfactant等須完整專科條件與指引查證；原疝出風險低也不等於無併發症。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

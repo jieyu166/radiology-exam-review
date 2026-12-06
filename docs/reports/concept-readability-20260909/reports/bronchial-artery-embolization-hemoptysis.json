@@ -1,0 +1,49 @@
+{
+  "id": "bronchial-artery-embolization-hemoptysis",
+  "source_sha256": "5e1a00fbb0226d25ddaa5227ee4a76858359e2315088bfa06f1ef3bf304c62e1",
+  "draft": "vault/concept-rewrites/bronchial-artery-embolization-hemoptysis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "bronchial-artery-embolization-hemoptysis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、二、四、五步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一、二、四、五步"
+    },
+    {
+      "original_section": "咳血／肺出血的 CT 表現（考點列舉）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "血管來源、肺泡／氣道表現、成效與併發症分開教學，原比例與全部責任血管保留。"
+  ],
+  "uncertainties": [
+    "原文「供應心／脊髓／腦者絕對禁忌」與髮夾狀動脈名稱需核對實際分支、導管位置與安全條件；不是整條可疑幹一律不能治療的完整準則。",
+    "原題2022-434把internal mammary及bronchial artery都註B，疑選項標號有誤；題目原樣保留，需對照原卷。肺惡性最少獲益與麴菌球最佳適應症等概括需與復發率分開解讀。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

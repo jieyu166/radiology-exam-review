@@ -1,0 +1,47 @@
+{
+  "id": "pulmonary-hamartoma",
+  "source_sha256": "61196c4397957f1995c4e4bc13e95574b610b65edc75b2b1b4f6090972bd3b6a",
+  "draft": "vault/concept-rewrites/pulmonary-hamartoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-hamartoma",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "組成、位置與比例"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "airway型、病理陷阱及DDx"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "脂肪、鈣化與阻塞整合"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原fat HU有-40至-120與-50至-150兩版本，鈣化20–30與30–40%也不同；本稿並列不硬改。",
+    "原「無空洞化」「腔內含脂肪僅兩種」屬強排除用字；Cowden關聯及各族群比例需回讀來源。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

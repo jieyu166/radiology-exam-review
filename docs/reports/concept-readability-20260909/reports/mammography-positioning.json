@@ -1,0 +1,74 @@
+{
+  "id": "mammography-positioning",
+  "source_sha256": "0fe349f18b1d93b68a715867507a7b98827754ad0bafd1044c7387c918ac1eeb",
+  "draft": "vault/concept-rewrites/mammography-positioning.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認後方組織有沒有納入",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認後方組織有沒有納入／CC 與 MLO 用 PNL 互相比較",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "CC 與 MLO 用 PNL 互相比較；三角定位先對齊乳頭，再看移動方向；待核對：代理指標與投照限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "病灶三角定位（triangulation）",
+      "destination": "CC 與 MLO 用 PNL 互相比較；三角定位先對齊乳頭，再看移動方向；待核對：代理指標與投照限制；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "胸肌至 PNL／長度差是原品質標準，不能不考慮個別解剖就說全部未達都一定漏後乳並自動重照。Rolled CC 同向／反向須標明上半或下半部；MLO→ML 口訣也不要未核套所有方向。原題第179頁影像尚未匯入的限制原樣保留，無法僅靠文字完成該圖核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 4,
+  "legacy_original_block_links": [
+    "mammography-positioning"
+  ],
+  "original_reference_links_preserved": [
+    "mammography-positioning"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認後方組織有沒有納入／CC 與 MLO 用 PNL 互相比較",
+      "CC 與 MLO 用 PNL 互相比較；三角定位先對齊乳頭，再看移動方向；待核對：代理指標與投照限制；回顧",
+      "三角定位先對齊乳頭，再看移動方向；待核對：代理指標與投照限制；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

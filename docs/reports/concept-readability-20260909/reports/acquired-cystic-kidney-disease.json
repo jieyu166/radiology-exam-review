@@ -1,0 +1,25 @@
+{
+  "id": "acquired-cystic-kidney-disease",
+  "source_sha256": "31d05396e5e6cab621177b40f62b6dda9c459d5b9af2045b49817bdd1d6aa323",
+  "draft": "vault/concept-rewrites/acquired-cystic-kidney-disease.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片",
+    "全部原footnotes",
+    "原題目及Dataview若存在"
+  ],
+  "merged_repetitions": [
+    "流病與風險數字集中",
+    "Summary和影像重複整併"
+  ],
+  "uncertainties": [
+    "ACKD各來源criteria/比例/監測時程不一致"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "導讀重寫",
+    "全部各模態細節/數字保留",
+    "DDx完整改寫",
+    "臨床處置原文主張留在需覆核範圍"
+  ]
+}

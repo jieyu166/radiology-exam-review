@@ -1,0 +1,1 @@
+Delete the entire extra yellow caution banner at the bottom beginning 診斷需結合臨床, including its icon and text; replace the banner area with plain white whitespace. Do not add replacement text. Preserve all other four fact captions, title, kidney drawings, orientation, leaders, and footer exactly. No extra medical facts.

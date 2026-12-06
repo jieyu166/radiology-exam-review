@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "counts": {
+    "scanned": 4126,
+    "published": 4125,
+    "excluded": 1,
+    "errors": 40,
+    "warnings": 6793
+  },
+  "errors_by_code": {
+    "question_options": 34,
+    "missing_required_asset": 6
+  }
+}

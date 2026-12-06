@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Shwachman–Diamond syndrome：胰臟脂肪化
+Layout: Large anatomically simple pancreas silhouette with yellow adipose replacing acinar tissue; three small cards show digestive enzyme, neutrophil, and long-bone metaphysis icons. No specific bone deformity, no ranking or percentage.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 胰臟脂肪取代（pancreatic fatty replacement）。
+2. 外分泌胰臟功能不全。
+3. 嗜中性白血球減少／骨髓異常。
+4. 可合併幹骺端骨骼異常。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

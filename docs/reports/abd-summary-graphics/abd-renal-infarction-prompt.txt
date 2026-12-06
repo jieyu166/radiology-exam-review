@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Renal infarction：楔形缺血與皮質環
+Layout: Large coronal kidney cutaway with one peripheral wedge nonenhancing area, broad base at lateral capsule and narrow apex towards central renal sinus. Preserve thin bright viable outer cortical rim over the wedge, label optional cortical rim sign. Small chronic image shows local retraction. No reversed orientation of wedge.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. CECT：楔形低強化／不強化區。
+2. 楔形底部朝腎包膜，尖端朝腎竇。
+3. 可見 cortical rim sign：包膜下薄層皮質仍強化。
+4. 慢性期可出現局部萎縮與包膜回縮。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

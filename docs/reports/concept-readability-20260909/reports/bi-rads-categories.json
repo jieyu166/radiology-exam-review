@@ -1,0 +1,20 @@
+{
+  "id": "bi-rads-categories",
+  "source_sha256": "2fa7860fc51f0c652dbcaae9f29d75884670ca2347bcce599b6cf42033a82964",
+  "draft": "vault/concept-rewrites/bi-rads-categories.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview與圖片"
+  ],
+  "merged_repetitions": [
+    "Summary與判讀重點重複整併"
+  ],
+  "uncertainties": [
+    "原機率區間、20%等號、0/6使用情境及原題答案爭議"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整保留追蹤排程、研究數據、MRI/NME例外",
+    "主體全篇教學式重寫；歷史來源不冒稱新查證"
+  ]
+}

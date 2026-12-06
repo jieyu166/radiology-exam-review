@@ -1,0 +1,59 @@
+{
+  "id": "melioidosis",
+  "source_sha256": "acd6646bbb0b5b1214af7cdfc72c0e6d7e4ce49690ec9d4889b26779b8461082",
+  "draft": "vault/concept-rewrites/melioidosis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "melioidosis",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "病原暴露與肝脾方向"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "急慢胸部及腹部流程"
+    },
+    {
+      "original_section": "胸部（STATdx）",
+      "draft_destination": "急慢性表與伴隨徵象"
+    },
+    {
+      "original_section": "腹部",
+      "draft_destination": "蜂窩膿瘍段"
+    },
+    {
+      "original_section": "鑑別診斷",
+      "draft_destination": "急慢性感染比較"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "暴露、宿主、時程與待核對治療"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿治療寫「靜脈ceftazidime/meropenem → 口服ceftazidime/amoxicillin-clavulanate或TMP-SMX」；口服ceftazidime疑似藥名／給藥途徑誤植，未查核前不得作處方依據。",
+    "原稿稱熱帶人畜共通病；主要環境傳播與此名稱的精確關係待核對。85%、11%、LAD3%、胸水5–15%、90%症狀與膿瘍尺寸界線均為原來源資料，族群與分母未重查。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote定義、note考點與Summary圖片callout原樣保留。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

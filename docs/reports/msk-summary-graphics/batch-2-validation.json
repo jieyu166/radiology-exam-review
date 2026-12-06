@@ -1,0 +1,13 @@
+{
+  "concepts": 44,
+  "statuses": {
+    "generated": 35,
+    "hold": 8,
+    "shared": 1
+  },
+  "unique_selected_images": 35,
+  "wikilinks_checked": 159,
+  "errors": [],
+  "error_count": 0,
+  "physician_review": "pending"
+}

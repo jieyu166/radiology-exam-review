@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 肝鐵過載：看訊號，也看分布
+Layout: Two equal columns of ISOLATED labelled organ icons, not spatial abdominal anatomy. Primary: dark liver, dark pancreas, pale spleen labelled相對保留. Secondary transfusion: dark liver, dark spleen, dark bone marrow icon; optional pancreas dotted outline labelled嚴重時可受累. Small top swatch says T2／T2* 訊號下降, navy darkness communicates lower signal. Bottom TE/fat coexistence warning. No T2* graph or timing values.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 鐵沉積可使 T2／T2* 訊號下降。
+2. 原發性：偏實質細胞，肝、胰等可受累；脾相對保留。
+3. 輸血相關續發性：肝、脾、骨髓可受累，嚴重時也可波及胰等實質器官。
+4. 需核對 echo time；脂肪與鐵並存時，單看 in／opposed-phase 容易混淆。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

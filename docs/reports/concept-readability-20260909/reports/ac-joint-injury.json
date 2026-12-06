@@ -1,0 +1,33 @@
+{
+  "id": "ac-joint-injury",
+  "source_sha256": "12428031cde63dcf36e22440344c54217642e3d97e0b74a3b5aeef387c516ef2",
+  "draft": "vault/concept-rewrites/ac-joint-injury.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "開頭與Summary各距離門檻整併成比較表"
+  ],
+  "uncertainties": [
+    "AC space端點可能混用垂直位移與關節間隙，原主張保留待核對",
+    "CC門檻與Rockwood III以上、治療方向不能脫離完整分類條件"
+  ],
+  "coverage_notes": [
+    "Summary全部正常值／門檻／雙側差異→量測表",
+    "判讀骨架AP/Zanca、CC端點、Rockwood I–VI→量測與分級",
+    "AC原量測句→待核對區",
+    "Summary圖及Dataview與footnote逐字保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

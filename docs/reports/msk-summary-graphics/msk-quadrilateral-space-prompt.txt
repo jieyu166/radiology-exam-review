@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：四邊孔症候群｜神經與肌群線索
+圖中文字逐字：
+通過：Axillary nerve ＋ PCHA
+注意 teres minor／deltoid 去神經
+急性可水腫，慢性可脂肪萎縮
+尋找囊腫、腫塊、骨贅等壓迫源
+孤立 teres minor 萎縮不等於 QSS
+構圖：五卡。首卡黃色神經和紅色動脈小符號寫axillary/PCHA。肌群只文字teres minor/deltoid不做整肩定位，水腫和脂肪用通用肌纖維對照。末卡大字重要陷阱。
+頁腳逐字：示意圖｜內容待醫師覆核

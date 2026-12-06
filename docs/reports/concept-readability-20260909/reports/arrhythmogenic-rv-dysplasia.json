@@ -1,0 +1,62 @@
+{
+  "id": "arrhythmogenic-rv-dysplasia",
+  "source_sha256": "96e5cd49b58dbbe7b1d1b6285b88cbd019cca79c01bd2d559db31a9807d48389",
+  "draft": "vault/concept-rewrites/arrhythmogenic-rv-dysplasia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "arrhythmogenic-rv-dysplasia",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "2010 Task Force Criteria 影像項（判讀骨架）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "脂肪浸潤判讀爭議（重要陷阱）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "Triangle of dysplasia 與新觀念",
+      "draft_destination": "第一、三步"
+    },
+    {
+      "original_section": "判讀陷阱與鑑別",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "刪去原導讀貶抑性比喻，保留疾病本質；三聯形態與正式準則分層，脂肪及正常變異各集中說明。"
+  ],
+  "uncertainties": [
+    "原考點稱脂肪等為典型「標準」，2020題解又把脂肪區辨作診斷依據，但正文說脂肪從未列入TFC；原題目保留，需區分評估項與正式準則。",
+    "22.7%降2.6%是符合率而非直接特異度，79%正常志願者假膨出比例的分母、TFC的RVEDVI/BSA重複校正寫法，以及LGE／壁厚概括均待核對。",
+    "2021題解新增年輕成人／運動員及遺傳性敘述未掛直接引用，原樣保留供核對；本文聚焦原2010框架，未宣稱涵蓋所有後續準則。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

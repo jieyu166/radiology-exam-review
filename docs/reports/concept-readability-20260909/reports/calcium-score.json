@@ -1,0 +1,54 @@
+{
+  "id": "calcium-score",
+  "source_sha256": "42262c84dad646313097ef238c95fac1ae30f8a696998856b98e392eb18d3592",
+  "draft": "vault/concept-rewrites/calcium-score.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "calcium-score",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至五步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一、二、四步"
+    },
+    {
+      "original_section": "方法（Agatston）",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "風險分層與臨床應用",
+      "draft_destination": "第二、三、五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "計分重複整併，無症狀風險與症狀性0分另節，原warning/note完整保留。"
+  ],
+  "uncertainties": [
+    "原導讀「0分放心5年」過度保證；正文「power of zero只適用無症狀低風險」與16%／9倍的歷史族群、原評論未取得全文，需核對而不擴為全體症狀者數據。",
+    "原≥130HU與題解>130HU不同；2.5mm層厚／1mm層距、範圍及helical一律不可信的主張需查原協定；不修改原題。",
+    "原0分5年、>0分3–5年與[^2]不常規重掃需按會否改變處置區分；2021-332 LDCT單點題解無直接引用，2021-333原影像未匯入，均原樣保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

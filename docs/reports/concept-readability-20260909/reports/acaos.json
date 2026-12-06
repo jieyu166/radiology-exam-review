@@ -1,0 +1,50 @@
+{
+  "id": "acaos",
+  "source_sha256": "4f24eb051716cfdf96ba4a87f807ed87c55a64bd0096451c3ba9f3e3cdf2486c",
+  "draft": "vault/concept-rewrites/acaos.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "acaos",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步、相關情境"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三、四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "路徑與高風險形態各集中一處；左右發生率與猝死關聯的重複整理為同一節。"
+  ],
+  "uncertainties": [
+    "原稿將 transseptal 概括為「良性、不具 oblong／slit-like 開口」，將 retroaortic／prepulmonic 的猝死風險寫成「極低至趨近於零」。這些原主張保留於此及原題目；需核對來源族群與例外，不能直接當所有個案的零風險保證。",
+    "原稿把 ALCAPA 的新生兒巨大心臟歸因於「整個冠狀系統擴大扭曲」；相關 ALCAPA 筆記又區分嬰兒側支不足與成人豐富側支，需核對前述冠狀形態的年齡適用性。",
+    "原引用對 CTCA／MRA 功能限制與侵入性 IVUS／FFR 的比較來自 2011 綜述；本文未更新檢查策略，不能當成最新指引或所有患者必須侵入檢查。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

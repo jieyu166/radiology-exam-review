@@ -1,0 +1,20 @@
+{
+  "id": "bclc-hcc",
+  "source_sha256": "ab6f396173ef202cc3d66d80765b060d359994677092a6496883e6783ce3bffc",
+  "draft": "vault/concept-rewrites/bclc-hcc.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview與圖片"
+  ],
+  "merged_repetitions": [
+    "Summary與判讀重點重複整併"
+  ],
+  "uncertainties": [
+    "原BCLC治療分組為簡化歷史整理，未更新治療指引"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "保留腫瘤負荷、血管侵犯、mRECIST與原處置差異",
+    "主體全篇教學式重寫；歷史來源不冒稱新查證"
+  ]
+}

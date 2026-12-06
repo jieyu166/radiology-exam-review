@@ -1,0 +1,70 @@
+{
+  "id": "male-breast-cancer",
+  "source_sha256": "41ef6f6e991955694d664cb76b76d1c85a939614c328eceabc035d5f4fea8fdb",
+  "draft": "vault/concept-rewrites/male-breast-cancer.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "男性乳暈下腫塊，先看是否偏離乳頭",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "男性乳暈下腫塊，先看是否偏離乳頭／與 gynecomastia 的形態分開比較",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "與 gynecomastia 的形態分開比較；檢查方式與其他鑑別；流病與分子數字保留各自來源；風險背景與治療保持原範圍；待核對：舊版治療與風險敘述；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "風險背景與治療保持原範圍；待核對：舊版治療與風險敘述；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 AI 用法、BRCA2 35 歲／對側每年乳攝是否限已罹癌、跨性別曝露年限及乳外轉移原發排名，不能直接作目前普遍建議。原年齡、發生率不同應並列；「男性正常無小葉」為常態解釋，不能把罕見 ILC 刪成不可能。引用更新時間為 2019 等，本次未重新查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "男性乳暈下腫塊，先看是否偏離乳頭／與 gynecomastia 的形態分開比較",
+      "與 gynecomastia 的形態分開比較；檢查方式與其他鑑別；流病與分子數字保留各自來源；風險背景與治療保持原範圍；待核對：舊版治療與風險敘述；回顧",
+      "風險背景與治療保持原範圍；待核對：舊版治療與風險敘述；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

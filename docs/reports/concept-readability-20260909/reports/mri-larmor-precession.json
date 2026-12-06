@@ -1,0 +1,70 @@
+{
+  "id": "mri-larmor-precession",
+  "source_sha256": "2b5d40e8a4bb2d32bc0e7eadcf1fa74a2284dc4a42f96e1be3a8a45b448720e6",
+  "draft": "vault/concept-rewrites/mri-larmor-precession.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先把進動軸與磁矩向量分開",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先把進動軸與磁矩向量分開／方程式與單位要成對讀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "方程式與單位要成對讀；判圖先追B₀軸，再看圓錐；待核對：角頻率與MHz混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "判圖先追B₀軸，再看圓錐；待核對：角頻率與MHz混用；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原把ω稱角頻率卻用MHz、把42.58 MHz/T當同一γ，缺2π說明，是必須核正的單位問題。原「與μ固定夾角」指涉不清；本篇沒有附原方向圖，不能重新認證A的視角。RF必須完全等於單點頻率、奇數質子／中子核說法等均是原簡化模型，未新增精細核物理主張。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先把進動軸與磁矩向量分開／方程式與單位要成對讀",
+      "方程式與單位要成對讀；判圖先追B₀軸，再看圓錐；待核對：角頻率與MHz混用；回顧",
+      "判圖先追B₀軸，再看圓錐；待核對：角頻率與MHz混用；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

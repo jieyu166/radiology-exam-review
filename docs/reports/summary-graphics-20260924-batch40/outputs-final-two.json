@@ -1,0 +1,12 @@
+{
+  "appendix-anatomy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-09926067-e674-499f-ba9f-5aeaccf8eb4e.png",
+    "qa": "經兩輪修正，移除重複闌尾示意；讀回三條結腸帶匯聚、位置變異及 SMA 供血關係。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Redesign three illustration areas as abstract relationship diagrams, no realistic organs. Left: exactly three separate ribbons converging into a single dot labelled 闌尾根部. Center: one simple cecum outline and ONLY ONE appendix behind it, no second anterior appendix. Right: delete detailed arterial anatomy; use two rounded boxes SMA 系統 → 闌尾動脈. Preserve title and core text. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims.\n\nSecond edit:\nEdit only the center panel: completely DELETE the pink cecum and both appendix shapes and all its labels. Replace with a plain teal location-pin icon and TWO text boxes: 闌尾位置可變 ; 盲腸後位常見. Do not draw any organ or intestine in center. Keep all other text, panels and footer unchanged. Opaque white background."
+  },
+  "breast-normal-anatomy": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-75cd2f49-e030-4337-8fa4-cbfe2fd66f4d.png",
+    "qa": "經兩輪修正，改成腺葉包含小葉、小葉包含腺泡的集合圖；讀回 TDLU 定義與 Cooper 韌帶支持功能。",
+    "edit_prompt": "Edit this infographic to correct the identified error. Keep Traditional Chinese, 16:9 opaque white background, navy/teal style. Replace the incorrect bottom hierarchy chain lobe→lobule→acini→TDLU with TWO separate lines: 腺葉含小葉；小葉含腺泡 and TDLU＝終末導管＋小葉. Do not show TDLU as a smaller structure after acini. Preserve rest. Footer exactly 教學示意圖｜待醫師覆核. Do not add extra claims.\n\nSecond edit:\nSimplify this infographic to remove inaccurate anatomical hierarchy illustrations. DELETE all breast/lobule/acini zoom pictures, the explanatory paragraphs, and bottom boxes. Replace left two thirds with a single abstract nesting diagram: large outlined rectangle labelled 腺葉 Lobe containing three medium circles labelled 小葉 Lobule; one medium circle contains small pink dots labelled 腺泡 Acini. Below it a separate text box TDLU＝終末導管＋小葉. Do not label an entire lobule as acini. Keep right Cooper ligament card with text 連接皮膚與深部筋膜，提供結構支持. Title 乳房基本結構：腺葉、小葉與 TDLU. Bottom 腺葉含小葉；小葉含腺泡. Footer 教學示意圖｜待醫師覆核. Use large Traditional Chinese text, navy/teal, opaque white. Add no additional paragraphs."
+  }
+}

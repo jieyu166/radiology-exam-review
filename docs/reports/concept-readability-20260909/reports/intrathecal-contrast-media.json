@@ -1,0 +1,27 @@
+{
+  "id": "intrathecal-contrast-media",
+  "source_sha256": "f7437d92b43ee420614a1192036715330b3c09f1b40e7373e3b55b73347a5a7b",
+  "draft": "vault/concept-rewrites/intrathecal-contrast-media.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview；醫師既有裁決"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文數字版本、來源範圍及絕對句逐項標示"
+  ],
+  "new_sources": [
+    "DailyMed Omnipaque setid164b27b9 Tables1/8",
+    "DailyMed Isovue-M setid11e893d2 version10 sections1/2.2/2.3/5.3"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 原稿兩種主要製劑，不能縮成「只要 ≤300 都可」",
+    "2. 同一個藥也不是每個部位都用相同濃度",
+    "3. 不可用的製劑，不能靠同類藥名推論可用",
+    "4. 台灣考題與美國仿單的界線",
+    "本輪補充來源與範圍"
+  ]
+}

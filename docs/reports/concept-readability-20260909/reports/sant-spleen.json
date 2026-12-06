@@ -1,0 +1,28 @@
+{
+  "id": "sant-spleen",
+  "source_sha256": "13bb78664b8eefdf34ce46be910fe582eb59aa63832a054e95aaf72169970bb6",
+  "draft": "vault/concept-rewrites/sant-spleen.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原來源定義",
+    "原題目與Dataview",
+    "原有Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary、影像與臨床重點依定位及判讀流程整併"
+  ],
+  "uncertainties": [
+    "ADC未給數值或方向",
+    "中央瘢痕與FNH對比缺時相及顯影劑條件",
+    "小系列比例不可泛化"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "從一個問題開始：脾臟腫塊會強化，就一定是惡性嗎？",
+    "先理解名稱：血管樣結節夾在纖維組織中",
+    "再沿著影像時間順序看",
+    "三個容易跳太快的推論",
+    "中央瘢痕的考點，要加上適用條件",
+    "臨床收束與回顧"
+  ]
+}

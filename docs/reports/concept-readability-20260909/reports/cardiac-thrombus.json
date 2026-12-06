@@ -1,0 +1,49 @@
+{
+  "id": "cardiac-thrombus",
+  "source_sha256": "942c0fddfc940d6aaa1ccd0e0f5226fcead0f45366727c0a57f039da1b445778",
+  "draft": "vault/concept-rewrites/cardiac-thrombus.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-thrombus",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀及第一至二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一至三步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "把重複新月形論點合併，依背景、形態、mimics排序。"
+  ],
+  "uncertainties": [
+    "原「血栓幾乎總在異常心肌節段旁」把LV附壁情境擴及LAA／裝置相關血栓，需限定範圍；正常收縮旁不能僅因此排除血栓。",
+    "15%比例、新血栓均質回音與活動度、慢性不強化及腫瘤多強化的適用時相／例外待核對；不能單靠上述典型描述決定病程或抗凝。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

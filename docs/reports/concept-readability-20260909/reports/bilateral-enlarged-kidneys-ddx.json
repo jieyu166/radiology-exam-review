@@ -1,0 +1,69 @@
+{
+  "id": "bilateral-enlarged-kidneys-ddx",
+  "source_sha256": "02cbc3cb0a61349a9dceef116b12f675f3e7af9826c9b43d2bf5c5bb98c4a3e9",
+  "draft": "vault/concept-rewrites/bilateral-enlarged-kidneys-ddx.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "兩邊腎臟都變大，先分「囊腫、浸潤、殘存組織」",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一站 DDx 表／第二站 NR 定義與分布",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第三站 US、CT、MRI／第四站 Wilms／來源訊號差異待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "NR 四狀態、症候群、關聯數字／治療篩檢待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- **時間與機率。** 原稿的妊娠 36 週及出生後 4 個月需釐清定義；「30–40% Wilms 源自 rests」與「單側 Wilms 中 30–40% 可見 NR」不是同一個因果主張。此處保留兩種原說法，待核對來源措辭。\n- **訊號／密度差異。** 原稿的 T1/T2 低訊號、未增強 CT 低密度，和後段 T1 等／稍低、T2 等、CT 等／稍高互不完全一致，需確認病灶階段與研究條件。[^2][^3]\n- **1.75 cm、NPV 100%、PPV 81%** 需確認受試族群與判準；不能取代追蹤的形態警訊。[^3]\n- **治療與追蹤原主張。** 原稿稱沒有單一特定治療，可經驗性化療；高風險症候群每 3 個月 US 至 8 歲；持續長大的 nephroblastomatosis 有時不切片而按 stage I Wilms 經驗性治療。這些處置與年齡範圍需按症候群、病灶與使用的方案查證，不能直接當成全體兒童的醫囑。[^3]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一站 DDx 表／第二站 NR 定義與分布",
+      "第三站 US、CT、MRI／第四站 Wilms／來源訊號差異待核對",
+      "NR 四狀態、症候群、關聯數字／治療篩檢待核對"
+    ],
+    "clinical_approval": false
+  }
+}

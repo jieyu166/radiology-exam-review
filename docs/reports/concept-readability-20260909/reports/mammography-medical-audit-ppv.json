@@ -1,0 +1,70 @@
+{
+  "id": "mammography-medical-audit-ppv",
+  "source_sha256": "ef58166a42d5a23318f0b3aa3aa3f95da81517de783ab9b88bb608ed87cbe0c2",
+  "draft": "vault/concept-rewrites/mammography-medical-audit-ppv.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先圈分母，PPV1、2、3 才不會混用",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先圈分母，PPV1、2、3 才不會混用／Category 3 先看是 screening 還是 diagnostic",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "Category 3 先看是 screening 還是 diagnostic；Recall 與 CDR 要另外定義；研究 benchmark 與分類風險是不同尺度；待核對：Recall/AIR 的定義衝突與法規版本；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原 PPV1 以 ACR 0／3／4／5 為準，也保留部分教學簡化只 0；原又將 recall 與 AIR 等同且限定只 0，需回完整 ACR 章節確認特定純篩檢情境，不可由診斷通常才給 4／5 推導所有情況排除。原 FDA 要求與台灣衛福部乳攝 QA 規範需查當前法規；[^6] RadioGraphics／AJR 系列缺完整書目，benchmark 不應直接作目前硬性門檻。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 6,
+  "legacy_original_block_links": [
+    "mammography-medical-audit-ppv",
+    "mammography-medical-audit-ppv"
+  ],
+  "original_reference_links_preserved": [
+    "mammography-medical-audit-ppv"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先圈分母，PPV1、2、3 才不會混用／Category 3 先看是 screening 還是 diagnostic",
+      "Category 3 先看是 screening 還是 diagnostic；Recall 與 CDR 要另外定義；研究 benchmark 與分類風險是不同尺度；待核對：Recall/AIR 的定義衝突與法規版本；回顧",
+      "研究 benchmark 與分類風險是不同尺度；待核對：Recall/AIR 的定義衝突與法規版本；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

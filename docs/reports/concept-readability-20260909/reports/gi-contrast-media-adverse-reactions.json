@@ -1,0 +1,70 @@
+{
+  "id": "gi-contrast-media-adverse-reactions",
+  "source_sha256": "8a60d47a10a1d67c08e7b4bd867c9725bee8e87f75ebe7d4f1dbbb5c44bf98f0",
+  "draft": "vault/concept-rewrites/gi-contrast-media-adverse-reactions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "腸腔給藥仍要分清藥物吸收與操作風險",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "腸腔給藥仍要分清藥物吸收與操作風險／少量吸收也不等於完全沒有全身反應",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "少量吸收也不等於完全沒有全身反應；菌血症的數字來自鋇劑灌腸研究；製劑與情境：穿孔疑慮不同於誤吸疑慮；待核對：考題的以上皆是與現行操作建議；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "製劑與情境：穿孔疑慮不同於誤吸疑慮；待核對：考題的以上皆是與現行操作建議；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原題 D「以上皆是」保留，但菌血症引用以鋇劑操作為主，不能直接證明水溶性碘劑本身造成同樣機率。原 ACR 只列頁碼、未明版本，穿孔製劑選擇、過敏準備與人工瓣膜預防措施應查完整現行範圍；本次未新增抗生素或任何預防方案。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "腸腔給藥仍要分清藥物吸收與操作風險／少量吸收也不等於完全沒有全身反應",
+      "少量吸收也不等於完全沒有全身反應；菌血症的數字來自鋇劑灌腸研究；製劑與情境：穿孔疑慮不同於誤吸疑慮；待核對：考題的以上皆是與現行操作建議；回顧",
+      "製劑與情境：穿孔疑慮不同於誤吸疑慮；待核對：考題的以上皆是與現行操作建議；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

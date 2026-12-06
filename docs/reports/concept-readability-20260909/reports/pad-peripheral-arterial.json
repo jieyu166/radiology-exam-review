@@ -1,0 +1,48 @@
+{
+  "id": "pad-peripheral-arterial",
+  "source_sha256": "17f1eafaf218750009ce37d8e12b6fd7bfa1942e3e6174cf520837a5cd977f96",
+  "draft": "vault/concept-rewrites/pad-peripheral-arterial.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "缺血與風險"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "ABI、模態與逐段地圖"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "預防及治療限制"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "吸菸保留為危險因子"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原CTA在腎功能不全作DSA替代、dual-energy／photon-counting去碘用語須核對，不可推成CTA無顯影風險。",
+    "ABI<0.4不能單項代表完整CLI診斷；>1.3／1.4並列是原版本差異。",
+    "第一線皆介入、長段皆bypass gold standard與再介入相當的主張欠分層；保留原稿，不作現行治療建議。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

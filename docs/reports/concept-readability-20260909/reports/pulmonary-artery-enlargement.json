@@ -1,0 +1,49 @@
+{
+  "id": "pulmonary-artery-enlargement",
+  "source_sha256": "ef827d79fde749cc5d28566df4498e100900813cb23a7ebcdc151e570d6bb592",
+  "draft": "vault/concept-rewrites/pulmonary-artery-enlargement.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-artery-enlargement",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "壓力、流量與結構原因"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "量測、伴隨徵象及hilum疑義"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "症狀、血流動力與原因限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原hilum convergence稱陰性為血管匯聚到PA、陽性為血管可見穿過腫塊，疑有正負顛倒及hilum overlay混淆；未把此段當確定判讀規則。",
+    "原PH與PAH用詞交錯，mPAP舊≥25／新>20並不足以單獨界定PAH；需回讀完整血流動力分類。",
+    "原29與30 mm門檻、性別正常上限、PA：Ao的≥或>及效能各有來源；原題與答案原樣保留，不能把研究閾值硬整併。",
+    "原PS後擴大「良性」需依完整病情解讀；書籍／網頁片段未於本輪實讀查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

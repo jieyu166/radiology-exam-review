@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "2020-392",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "E",
+      "scorable": true,
+      "errors": []
+    },
+    {
+      "id": "2020-405",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "scorable": true,
+      "errors": []
+    }
+  ],
+  "publication_status": "ok",
+  "errors": 0,
+  "warnings": 6793
+}

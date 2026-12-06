@@ -1,0 +1,1 @@
+Remove only the entire bottom outlined extra caution banner beginning 本圖聚焦於 gallstone ileus, including the icon and all text in that banner. Leave a white background there. Keep title, three Rigler triad panels, CT caveat card #4, Bouveret inset #5, and footer unchanged. No other edits and no added medical facts.

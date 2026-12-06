@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: AC joint injury｜影像辨識重點
+Print these exact fact sentences with their qualifiers:
+先看 AC 關節間隙與鎖骨相對肩峰位置
+CC 距離可增寬；對照另一側
+正位／Zanca 配合其他投影評估移位
+MRI 可評估 AC 與 CC 韌帶完整性
+Composition: Four cards. First local shoulder-girdle diagram only distal clavicle and acromion with small true horizontal AC gap highlighted. Second clavicle above coracoid with vertical double arrow CC distance and tiny normal comparison, NO acromion-to-clavicle vertical distance called AC gap. Third abstract AP and axial viewing direction icons no invented scans. Fourth two distinct ligament bands AC across clavicle-acromion, CC linking clavicle inferior surface to coracoid superior surface, highlighted integrity. Label clavicle/acromion/coracoid accurately; omit ribcage and humeral head if unneeded.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

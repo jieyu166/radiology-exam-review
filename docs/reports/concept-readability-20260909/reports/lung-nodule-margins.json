@@ -1,0 +1,43 @@
+{
+  "id": "lung-nodule-margins",
+  "source_sha256": "2f5cf786bd1b914073b17185e6c71b19b97fccae215121858f6d2d03332b8bd8",
+  "draft": "vault/concept-rewrites/lung-nodule-margins.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "多發結節輪廓比較"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "多發與單發實心研究分開"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "風險、生長、病史整合"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "光暈與模糊邊緣限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿把血管炎結節概括為ill-defined而非well-defined，需保留為常見傾向，不作絕對規則。",
+    "NELSON LR與AUC僅適用原469實心結節分析，門檻、信賴區間及向其他結節族群外推需原文核對。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

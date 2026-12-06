@@ -1,0 +1,70 @@
+{
+  "id": "gestational-trophoblastic-disease",
+  "source_sha256": "98dcb6dfa192eb9d95e302333c12c5b1d7ed36cc4aec5624dcd56075c092fc4a",
+  "draft": "vault/concept-rewrites/gestational-trophoblastic-disease.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分 complete 與 partial，再看有沒有侵犯肌層",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分 complete 與 partial，再看有沒有侵犯肌層／原稿兩型比較",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "原稿兩型比較；模態判讀：液體高訊號與肌層低訊號形成對比；鑑別與臨床線索一起讀；待核對：葡萄胎典型外觀不能代表所有 GTD；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "鑑別與臨床線索一起讀；待核對：葡萄胎典型外觀不能代表所有 GTD；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原題的「皆被肌層包繞」限於所述 mole 影像，不涵蓋原文另述的侵襲性病灶。染色體類型與「無胎兒」也須保留罕見雙胎例外；原腳註摘要主要支持染色體與影像，治療及所有額外警訊是否同篇完整涵蓋待核對。不得只憑 T2 肌層低訊號宣稱已排除侵襲。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分 complete 與 partial，再看有沒有侵犯肌層／原稿兩型比較",
+      "原稿兩型比較；模態判讀：液體高訊號與肌層低訊號形成對比；鑑別與臨床線索一起讀；待核對：葡萄胎典型外觀不能代表所有 GTD；回顧",
+      "鑑別與臨床線索一起讀；待核對：葡萄胎典型外觀不能代表所有 GTD；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

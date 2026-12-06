@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "multiple-myeloma-vs-bone-metastasis",
+    "title": "骨髓瘤 vs 骨轉移｜避免單徵象定論",
+    "type": "DDx",
+    "points": [
+      "MM：常以溶骨病灶或骨髓浸潤表現。",
+      "轉移：可呈溶骨、硬化或混合，須整合原發癌病史。",
+      "MM 骨掃描可能低估病灶；CT／MRI／PET 各有角色。",
+      "椎弓根可被 MM 侵犯；不能以此單徵象排除。"
+    ],
+    "refs": [
+      "Imaging of Multiple Myeloma: Present and Future. https://pmc.ncbi.nlm.nih.gov/articles/PMC10780302/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Imaging of bone metastasis: An update. https://pmc.ncbi.nlm.nih.gov/articles/PMC4553252/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Current and future imaging modalities for multiple myeloma and its precursor states. https://pmc.ncbi.nlm.nih.gov/articles/PMC3518908/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Spinal lesions: a comprehensive radiologic overview. https://pmc.ncbi.nlm.nih.gov/articles/PMC12245835/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）"
+    ],
+    "cites": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "layout": "Two columns of cutaway BONE BLOCKS, not complex vertebra. Left MM block several punched-out cavities and marrow infiltrative red areas. Right metastasis 3 small bone blocks side by side: lytic holes, dense ivory sclerotic trabeculae, mixed both. No skull scan, no literal cancer cells icon implying histologic diagnosis. Two wide lower caution cards. Fourth card text clearly states pedicle not absolute distinction but DO NOT draw vertebral pedicles to avoid anatomical error. All4exactcaptions prominent.",
+    "scope": "原 concept 以「MM保留椎弓根」決定2017-294答案，與2025 overview可侵犯椎弓根的敘述相衝；2024 review亦僅將早期椎弓根侵犯稱偏向轉移的線索，不是MM不可能。請醫師回原題確認考試語境與答案。骨掃描10%及DWI/PET百分比不可跨研究直接排序，本圖未採。椎間盤／下頜骨的有無二分表與硬化絕對句亦未採。",
+    "shared": []
+  },
+  {
+    "slug": "pip-soft-tissue-swelling-ddx",
+    "title": "PIP 腫脹｜滑膜還是皮下軟組織？",
+    "type": "DDx",
+    "points": [
+      "RA／JIA：可由滑膜炎與關節周腫脹表現。",
+      "Pachydermodactyly：PIP 側方皮膚／皮下增厚，典型無滑膜炎。",
+      "US／MRI 協助定位滑膜、積液與皮下組織。",
+      "沒有 X 光侵蝕，仍不能排除早期發炎性關節炎。"
+    ],
+    "refs": [
+      "Radiographic Findings of Inflammatory Arthritis and Mimics in the Hands. https://pmc.ncbi.nlm.nih.gov/articles/PMC9498090/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "The joints in juvenile idiopathic arthritis. https://pmc.ncbi.nlm.nih.gov/articles/PMC4444796/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Pachydermodactyly presenting as juvenile idiopathic arthritis in an adolescent man. https://pmc.ncbi.nlm.nih.gov/articles/PMC7813309/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Imaging of juvenile idiopathic arthritis. Part II: Ultrasonography and MRI. https://pmc.ncbi.nlm.nih.gov/articles/PMC5034018/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）"
+    ],
+    "cites": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "layout": "Two equal enlarged frontal cutaway PIP joints, just TWO phalangeal ends in each. Upper bone middle phalanx base, lower bone proximal phalanx head. Left inflammatory: coral thickened synovial lining INSIDE thin joint capsule around joint recesses, a little blue fluid, bone contours initially preserved. Right pachydermodactyly: clear joint gap and thin normal capsule, yellow-peach thickened skin/subcutaneous pads OUTSIDE capsule on both lateral sides, no red internal synovitis. Label 滑膜 and 皮下 correctly with endpoints. Do not draw erosions in left example because caution early disease may lack them. Bottom wide imaging and no-erosion caution cards. No clinical-age cutoff or treatment advice.",
+    "scope": "原導讀把有骨侵蝕等同發炎、無侵蝕分到pachydermodactyly過度二分，與其早期關節炎段不一致。新圖以滑膜和皮下定位，不以正常X光排除RA/JIA；僅圖示鑑別線索，診斷仍整合症狀與檢驗。",
+    "shared": []
+  },
+  {
+    "slug": "rheumatoid-arthritis-imaging",
+    "title": "RA 影像｜滑膜炎、邊緣侵蝕與骨髓",
+    "type": "單一疾病",
+    "points": [
+      "常見分布：對稱 MCP、PIP 與腕關節。",
+      "滑膜炎可造成 bare area 的邊緣性侵蝕。",
+      "US／MRI 評估滑膜炎；MRI 可顯示骨髓水腫。",
+      "骨髓水腫可預示後續侵蝕，並非 RA 專屬徵象。"
+    ],
+    "refs": [
+      "Radiographic Findings of Inflammatory Arthritis and Mimics in the Hands. https://pmc.ncbi.nlm.nih.gov/articles/PMC9498090/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）",
+      "Rheumatoid arthritis: what do MRI and ultrasound show. https://pmc.ncbi.nlm.nih.gov/articles/PMC5392548/ （2026-09-08：讀取搜尋工具所回傳的原文章節索引／摘要，未宣稱全文讀畢。）"
+    ],
+    "cites": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "layout": "Left simple paired HAND OUTLINES with exactly5fingers and thumbs outside, navy small circles at MCP knuckles, PIP middle finger joints and wrists; NO circles on distal DIP fingertip joints and no PIP on thumb. Keep hand anatomy tiny simple outline. Large center schematic two opposing joint bone ends with blue cartilage across central articulating surface, RED synovium within capsule along sides. Small erosion notch at peripheral BARE AREA just beyond cartilage edge under synovium, NOT central cartilage defect. Right bone marrow cutaway with muted coral edema under cortex, no arrows promising certain progression. Four exact short captions with last clearly caution. Teaching schematic no fake imaging.",
+    "scope": "限周邊RA核心影像，不涵蓋頸椎穩定度或完整診斷準則。原稿US與CE-MRI效能一概相同／MRI永遠最佳的措辭受部位及技術影響，本圖只說各自可見的組織。BME是風險訊號非必然發生侵蝕，亦非RA專屬。",
+    "shared": []
+  }
+]

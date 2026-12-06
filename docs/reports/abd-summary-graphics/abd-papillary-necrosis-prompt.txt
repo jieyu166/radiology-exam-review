@@ -1,0 +1,10 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：Renal papillary necrosis
+圖中文字逐字：
+排泄期 CT urography 有助辨識。
+對比劑可進入乳頭壞死腔。
+可呈 ball-on-tee 或 lobster-claw 外觀。
+脫落乳頭形成充盈缺損，可致阻塞。
+構圖：四卡，局部腎盞圖用藍色液體進入乳頭小腔，兩個小符號呈ball-on-tee與lobster-claw並標示形態示意；末卡藍管內灰色脫落組織充盈缺損。不畫真實CT。
+頁腳逐字：示意圖｜內容待醫師覆核

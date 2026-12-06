@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "crmo",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3111,
+      "draft_characters": 2755,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "crps",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2571,
+      "draft_characters": 2361,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "ct-venography",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4534,
+      "draft_characters": 4578,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "dandy-walker-malformation",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1795,
+      "draft_characters": 1583,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "ddh-hip-lines",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3990,
+      "draft_characters": 3525,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "dementia-neuroimaging-overview",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3879,
+      "draft_characters": 3143,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "desmoid-tumor",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3658,
+      "draft_characters": 3301,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "developmental-dysplasia-hip",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3682,
+      "draft_characters": 3405,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "discoid-meniscus",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2145,
+      "draft_characters": 1827,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "dish",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3242,
+      "draft_characters": 3203,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "do-not-touch-bone-lesions",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2882,
+      "draft_characters": 2639,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "dural-av-fistula",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2896,
+      "draft_characters": 2695,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

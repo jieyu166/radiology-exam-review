@@ -1,0 +1,48 @@
+--- before/2020-392.md
++++ after/2020-392.md
+@@ -9,9 +9,9 @@
+ checked: false
+ genHash: 7d9fb02d0376
+ reviewStatus: needs_review
+-answerStatus: unresolved
+-answerMode: none
+-acceptedAnswers: []
++answerStatus: confirmed
++answerMode: single
++acceptedAnswers: [E]
+ ---
+ #交換 #2020交換 #CV A 50 Y/O male patient with abdominal aortic aneurysm (AAA) S/P endovascular aortic repair (EVAR) had received one time of F/U computed tomography (CT). The report of F/U CT revealed no endoleak and stationary aneurysmal sac size. 6 months later, patient was asked to receive F/U CT again. But the renal function was abnormal (Cr: 2.0, eGFR: 40). What is the optimal image modality/method for AAA evaluation?
+ 1. CT with half dosage of iodinated contrast media (CM) given and adequate hydration before/after CM usage
+@@ -26,7 +26,7 @@
+ E. 235
+ ??
+ **Ans: E**
+-此病患已有一次追蹤CT確認無內漏(endoleak)且動脈瘤囊袋大小穩定，現因腎功能異常(eGFR 40)不宜再使用含碘顯影劑；於此情境下可選擇：不打顯影劑之MRI(B)、不打顯影劑之CT(C，可評估囊袋大小與鈣化/血栓但無法排除內漏)、超音波(E，可評估囊袋大小)。CO2血管攝影(D)屬侵入性檢查非必要；半劑量含碘顯影劑合併水化(A)仍有腎毒性風險，非本情境optimal選擇。原解析記載的組合為第2、3、5項（改號後 B、C、E），原稿答案代碼為 E；缺少原始組合選項，待核對。
++此病患已有一次追蹤CT確認無內漏(endoleak)且動脈瘤囊袋大小穩定，現因腎功能異常(eGFR 40)不宜再使用含碘顯影劑；於此情境下可選擇：不打顯影劑之MRI(2)、不打顯影劑之CT(3，可評估囊袋大小與鈣化/血栓但無法排除內漏)、超音波(5，可評估囊袋大小)。CO2血管攝影(4)屬侵入性檢查非必要；半劑量含碘顯影劑合併水化(1)仍有腎毒性風險，非本情境optimal選擇。原解析所指為第2、3、5項，對應補齊後的組合選項 E。
+ 概念：[[aaa-evar-followup-imaging]]
+ 
+ 
+--- before/2020-405.md
++++ after/2020-405.md
+@@ -9,9 +9,9 @@
+ checked: false
+ genHash: 3b054970bae7
+ reviewStatus: needs_review
+-answerStatus: unresolved
+-answerMode: none
+-acceptedAnswers: []
++answerStatus: confirmed
++answerMode: single
++acceptedAnswers: [C]
+ ---
+ #交換 #2020交換 #MS What is Buford Complex?
+ 1. Congenital absence of anterosuperior labrum 
+@@ -24,7 +24,7 @@
+ D. 4 +2 
+ ??
+ **Ans: C**
+-Buford complex為肩關節正常解剖變異，組合為：先天性前上方盂唇缺失(congenital absence of anterosuperior labrum，選項A)合併索狀增厚之中盂肱韌帶(cordlike middle glenohumeral ligament，選項B)，即 A+B（原稿為1+2、答案代碼C，缺少原始組合選項，待核對），不應誤認為病理性盂唇撕裂。
++Buford complex為肩關節正常解剖變異，組合為：先天性前上方盂唇缺失(congenital absence of anterosuperior labrum，敘述1)合併索狀增厚之中盂肱韌帶(cordlike middle glenohumeral ligament，敘述2)，即1+2，對應補齊後的組合選項 C，不應誤認為病理性盂唇撕裂。
+ 概念：[[buford-complex]]
+ 
+ 

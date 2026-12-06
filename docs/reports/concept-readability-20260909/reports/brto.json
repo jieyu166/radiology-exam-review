@@ -1,0 +1,23 @@
+{
+  "id": "brto",
+  "source_sha256": "b2b7670023bd607206fab455c6aea24c562b23a1353dd85d911fe6cfc21c0916",
+  "draft": "vault/concept-rewrites/brto.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/原腳註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "各重複Summary及臨床重點分流整併"
+  ],
+  "uncertainties": [
+    "正文分段標示引用涵蓋、原絕對主張及資料來源適用限制"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "原理/HE/TIPS/適應症→第一二節",
+    "全部解剖/分型→第三四節",
+    "所有術式/材料/比例→第五節",
+    "選擇邏輯/全部併發症/影像→第六節",
+    "原meta四數字→第七節"
+  ]
+}

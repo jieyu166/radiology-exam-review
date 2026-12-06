@@ -1,0 +1,395 @@
+--- before/2018-400.md
++++ after/2018-400.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2018
+ subspecialty: GU
+-correctAnswer: 2
++correctAnswer: B
+ concepts:
+   - ureteritis-cystica
+ checked: false
+@@ -14,14 +14,14 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2018交換 #GU Which one listed below about the descriptions of ureteritis cystica is **not true**?
+-(1) Predominantly in the proximal 1/3 ureter.
+-(2) The lesion is a malignant condition has high potential for degeneration.
+-(3) Does not cause ureteral obstruction.
+-(4) Related to transformation of the epithelial nest of Brunn.
+-(5) Predominantly in adult female.
++(A) Predominantly in the proximal 1/3 ureter.
++(B) The lesion is a malignant condition has high potential for degeneration.
++(C) Does not cause ureteral obstruction.
++(D) Related to transformation of the epithelial nest of Brunn.
++(E) Predominantly in adult female.
+ ??
+-**Ans: 2**
+-Ureteritis cystica為良性黏膜下多發小囊病變(非惡性、無高度惡性轉化潛能)，故選項2為非。
++**Ans: B**
++Ureteritis cystica為良性黏膜下多發小囊病變(非惡性、無高度惡性轉化潛能)，故選項B為非。
+ 見 [[ureteritis-cystica]]
+ 概念：[[ureteritis-cystica]]
+ 
+--- before/2019-200.md
++++ after/2019-200.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: NR
+-correctAnswer: 4
++correctAnswer: D
+ concepts:
+   - dementia-neuroimaging-overview
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #NR What is **true** about the common abnormal protein or peptide accumulation in the demented brain?
+-(1) τ and β amyloid in AD
+-(2) α synuclein in DLB; and
+-(3) τ, TDP, or FUS in FTD,
+-(4) All of above
++(A) τ and β amyloid in AD
++(B) α synuclein in DLB; and
++(C) τ, TDP, or FUS in FTD,
++(D) All of above
+ ??
+-**Ans: 4**
+-正確答案為 **4（All of above）**。AD為tau與β-amyloid堆積、DLB為α-synuclein堆積、FTD為tau/TDP-43/FUS堆積，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
++**Ans: D**
++正確答案為 **D（All of above）**。AD為tau與β-amyloid堆積、DLB為α-synuclein堆積、FTD為tau/TDP-43/FUS堆積，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
+ 概念：[[dementia-neuroimaging-overview]]
+ 
+ 
+--- before/2019-201.md
++++ after/2019-201.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: NR
+-correctAnswer: 4
++correctAnswer: D
+ concepts:
+   - dementia-neuroimaging-overview
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #NR What is **true** about vascular dementia?
+-(1) WMH (White matter hyperintensity) are best demonstrated on MR imaging and can be measured by using semiquantitative visual rating scales or quantitative voxel-based methods, associated with vascular risk factors, particularly hypertension and impaired glycemic control. It is now widely accepted that WMH are an imaging biomarker of vascular disease.
+-(2) Lacunar infarcts (or lacunes) occur in the subcortical white matter and basal ganglia and are also an imaging correlate of CVD
+-(3) Lobar macrohemorrhages having been traditionally associated with cerebral amyloid angiopathy, and macrohemorrhage in deep and infratentorial locations, are associated with vascular risk factors, WMH, and lacunar infarcts
+-(4) All of above
++(A) WMH (White matter hyperintensity) are best demonstrated on MR imaging and can be measured by using semiquantitative visual rating scales or quantitative voxel-based methods, associated with vascular risk factors, particularly hypertension and impaired glycemic control. It is now widely accepted that WMH are an imaging biomarker of vascular disease.
++(B) Lacunar infarcts (or lacunes) occur in the subcortical white matter and basal ganglia and are also an imaging correlate of CVD
++(C) Lobar macrohemorrhages having been traditionally associated with cerebral amyloid angiopathy, and macrohemorrhage in deep and infratentorial locations, are associated with vascular risk factors, WMH, and lacunar infarcts
++(D) All of above
+ ??
+-**Ans: 4**
+-正確答案為 **4（All of above）**。WMH為血管疾病影像生物標記、腔隙性梗塞為CVD影像相關表現、腦葉巨量出血與CAA相關而深部/幕下巨量出血與血管危險因子相關，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
++**Ans: D**
++正確答案為 **D（All of above）**。WMH為血管疾病影像生物標記、腔隙性梗塞為CVD影像相關表現、腦葉巨量出血與CAA相關而深部/幕下巨量出血與血管危險因子相關，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
+ 概念：[[dementia-neuroimaging-overview]]
+ 
+ 
+--- before/2019-202.md
++++ after/2019-202.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: NR
+-correctAnswer: 4
++correctAnswer: D
+ concepts:
+   - dementia-neuroimaging-overview
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #NR What is **true** about structural MR imaging studies by using VBM?
+-(1) Atrophy in DLB (dementia with Lewy bodies) greater in the striatum, midbrain, and hypothalamus, but relative preservation of the hippocampus
+-(2) Prominent hippocampal atrophy in AD.
+-(3) Progressive supranuclear palsy results in characteristic atrophy of the midbrain giving rise to the "hummingbird" sign on sagittal images and the "Mickey Mouse" sign on axial images.
+-(4) All of above
++(A) Atrophy in DLB (dementia with Lewy bodies) greater in the striatum, midbrain, and hypothalamus, but relative preservation of the hippocampus
++(B) Prominent hippocampal atrophy in AD.
++(C) Progressive supranuclear palsy results in characteristic atrophy of the midbrain giving rise to the "hummingbird" sign on sagittal images and the "Mickey Mouse" sign on axial images.
++(D) All of above
+ ??
+-**Ans: 4**
+-正確答案為 **4（All of above）**。DLB萎縮見於紋狀體/中腦/下視丘而海馬迴相對保留、AD顯著海馬迴萎縮、PSP中腦萎縮致hummingbird與Mickey Mouse sign，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
++**Ans: D**
++正確答案為 **D（All of above）**。DLB萎縮見於紋狀體/中腦/下視丘而海馬迴相對保留、AD顯著海馬迴萎縮、PSP中腦萎縮致hummingbird與Mickey Mouse sign，三者皆正確。詳見 [[dementia-neuroimaging-overview]]。
+ 概念：[[dementia-neuroimaging-overview]]
+ 
+ 
+--- before/2019-218.md
++++ after/2019-218.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: GU
+-correctAnswer: 4
++correctAnswer: D
+ concepts:
+   - retroperitoneal-tumors
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #GU Which one of the following is unlikely to be a 'primary retroperitoneal malignant tumour'?
+-(1) Liposarcoma
+-(2) Malignant fibrous histiocytoma
+-(3) Leiomyosarcoma
+-(4) Myelolipoma
++(A) Liposarcoma
++(B) Malignant fibrous histiocytoma
++(C) Leiomyosarcoma
++(D) Myelolipoma
+ ??
+-**Ans: 4**
+-正確答案為 **4（Myelolipoma）**。Myelolipoma為良性腫瘤（成熟脂肪+造血組織），最常見於腎上腺，不屬於原發後腹腔惡性腫瘤。Liposarcoma、MFH/UPS、Leiomyosarcoma皆為常見之原發後腹腔肉瘤。詳見 [[retroperitoneal-tumors]]。
++**Ans: D**
++正確答案為 **D（Myelolipoma）**。Myelolipoma為良性腫瘤（成熟脂肪+造血組織），最常見於腎上腺，不屬於原發後腹腔惡性腫瘤。Liposarcoma、MFH/UPS、Leiomyosarcoma皆為常見之原發後腹腔肉瘤。詳見 [[retroperitoneal-tumors]]。
+ 概念：[[retroperitoneal-tumors]]
+ 
+ 
+--- before/2019-219.md
++++ after/2019-219.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: GU
+-correctAnswer: 2
++correctAnswer: B
+ concepts:
+   - adrenal-incidentaloma-washout
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #GU Regarding CT protocol for adrenal incidentaloma washout study, which of the following is NOT needed?
+-(1) Unenhanced CT
+-(2) 5-min delayed CT
+-(3) 15-min delayed CT
+-(4) Enhanced CT (60-70 seconds)
++(A) Unenhanced CT
++(B) 5-min delayed CT
++(C) 15-min delayed CT
++(D) Enhanced CT (60-70 seconds)
+ ??
+-**Ans: 2**
+-正確答案為 **2（5-min delayed CT）**。標準 adrenal washout protocol 僅需 unenhanced + enhanced + 15-min delayed，不包含 5 分鐘延遲。Absolute washout ≥60% 或 relative washout ≥40% 提示 adenoma。詳見 [[adrenal-incidentaloma-washout]]。
++**Ans: B**
++正確答案為 **B（5-min delayed CT）**。標準 adrenal washout protocol 僅需 unenhanced + enhanced + 15-min delayed，不包含 5 分鐘延遲。Absolute washout ≥60% 或 relative washout ≥40% 提示 adenoma。詳見 [[adrenal-incidentaloma-washout]]。
+ 概念：[[adrenal-incidentaloma-washout]]
+ 
+ 
+--- before/2019-221.md
++++ after/2019-221.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: GU
+-correctAnswer: 3
++correctAnswer: C
+ concepts:
+   - renal-cell-carcinoma
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #GU Which subtype of renal cell carcinoma (RCC) is the most common?
+-(1) Papillary RCC
+-(2) Chromophobe RCC
+-(3) Clear cell RCC
+-(4) Collecting duct carcinoma
++(A) Papillary RCC
++(B) Chromophobe RCC
++(C) Clear cell RCC
++(D) Collecting duct carcinoma
+ ??
+-**Ans: 3**
+-正確答案為 **3（Clear cell RCC）**。Clear cell RCC 約占 70-80%，為最常見亞型，影像特徵為 hypervascular。Papillary RCC 約 10-15%，Chromophobe 約 5%。詳見 [[renal-cell-carcinoma]]。
++**Ans: C**
++正確答案為 **C（Clear cell RCC）**。Clear cell RCC 約占 70-80%，為最常見亞型，影像特徵為 hypervascular。Papillary RCC 約 10-15%，Chromophobe 約 5%。詳見 [[renal-cell-carcinoma]]。
+ 概念：[[renal-cell-carcinoma]]
+ 
+ 
+--- before/2019-329.md
++++ after/2019-329.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: CH
+-correctAnswer: 1
++correctAnswer: A
+ concepts:
+   - mycobacterial-infection-imaging
+ checked: false
+@@ -14,13 +14,13 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #CH 關於結核病傳播途徑，下列何者為非？
+-(1) Hematogenous spread plays important role in early stages of initial/primary infection
+-(2) Lymphatic dissemination incidence in postprimary TB is low due to enhanced acquired immunity
+-(3) Increasing incidence of primary TB in adults and postprimary TB in immunocompromised
+-(4) Miliary CT findings represent hematogenous dissemination with random pattern micronodules
++(A) Hematogenous spread plays important role in early stages of initial/primary infection
++(B) Lymphatic dissemination incidence in postprimary TB is low due to enhanced acquired immunity
++(C) Increasing incidence of primary TB in adults and postprimary TB in immunocompromised
++(D) Miliary CT findings represent hematogenous dissemination with random pattern micronodules
+ ??
+-**Ans: 1**
+-正確答案為 **1**（錯誤敘述）。初期/原發感染早期重要的傳播途徑是**淋巴性傳播 (lymphatic spread)**，非血行性傳播。血行性傳播（粟粒性）較晚發生。
++**Ans: A**
++正確答案為 **A**（錯誤敘述）。初期/原發感染早期重要的傳播途徑是**淋巴性傳播 (lymphatic spread)**，非血行性傳播。血行性傳播（粟粒性）較晚發生。
+ 概念：[[mycobacterial-infection-imaging]]
+ 
+ 
+--- before/2019-344.md
++++ after/2019-344.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: HN
+-correctAnswer: 2
++correctAnswer: B
+ concepts:
+   - cbct-vs-mdct
+ checked: false
+@@ -14,14 +14,14 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #HN 下列有關 Cone beam CT (CBCT) 與 MDCT 比較，何者為非？
+-(1) Higher spatial resolution
+-(2) Higher temporal resolution
+-(3) Longer image reconstruction time
+-(4) More scatter artifact
+-(5) Non of above
++(A) Higher spatial resolution
++(B) Higher temporal resolution
++(C) Longer image reconstruction time
++(D) More scatter artifact
++(E) Non of above
+ ??
+-**Ans: 2**
+-正確答案為 **2**（錯誤敘述）。CBCT 的 temporal resolution **低於** MDCT（旋轉速度較慢）。其餘皆正確：spatial resolution 較高(1)、重建時間較長(3)、scatter artifact 較多(4)。
++**Ans: B**
++正確答案為 **B**（錯誤敘述）。CBCT 的 temporal resolution **低於** MDCT（旋轉速度較慢）。其餘皆正確：spatial resolution 較高(A)、重建時間較長(C)、scatter artifact 較多(D)。
+ 概念：[[cbct-vs-mdct]]
+ 
+ 
+--- before/2019-345.md
++++ after/2019-345.md
+@@ -3,7 +3,7 @@
+ year:
+   - 2019
+ subspecialty: BR
+-correctAnswer: 2
++correctAnswer: B
+ concepts:
+   - accessory-breast-tissue
+ checked: false
+@@ -14,14 +14,14 @@
+ acceptedAnswers: []
+ ---
+ #交換 #2019交換 #BR 下列何者有誤？關於 accessory breast tissue
+-(1) Accessory breast tissue is residual breast tissue from normal embryologic development
+-(2) Accessory breast tissue can be found in up to 36% of the population
+-(3) The highest incidence occurs in Japanese population, lowest in white individuals
+-(4) Supernumerary breasts are found along the milk line from anterior axillary folds to inguinal region and medial thigh
+-(5) Aberrant breast tissue is an island of breast tissue usually located in proximity to the normal breast
++(A) Accessory breast tissue is residual breast tissue from normal embryologic development
++(B) Accessory breast tissue can be found in up to 36% of the population
++(C) The highest incidence occurs in Japanese population, lowest in white individuals
++(D) Supernumerary breasts are found along the milk line from anterior axillary folds to inguinal region and medial thigh
++(E) Aberrant breast tissue is an island of breast tissue usually located in proximity to the normal breast
+ ??
+-**Ans: 2**
+-正確答案為 **2**（錯誤敘述）。副乳組織盛行率約 **2-6%**，非 36%。
++**Ans: B**
++正確答案為 **B**（錯誤敘述）。副乳組織盛行率約 **2-6%**，非 36%。
+ 概念：[[accessory-breast-tissue]]
+ 
+ 
+--- before/2020-392.md
++++ after/2020-392.md
+@@ -9,16 +9,22 @@
+ checked: false
+ genHash: 7d9fb02d0376
+ reviewStatus: needs_review
++answerStatus: unresolved
++answerMode: none
++acceptedAnswers: []
+ ---
+ #交換 #2020交換 #CV A 50 Y/O male patient with abdominal aortic aneurysm (AAA) S/P endovascular aortic repair (EVAR) had received one time of F/U computed tomography (CT). The report of F/U CT revealed no endoleak and stationary aneurysmal sac size. 6 months later, patient was asked to receive F/U CT again. But the renal function was abnormal (Cr: 2.0, eGFR: 40). What is the optimal image modality/method for AAA evaluation?
+-(1) CT with half dosage of iodinated contrast media (CM) given and adequate hydration before/after CM usage
+-(2) MRI without IV contrast media
+-(3) CT without IV contrast media
+-(4) Angiography with CO2
+-(5) Sonography
++(A) CT with half dosage of iodinated contrast media (CM) given and adequate hydration before/after CM usage
++(B) MRI without IV contrast media
++(C) CT without IV contrast media
++(D) Angiography with CO2
++(E) Sonography
+ ??
++> [!warning] 選項改號後待核對原始組合題
++> 本次僅將原數字敘述依序改為 A–E。原解析使用組合答案代碼，但筆記未列出組合選項；保留原答案代碼供追溯，暫不自動判分，不能將它直接視為改號後的單一選項。
++
+ **Ans: E**
+-此病患已有一次追蹤CT確認無內漏(endoleak)且動脈瘤囊袋大小穩定，現因腎功能異常(eGFR 40)不宜再使用含碘顯影劑；於此情境下可選擇：不打顯影劑之MRI(2)、不打顯影劑之CT(3，可評估囊袋大小與鈣化/血栓但無法排除內漏)、超音波(5，可評估囊袋大小)。CO2血管攝影(4)屬侵入性檢查非必要；半劑量含碘顯影劑合併水化(1)仍有腎毒性風險，非本情境optimal選擇。故正確組合為(E) 2,3,5。
++此病患已有一次追蹤CT確認無內漏(endoleak)且動脈瘤囊袋大小穩定，現因腎功能異常(eGFR 40)不宜再使用含碘顯影劑；於此情境下可選擇：不打顯影劑之MRI(B)、不打顯影劑之CT(C，可評估囊袋大小與鈣化/血栓但無法排除內漏)、超音波(E，可評估囊袋大小)。CO2血管攝影(D)屬侵入性檢查非必要；半劑量含碘顯影劑合併水化(A)仍有腎毒性風險，非本情境optimal選擇。原解析記載的組合為第2、3、5項（改號後 B、C、E），原稿答案代碼為 E；缺少原始組合選項，待核對。
+ 概念：[[aaa-evar-followup-imaging]]
+ 
+ 
+--- before/2020-403.md
++++ after/2020-403.md
+@@ -11,11 +11,11 @@
+ reviewStatus: needs_review
+ ---
+ #交換 #2020交換 #GU 下列何者有關Characteristics of Renal Tuberculosis的敘述何者為非?
+-(1) Parenchymal calcification
+-(2) Papillary necrosis
+-(3) Infundibular strictures
+-(4) Obstructing stone
+-(5) Nonfunctioning (autonephrectomy)
++(A) Parenchymal calcification
++(B) Papillary necrosis
++(C) Infundibular strictures
++(D) Obstructing stone
++(E) Nonfunctioning (autonephrectomy)
+ ??
+ **Ans: D**
+ 阻塞性結石(obstructing stone)並非腎結核之典型特徵性表現；腎結核典型特徵包含實質鈣化(約35%病例，各期皆可見，包含乳突壞死之三角形鈣化與末期putty kidney之局部/不定形鈣化)、乳突壞死、漏斗部狹窄(infundibular strictures)、以及末期無功能(自體腎切除，autonephrectomy)。
+--- before/2020-405.md
++++ after/2020-405.md
+@@ -9,15 +9,21 @@
+ checked: false
+ genHash: 3b054970bae7
+ reviewStatus: needs_review
++answerStatus: unresolved
++answerMode: none
++acceptedAnswers: []
+ ---
+ #交換 #2020交換 #MS What is Buford Complex?
+-(1) Congenital absence of anterosuperior labrum
+-(2) Cordlike middle glenohumeral ligament
+-(3) Congenital absence of anterior labrum
+-(4) Congenital absence of posterior labrum
++(A) Congenital absence of anterosuperior labrum
++(B) Cordlike middle glenohumeral ligament
++(C) Congenital absence of anterior labrum
++(D) Congenital absence of posterior labrum
+ ??
++> [!warning] 選項改號後待核對原始組合題
++> 本次僅將原數字敘述依序改為 A–E。原解析使用組合答案代碼，但筆記未列出組合選項；保留原答案代碼供追溯，暫不自動判分，不能將它直接視為改號後的單一選項。
++
+ **Ans: C**
+-Buford complex為肩關節正常解剖變異，組合為：先天性前上方盂唇缺失(congenital absence of anterosuperior labrum，選項1)合併索狀增厚之中盂肱韌帶(cordlike middle glenohumeral ligament，選項2)，即1+2(答案C)，不應誤認為病理性盂唇撕裂。
++Buford complex為肩關節正常解剖變異，組合為：先天性前上方盂唇缺失(congenital absence of anterosuperior labrum，選項A)合併索狀增厚之中盂肱韌帶(cordlike middle glenohumeral ligament，選項B)，即 A+B（原稿為1+2、答案代碼C，缺少原始組合選項，待核對），不應誤認為病理性盂唇撕裂。
+ 概念：[[buford-complex]]
+ 
+ 

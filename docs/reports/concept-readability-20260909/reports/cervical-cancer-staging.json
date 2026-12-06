@@ -1,0 +1,30 @@
+{
+  "id": "cervical-cancer-staging",
+  "source_sha256": "2ecc62d424c530f18e98d89dae8b408526fd94826dcab0f84a003a0e7b382e73",
+  "draft": "vault/concept-rewrites/cervical-cancer-staging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/全部原脚註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "版本/絕對句/模型與來源範圍已逐節標示"
+  ],
+  "new_sources": [
+    {
+      "url": "https://www.cancer.gov/types/cervical/hp/cervical-treatment-pdq",
+      "scope": "實讀FIGO表3–4，僅其他原因腎積水與bullous edema限制；PubMed32946322搜尋及期刊頁已開，未假稱PubMed正文已讀",
+      "accessed": "2026-09-09"
+    }
+  ],
+  "coverage_notes": [
+    "MRI切面/大小→第一節",
+    "全部外侵分期→第二節",
+    "stromal厚度NPV/水腫與DWI→第三節",
+    "淋巴結大小r/p與版本→第四節",
+    "治療/NPV100→第五節",
+    "完整AJCC三點+節站疑義→第六節"
+  ]
+}

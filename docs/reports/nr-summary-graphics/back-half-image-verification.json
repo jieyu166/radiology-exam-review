@@ -1,0 +1,8 @@
+{
+  "count": 22,
+  "unique": 22,
+  "errors": [],
+  "physician_review": "required",
+  "image_generation": "built-in image_gen",
+  "original_concepts_modified": false
+}

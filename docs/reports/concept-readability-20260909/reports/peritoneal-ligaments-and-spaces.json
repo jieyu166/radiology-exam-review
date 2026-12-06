@@ -1,0 +1,85 @@
+{
+  "id": "peritoneal-ligaments-and-spaces",
+  "source_sha256": "15dd16d5fea2a9d5e8ea2c1d9f27eb996ac47512e5fe53d5e9f13f197e6c25a1",
+  "draft": "vault/concept-rewrites/peritoneal-ligaments-and-spaces.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "用血管找韌帶，再沿腔隙追液體",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "用血管找韌帶，再沿腔隙追液體／小網膜的兩部分，各有不同標記",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "小網膜組成",
+      "destination": "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "膈結腸韌帶（Hensing's韌帶）",
+      "destination": "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "肝胃韌帶／肝十二指腸韌帶內容物（重要考點）",
+      "destination": "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "骨盆腔隙的直接延伸",
+      "destination": "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文將 right inframesocolic 題目推廣為左右皆不直接通骨盆，且稱需「經腸繫膜根部」，須核原解剖圖與左右差異。骨盆經左右溝直接到膈下的寫法也需與左 phrenicocolic 屏障對讀。Hensing's 是否正確同義名、GDA 的精確韌帶位置及 portal triad 與 Calot's triangle 的混接用語，均待文章級核對。本次不擅改原題或把存疑路徑寫成已證實。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 6,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "用血管找韌帶，再沿腔隙追液體／小網膜的兩部分，各有不同標記",
+      "小網膜的兩部分，各有不同標記；左膈下到左結腸旁溝，有一道原稿屏障；骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧",
+      "骨盆液流要依左右與間隙分別閱讀；待核對：原題答案不等於兩側都相同；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

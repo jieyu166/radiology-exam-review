@@ -1,0 +1,11 @@
+{
+  "commit": "e3d7dccc009b5fa0bc252322736cb2390094a17a",
+  "workflow": "https://github.com/jieyu166/radiology-exam-review/actions/runs/35954630612",
+  "conclusion": "success",
+  "published_image": "https://img-hosting.jieyu166.workers.dev/i/f0uggmc.png",
+  "remote_image_sha256": "351d446958f6842b381f72d4857c887fd626d13a1fd9660d96a7dee846d9f1f1",
+  "remote_image_matches_local": true,
+  "publication_errors": 0,
+  "browser_visible_v2_verified": true,
+  "committed_files": ["vault/concepts/abdominal-sarcoidosis.md"]
+}

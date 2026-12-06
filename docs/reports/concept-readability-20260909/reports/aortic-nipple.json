@@ -1,0 +1,48 @@
+{
+  "id": "aortic-nipple",
+  "source_sha256": "95710a640353c52953175825a4fa451997d9c0aee01166fd1ffb17c4d8b0bca4",
+  "draft": "vault/concept-rewrites/aortic-nipple.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "aortic-nipple",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "各步與回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "定義、解剖引流、放大病因在Summary與五句重複，分別集中各步，保留全部靜脈與神經位置。"
+  ],
+  "uncertainties": [
+    "原稿>4–5mm的放大例值、體位變化與各阻塞／壓力病因沒有逐項直接引文，本輪僅保留既有內容；需核對量測條件，不可只因超過一個數字就判定特定阻塞。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

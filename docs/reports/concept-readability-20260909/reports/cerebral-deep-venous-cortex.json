@@ -1,0 +1,36 @@
+{
+  "id": "cerebral-deep-venous-cortex",
+  "source_sha256": "bb2f59524b4881e24777f21ac3c3570ae4f5c95b1f4af1275032efe04047a9fa",
+  "draft": "vault/concept-rewrites/cerebral-deep-venous-cortex.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "長Summary與影像段重複路徑、血栓徵、DDx合併"
+  ],
+  "uncertainties": [
+    "皮質限於三區與變異吻合範圍待核對",
+    "ICV–BVR連續鏈不可當串聯血管",
+    "單側串珠屬病例證據、來源7全文未核實"
+  ],
+  "coverage_notes": [
+    "ICV/BVR起點路徑全部領域 → 解剖表",
+    "SMV/Trolard/Labbe及所有變異 → 淺部段",
+    "例外上額葉 → 考題範圍",
+    "CTV/MRV重組與脈絡叢 → 正常影像",
+    "全部DCVT模態及單側術後 → 血栓段",
+    "全部動脈代謝感染等DDx、HU及TOF陷阱 → 後半"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

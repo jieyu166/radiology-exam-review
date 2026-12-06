@@ -1,0 +1,22 @@
+{
+  "id": "acute-pyelonephritis-imaging",
+  "source_sha256": "aa85690dd67c2d72125e4c0076a0716d342ed2d34e5ec11d18fb788a3454671c",
+  "draft": "vault/concept-rewrites/acute-pyelonephritis-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原footnotes、圖片、原考題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複段落整併"
+  ],
+  "uncertainties": [
+    "未逐項核對原來源，疑義完整列於文中"
+  ],
+  "new_sources": [
+    "ACR 2022 PMID36436954 abstract"
+  ],
+  "coverage_notes": [
+    "成人影像目的與兒童路徑分開",
+    "膿瘍/T2判別原主張留待核對"
+  ]
+}

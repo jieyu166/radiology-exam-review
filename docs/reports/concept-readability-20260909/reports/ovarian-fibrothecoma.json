@@ -1,0 +1,24 @@
+{
+  "id": "ovarian-fibrothecoma",
+  "source_sha256": "e6c800a08ff8cab568a24ebc467eef34476647eb6442390140b7b31fdbfdc1d4",
+  "draft": "vault/concept-rewrites/ovarian-fibrothecoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 膠原豐富，是影像線索的共同起點",
+    "2. 低 T2 要配合增強與 DWI",
+    "3. 大於6cm時，外觀可能離開典型",
+    "4. 先定位，再比較其他低T2腫塊",
+    "覆核範圍"
+  ]
+}

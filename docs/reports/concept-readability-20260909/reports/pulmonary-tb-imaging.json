@@ -1,0 +1,39 @@
+{
+  "id": "pulmonary-tb-imaging",
+  "source_sha256": "faf109ba41342ad5a00ff67feccddf3c9da31b53a4c8c6de96031c78133e2a1a",
+  "draft": "vault/concept-rewrites/pulmonary-tb-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-tb-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "兩模式與上肺空洞"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "LAD、氣道／血行及活性限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原來源僅RadioGraphics2017;37:633及篇名，卷頁對應需核實；本輪未開全文，不據此更新防疫措施。",
+    "原影像與活性／傳染性並非一對一，tree-in-bud非特異；primary／postprimary僅常見模式。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

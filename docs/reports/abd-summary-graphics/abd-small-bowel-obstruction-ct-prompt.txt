@@ -1,0 +1,11 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Gallstone ileus：Rigler triad
+Layout: Three large separate simplified schematic cards: dilated bowel upstream from a stone and collapsed bowel distal; branching bile ducts with tiny air bubbles; a round stone inside bowel lumen. Small separate stomach/duodenal outlet icon for Bouveret. No confusing pneumoperitoneum or gas in portal vein. Explicitly label this restricted gallstone ileus scope.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 小腸阻塞（SBO）。
+2. 氣膽（pneumobilia）。
+3. 腸腔內異位膽結石（ectopic gallstone）。
+4. CT 有助同時辨識三徵象，但未必全部出現。
+5. Bouveret syndrome：近端結石造成胃出口阻塞。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

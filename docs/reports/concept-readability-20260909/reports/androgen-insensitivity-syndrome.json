@@ -1,0 +1,20 @@
+{
+  "id": "androgen-insensitivity-syndrome",
+  "source_sha256": "cd7c4b17182147ef1e889cbb9b805a29662df8b6358b46a88af8c214eccf21ae",
+  "draft": "vault/concept-rewrites/androgen-insensitivity-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複句合併"
+  ],
+  "uncertainties": [
+    "原文研究族群或機轉/處置之適用性另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整原主張逐節保留或入待核對區",
+    "standing wave新檢索更新來源不足聲明；其他無新增醫學來源"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "shwachman-diamond",
+  "source_sha256": "62463132bab87b733c5cc5a157a8e728c056612869d56104e3473490f05f2c9f",
+  "draft": "vault/concept-rewrites/shwachman-diamond.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "兒童胰臟像脂肪，回頭看血球與骨骼",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "兒童胰臟像脂肪，回頭看血球與骨骼／待核對：原稿的三聯絕對句與遺傳概括",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "三主軸影像判讀",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "主軸一：胰臟脂肪化（exocrine pancreas）",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "主軸二：骨髓功能不全（haematologic）",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "主軸三：骨骼異常（metaphyseal chondrodysplasia）",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷（DDx）",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿稱骨骼「**所有患童皆有**」、1967年納入三聯、「三者缺一勿診斷」，但同文已有胰 isoamylase 低、US／CT／MRI 正常的病例；診斷應以臨床血球與外分泌功能整合，不能用影像未全套否定。[^2][^3]\n- 原稿 Pearson「母系粒線體」及「無幹骺端病變」需核對遺傳與表現範圍；SDS 無 CF 同等肺病亦不代表不會感染。[^2][^4]\n- MDS／AML **30%**及糖尿病通常不受影響的概括需保留族群與追蹤時間。[^2][^4]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "兒童胰臟像脂肪，回頭看血球與骨骼／待核對：原稿的三聯絕對句與遺傳概括",
+      "待核對：原稿的三聯絕對句與遺傳概括；回顧",
+      "兒童胰臟像脂肪，回頭看血球與骨骼；待核對：原稿的三聯絕對句與遺傳概括；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

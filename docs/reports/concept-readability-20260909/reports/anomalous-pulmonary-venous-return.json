@@ -1,0 +1,60 @@
+{
+  "id": "anomalous-pulmonary-venous-return",
+  "source_sha256": "299c2dfb47ba82d947a0bb9306df20b41265ad444ec9ee617885743db0594e7c",
+  "draft": "vault/concept-rewrites/anomalous-pulmonary-venous-return.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "anomalous-pulmonary-venous-return",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "開頭、第一、二步"
+    },
+    {
+      "original_section": "TAPVR 四型判讀骨架（CXR + CTA/MR）",
+      "draft_destination": "第一步表"
+    },
+    {
+      "original_section": "阻塞點與「血流鉗夾（hemodynamic vise）」",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "PAPVR 與 scimitar syndrome",
+      "draft_destination": "第三、四步"
+    },
+    {
+      "original_section": "判讀重點與 DDx",
+      "draft_destination": "開頭、第二、三、五步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "四型路徑集中表格，反覆提及阻塞點集中第二步，PAPVR與scimitar各自成段。"
+  ],
+  "uncertainties": [
+    "原稿以「正常左2右2，非右3」直接排除選項；典型四靜脈解剖與正常數目／共同開口變異需區分，不能以數目單獨排除 APVR。原 2022-257 題解還含 RSPV 最大／LIPV 最小的管徑主張，引用支持需核對。",
+    "原導讀說 supracardiac 垂直靜脈跨左肺動脈「前方」，正文則說左肺動脈與左主支氣管間；cardiac 型又列直接入 SVC。走行與分型需核對原文，不在草稿中強行統一。",
+    "「infracardiac 幾乎必然阻塞且血流先經肝實質」需依實際腹部回流路徑核對；不可套用全部下心型。",
+    "「Qp/Qs >1.5 才重要」「scimitar 通常不形成 ASD」及 PAPVR 合併率出自原[^5]，網址仍為省略路徑，逐項來源不足；原主張保留但不當作個案門檻或排除法。",
+    "原稿將 PA-IVS 列入新生兒肺水腫 DDx、稱 cardiac TAPVR 像左房被異常靜脈分隔，需核對其條件與解剖機轉；目前保留鑑別範圍而不新增說明。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

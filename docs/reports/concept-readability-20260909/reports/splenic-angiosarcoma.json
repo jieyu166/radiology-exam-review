@@ -1,0 +1,28 @@
+{
+  "id": "splenic-angiosarcoma",
+  "source_sha256": "4d42ee6585e911713a6b19f6e83c3b0b3119d25dc3871a91a76880cb8c1acba4",
+  "draft": "vault/concept-rewrites/splenic-angiosarcoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "1–2% angiosarcoma比例不可直接套脾原發",
+    "83%非轉移發生率",
+    "典型弱強化仍有富血供例外"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "題目先讀清楚分母，影像再看出血與轉移",
+    "先理解為什麼影像可能很不均質",
+    "CT／MRI：先看複雜腫塊，再拆成成分",
+    "急症線索：沒有明顯腫塊，不代表沒有病因",
+    "轉移證據有幫助，但不是影像病理確診",
+    "把 DDx 放在相同的比較條件",
+    "回顧"
+  ]
+}

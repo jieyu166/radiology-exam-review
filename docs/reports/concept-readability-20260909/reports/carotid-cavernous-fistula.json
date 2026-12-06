@@ -1,0 +1,37 @@
+{
+  "id": "carotid-cavernous-fistula",
+  "source_sha256": "c6d5c3097c45fdeba427a16f39844dc09fbd0b49510e307ead29a2d0e0466e89",
+  "draft": "vault/concept-rewrites/carotid-cavernous-fistula.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "分型、眼部招牌與三急症風險合併",
+    "全部靜脈外流集中路線表"
+  ],
+  "uncertainties": [
+    "Traumatic CCF來源不能概括所有間接型處置及最常見型別",
+    "B/C/D再血管化屬可能機轉",
+    "保守與宜治療的分型範圍待覆核"
+  ],
+  "coverage_notes": [
+    "A與B/C/D病因全列 → 第一步",
+    "SOV/IOV/angular/petrosal/pterygoid/basilar/sylvian/uncal/sphenoparietal/intercavernous/Rosenthal/Galen → 路線表",
+    "CTMRDSADoppler全項 → 檢查表",
+    "顱神經、對側效應、延遲7月、三風險 → 第四步",
+    "各血管內選項與保守限制 → 處置段",
+    "原4題及note原樣保留"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

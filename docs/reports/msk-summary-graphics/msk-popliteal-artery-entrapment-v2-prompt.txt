@@ -1,0 +1,1 @@
+Edit card 4 only: remove BOTH realistic grayscale CTA/MRI-looking scans entirely. Replace them with two clearly schematic colored icons: a red curved blood vessel labeled CTA 血管結構, and a red muscle bundle next to a yellow vessel labeled MRI 肌肉與軟組織. No bones, no scan textures, no fake medical imaging. Preserve all other text/cards/footer.

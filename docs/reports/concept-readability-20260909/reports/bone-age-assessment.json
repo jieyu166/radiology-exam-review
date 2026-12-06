@@ -1,0 +1,33 @@
+{
+  "id": "bone-age-assessment",
+  "source_sha256": "7b6c4bbd34ce8c564465ad74c6cb911367558a47f610f5ba3fea82938f50c5d9",
+  "draft": "vault/concept-rewrites/bone-age-assessment.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "GP方法與族群限制重複整併",
+    "延遲定義與臨床5句按病因重組"
+  ],
+  "uncertainties": [
+    "FOPE生理性通則與內分泌疾病分類適用範圍待核對"
+  ],
+  "coverage_notes": [
+    "所有GP/TW/骨化類別與解剖術語完整保留",
+    "4個正常變異/14歲/2SD/延遲與stippled各病因/提前概述保留",
+    "用途與單張/序列差別保留",
+    "原note/question/Dataview/footnotes原樣"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

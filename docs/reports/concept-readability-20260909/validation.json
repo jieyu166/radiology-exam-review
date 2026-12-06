@@ -1,0 +1,24 @@
+{
+  "sourcesChecked": 1124,
+  "clinicalConcepts": 1123,
+  "draftsWithReports": 801,
+  "counts": {
+    "needs-source-verification": 783,
+    "not-clinical-concept": 1,
+    "needs-physician-review": 18,
+    "pending": 322
+  },
+  "errors": [],
+  "warnings": [
+    [
+      "ceap-classification",
+      "undefined footnote",
+      "*"
+    ],
+    [
+      "hypertrophic-cardiomyopathy",
+      "inherited unresolved wikilink",
+      "HCM"
+    ]
+  ]
+}

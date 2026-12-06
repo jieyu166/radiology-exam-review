@@ -1,0 +1,19 @@
+{
+  "id": "breast-mri-clinical-utility",
+  "source_sha256": "794162496e6bd16ca2d5154a8b96b0b48d6f06653fd809ae57055a5b15f9bd5b",
+  "draft": "vault/concept-rewrites/breast-mri-clinical-utility.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原腳註、題目、Dataview、圖片"
+  ],
+  "merged_repetitions": [
+    "重複Summary/判讀整併"
+  ],
+  "uncertainties": [
+    "無幫助與高NPV過度泛化待核對"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "單投影MRI角色、鈣化例外與正陰性後果保留"
+  ]
+}

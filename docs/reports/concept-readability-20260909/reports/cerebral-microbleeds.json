@@ -1,0 +1,37 @@
+{
+  "id": "cerebral-microbleeds",
+  "source_sha256": "a2f2b16c9dd4021578712ccfd949dffad69f8c47c779707c9098ce66dd637f77",
+  "draft": "vault/concept-rewrites/cerebral-microbleeds.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "分布Summary與臨床重複整合",
+    "NF1排除集中解釋"
+  ],
+  "uncertainties": [
+    "Boston項目數與完整條款待核對",
+    "IV型黑點與locules/鈣化範圍混用",
+    ">60篩檢、只在SWI/GRE及steroid有效待核對",
+    "流行比例保留族群限制"
+  ],
+  "coverage_notes": [
+    "序列NECTMRI年齡與鈣化/假影 → 開頭",
+    "全部分布部位/年齡 → 表",
+    "完整其他DDx與10–15% → 清單",
+    "Boston/CAAri → 專段",
+    "15–20/20–40/90/2of3、APOE/GCS與治療風險 → 臨床"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

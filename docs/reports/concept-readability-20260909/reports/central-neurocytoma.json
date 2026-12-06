@@ -1,0 +1,33 @@
+{
+  "id": "central-neurocytoma",
+  "source_sha256": "08fe34fe58587473f001b452a4bbfaf4c54db3ca9e154a8f9a10c151f2214600",
+  "draft": "vault/concept-rewrites/central-neurocytoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary與臨床五點重複資訊集中"
+  ],
+  "uncertainties": [
+    "輕中度與中重度強化的來源分歧",
+    "MRS峰與TE適用條件待核對"
+  ],
+  "coverage_notes": [
+    "grade、命名、年齡 → 開頭",
+    "50%位置、>50%鈣化、FLAIR、多囊水腦 → 影像",
+    "glycine3.55及Glx2.2–2.4/GABA → MRS",
+    "所有DDx、完整切除及腦室外延伸預後 → 後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

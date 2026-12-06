@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root208-3",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "mammography-physics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3b341649bef7b442492dc74a6d9071488f41f6950b918124984d57ed9bda3bab",
+      "draft_bytes": 6200,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "mammography-positioning",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0fe349f18b1d93b68a715867507a7b98827754ad0bafd1044c7387c918ac1eeb",
+      "draft_bytes": 6067,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "meconium-peritonitis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "82227907b788115a442a6576b912181e6d2e8349af3472ce69ae186bd10d4dcd",
+      "draft_bytes": 3588,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "medical-exposure-quality-assurance",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d674c73a2d208b3f451d233912c18176e8956761f0abb5694ec066d3b4ba6c90",
+      "draft_bytes": 5156,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "medullary-nephrocalcinosis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a88443e906ba64a2383fd39d0e16aed0963b8d381be0b8c30f25adb75638fbc9",
+      "draft_bytes": 5157,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "medullary-sponge-kidney",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "346e0edc6cf014db802169984d7d8ec8c0c445e7e65e0ecbb686b9dd80d3c481",
+      "draft_bytes": 4642,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "medulloblastoma-subtypes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e66ab8af19ad24890ef27e21750d5ca59605e4004d27e2423a52b9e941651af5",
+      "draft_bytes": 3288,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "meigs-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fc3be6bf1cfc08d3c13b524f6ed0fc1ea7d5f2eee3db8d2b8ad4231c5f06e14e",
+      "draft_bytes": 6487,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "mesenteric-lymphoma-ultrasound",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "52ee47518361f7068fc3b269f20af64411ff76325befe309bc2e70b0775bb4d7",
+      "draft_bytes": 6015,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "mesenteric-omental-cyst",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "90af9484998d3b2f32a78fc472cd090842940f4dc0fbd979dc377649a25dcf35",
+      "draft_bytes": 11885,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "microscopic-fat-tumors",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "682dcfbfaa111c505df323f9d243c19b6bd7b05d1e04ca105da7922857fb4b31",
+      "draft_bytes": 4949,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mirizzi-syndrome",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "61888dd77b60bbc4cf78ae020fc2770cb765cf96bfdb7368c16bbc07a84828e6",
+      "draft_bytes": 5317,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

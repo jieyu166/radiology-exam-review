@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: TSC：中樞神經影像
+Print ONLY these facts verbatim:
+- 臨床可有發展遲緩、癲癇與皮膚病灶。
+- 室管膜下結節 SEN：沿側腦室分布，常鈣化。
+- Cortical tubers：皮質結節。
+- 白質可見放射狀移行線。
+- 可伴 subependymal giant cell astrocytoma（SEGA）。
+Composition: Four small self-contained labeled schematic panels: SEN small nodules directly lining lateral-ventricular wall; cortical tubers inside cortex; radial migration lines in WHITE MATTER running ventricle to cortex; SEGA rounded mass in a small ventricle pocket. Separate clinical text strip. NO whole brain multi-arrow crowded illustration, no false anatomic labels, no new signal or age claims.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

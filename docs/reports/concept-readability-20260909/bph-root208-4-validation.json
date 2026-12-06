@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root208-4",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "mr-contrast-agents-liver",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "9320fd26263c937aa8710111cd30d2212caad9879c89e2a9b08466423f3884aa",
+      "draft_bytes": 4084,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "mrcp",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7ce70ab1b02099e90ce7e7652bf79f12a5bdbf92acd7019451237fa5e1102877",
+      "draft_bytes": 4253,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-bowel-contrast",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef63c78ddcdea462f5ceeef30547b4fd4130faff325f4c3262d0125ccd6f3ff7",
+      "draft_bytes": 4886,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-flow-and-diffusion-artifacts",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bb22ceeac77ab6d111ad8cf6ba37704ac53b22ae0dac54c0c90ae237ebaa9c82",
+      "draft_bytes": 3178,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-larmor-precession",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2b5d40e8a4bb2d32bc0e7eadcf1fa74a2284dc4a42f96e1be3a8a45b448720e6",
+      "draft_bytes": 4894,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-pulse-sequence-identification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ae22d32142fbf29a6f35f42d1e75912cb607e02759eb33e8d3ad18fc3ff9b12b",
+      "draft_bytes": 4961,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "mri-safety-pregnancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "a5b50fa8a1de00f724be1ae9f4f5faf3131c54224d9633487a8a76f579d2a3b4",
+      "draft_bytes": 5283,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-scan-time-parameters",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "92901a0b811484bf2af83cfb8776d48de521fd424f8b48a0c9882bbdde01a01f",
+      "draft_bytes": 4111,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "mri-snr",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "fc031e65b5ec758b502ccef02e6f070b758a900e0bae506184e7458e3d11e2d9",
+      "draft_bytes": 4717,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "mri-tissue-signal-t1-t2-basics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c50e830c71abc5bd16a28b2b2c09110ab1c33a0752346ee7947dcfed53be4d71",
+      "draft_bytes": 4227,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "neck-lymph-nodes",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d4768723f9cb61f90fe8867108c593cd4b6a99a95053f7d4f31d78260c69f04",
+      "draft_bytes": 6095,
+      "questions": 3,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "neoadjuvant-chemo-breast-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "bb55131c330d1e07803c310cf2c8b4dc16dae07162f1803749387ec0babd1608",
+      "draft_bytes": 5068,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

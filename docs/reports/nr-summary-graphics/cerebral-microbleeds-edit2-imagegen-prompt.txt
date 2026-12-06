@@ -1,0 +1,1 @@
+Remove ALL leader arrows and ALL small anatomical labels around the three brain drawings (皮質,皮質下,基底核,視丘,腦幹,小腦,灰白交界,胼胝體,深白質). Keep the three drawings and colored dots exactly as they are. Keep all column titles, all complete fact sentences below drawings, common sequence section, overlap reminder and footer unchanged. This avoids inaccurate leader lines. No other changes.

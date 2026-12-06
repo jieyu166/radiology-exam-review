@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "fatty-liver",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-fatty-liver.md",
+    "image": "vault/summary-graphics/images/abd-fatty-liver-v2.png"
+  },
+  {
+    "slug": "fnh",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-fnh.md",
+    "image": "vault/summary-graphics/images/abd-fnh-v2.png"
+  },
+  {
+    "slug": "hepatic-metastasis-vascularity",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-metastasis-vascularity.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-metastasis-vascularity-v1.png"
+  },
+  {
+    "slug": "hypervascular-liver-metastases",
+    "status": "shared",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hypervascular-liver-metastases.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-metastasis-vascularity-v1.png"
+  },
+  {
+    "slug": "hepatic-carcinoid-tumor",
+    "status": "hold",
+    "reason": "原發／轉移、NET／NEC 與舊分級研究族群需拆開，暫緩全概念圖。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-carcinoid-tumor.md",
+    "image": null
+  }
+]

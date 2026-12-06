@@ -1,0 +1,54 @@
+{
+  "chemical-shift-artifact": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-bfc08e44-53f7-4b92-a3a1-2de839f862f7.png",
+    "qa": "已確認兩型的方向差異、黑白邊帶與環狀勾邊，文字可讀。"
+  },
+  "chemical-shift-mri": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-ed4efd42-3b8a-455d-8726-521f0ef5c245.png",
+    "qa": "已確認脂水同體素與單一成分對照；生成器補上純水欄，與抵消原理一致。箭頭僅示意，不表示定量脂肪比例。"
+  },
+  "msk-mri-fat-suppression-magic-angle": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-f41a7a28-d629-453d-a7ae-0158015963aa.png",
+    "qa": "55° 與短／較長 TE 的文字正確；肌腱影像為生成示意，非實際序列對照。"
+  },
+  "bone-lesion-sclerotic-border": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-eb94f4ac-d6d7-4b9e-811c-bdda6e404447.png",
+    "qa": "硬化緣對照及不可單憑邊緣定性的提醒可讀；不是所有病灶的完整鑑別表。"
+  },
+  "ankle-mortise-view": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-bba35f50-c9ec-4032-8ea4-e5355ee9481b.png",
+    "qa": "內轉角度與內外側關節間隙標示已讀回；不作精確擺位量角模板。"
+  },
+  "fracture-terminology": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-77a1719a-b2fb-40d7-abdb-62d1ae176ede.png",
+    "qa": "三種骨質背景與負荷的文字及圖示相符；骨折線形狀僅為示意。"
+  },
+  "salter-harris": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-1199b5ab-4568-4574-b3c3-7c104745fda9.png",
+    "qa": "五型標題與主要骨折走向已讀回；III 型示意強調延伸至骨骺，生長板內橫向部分較不明顯，醫師可評估是否需進一步強化。"
+  },
+  "weber-ankle-fracture-classification": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-df561b47-080f-427b-a0e1-1cf00d9a6026.png",
+    "qa": "A／B／C 的骨折高度相對聯合標示正確，保留穩定度需合併其他損傷評估。"
+  },
+  "rotator-cuff-muscles": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-68af290f-c5de-44bd-a10d-1839989934f7.png",
+    "qa": "SITS 四肌及主要動作文字已讀回；生成器加入肌肉示意，比例與動作箭頭不作精確解剖或運動學依據。"
+  },
+  "adnexal-tumor-claw-sign": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-1af7a02e-6ef7-4990-9c12-f9f68a8504f9.png",
+    "qa": "子宮肌層爪狀及卵巢組織喙狀來源關係清楚；不是組織診斷。"
+  },
+  "bowel-wall-us-gut-signature": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-90ef1c88-ab83-4d20-9768-cf4dedc8cdd1.png",
+    "qa": "由腸腔向外 1–5 層高低交替正確；刻意不附爭議性組織層對照，紋理非病例影像。"
+  },
+  "ureter-stricture-signs": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-af244e98-2a73-479b-bf33-bb72f5549a8a.png",
+    "qa": "UPJ 箭頭與未擴張輸尿管關係正確；結核管形屬概念示意，不代表固定演變順序。"
+  },
+  "hair-on-end-skull": {
+    "file": "C:/Users/jai16/.codex/generated_images/01a070e0-2eec-7a51-84f6-597781b58072/exec-7f4cf589-73d9-477c-bfeb-7138e317eb2a.png",
+    "qa": "板障擴張、垂直骨小梁及內外板方向清楚；疾病圖示不取代血液抹片。"
+  }
+}

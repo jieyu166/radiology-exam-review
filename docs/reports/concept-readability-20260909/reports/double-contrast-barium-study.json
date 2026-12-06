@@ -1,0 +1,65 @@
+{
+  "id": "double-contrast-barium-study",
+  "source_sha256": "831af8a5e763d61bb2581030fe7e1f9e640d0e27adccb9827648276c2e4062bc",
+  "draft": "vault/concept-rewrites/double-contrast-barium-study.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "一種負責塗黏膜，一種負責把管腔撐開",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "一種負責塗黏膜，一種負責把管腔撐開／第一步：材料特性決定能否留下可讀的薄層",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "影像判讀重點",
+      "destination": "第一步：材料特性決定能否留下可讀的薄層；第二步：同一張影像分成三個觀看面；第三步：撐太少與太多都有代價；待核對與回顧：歷史技術定位保留年代",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "此概念適用 DCBE 與食道／胃雙重對比，上消化道可用發泡劑產生 CO₂；空氣加鋇的歷史可追溯 1920–30 年代，原文舉 Fischer 1923。原稿「篩檢潛力曾不亞於乳房攝影」是歷史評價，與「現多被 CTC 取代」的地域／年代需核對，不能當本輪篩檢建議。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "一種負責塗黏膜，一種負責把管腔撐開／第一步：材料特性決定能否留下可讀的薄層",
+      "第一步：材料特性決定能否留下可讀的薄層；第二步：同一張影像分成三個觀看面；第三步：撐太少與太多都有代價；待核對與回顧：歷史技術定位保留年代",
+      "第二步：同一張影像分成三個觀看面；第三步：撐太少與太多都有代價；待核對與回顧：歷史技術定位保留年代"
+    ],
+    "clinical_approval": false
+  }
+}

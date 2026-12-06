@@ -1,0 +1,25 @@
+{
+  "concepts": 176,
+  "statuses": {
+    "generated": 115,
+    "hold": 52,
+    "shared": 9
+  },
+  "selected_images": 119,
+  "asset_local_versions_checked": 169,
+  "markdown_files_checked": 181,
+  "wikilinks_checked": 1759,
+  "associated_questions_checked": 283,
+  "source_concepts_checked": 176,
+  "preexisting_review_files_checked": 856,
+  "changed_preexisting_paths": [
+    "vault/summary-graphics/briefs/abd-acute-hepatitis-us.md",
+    "vault/summary-graphics/briefs/abd-acute-pyelonephritis.md",
+    "vault/summary-graphics/briefs/abd-adenoma-malignum.md",
+    "vault/summary-graphics/images/abd-acute-hepatitis-us-v1.png",
+    "vault/summary-graphics/images/abd-acute-hepatitis-us-v2.png",
+    "vault/summary-graphics/images/abd-acute-pyelonephritis-v1.png"
+  ],
+  "errors": [],
+  "complete_dispositions": true
+}

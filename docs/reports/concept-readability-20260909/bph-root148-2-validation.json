@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root148-2",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "gastric-adenocarcinoma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "890b959e5a4b3c47f726c8c15bef944c5de2777963b52876dcd439c42a15fae0",
+      "draft_bytes": 4939,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "gastric-carcinoid-tumor-classification",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "097748e094e5c9c28b24c04cf70c8536bff42f662835407c68c1c054cadff080",
+      "draft_bytes": 4665,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "gastric-target-lesions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3d5da1c8d542b81ec722d4e56969b04c81481a31d7a6ef67846ad4f4a9f25843",
+      "draft_bytes": 6725,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "gastrocolic-fistula",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "186eec66735de94e7927970c313a150b93ee2ceec8b25aae95c411f5fcc08ac3",
+      "draft_bytes": 4995,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gestational-trophoblastic-disease",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "98dcb6dfa192eb9d95e302333c12c5b1d7ed36cc4aec5624dcd56075c092fc4a",
+      "draft_bytes": 5001,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 1
+    },
+    {
+      "id": "gi-contrast-media-adverse-reactions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8a60d47a10a1d67c08e7b4bd867c9725bee8e87f75ebe7d4f1dbbb5c44bf98f0",
+      "draft_bytes": 4030,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 1
+    },
+    {
+      "id": "gi-infection-location-pattern",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "c05b5bbe6b42ad1e6b51c7cdb192aa4439008c517dc1991956246704d91dfef6",
+      "draft_bytes": 11073,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "gi-villous-lesions",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cf6dce2f8d25bfe5d2a669b8417903ce6df98dec6ba5486fa514fb18ef2f366e",
+      "draft_bytes": 8628,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "giant-gastric-folds",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "49b45438baa262bc5520e8f210fb7a0a673f19eac317e2da28135daf60e3a264",
+      "draft_bytes": 7275,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "gist-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e57d932a88fa70cae530006e2b23d4376060ea49cf592d7a2842d56d38b28330",
+      "draft_bytes": 8537,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "groin-hernia",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7da8293732364077eedb672ce0ebab03915d37db2364b44cc932d9ed43b522b1",
+      "draft_bytes": 8824,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 8
+    },
+    {
+      "id": "gynecomastia-imaging",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "398785e7ca5d9f48cd6a63a6c10a8ba331b5d65d17fc959cea37403bdeb6a7b0",
+      "draft_bytes": 7317,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

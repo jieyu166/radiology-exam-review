@@ -1,0 +1,47 @@
+{
+  "id": "annuloaortic-ectasia",
+  "source_sha256": "65e2557ed036d5f443602cb97ef207b6d4bc120af5a88722e846c85b06dcf794",
+  "draft": "vault/concept-rewrites/annuloaortic-ectasia.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "annuloaortic-ectasia",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "根部定義及 STJ 反覆敘述整併為形態與量測；合併症與手術條件分開。"
+  ],
+  "uncertainties": [
+    "原稿寫「annulus 與 sinus of Valsalva 同一層面」，且「STJ 是被抹平而非擴張部位」。需核對解剖層面及 effacement 與尺寸的關係；不能以外形消失直接推論該層面不能擴張。",
+    "原稿把 BAV 的 STJ 清楚、Marfan 的 STJ 消失，以及弓／降主動脈正常當固定對照，需核對不同表型與延伸病變的例外。",
+    "≥4.5 cm、增大 ≥0.5 cm／年及逆流／家族史的手術門檻沿用 Marfan 來源；需醫師核對病種、風險條件與指引，不可直接用在所有 annuloaortic ectasia。",
+    "原題目選項匯入合併且文字有爭議，原樣保留；判定 A 的依據需對照原卷與原文，不能只根據已合併字串確認。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

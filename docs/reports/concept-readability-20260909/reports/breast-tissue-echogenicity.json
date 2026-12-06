@@ -1,0 +1,22 @@
+{
+  "id": "breast-tissue-echogenicity",
+  "source_sha256": "5c2ba90d116b5feea980c9a57baa29305e302aeed16c0d9540832da034c9883c",
+  "draft": "vault/concept-rewrites/breast-tissue-echogenicity.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/原腳註/原題/Dataview"
+  ],
+  "merged_repetitions": [
+    "各重複Summary及臨床重點分流整併"
+  ],
+  "uncertainties": [
+    "正文分段標示引用涵蓋、原絕對主張及資料來源適用限制"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "正常層次與Stavros基準→第一節",
+    "echotexture/density混用→第二節",
+    "原回音/密度對比疑義→第三節",
+    "臨床與題目補充→第四節"
+  ]
+}

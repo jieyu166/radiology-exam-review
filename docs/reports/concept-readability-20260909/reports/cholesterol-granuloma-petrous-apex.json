@@ -1,0 +1,35 @@
+{
+  "id": "cholesterol-granuloma-petrous-apex",
+  "source_sha256": "d606b315fa4ae08196cf382d73d38eafabc30860bb3601366c8a4660a12d22b1",
+  "draft": "vault/concept-rewrites/cholesterol-granuloma-petrous-apex.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "T1T2DWI與CT重複合併"
+  ],
+  "uncertainties": [
+    "DWI亮與ADC需分、whiteepidermoid範圍",
+    "術後T1升等號復發及60%族群",
+    "mucocele固定T1/症狀手術條件待核對"
+  ],
+  "coverage_notes": [
+    "定義兩假說最常見分母與臨床 → 開頭",
+    "四方向侵犯與全部術前構造 → CT",
+    "全部MRI/TOF陷阱 → MRI",
+    "七DDx全欄 → 表",
+    "復發與追蹤脂填塞 → 後段"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "recurrent-pyogenic-cholangitis",
+  "source_sha256": "5a3145981db7d757090cfafac902f172061074d6a748431090ffa0cbd14b4755",
+  "draft": "vault/concept-rewrites/recurrent-pyogenic-cholangitis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原數字分母、量測物件、傳統介入門檻與絕對句已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 反覆發炎的影像結果是一組變化",
+    "2. 中央擴張與周邊分支減少要一起看",
+    "3. 鑑別先比較膽管形態，再看共病",
+    "4. 長期後果不能只看結石",
+    "覆核範圍"
+  ]
+}

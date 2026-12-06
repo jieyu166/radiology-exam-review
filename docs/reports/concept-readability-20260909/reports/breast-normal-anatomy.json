@@ -1,0 +1,21 @@
+{
+  "id": "breast-normal-anatomy",
+  "source_sha256": "229ee19ee805428a01ab939535ee95ad657398b06e07a8e4eab417acfe8ac807",
+  "draft": "vault/concept-rewrites/breast-normal-anatomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/臨床/判讀重複整併"
+  ],
+  "uncertainties": [
+    "正文已分別記錄絕對句、舊研究範圍及引用涵蓋問題"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "腺葉分歧→計數對象比較表",
+    "TDLU/Cooper/密度→第一與四節",
+    "Ramsay數值/族群/US與生理意義→第二三節"
+  ]
+}

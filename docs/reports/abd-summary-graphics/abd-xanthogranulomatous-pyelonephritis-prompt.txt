@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): XGP：Bear-paw sign 與腎周發炎
+Layout: Large isolated enlarged kidney cutaway with multiple rounded pale low-attenuation calyceal/inflammatory cavities spread throughout, around a SMALL contracted central renal pelvis containing branching pale staghorn calculus. Crucial: central pelvis must NOT be huge expanded sac. Surrounding pale orange inflammatory haze outside kidney and separate small abscess pocket, no fistula route unless labelonly. Include bear paw outline analogy as small abstract icon, not literal paw inside kidney. No actual CT images.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 慢性破壞性腎臟發炎，可呈腎腫大。
+2. 多個低密度區形成 bear-paw 外觀；中央腎盂可收縮。
+3. 常伴結石，包括鹿角狀結石；但並非必備。
+4. 可延伸至腎周組織，形成膿瘍或瘻管；局部型可模仿腫瘤。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

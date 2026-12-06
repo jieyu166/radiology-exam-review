@@ -1,0 +1,11 @@
+Use case: scientific-educational
+請製作橫式放射科教學summary資訊圖，白底navy標題teal重點，清楚繁體中文搭配English。只畫乾淨解剖／病理概念示意，禁止偽造真實CT、MRI或超音波掃描，不加百分比／治療或診斷門檻。每條文案獨立卡，易讀不擁擠。
+標題：RA 頸椎｜三種不穩定與 MRI
+圖中文字逐字：
+Atlantoaxial：C1–C2 對位異常
+Cranial settling：齒突相對向頭側上移
+Subaxial：C3–C7 可階梯狀半脫位
+CT 評估齒突侵蝕及骨性對位
+MRI 評估 pannus、脊髓壓迫與訊號
+構圖：五卡清晰分類圖，不畫精密顱頸解剖。前三以文字C1–C2、齒突↑、C3–C7階梯方塊符號表達；後二CT骨性檢核與MRI軟組織檢核卡。禁止錯構頸椎/假MRI。
+頁腳逐字：示意圖｜內容待醫師覆核

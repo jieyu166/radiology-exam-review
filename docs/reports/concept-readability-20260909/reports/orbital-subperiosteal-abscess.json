@@ -1,0 +1,24 @@
+{
+  "id": "orbital-subperiosteal-abscess",
+  "source_sha256": "fb5c89576f3e4eebbd7a5c7a32fd40b2c62370897418e9618a2ddf96f1762524",
+  "draft": "vault/concept-rewrites/orbital-subperiosteal-abscess.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文限制與矛盾於正文標示，未逐項重新核實"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. Chandler 分類用位置理解",
+    "2. CT 先找內側透鏡狀積液",
+    "3. MRI 補膿液及顱內併發症資訊",
+    "4. 不是每片骨膜下強化都已形成膿瘍",
+    "報告與覆核範圍"
+  ]
+}

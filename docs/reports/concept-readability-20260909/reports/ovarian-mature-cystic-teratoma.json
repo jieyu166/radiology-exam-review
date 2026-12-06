@@ -1,0 +1,24 @@
+{
+  "id": "ovarian-mature-cystic-teratoma",
+  "source_sha256": "3dd4ebbc41ed0d38716e42d5d8f265612516d661f4cfe8baf80e6b7997e21c75",
+  "draft": "vault/concept-rewrites/ovarian-mature-cystic-teratoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. T1亮還不夠，要看脂肪抑制",
+    "2. 把各模態的結構拼在一起",
+    "3. 脂肪提示類型，不能單獨保證成熟度",
+    "4. 臨床背景與影像風險一起看",
+    "覆核範圍"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "pi-rads",
+  "source_sha256": "42fa019832711108693e2d8a599c73c25f48554cb6682315ac05aa9b6ed1cca4",
+  "draft": "vault/concept-rewrites/pi-rads.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分 PZ 與 TZ，再找真正會改分數的序列",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先分 PZ 與 TZ，再找真正會改分數的序列／分數代表可能性，不是病理答案",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架（v2.1）",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "一、評分對應臨床顯著癌風險",
+      "destination": "技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "二、分區用「主導序列」不同（核心邏輯）",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "三、T2WI 分數判讀重點（TZ 主導）",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "四、DWI/ADC 分數判讀重點（PZ 主導，全區共用標準）",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "五、DCE 判讀（二元開關）",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "六、v2.1 技術更新",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "七、陷阱與不評項",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "八、包膜外擴張（EPE）徵象",
+      "destination": "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "T2 2、DWI 2/3 及 marked 定義需核官方完整文字；lentiform 良性／lenticular 可疑互相混用。Hemorrhage exclusion 的定義不能縮成 T1高且ADC不受限，切片後 ≥6 週也需按檢查目的而非固定等待。EPE 線索與精囊侵犯的分期層次不同；「任何一個包膜徵象就5」過廣。原文「PI-RADS不評」段落實際是勿漏前部尖部，不能當排除部位。DCE「唯一作用」、csPCa 定義及 PSA density 切片門檻均沿原版本，未新增最新指引查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 7,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先分 PZ 與 TZ，再找真正會改分數的序列／分數代表可能性，不是病理答案",
+      "分數代表可能性，不是病理答案；先記三條修飾路徑；TZ T2：把包膜、訊號和形狀一起看；DWI/ADC：先看兩個訊號是否都明顯；技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧",
+      "技術與陷阱放到同一張閱片流程；待核對：原稿數個簡化可能改變判分；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

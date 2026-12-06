@@ -1,0 +1,78 @@
+{
+  "id": "contrast-adverse-reactions",
+  "source_sha256": "3c87cbb63151233ce0511d0dfe9aff7f6410cc7e8f3fc737b0c6f5c12679b4bd",
+  "draft": "vault/concept-rewrites/contrast-adverse-reactions.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先用兩條軸線定位反應，再決定嚴重度",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先用兩條軸線定位反應，再決定嚴重度／第一步：辨認類過敏與生理性表現",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "技術要點",
+      "destination": "第一步：辨認類過敏與生理性表現；第二步：同樣的症狀，嚴重度取決於伴隨狀態；第三步：風險詢問與數字，必須保留比較對象；第四步：原稿處置重點是嚴重度與藥物途徑不能交換；第五步：遲發皮疹另用時間與免疫機轉理解；第六步：預防與甲狀腺安全是另一段決策；待核對：原稿跨版本與醫師已核定的答案",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "第五步：遲發皮疹另用時間與免疫機轉理解；第六步：預防與甲狀腺安全是另一段決策；待核對：原稿跨版本與醫師已核定的答案",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿混合台灣 2017／2020／2023、ACR 2026 及 ESUR／ACR-AAAAI 2025；皮膚測試用途、海鮮過敏的特殊風險、換「類別」或換同類藥物、甲亢適用條件及反應率，需逐項對照版本。本輪沒有重新讀取這些來源。[^1][^2][^3][^6]\n\nIV epinephrine 濃度缺完整給藥條件，不構成處方；前 20 分鐘致命反應集中也不代表所有人 20 分鐘後無風險。原題 2022-425 已有台灣手冊醫師覆核 **A**，並注明題幹與選項不符，本輪完整保留，未以其他版本覆蓋。[^1][^4][^6]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 6,
+  "image_count": 1,
+  "footnote_count": 6,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [
+    "2017 中華民國放射線醫學會對比劑手册.pdf",
+    "2023 中華民國放射線醫學會對比劑手冊.pdf",
+    "2025 ESUR Hypersensitivity reactions to contrast media - Part 1.pdf",
+    "2025 ESUR Hypersensitivity reactions to contrast media - Part 2.pdf",
+    "2026 ACR Manual on Contrast Media.pdf",
+    "contrast-media-safety",
+    "iodinated-contrast-media"
+  ],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先用兩條軸線定位反應，再決定嚴重度／第一步：辨認類過敏與生理性表現",
+      "第一步：辨認類過敏與生理性表現；第二步：同樣的症狀，嚴重度取決於伴隨狀態；第三步：風險詢問與數字，必須保留比較對象；第四步：原稿處置重點是嚴重度與藥物途徑不能交換；第五步：遲發皮疹另用時間與免疫機轉理解；第六步：預防與甲狀腺安全是另一段決策；待核對：原稿跨版本與醫師已核定的答案",
+      "第五步：遲發皮疹另用時間與免疫機轉理解；第六步：預防與甲狀腺安全是另一段決策；待核對：原稿跨版本與醫師已核定的答案"
+    ],
+    "clinical_approval": false
+  }
+}

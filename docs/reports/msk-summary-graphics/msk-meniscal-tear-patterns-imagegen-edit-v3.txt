@@ -1,0 +1,1 @@
+Make one very small text correction to supplied infographic. At BOTTOM FOOTER ONLY, replace erroneous text 不藏圖・看懂膝關節 with exactly: 示意圖・待醫師覆核 . This is the only change. Preserve every pixel of other content as closely as possible. Keep fully opaque white background. Do not alter the title, four panels, illustrations or any other text.

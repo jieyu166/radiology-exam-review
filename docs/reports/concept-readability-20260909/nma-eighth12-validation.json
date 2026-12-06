@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "congenital-aural-atresia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3172,
+      "draft_characters": 3550,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "coracoid-process-bone-tumors",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2557,
+      "draft_characters": 3286,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "coracoid-process",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2957,
+      "draft_characters": 2850,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "corpus-callosum-agenesis-signs",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3488,
+      "draft_characters": 3495,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "corpus-callosum-dysgenesis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5009,
+      "draft_characters": 4592,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "covid-19-brain-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2500,
+      "draft_characters": 2461,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cpa-masses",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 6481,
+      "draft_characters": 6003,
+      "footnote_definitions": 5
+    },
+    {
+      "id": "cppd-chondrocalcinosis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3769,
+      "draft_characters": 3299,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "cranial-nerve-muscle-atrophy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3184,
+      "draft_characters": 3030,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "craniopharyngioma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2562,
+      "draft_characters": 2815,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "craniosynostosis-suture-fusion",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3670,
+      "draft_characters": 3159,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "cri-du-chat-syndrome",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3850,
+      "draft_characters": 3782,
+      "footnote_definitions": 3
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

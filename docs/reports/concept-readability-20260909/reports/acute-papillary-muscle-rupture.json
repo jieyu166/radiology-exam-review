@@ -1,0 +1,46 @@
+{
+  "id": "acute-papillary-muscle-rupture",
+  "source_sha256": "8c00fc9060117aaf992134257239b4e9ae5753c11ce8ba490b1c0e0902a6fbfb",
+  "draft": "vault/concept-rewrites/acute-papillary-muscle-rupture.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "acute-papillary-muscle-rupture",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、二、四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "急性 MR 與心腔來不及擴大的重複敘述整併為機轉；胸片、echo、CTA/MR 以模態分工表呈現。"
+  ],
+  "uncertainties": [
+    "原稿稱後內側乳突肌「僅單一 RCA／PDA 供血」；需核對冠狀動脈優勢型與 PDA 起源條件，不能將 RCA 與 PDA 直接視為所有人的相同供血來源。",
+    "原稿將不對稱右上肺葉水腫稱為「特異徵象」，並在導讀寫「慢性 MR 才有左心房／左心室擴大」；其特異性與既有慢性心臟病的例外需核對，不能用水腫分布或心影大小單獨確診。",
+    "MI 後 2–7 天、0.5–5% 發生率及 TTE／TEE 敏感度均保留原數字；時間、族群與檢查條件尚未本輪重新核實。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

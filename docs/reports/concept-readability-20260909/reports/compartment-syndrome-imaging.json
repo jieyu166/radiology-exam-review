@@ -1,0 +1,35 @@
+{
+  "id": "compartment-syndrome-imaging",
+  "source_sha256": "6be843ab1b3d09ad9affea2a17e266df003dbdafd72c2a0a11de1e5e45cb4551",
+  "draft": "vault/concept-rewrites/compartment-syndrome-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "壓差、fasciotomy與延遲處置重複集中"
+  ],
+  "uncertainties": [
+    "ΔP與絕對壓力判準需並列適用範圍",
+    "3–4天及6–8小時不能作單一處置界線",
+    "所有發生率及石膏85%降壓族群需核實"
+  ],
+  "coverage_notes": [
+    "全部壓力值與CECS時間 → 第一節",
+    "全部人口比例、誘因、症狀與6–8小時 → 第二節",
+    "MRI/stipple/CECS比例30分鐘/前腔室全部解剖 → 第三節",
+    "全部DDx與肌肉疝 → 第四節",
+    "切開層次及所有併發症治療 → 第五節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

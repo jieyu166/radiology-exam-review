@@ -1,0 +1,43 @@
+{
+  "id": "scct-coronary-segmentation",
+  "source_sha256": "ffaa2ce06b5356a2d79c1d9dfbcb67d1dcac4db83e11ed8787a3ef076c780f46",
+  "draft": "vault/concept-rewrites/scct-coronary-segmentation.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "scct-coronary-segmentation",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "16／17／18與模型修改"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "優勢型、RI與報告用語"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原18節由15節直接多三支的簡化與LCx合併等修改需完整模型逐節對照；本稿未補未列的1–15。",
+    "原LM≥50%稱severe可能混淆重要病灶門檻與一般狹窄程度命名；需核對SCCT／CAD-RADS等原語境，不自行新增新版規則。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

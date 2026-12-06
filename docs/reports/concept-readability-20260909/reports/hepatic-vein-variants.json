@@ -1,0 +1,95 @@
+{
+  "id": "hepatic-vein-variants",
+  "source_sha256": "35874fcd3441e2af6b5a353220294aa7e93b95e593c31750a09a4046659b695b",
+  "draft": "vault/concept-rewrites/hepatic-vein-variants.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先問剩下的肝臟由哪條靜脈回流",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先問剩下的肝臟由哪條靜脈回流／正常主幹與副靜脈如何辨認",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀骨架",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "正常解剖（判讀基準）",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Couinaud 分段與血管關係（核心判讀邏輯）",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "常見變異（須辨識，非病灶）",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床判讀意義",
+      "destination": "不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "與肝門/門脈變異區分",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "判讀陷阱",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Segment 5 靜脈引流（2018-152）",
+      "destination": "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "RIHV 的 48%、37%、15–20% 與 11% 分母不同；small RHV 三組比例也需核原表。原書籍來源尚未逐字驗證「small RIHV 必有 RHV」；LHV 分區與 segment 5 不流 LHV 也不宜無條件套用。重建的 5 mm／3 mm 是原資料中的實務條件，尚未重新確認其適用術式與版本。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 8,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先問剩下的肝臟由哪條靜脈回流／正常主幹與副靜脈如何辨認",
+      "正常主幹與副靜脈如何辨認；主幹較小時，追蹤補償路徑；為什麼移植與切除需要量直徑；不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧",
+      "不要把正常回流誤認成疾病；待核對：比例、絕對敘述與手術門檻；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

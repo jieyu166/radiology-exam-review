@@ -1,0 +1,47 @@
+{
+  "id": "left-ventricular-aneurysm-vs-pseudoaneurysm",
+  "source_sha256": "2538cdf4a0958d86f14b846fa2aa1cc145408f1660971b88af3f564cf1ae5093",
+  "draft": "vault/concept-rewrites/left-ventricular-aneurysm-vs-pseudoaneurysm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "left-ventricular-aneurysm-vs-pseudoaneurysm",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "壁構成與病程"
+    },
+    {
+      "original_section": "影像判讀重點",
+      "draft_destination": "位置、頸部、壁與各模態"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "量測限制、時間與待核對區"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原稿破裂30–45%、死亡19–32%、STEMI<5%與鄰近壁厚<30%的分母／測量定義未重查；mitral surgery為第二常見成因之排序亦待核對。",
+    "原稿另列考題判讀：50–69%中度冠狀動脈狹窄不必然限流，CCTA為解剖而非功能；LV thrombus較重視early／LGE或echo而非native T1。原兩來源未逐項查核這些延伸主張，原題目保留。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

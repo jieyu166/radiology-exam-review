@@ -1,0 +1,13 @@
+{
+  "completed": 40,
+  "distinct_concepts": 40,
+  "overlap_with_previous_batch20": 0,
+  "image_decode_sha_and_opaque_background_passed": 40,
+  "unchanged_source_hash_passed": 40,
+  "brief_links_resolved": 120,
+  "asset_local_version_readback_passed": 40,
+  "review_index_rows": 40,
+  "errors": 0,
+  "physician_approval": false,
+  "published": false
+}

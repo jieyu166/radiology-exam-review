@@ -1,0 +1,23 @@
+{
+  "id": "right-gastric-artery-origin",
+  "source_sha256": "9a53c3a97a9cf72b8301b7d19ef5988fcbe6523326e051249f6e941f62420b6d",
+  "draft": "vault/concept-rewrites/right-gastric-artery-origin.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原來源警示"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文過度概括、分母／物件及治療條件待核已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 常見來源是固有肝動脈，不代表固定不變",
+    "2. 沿胃小彎追到LGA吻合",
+    "3. 介入前先辨認非肝分支",
+    "覆核範圍"
+  ]
+}

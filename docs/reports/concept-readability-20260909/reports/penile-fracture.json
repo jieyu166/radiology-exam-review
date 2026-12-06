@@ -1,0 +1,70 @@
+{
+  "id": "penile-fracture",
+  "source_sha256": "6f10c10deb556f1aeaa61c53937cbe5f24de38370421efbd085dd7e262752b48",
+  "draft": "vault/concept-rewrites/penile-fracture.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先定位破裂的海綿體，再找白膜缺口",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先定位破裂的海綿體，再找白膜缺口／從病史理解白膜損傷",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "從病史理解白膜損傷；MRI 沿低訊號纖維環追蹤；待核對：影像用途與處置條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "MRI 沿低訊號纖維環追蹤；待核對：影像用途與處置條件；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿早期手術修補、延遲增加勃起功能障礙與變形風險的敘述，沿用 2000 文獻與考題摘要，未於本次更新。MRI、US 與尿道攝影的選擇及「白膜下」血腫用語需核原圖與個案條件，不能讓影像安排概述替代急症臨床判斷。原定義不涉及 spongiosum，不代表不能同時有尿道／尿道海綿體損傷。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 1,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先定位破裂的海綿體，再找白膜缺口／從病史理解白膜損傷",
+      "從病史理解白膜損傷；MRI 沿低訊號纖維環追蹤；待核對：影像用途與處置條件；回顧",
+      "MRI 沿低訊號纖維環追蹤；待核對：影像用途與處置條件；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

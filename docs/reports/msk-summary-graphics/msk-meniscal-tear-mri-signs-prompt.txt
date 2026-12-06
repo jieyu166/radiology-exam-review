@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 桶柄狀半月板撕裂｜Double PCL sign
+Layout: Left top-down schematic of a single C-shaped meniscus: inner longitudinal strip displaced centrally toward notch while both horn ends remain connected, peripheral crescent remains. Right large simplified sagittal notch schematic: label anterior LEFT, posterior RIGHT. Navy curved PCL from high central femoral origin curves DOWN-RIGHT to posterior tibial insertion. A smaller teal curved meniscus fragment lies PARALLEL, ANTERIOR and INFERIOR to PCL (LEFT and BELOW), separate from tibial insertion. Label PCL and 移位半月板 only; no duplicate actual ligament. Clearly educational schematic not fake MRI. Four numbered exact captions.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 縱向撕裂的半月板碎片可移入髁間窩。
+2. Double PCL：碎片位於 PCL 前下方，形成另一條低訊號帶。
+3. 追查原半月板缺損，並用多平面確認移位碎片。
+4. 此徵象不能保證 ACL 完整；仍須直接評估 ACL。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

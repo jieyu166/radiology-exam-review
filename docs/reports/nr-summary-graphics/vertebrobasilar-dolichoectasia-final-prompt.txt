@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Vertebrobasilar dolichoectasia
+Print ONLY these facts verbatim:
+- 椎基底動脈擴張、延長與迂曲。
+- 可伴附壁血栓。
+- 可無症狀。
+- 可有腦幹或顱神經壓迫。
+- 亦可有後循環 TIA 或缺血性中風。
+Composition: Main simplified vertebrobasilar Y-shaped vessel: two vertebral limbs unite into ONE enlarged elongated tortuous basilar trunk anterior to a subtle brainstem outline. No invented circle-of-Willis branches. Separate vessel cross-section small crescent mural thrombus. Avoid infarct anatomic localization, no false artery arrows. Five exact facts, no percentages.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

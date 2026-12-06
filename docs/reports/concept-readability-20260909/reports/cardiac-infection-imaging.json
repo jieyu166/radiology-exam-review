@@ -1,0 +1,41 @@
+{
+  "id": "cardiac-infection-imaging",
+  "source_sha256": "6723ac6877a9d22cc5d522a3fe4339ea1a226f1007968200661eefb2167c1e78",
+  "draft": "vault/concept-rewrites/cardiac-infection-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-infection-imaging",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "定位與三類感染"
+    },
+    {
+      "original_section": "判讀骨架",
+      "draft_destination": "心內膜炎／心肌炎／心包炎"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "把原模態表改為三種感染各自先說問題再說優勢。"
+  ],
+  "uncertainties": [
+    "原稿把心內膜炎部分情境標為「CT首選」，未納入超音波等完整診斷流程，需核對原表的比較範圍，不能擴充成所有疑似心內膜炎一律先CT。",
+    "原「mycotic aneurysm」中文作黴菌性動脈瘤，術語適用範圍需核對；本文保留英文避免把詞義直接等同特定病原。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

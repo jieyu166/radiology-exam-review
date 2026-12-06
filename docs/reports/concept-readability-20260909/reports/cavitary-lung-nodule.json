@@ -1,0 +1,73 @@
+{
+  "id": "cavitary-lung-nodule",
+  "source_sha256": "01fda5d751b32f10f4c2ce9d391a82b0208029c4b27e98599ad6ef6bde1312f3",
+  "draft": "vault/concept-rewrites/cavitary-lung-nodule.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cavitary-lung-nodule",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "判讀框架",
+      "draft_destination": "第一步"
+    },
+    {
+      "original_section": "DDx（CAVITY 口訣）與影像特徵",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "C — Cancer（癌）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "A — Autoimmune（自體免疫）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "V — Vascular（血管）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "I — Infection（感染,最常見）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "T — Trauma（外傷）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "Y — Youth／congenital（先天）",
+      "draft_destination": "第二步"
+    },
+    {
+      "original_section": "鑑別關鍵速記",
+      "draft_destination": "第一至二步與回顧"
+    },
+    {
+      "original_section": "空洞＋氣液平面（air-fluid level）之鑑別（2019交換）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留所有CAVITY病因與數字，速記表的重複組合改放回顧。"
+  ],
+  "uncertainties": [
+    "原把兩組壁厚標準均歸Woodring，研究歸屬、胸片／CT方法及97%／100%需核對；不能將>4 mm定義當所有cavity必要條件。",
+    "原GPA25%與另一概念半數不同，膿瘍不規則壁卻90%平滑及air crescent／Monod用詞，也需按來源與分母核對；無強化非保證良性。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

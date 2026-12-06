@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Ureteral endometriosis：纖維化與阻塞
+Layout: Two panels: left simple kidney draining downward through one ureter with dilated upstream segment above a constricting fibrotic nodule; right enlarged ureter cross-section shows external fibrotic tissue and a separate small wall-involvement concept, labels管周／管壁 only. Dark blue tissue swatch indicates T2 low, tiny red hemorrhagic foci marked部分 only. No actual MRI or invented patient.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 輸尿管周圍或管壁可受侵犯，造成纖維化狹窄。
+2. 病灶常呈 T2 低訊號，部分可見 T1 高訊號出血灶。
+3. 狹窄上游可出現輸尿管擴張與腎積水。
+4. MR urography 可協助描繪狹窄位置及上游擴張。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

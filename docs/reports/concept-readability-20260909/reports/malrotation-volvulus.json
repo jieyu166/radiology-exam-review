@@ -1,0 +1,69 @@
+{
+  "id": "malrotation-volvulus",
+  "source_sha256": "4a72437cfa189f3b13b885b2786c288062fc4a3c245dc2c560e81f5628b701fe",
+  "draft": "vault/concept-rewrites/malrotation-volvulus.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先分清 malrotation 與正在發生的 volvulus",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一步旋轉機轉／第二步急性情境／第四步遠端阻塞比例",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二步 UGI／第三步 US／第四步十二指腸阻塞 DDx",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "急性與偶然發現分流／Ladd procedure／過度概括待核對",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿說「**僅 volvulus／症狀者需緊急**」及「無症狀 malrotation 不需緊急手術」。兩句重點是偶然解剖異常與疑似急性扭轉不同，但「症狀」過於廣泛，需按急性表現與病情分流，不能把所有症狀都當成已證實扭轉。[^1]\n- 原稿正常 DJ 固定寫 **L1**；位置、投影與年齡的適用條件未完整說明，需回完整影像準則核對。[^2]\n- **SMA／SMV 反位與 whirlpool**原稿有混寫；本篇分開描述，不宣稱單獨反位即可確診 volvulus。[^1][^2]\n- 原稿將 **atresia／stenosis 都配上遠端無氣**，需保留完全與部分阻塞的差別。[^1]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 1,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一步旋轉機轉／第二步急性情境／第四步遠端阻塞比例",
+      "第二步 UGI／第三步 US／第四步十二指腸阻塞 DDx",
+      "急性與偶然發現分流／Ladd procedure／過度概括待核對"
+    ],
+    "clinical_approval": false
+  }
+}

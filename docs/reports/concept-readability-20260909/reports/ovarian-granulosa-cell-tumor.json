@@ -1,0 +1,24 @@
+{
+  "id": "ovarian-granulosa-cell-tumor",
+  "source_sha256": "58c850f19d5f2bc1e04f1cc5f253fb4072e006d0ddd65da132e822573443baf5",
+  "draft": "vault/concept-rewrites/ovarian-granulosa-cell-tumor.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "各篇原文絕對句、分母與來源範圍已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 70%與3–5%回答不同問題",
+    "2. 為什麼看卵巢時還要看內膜？",
+    "3. 同一腫塊，依模態回答不同問題",
+    "4. 側別、併發症與病理作為第二層線索",
+    "覆核範圍"
+  ]
+}

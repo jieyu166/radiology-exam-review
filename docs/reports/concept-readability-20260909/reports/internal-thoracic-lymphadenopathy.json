@@ -1,0 +1,25 @@
+{
+  "id": "internal-thoracic-lymphadenopathy",
+  "source_sha256": "75c442837f6699c28853a41134cd9c9c97797c14af3974c6352d56577d984f13",
+  "draft": "vault/concept-rewrites/internal-thoracic-lymphadenopathy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [
+    "NCI Breast PDQ Tables3-4 AJCC8; accessed20260909"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 看腋下之外的內乳鏈",
+    "2. 風險背景讓可疑結節更值得注意",
+    "3. 取樣與分期是下一步，不能只靠大小完成",
+    "本輪補充來源與範圍"
+  ]
+}

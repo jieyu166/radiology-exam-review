@@ -1,0 +1,43 @@
+{
+  "id": "pulmonary-ossification",
+  "source_sha256": "cddc4f62cb9b633ae9052e5bb9ef15ca1f9d8221463aba1da3e0827547dd904a",
+  "draft": "vault/concept-rewrites/pulmonary-ossification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-ossification",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "成熟骨、兩型及背景"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "bone window／MIP、分布與DDx"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "原流病、慢病程與潛在原因"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原NDPO不含marrow／DDPO含marrow的二分需考量型態重疊，未本輪回讀病理來源。",
+    "原血鈣磷正常故「無需生化評估」不宜作無條件決策；MPC一定高血鈣與subpleural sparing也需核對。9%IPF等數據仍為原研究範圍。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

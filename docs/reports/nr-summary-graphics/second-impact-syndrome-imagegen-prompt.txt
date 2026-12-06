@@ -1,0 +1,11 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: Second-impact syndrome
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 情境：首次頭部外傷症狀尚未緩解，再次受到頭部外傷。
+- 報告影像：充血性腦腫脹、腦疝與疝後缺血。
+- 線索：薄SDH可伴不成比例的嚴重中線偏移／腫塊效應。
+- 後果：可有災難性腦腫脹、永久失能或死亡。
+
+- 限制：此症候群定義及機轉仍有爭議，須結合外傷病史。
+Layout guidance: 首次外傷未恢復→再次外傷→不成比例腦腫脹三格。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

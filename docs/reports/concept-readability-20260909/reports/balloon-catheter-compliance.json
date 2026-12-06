@@ -1,0 +1,19 @@
+{
+  "id": "balloon-catheter-compliance",
+  "source_sha256": "44b9c0f0fee0f05a217c3c787a07a07ae2fc3cf3f8edf81b288514fc5d550382",
+  "draft": "vault/concept-rewrites/balloon-catheter-compliance.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、腳註、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原稿歷史處置、來源推論與絕對描述另列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全篇教學式重寫，獨特原文主張保留並分清條件"
+  ]
+}

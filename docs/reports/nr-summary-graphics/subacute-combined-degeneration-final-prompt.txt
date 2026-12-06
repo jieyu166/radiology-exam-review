@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Subacute combined degeneration
+Print ONLY these facts verbatim:
+- 後索對稱雙側 T2 高訊號。
+- 軸位可見 inverted V sign。
+- 可延伸至外側柱，形成 combined involvement。
+- 通常無或僅輕微強化。
+- N2O 使 B12 失活；銅缺乏可有近似影像。
+Composition: Main small axial spinal cord schematic with central gray butterfly and paired dorsal column T2 bright signal forming inverted V pattern posteriorly, correctly restricted to dorsal WHITE matter, not gray horns. Label 後索 with arrow touching white matter behind posterior horns. Add a separate tiny schematic extending to lateral white columns. No additional labeled modalities, no anatomy elsewhere. Five exact cards.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

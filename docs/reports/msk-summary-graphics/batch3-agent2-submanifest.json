@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "meniscal-tear-patterns",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-meniscal-tear-patterns.md",
+    "image": "vault/summary-graphics/images/msk-meniscal-tear-patterns-v3.png"
+  },
+  {
+    "slug": "nerve-entrapment-syndromes",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-nerve-entrapment-syndromes.md",
+    "image": "vault/summary-graphics/images/msk-nerve-entrapment-syndromes-v1.png"
+  },
+  {
+    "slug": "pediatric-athlete-upper-extremity-injury",
+    "status": "generated",
+    "reason": "精簡主題來源核對及圖面 QA；仍待醫師覆核",
+    "brief": "vault/summary-graphics/briefs/msk-pediatric-athlete-upper-extremity-injury.md",
+    "image": "vault/summary-graphics/images/msk-pediatric-athlete-upper-extremity-injury-v1.png"
+  }
+]

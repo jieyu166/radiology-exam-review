@@ -1,0 +1,26 @@
+{
+  "id": "renal-angiomyolipoma",
+  "source_sha256": "3ef05d6f0e910467d24e756ffb9fa77a4d65af5d11a180d2ebc194b132a5554f",
+  "draft": "vault/concept-rewrites/renal-angiomyolipoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原裁決／疑義"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原數字分母、量測物件、傳統介入門檻與絕對句已標示"
+  ],
+  "new_sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/31171501/"
+  ],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 腎實質缺損與血管走向要合看",
+    "2. 脂肪判讀：區分整體掉訊號與交界黑線",
+    "3. 少脂類型與分類數字保持條件",
+    "4. 出血與TSC的數字不要混成固定規則",
+    "本輪來源與覆核範圍"
+  ]
+}

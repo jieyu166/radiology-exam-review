@@ -1,0 +1,64 @@
+{
+  "id": "spinal-meningocele",
+  "source_sha256": "a7fdc9521d2fc460030250ee0f9ec94864aedf80a5cd23032a1cf60cbbfb83dd",
+  "draft": "vault/concept-rewrites/spinal-meningocele.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "CSF 囊袋裡，究竟有沒有神經板？",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "CSF 囊袋裡，究竟有沒有神經板？／待核對：原稿對神經成分的兩種措辭",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "待核對：原稿對神經成分的兩種措辭；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿開頭「**一旦含神經組織就稱 myelomeningocele／myelocele**」及 MRI 段「神經根貼壁即非單純」過於概括；同來源又記偶有 filum／神經根疝入缺損，Radiopaedia 腳註另寫 ±部分脊髓。需核對嚴格定義及 placode、神經根、中央管的差別，不用一條絕對句把所有亞型混合。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "CSF 囊袋裡，究竟有沒有神經板？／待核對：原稿對神經成分的兩種措辭",
+      "待核對：原稿對神經成分的兩種措辭；回顧",
+      "CSF 囊袋裡，究竟有沒有神經板？；待核對：原稿對神經成分的兩種措辭；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

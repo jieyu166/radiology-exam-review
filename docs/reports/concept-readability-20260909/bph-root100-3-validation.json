@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root100-3",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "digital-radiography-detectors",
+      "status": "needs-physician-review",
+      "checks_passed": true,
+      "source_sha256": "5de4b951febed2756fe3761bab2af4ee8ed61fd8e3562e8d561c022a1e736c5b",
+      "draft_bytes": 3848,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "diverticulitis-vs-colon-cancer",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8f8b9b4dbeefe7d21c6e353265320b8215bdfec8f63295f16f8583248164c5d8",
+      "draft_bytes": 5341,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "doppler-optimization",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "65e064020b0c017a95629b2a84a10164d0b6615dd62029e9d6222fdfa2c4bee5",
+      "draft_bytes": 4767,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 4
+    },
+    {
+      "id": "doppler-ultrasound-physics",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "78eb7d681040a4e471dfa678264bbf4e1300df722ff9737980aef5ec2fbdbbf5",
+      "draft_bytes": 4793,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "double-contrast-barium-study",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "831af8a5e763d61bb2581030fe7e1f9e640d0e27adccb9827648276c2e4062bc",
+      "draft_bytes": 4716,
+      "questions": 2,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "duplex-collecting-system",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ff8f62663c27bf576671222d9a4f96c5b408d7a4cb288ff4f62bef9eb413271e",
+      "draft_bytes": 5578,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "dysmyelinating-u-fiber",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "cc39252ecf5d739983086dcdd08c0b6018a98d95ade75ba9507fdaac596126e8",
+      "draft_bytes": 3464,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "ectopic-pregnancy",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "78d8e93afade7117a1ce192e518434a5ce36e407ea2af529649b849e86cac118",
+      "draft_bytes": 7631,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "ectopic-ureter",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "8a5174978ccd85cb8ecbb1eaecf648123c2a8b7b0ff94aadd8c3713a7475e756",
+      "draft_bytes": 7627,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 6
+    },
+    {
+      "id": "embolic-materials",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "e4d712b2723c0c7f69cd1d8254a72e30af04b59f2ccb50c192760a83ac199486",
+      "draft_bytes": 3684,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "endometrial-cancer-mri",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "4d9fc89db80fc73979d822ff8c1b70fa9d2b19b0b7b890283df7d404c1d6ae8b",
+      "draft_bytes": 7518,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 5
+    },
+    {
+      "id": "endometrioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "2cb759ce3aec943835b53827a4c3dcdd819d1b7af45f47d001113b2a13a94436",
+      "draft_bytes": 7418,
+      "questions": 5,
+      "images": 1,
+      "footnotes": 4
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

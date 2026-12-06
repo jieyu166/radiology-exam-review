@@ -1,0 +1,160 @@
+{
+  "scope": "CH/CV tenth12 pedagogical rewrites",
+  "drafts": 12,
+  "errors": [],
+  "inherited_missing_links": [
+    [
+      "hypertrophic-cardiomyopathy",
+      "HCM"
+    ]
+  ],
+  "inherited_dangling_footnotes": [],
+  "medical_review": "pending physician review; structural validation is not clinical approval",
+  "new_sources": 0,
+  "rows": [
+    {
+      "id": "hypersensitivity-pneumonitis",
+      "source_sha256": "03e5fe2e387e07be5ba5d23100ea5af1bd6b593ae30b86a27cfe1ae591ecbf0f",
+      "draft_sha256": "10221cc86ab9f5986f13703ea3e990937f1785649487fb7e6224b600df9d0b7d",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "hypertrophic-cardiomyopathy",
+      "source_sha256": "45a12c0e9c93ce35cb88c26c1e985f7678208407d492e9966c54bcba48a7eaa5",
+      "draft_sha256": "4176e1c8187391726c9c438684f42156785e195cfade0be2e1b987d47d332e0e",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "idiopathic-interstitial-pneumonia",
+      "source_sha256": "dde2f0815d48bcaed36dbff5a2ffe124a5c380be91e2b9ce144175d4bdbeed73",
+      "draft_sha256": "eeb9cf50e66f45f05c51e01c36ced497b6a5d413fa5ad10494ac4ee1460ae8bd",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "igg4-related-disease",
+      "source_sha256": "d7d62f68bec3ac5c64ce6ec719e3c326d0cf46d5810e316f7da4c17db40e20dd",
+      "draft_sha256": "36f130ce76b2244abe34156f32b8af5f3224aba5c0ca78fcb1c81103c49b0ce1",
+      "status": "needs-source-verification",
+      "footnote_count": 10,
+      "question_count": 4,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "ild-distribution-patterns",
+      "source_sha256": "5efe2c193eb1dfd54ae0d5743ceb0f14003fa0f07b994f0a4b3ed65f1575c4a4",
+      "draft_sha256": "c1ae30ce96ae9556c02788d52a89502acbdad1508e2b161e5fe8a80602e12d82",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "immune-checkpoint-inhibitor-pneumonitis",
+      "source_sha256": "3f26ec41cbb0f939867021d462c006f4c77aa032031f40e8df06aa650d7076f1",
+      "draft_sha256": "d5325288ce528e6a789b406bbd8755590c3b654e32e69e26f3ef1542ae6a7e58",
+      "status": "needs-source-verification",
+      "footnote_count": 1,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "incidental-thoracic-ct",
+      "source_sha256": "ae3c3dae8ee32e0a38128f9f1555c696a05489afcfa9b0e6911b4f2927564033",
+      "draft_sha256": "a1e1194c3a810221d71d0978ff79a5d4c918d878182d21163cd9ccd8e2ca984a",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "influenza-pneumonia-imaging",
+      "source_sha256": "f98bbb0d792ff784e64adac94a92d1109672f37c6d9b74fffc6962c8286e7822",
+      "draft_sha256": "0fad6f7b6e41bd9674aac59f75136004b29c0b4cd04d1745497351f716cf7873",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "innominate-artery-compression",
+      "source_sha256": "5b6238079d89fbe569d5e54d0f943e67a21c69c3872e7d32bf0ca947dee7112c",
+      "draft_sha256": "6eb29093137f9000af19866e24bf33dc02482d5fc4fb99421789327e2cbafa92",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "interlobular-septal-thickening",
+      "source_sha256": "f0fa65a4b7105039d302b1fa776713db11e78b129c20880e07f5f59589fc5bdb",
+      "draft_sha256": "2dadfa2e581e3bdc40eaf4ff90a4019b1492762fb65327956a1c61fbc099f92d",
+      "status": "needs-source-verification",
+      "footnote_count": 5,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "interstitial-lung-abnormalities",
+      "source_sha256": "e5e62ab34fa9e93c8f7cc3f82653515b8ecf5befc53a662bda1e844d72605ea3",
+      "draft_sha256": "17803b6c019a7b5a90057741651fa319c7f5fe2458237c1753b33187d80028b4",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "ipf-uip-pattern-criteria",
+      "source_sha256": "c03e26e4ef2fffcaed407af0f1ae933030d7afb8f7ef0b30a54fdf80c3c5d7fa",
+      "draft_sha256": "b26c9d1618d6547bd8f596201a9bae7cd6fc1eb459b1606b2d17c32615e6330f",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    }
+  ]
+}

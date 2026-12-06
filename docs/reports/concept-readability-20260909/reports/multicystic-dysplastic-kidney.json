@@ -1,0 +1,64 @@
+{
+  "id": "multicystic-dysplastic-kidney",
+  "source_sha256": "f34373f2a7ba152354df3cea46f9b565809cb255a4a9b60c95ed516433c9dc3a",
+  "draft": "vault/concept-rewrites/multicystic-dysplastic-kidney.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "看起來都是囊，先問彼此有沒有相通",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "第一層病因／第二層囊連通表／第四層對側",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第二層US-Doppler／第三層核醫輸尿管／第五層自然史",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "- 原稿將 **MAG3／DMSA「攝取或排泄」**放在同一句，需核對各示蹤劑的評估目標，避免讓讀者以為二者都有相同的排泄觀察方式。[^2]\n- 原腳註稱退化可「**消退為 renal agenesis**」；應核對是影像上不再看見腎的類似表現，還是病因命名，不能把後來退化等同先天未形成。[^1]\n- **每年 US、10 年約半數退化、60% 對側肥大、Wilms <0.1%** 均沿原稿保留，具體來源族群與追蹤方案需核對，不能由這份改寫制定人人相同的追蹤。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "第一層病因／第二層囊連通表／第四層對側",
+      "第二層US-Doppler／第三層核醫輸尿管／第五層自然史",
+      "第四層對側風險／第五層預後／追蹤與數值範圍待核對"
+    ],
+    "clinical_approval": false
+  }
+}

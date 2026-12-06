@@ -1,0 +1,9 @@
+Create one polished original medical teaching infographic, landscape 16:9, high resolution. White background, navy headings, restrained teal accents, readable large Traditional Chinese typography and exact English terms. Use meaningful simplified vector-like anatomy with anatomically correct attachment/location; no fake real MRI. One organized panel per supplied fact. No extra facts, no invented measurements, no empty tables, no unrequested differential comparison, no decorative unrelated organs. If supplied named DDx exist show only these. Title exactly: HIE：分布與嚴重度
+Exact fact text (retain every qualifier and symbol; do not show markdown bullets or citation markers):
+- 輕／部分缺氧：偏向watershed zones，含parasagittal皮質與皮質下白質。
+- 嚴重／全面缺氧：深灰質、perirolandic皮質、海馬與腦幹可受累。
+- White cerebellum sign：大腦低密度，使小腦／腦幹相對高密度。
+- 警訊：white cerebellum sign可見於嚴重HIE，通常與不良預後相關。
+Layout guidance: 三欄簡圖：分水嶺、深灰質、白小腦徵。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Footer exactly: 示意圖・教學摘要・醫師覆核前草稿
+Do not print source citations, URLs, or production instructions. Ensure anatomy label arrows terminate on the correct structure; avoid unnecessary tiny anatomy labels. All medical text must be clear and complete, with generous whitespace.

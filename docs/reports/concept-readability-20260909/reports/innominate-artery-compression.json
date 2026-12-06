@@ -1,0 +1,48 @@
+{
+  "id": "innominate-artery-compression",
+  "source_sha256": "5b6238079d89fbe569d5e54d0f943e67a21c69c3872e7d32bf0ca947dee7112c",
+  "draft": "vault/concept-rewrites/innominate-artery-compression.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "innominate-artery-compression",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀至第二步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第二至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第一步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留所有外壓DDx、ETT/正壓陷阱及兩種術式。"
+  ],
+  "uncertainties": [
+    "原>50–75%動態與>70%手術的量測方法、呼吸條件未明；正常路徑與起源偏左變異、正面無air trapping均需完整條件，單一壓痕不確診。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "abdominal-organ-vertebral-levels",
+  "source_sha256": "b5201bfb9b21c10b3e35f2505b17b41bf42b21af0d51afd65b23fa0638a30bc5",
+  "draft": "vault/concept-rewrites/abdominal-organ-vertebral-levels.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原題目與Dataview",
+    "原footnotes"
+  ],
+  "merged_repetitions": [
+    "重複Summary/臨床重點改為主體與速記"
+  ],
+  "uncertainties": [
+    "見文末原稿精確用語／考題措辭"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "原導讀與Summary重寫",
+    "所有獨特判讀與臨床細節移入循序主體",
+    "原引用摘要中的數字與變異保留",
+    "原題目及選項答案不動"
+  ]
+}

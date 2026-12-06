@@ -1,0 +1,129 @@
+{
+  "batch": "bph-root100-4",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "id": "endometriosis-extragenital-sites",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "aa75c5f54898f7c18b551aa09e5f3e81f1336b407e2891d3d257313472f2eea3",
+      "draft_bytes": 5325,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "endometriosis-malignant-transformation",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "ef2392616b0046b226b3717053cd5c4b8415798740a19aff7d073407049ca907",
+      "draft_bytes": 6816,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "enteric-nervous-system-plexuses",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "740789438345118980bcb6193dac668b64035416f849d556ba815e66b91074d8",
+      "draft_bytes": 4647,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 3
+    },
+    {
+      "id": "epiploic-appendagitis",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "0a24caed3653fab1e567ab487462312e3f33848d3d70a5a61c9d278875411ce9",
+      "draft_bytes": 3930,
+      "questions": 0,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-diverticula",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "95d09dca95033c7978eb681c824d2c139c54def2d7501fc541aad66dc8deb32e",
+      "draft_bytes": 5785,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-rings",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "456882ba3420bfbe79984d529e1258ced56de63ed26d160ee5d139a78072966a",
+      "draft_bytes": 4525,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 2
+    },
+    {
+      "id": "esophageal-stricture-etiology",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "11aabbf28153f7222edb96ada3df3223c5991412f8bc64f3ea547c2340996123",
+      "draft_bytes": 5453,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 3
+    },
+    {
+      "id": "extraadrenal-paraganglioma",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "95f75875e32d8c78a8ea5e1cfb52d8d9c16739ec2fbaf4b3be062619df448e31",
+      "draft_bytes": 7284,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 4
+    },
+    {
+      "id": "extratesticular-scrotal-mass-ddx",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3deb23c1b0c00ce81d8acdb37ccc7d57e5b7f4c78bcfeed585a1c14e9daa201c",
+      "draft_bytes": 5741,
+      "questions": 1,
+      "images": 1,
+      "footnotes": 2
+    },
+    {
+      "id": "falciform-ligament-artery",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "d4c66586f9925a4ed6bce868bb59b41fbf2ab068eae3c1f251ae64af30837ee6",
+      "draft_bytes": 7356,
+      "questions": 0,
+      "images": 0,
+      "footnotes": 7
+    },
+    {
+      "id": "fast-exam",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "7bea1faeb3c06bacaca85c2b131ffb7a0f7f4580ea51f543d55f3e2ff278b3d3",
+      "draft_bytes": 8737,
+      "questions": 1,
+      "images": 0,
+      "footnotes": 5
+    },
+    {
+      "id": "fatty-liver",
+      "status": "needs-source-verification",
+      "checks_passed": true,
+      "source_sha256": "3cdaecbc53d52828b9131121771e440821051227e0e6ec6376338d107000a1a7",
+      "draft_bytes": 9555,
+      "questions": 2,
+      "images": 1,
+      "footnotes": 5
+    }
+  ],
+  "clinical_approval": false,
+  "source_reverification": false
+}

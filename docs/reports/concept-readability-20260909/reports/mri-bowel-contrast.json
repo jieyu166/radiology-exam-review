@@ -1,0 +1,65 @@
+{
+  "id": "mri-bowel-contrast",
+  "source_sha256": "ef63c78ddcdea462f5ceeef30547b4fd4130faff325f4c3262d0125ccd6f3ff7",
+  "draft": "vault/concept-rewrites/mri-bowel-contrast.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先看哪個序列，再說口服劑亮或暗",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先看哪個序列，再說口服劑亮或暗／腔內對比與擴張決定腸壁能否判讀",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "腔內對比與擴張決定腸壁能否判讀；技術選擇仍有臨床條件；待核對：濃度、正常排除能力與來源牆；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "技術選擇仍有臨床條件；待核對：濃度、正常排除能力與來源牆；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原「MRI可靠排除早期微小結構異常」過度絕對，與擴張不足、細微黏膜限制需合讀。所有negative／稀barium與脂性劑的序列表現須濃度與序列條件；「腸鏡MRI」原用語宜辨MR enterography而非內視鏡。原Radiopaedia只有snippet／同意牆未實讀，不能將二分分類當全文查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 0,
+  "image_count": 0,
+  "footnote_count": 3,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先看哪個序列，再說口服劑亮或暗／腔內對比與擴張決定腸壁能否判讀",
+      "腔內對比與擴張決定腸壁能否判讀；技術選擇仍有臨床條件；待核對：濃度、正常排除能力與來源牆；回顧",
+      "技術選擇仍有臨床條件；待核對：濃度、正常排除能力與來源牆；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

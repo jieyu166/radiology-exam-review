@@ -1,0 +1,85 @@
+{
+  "id": "ct-urography",
+  "source_sha256": "a8b14da625f55eeb71cef8ecc0adca72efb181c6796b5c43677c7a21957397ab",
+  "draft": "vault/concept-rewrites/ct-urography.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "CTU 的價值，是把基準、增強與尿路輪廓連續比較",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "CTU 的價值，是把基準、增強與尿路輪廓連續比較／第一步：先認得自己用的是哪個協定",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "適應症與各期分工",
+      "destination": "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "輸尿管一般異常表現與基本概念（CTU for evaluation of the ureter）",
+      "destination": "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "Urothelial carcinoma（UTUC）判讀重點",
+      "destination": "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "鑑別診斷與陷阱",
+      "destination": "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原文「有真正未顯影才叫 CTU」與 dual-energy virtual nonenhanced 變化型需區分典型考題及協定定義。「UTUC 常見鈣化」、cystica 的數目比 UTUC 少，以及排泄期是否可單獨替代的結論需回查。PPV 不能外推不同盛行率族群；原 [^4]、[^5] 只讀摘要，[^3] 作者歸屬原已註「依文中對應」，仍待核對，未於本輪補成全文查證。[^2][^3][^4][^5]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 6,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "CTU 的價值，是把基準、增強與尿路輪廓連續比較／第一步：先認得自己用的是哪個協定",
+      "第一步：先認得自己用的是哪個協定；第二步：各期回答一個具體問題；第三步：看出 UTUC 的三種型態，再確認真增強；第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件",
+      "第四步：每個充盈缺損都要問是否是模仿者；第五步：把一般尿路問題與診斷信心寫清楚；待核對：協定與來源的限定條件"
+    ],
+    "clinical_approval": false
+  }
+}

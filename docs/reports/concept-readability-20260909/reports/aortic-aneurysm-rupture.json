@@ -1,0 +1,45 @@
+{
+  "id": "aortic-aneurysm-rupture",
+  "source_sha256": "acbca56a16979d67b82bf2edd6f1867ea1a07535aa7f4091cecc05f74eae7259",
+  "draft": "vault/concept-rewrites/aortic-aneurysm-rupture.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "aortic-aneurysm-rupture",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第二、三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "各步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "重複的crescent、draped與非血栓增厚考點整併，明確分出已破裂和不穩定所見。"
+  ],
+  "uncertainties": [
+    "原稿稱 crescent sign 是「最重要之單一即將破裂徵象」，本輪未核對其獨立預測能力與其他條件；不得把存在即等同必然即刻破裂。",
+    "Tangential calcium sign 在原 Summary 列出但來源摘要未解釋，保留名稱待核對；「鈣化局部中斷指出破裂位置」的絕對性亦需結合其他所見確認。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

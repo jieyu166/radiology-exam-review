@@ -1,0 +1,22 @@
+{
+  "id": "calcified-liver-metastases",
+  "source_sha256": "d3d144452dcb2c4e93e0eef2d713ef004b17baa68838c5d2aac64c6933d26e98",
+  "draft": "vault/concept-rewrites/calcified-liver-metastases.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片/腳註/題目/Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要/判讀整併"
+  ],
+  "uncertainties": [
+    "原引用範圍、绝對主張與數值矛盾已逐節保留標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "全部模態→第一節",
+    "完整原發清單與錯置分類→第二節",
+    "機轉及治療後鈣化→第二三節",
+    "原DDx所有比例→第四節"
+  ]
+}

@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: Cleidocranial dysplasia｜鎖骨顱骨發育不全
+Print these exact fact sentences with their qualifiers:
+鎖骨可發育不全或缺如
+顱縫閉合延遲，可見 Wormian bones
+牙齒：多生齒、恆齒萌出延遲或阻生
+骨盆骨化延遲，可見恥骨聯合增寬
+Composition: Four isolated closeups: shoulder girdle with one short hypoplastic clavicle and contralateral absent segment marked dashed; skull calvarium with persistent sutures and a few small sutural ossicles, not skull fracture; simple jaw with teeth plus embedded extra teeth; pubic symphysis closeup widened central unossified gap. No unrelated skeletal anomalies, no real scans.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

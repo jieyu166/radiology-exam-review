@@ -1,0 +1,103 @@
+{
+  "checked": 12,
+  "errors": [],
+  "checks": [
+    {
+      "id": "2-hydroxyglutarate-idh-mutant-glioma",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3771,
+      "draft_characters": 4496,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "ac-joint-injury",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 1303,
+      "draft_characters": 2018,
+      "footnote_definitions": 1
+    },
+    {
+      "id": "accessory-ossicles-foot",
+      "source_hash_unchanged": true,
+      "status": "needs-physician-review",
+      "original_characters": 3959,
+      "draft_characters": 4017,
+      "footnote_definitions": 4
+    },
+    {
+      "id": "achondroplasia",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5257,
+      "draft_characters": 5746,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "acl-reconstruction-tunnel-mri",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2946,
+      "draft_characters": 3414,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "acro-osteolysis",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 2457,
+      "draft_characters": 2785,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "acute-stroke-management",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 10103,
+      "draft_characters": 9471,
+      "footnote_definitions": 8
+    },
+    {
+      "id": "adc-msk-imaging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3286,
+      "draft_characters": 3541,
+      "footnote_definitions": 2
+    },
+    {
+      "id": "adrenoleukodystrophy",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5722,
+      "draft_characters": 6686,
+      "footnote_definitions": 11
+    },
+    {
+      "id": "aicardi-syndrome",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 5664,
+      "draft_characters": 6089,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "ajcc-8th-head-neck-n-staging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 4010,
+      "draft_characters": 4810,
+      "footnote_definitions": 3
+    },
+    {
+      "id": "als-imaging",
+      "source_hash_unchanged": true,
+      "status": "needs-source-verification",
+      "original_characters": 3124,
+      "draft_characters": 3609,
+      "footnote_definitions": 2
+    }
+  ],
+  "clinical_verification": "Original-source teaching rewrite; no new clinical claims or fresh external verification. Physician review pending."
+}

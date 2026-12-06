@@ -1,0 +1,23 @@
+{
+  "id": "intracranial-high-t1",
+  "source_sha256": "616b50f36a4bbb238ee6a261d3958b1fffc0e220369a8b600b7926d83d8b4486",
+  "draft": "vault/concept-rewrites/intracranial-high-t1.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、原題、全部腳註、Dataview"
+  ],
+  "merged_repetitions": [
+    "摘要與判讀重複整併至主文"
+  ],
+  "uncertainties": [
+    "原絕對句、來源範圍及內部矛盾逐節標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 原稿的五組成分",
+    "2. 同樣 T1 亮，分布能幫忙縮小範圍",
+    "3. Dermoid 與 epidermoid：名稱相近，典型訊號不同",
+    "覆核範圍"
+  ]
+}

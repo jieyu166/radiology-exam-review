@@ -1,0 +1,44 @@
+{
+  "id": "ntm",
+  "source_sha256": "dc6af90c8b606f52ad75752dfc67f0738346611a3b7fb2475c8421848d7e7723",
+  "draft": "vault/concept-rewrites/ntm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "ntm",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "菌種、宿主及兩型態"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "非典型與TB比較"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "診斷證據、病程與治療限制"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原Lady Windermere＝抑咳導致感染為舊推論，未證實因果；白人瘦高女性不是必要條件。",
+    "原「NTM不具人傳人」過度絕對，菌種與特定族群傳播需核對，不用於隔離決策。",
+    ">150、MAC60%、CF13%及ATS／IDSA簡化培養／治療條件未更新查證；不完整條件不得代替正式診斷或療程。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

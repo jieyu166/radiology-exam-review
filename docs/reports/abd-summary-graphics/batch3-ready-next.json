@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "ovarian-granulosa-cell-tumor",
+    "title": "Ovarian granulosa cell tumor",
+    "facts": [
+      "卵巢腫塊可呈多房囊實混合。",
+      "囊腔可有出血，T1 訊號升高。",
+      "可呈 sponge-like 多囊外觀。",
+      "雌激素作用可伴子宮內膜增厚。"
+    ],
+    "source": "MR findings of primary ovarian granulosa cell tumor with focus on the differentiation with other ovarian sex cord-stromal tumors. 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC5989475/ ; Sex cord-stromal tumors of the ovary: a comprehensive review and update for radiologists. 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4498422/",
+    "access": "搜尋索引實讀第一篇discussion支援1–3，第二篇GCT段支援4；無比例、分期或治療。",
+    "layout": "四格獨立局部概念小圖，多房囊實腫塊、囊內少量紅色出血、多囊剖面、極簡子宮剖面中央內膜增厚。不可畫假MRI或多餘血管。"
+  },
+  {
+    "slug": "pancreas-divisum",
+    "title": "Pancreas divisum：引流路徑",
+    "facts": [
+      "背側與腹側胰管未正常融合。",
+      "大部分胰臟經 dorsal duct 引流。",
+      "Dorsal duct → minor papilla。",
+      "Ventral duct → major papilla，與 CBD 同處開口。"
+    ],
+    "source": "Congenital Variants and Anomalies of the Pancreas and Pancreatic Duct: Imaging by MRCP and MDCT. 2013. https://pmc.ncbi.nlm.nih.gov/articles/PMC3835637/ ; Magnetic resonance cholangiopancreatography: the ABC of MRCP. 2012. https://pmc.ncbi.nlm.nih.gov/articles/PMC3292642/",
+    "access": "搜尋索引實讀pancreas divisum段及Fig.9；不沿用100%準確率。",
+    "layout": "純引流流程圖不是完整胰臟解剖：上方大部分胰臟圖標→dorsal duct→minor papilla；下方小部分胰臟→ventral duct→major papilla，CBD獨立綠線也通major。dorsal與ventral絕無連線。"
+  },
+  {
+    "slug": "pancreatic-cystic-lesions",
+    "title": "Pancreatic cysts：常見 DDx",
+    "facts": [
+      "Serous：微囊蜂巢，可有中央疤痕。",
+      "MCN：較大囊腔、分隔，通常不通胰管。",
+      "IPMN：注意囊腔與胰管交通。",
+      "Pseudocyst：結合急性或慢性胰臟炎史。"
+    ],
+    "source": "Management of Incidental Pancreatic Cystic Lesions. 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4433138/ ; Cystic pancreatic lesions: MR imaging findings and management. 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8355307/",
+    "access": "搜尋索引實讀Table2、Symptoms、Morphology及第二文conclusions；四句逐項，不列手術、閾值或誰最常見。",
+    "layout": "四等寬欄，局部結構圖：小囊蜂巢中央疤痕；大囊少分隔旁邊獨立管線不交通；葡萄小囊有細頸通藍管；單液囊旁胰臟炎圖標。不要完整器官、假掃描或食物照片。"
+  },
+  {
+    "slug": "pancreatic-ipmn",
+    "title": "IPMN：胰管關係",
+    "facts": [
+      "Main-duct：主胰管節段或瀰漫擴張。",
+      "Branch-duct：分支囊性擴張，可呈葡萄串。",
+      "Mixed：主胰管與分支皆受累。",
+      "MRCP 觀察交通與壁結節。"
+    ],
+    "source": "Multidisciplinary diagnostic and therapeutic approaches to pancreatic cystic lesions. 2014. https://pmc.ncbi.nlm.nih.gov/articles/PMC3917951/",
+    "access": "搜尋索引實讀IPMN分型與Diagnosis段；不列舊惡性率或手術閾值。",
+    "layout": "三個水平胰管純線圖，第一粗主管分支細，第二細主管旁葡萄囊有交通，第三粗主管加葡萄囊。第四句底部提醒。不得畫三型互相轉變箭頭。"
+  },
+  {
+    "slug": "pancreatic-neuroendocrine-tumors",
+    "title": "PanNET：典型與例外",
+    "facts": [
+      "典型為邊界清楚的實質腫塊。",
+      "常見動脈期明顯強化。",
+      "較大腫塊可含壞死或囊變。",
+      "也可低血管性；確診仍依病理。"
+    ],
+    "source": "Imaging presentation of pancreatic neuroendocrine neoplasms. 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC6269331/ ; Imaging of Pancreatic Neuroendocrine Neoplasms. 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8430610/",
+    "access": "搜尋索引實讀第一篇pathology/typical imaging支持1–3，第二篇nonhypervascular與histology段支持4。",
+    "layout": "三個局部結節概念圖，邊界清楚圓形、亮色富血管、較大結節中央液區；第四句醒目。只局部符號不畫假CT/MRI。"
+  },
+  {
+    "slug": "papillary-necrosis",
+    "title": "Renal papillary necrosis",
+    "facts": [
+      "排泄期 CT urography 有助辨識。",
+      "對比劑可進入乳頭壞死腔。",
+      "可呈 ball-on-tee 或 lobster-claw 外觀。",
+      "脫落乳頭形成充盈缺損，可致阻塞。"
+    ],
+    "source": "Spilling the Beans: An Inside Scoop on the Imaging of Renal Parenchymal Disease. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9273813/",
+    "access": "搜尋索引實讀papillary necrosis段及Fig.15；不沿用原文兩分型機轉可能混淆句。",
+    "layout": "四卡，局部腎盞圖用藍色液體進入乳頭小腔，兩個小符號呈ball-on-tee與lobster-claw並標示形態示意；末卡藍管內灰色脫落組織充盈缺損。不畫真實CT。"
+  },
+  {
+    "slug": "paraduodenal-hernia",
+    "title": "Left paraduodenal hernia：定位",
+    "facts": [
+      "小腸進入 Landzert fossa。",
+      "CT：包裹成囊袋狀的小腸叢集。",
+      "疝口前內側：IMV 與左結腸動脈升支。",
+      "注意腸繫膜血管擁擠與腸阻塞。"
+    ],
+    "source": "Internal hernias: a difficult diagnostic challenge. Review of CT signs and clinical findings. 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6625567/ ; A paraduodenal hernia revealed by bowel obstruction. 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6462366/",
+    "access": "搜尋索引實讀Left PDH description支持1、3，第二篇CT段支持2、4；限左側不把複雜左右混畫。",
+    "layout": "只局部囊袋包裹數個腸管、窄疝口，外側一紅一藍血管。以文字卡寫前內側地標，不畫完整腹部定位、不加左右或方位箭頭以免錯切面。"
+  },
+  {
+    "slug": "parasitic-leiomyoma",
+    "title": "Parasitic leiomyoma",
+    "facts": [
+      "子宮外的平滑肌瘤。",
+      "可與子宮完全分離。",
+      "由周圍組織獲得獨立血供。",
+      "MRI 可似肌瘤；影像未必能排除肉瘤。"
+    ],
+    "source": "Retroperitoneal Leiomyoma of the Uterus Mimicking Sarcoma in Perimenopausal Woman. 2014. https://pmc.ncbi.nlm.nih.gov/articles/PMC4286658/ ; Multimodality imaging review of complex pelvic lesions in female pelvis. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7716001/",
+    "access": "搜尋索引實讀discussion與MRI段，明確分離、獨立血供及不能只憑影像分肉瘤；不列必有大引流靜脈。",
+    "layout": "簡單子宮輪廓左、獨立圓形漩渦肌瘤右，中間留白沒有蒂；一條血管從上方周圍組織到肌瘤而非子宮。"
+  },
+  {
+    "slug": "passive-hepatic-congestion",
+    "title": "Congestive hepatopathy",
+    "facts": [
+      "IVC 與肝靜脈可擴張。",
+      "早期對比劑由右心房逆流至肝靜脈。",
+      "門脈期肝臟可呈斑駁不均強化。",
+      "結合心臟背景與 Doppler 波形。"
+    ],
+    "source": "Congestive hepatopathy: the role of the radiologist in the diagnosis. 2020. https://pmc.ncbi.nlm.nih.gov/articles/PMC7664751/",
+    "access": "搜尋索引實讀CT/MRI、Fig.7–8與conclusion，四句逐項對應；不列原稿M形必然性與比例。",
+    "layout": "四卡獨立圖標：粗藍管、右房→IVC→肝靜脈純流程箭頭、肝輪廓淡斑駁、心臟加波形圖標；不可畫真實CT或精細血管樹。"
+  },
+  {
+    "slug": "pelvic-congestion-syndrome",
+    "title": "Pelvic venous disorders：影像線索",
+    "facts": [
+      "子宮／卵巢旁靜脈擴張迂曲。",
+      "Doppler 注意自發或誘發逆流。",
+      "CT／MRI 亦評估壓迫與其他骨盆病因。",
+      "單看靜脈管徑不足以診斷症候群。"
+    ],
+    "source": "Pelvic Venous Disorders: An Update in Terminology, Diagnosis, and Treatment. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10415053/",
+    "access": "搜尋索引實讀Imaging段，全部四句支援；不列未統一管徑準則。",
+    "layout": "中央極簡子宮輪廓旁兩簇藍色迂曲靜脈，獨立一小管箭頭表示reflux且標逆流，不畫腎靜脈或髂動脈完整路徑。"
+  },
+  {
+    "slug": "peritoneal-inclusion-cyst",
+    "title": "Peritoneal inclusion cyst",
+    "facts": [
+      "正常卵巢被分隔性液體包圍。",
+      "典型為 spider-in-web 外觀。",
+      "液體沿鄰近器官輪廓塑形。",
+      "注意手術、發炎或內膜異位病史。"
+    ],
+    "source": "Mimics and Pitfalls of Primary Ovarian Malignancy Imaging. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC8788482/ ; Peritoneal Inclusion Cysts in Female Children. 2014. https://pmc.ncbi.nlm.nih.gov/articles/PMC4131098/",
+    "access": "搜尋索引實讀PIC段，四句逐項對應；不沿用無強化／完全排惡性等絕對語。",
+    "layout": "局部不規則淡藍液區纖細分隔，中央正常卵巢含少數小濾泡，卵巢實質不被液體穿透。不畫真的蜘蛛，無厚圓形包膜。"
+  }
+]

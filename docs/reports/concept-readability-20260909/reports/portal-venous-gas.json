@@ -1,0 +1,90 @@
+{
+  "id": "portal-venous-gas",
+  "source_sha256": "b1bc1b5764fd6caa8c25633edcd9ba2d0d03cbe54207d30f9492a47a5fa74497",
+  "draft": "vault/concept-rewrites/portal-venous-gas.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先確認亮點隨門脈流動，再找氣體來源",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先確認亮點隨門脈流動，再找氣體來源／US把位置與動態一起觀察",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "超音波（首選、比 CT 敏感）",
+      "destination": "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "HPVG vs 氣膽症/膽道氣（最常考鑑別）",
+      "destination": "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "其他模態",
+      "destination": "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "病因分層（判讀關鍵）",
+      "destination": "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原題2019-509把Crohn's/UC放在「缺血性腸病」括號，這是原分類錯置待核，不能沿用成定義。US比CT敏感需限定小兒、細微氣體與掃查條件；HITS/twinkling與周邊分布皆非忽略其他證據的單項判準。原DDx膿瘍「非多發」過度絕對，IBD或潰瘍列良性不保證個案安全。治療應回到病因，原內容本次未重新查證。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先確認亮點隨門脈流動，再找氣體來源／US把位置與動態一起觀察",
+      "US把位置與動態一起觀察；CT補病因，不只確認有氣；考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧",
+      "考題先分門脈氣與Rigler triad；待核對：模態比較與原題用詞；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ischemic-stroke-imaging-timeline",
+  "source_sha256": "a5c41de148d1e0e23d60ec4a218b1303937db4f96be9d8a3cc631a3096adf59f",
+  "draft": "vault/concept-rewrites/ischemic-stroke-imaging-timeline.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "Summary與時程段整併成訊號原理、歷史數值隔離表與core推論。"
+  ],
+  "uncertainties": [
+    "FLAIR陽性>6h、mismatch<6h及T2至少8h等不可當臨床時鐘；歷史時間規則全數隔離待核對。",
+    "來源1缺完整作者篇名；48h/5d及8–12週需核對族群。"
+  ],
+  "coverage_notes": [
+    "DWI分鐘/ADC下降與1–2週、各序列順序與CT徵象→第一步。",
+    "6–12/12–24/8/<6及wake-up、8–12週、48h/5d→核對表。",
+    "core penumbra/ASPECTS/NIHSS/快速改善/LVO及側枝時間→第三步。",
+    "原題與Dataview（含內部wikilink）原樣保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

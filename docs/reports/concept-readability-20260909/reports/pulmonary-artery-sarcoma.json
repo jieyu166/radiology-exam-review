@@ -1,0 +1,39 @@
+{
+  "id": "pulmonary-artery-sarcoma",
+  "source_sha256": "de662f43935e292d892307d17baa51557b616b4d1278ac203262bca33cefe0ab",
+  "draft": "vault/concept-rewrites/pulmonary-artery-sarcoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-artery-sarcoma",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "位置、平片與強化"
+    },
+    {
+      "original_section": "判讀骨架",
+      "draft_destination": "侵犯、抗凝反應與限制"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原唯一來源為Diagnostic Imaging: Chest頁II 4-70的考題轉引，未本輪實讀；中央／周邊好發及小血管延伸的範圍需核對。",
+    "原「單純血栓不強化」可能忽略機化與影像時相差異，保留為原對照的限制，不當無條件二分規則。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

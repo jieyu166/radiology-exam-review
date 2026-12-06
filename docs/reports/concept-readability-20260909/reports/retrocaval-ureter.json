@@ -1,0 +1,24 @@
+{
+  "id": "retrocaval-ureter",
+  "source_sha256": "366ae44984af107b2c1458c65590ba4afb66eaccec2ccd2a84853154f0a72be7",
+  "draft": "vault/concept-rewrites/retrocaval-ureter.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原題與腳註、Dataview及醫師原來源警示"
+  ],
+  "merged_repetitions": [
+    "重複摘要整併至教學正文"
+  ],
+  "uncertainties": [
+    "原文過度概括、分母／物件及治療條件待核已標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "閱讀路線",
+    "1. 先建立兩個構造的空間關係",
+    "2. Type1與Type2依轉折高度比較",
+    "3. CT／MR確認繞行，不只看魚鉤形",
+    "4. 排除其他內移或擴張原因",
+    "覆核範圍"
+  ]
+}

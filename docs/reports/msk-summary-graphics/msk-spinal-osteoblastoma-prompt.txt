@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): Spinal osteoblastoma｜脊椎後方骨腫瘤
+Layout: One lumbar vertebra axial schematic anterior TOP posterior BOTTOM. Large oval vertebral body top, spinal canal center, pedicles lateral, lamina and spinous process bottom. Lesion confined to one posterior lamina bottom-right expanding it, canal preserved. Separate zoom with lytic lesion and flecks of mineralization, soft pale halo labeled 周邊反應. Do not place tumor in spinal cord or anterior body.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 常由脊椎後方骨性結構起始。
+2. 可呈膨脹性溶骨病灶，伴硬化邊與基質礦化。
+3. CT 評估骨破壞與礦化；MRI 看神經受壓與周邊反應。
+4. MRI 水腫可能大於腫瘤本體；勿把所有水腫都當侵犯。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

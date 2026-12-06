@@ -1,0 +1,20 @@
+{
+  "id": "adnexal-tumor-claw-sign",
+  "source_sha256": "98861e54a2db309a39f671b3aec220bce19fa1dda0fa35ee7f37235db82833b2",
+  "draft": "vault/concept-rewrites/adnexal-tumor-claw-sign.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註、圖片、題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/影像/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "已明列原文不宜推廣的數字、絕對措辭及來源對應"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節內容去向在主體及待核對區",
+    "保留所有原模態、鑑別、臨床重點與獨特數字"
+  ]
+}

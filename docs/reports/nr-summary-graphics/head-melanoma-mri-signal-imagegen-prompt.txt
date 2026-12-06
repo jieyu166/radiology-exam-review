@@ -1,0 +1,11 @@
+Use case: scientific-educational. Generate ONE high resolution 16:9 landscape radiology educational infographic. Approved style: white background, navy headline, teal accents, thin coral/gold/blue borders on rounded white cards, large readable Traditional Chinese with English medical terms, meaningful ORIGINAL SCHEMATIC anatomical drawings (not fake photographic clinical images). This IS a DDx comparison: use two comparably sized illustrations and a comparison layout, only compare entities explicitly named in the provided text. Unequal amount of text is fine: never add blank cells/placeholders to make columns equal.
+Title EXACT: Melanoma：Melanotic vs amelanotic
+Specific anatomical composition: 兩欄T1與T2示意亮暗對照；底部出血警示。繁體中文、保留英文medical terms；示意圖，不模擬真實病例。大字、留白，每格一個辨識重點。不得新增診斷效能、固定百分比、治療建議或未列的影像表現。
+Medical text EXACT, strip markdown dashes only:
+- Melanotic：典型T1高、T2低訊號。
+- 機轉：黑色素順磁性效應造成T1與T2縮短。
+- Amelanotic：T1低至等、T2高至等訊號，表現非特異。
+- 陷阱：出血也可使T1高／T2低，不能只歸因黑色素。
+Exact footer: 示意圖・教學摘要・醫師覆核前草稿
+Small footer: 來源與逐項引用見同名 Markdown 圖稿
+No unlisted medical facts, age ranges, statistics, management, classifications or unsupported labels. Every supplied qualifier must be visible. No empty cards or cells. Use diagrams for actual teaching relationships, not generic decorative icons. Avoid unrealistic anatomy and text overlap. Do not duplicate the full text in multiple panels.

@@ -1,0 +1,49 @@
+{
+  "id": "cardiac-mri-iron-overload",
+  "source_sha256": "635e8d79018b709c5f8f126908a33803a5edf90b281414d6856baa2cca1eceb9",
+  "draft": "vault/concept-rewrites/cardiac-mri-iron-overload.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "cardiac-mri-iron-overload",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "導讀、第二步與待核對區"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至三步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "陷阱",
+      "draft_destination": "第二步與待核對區"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "把方向重複句集中一處，量測、分級、心肝差異與監測分開。"
+  ],
+  "uncertainties": [
+    "原稿「T1上升可見iron overload」及「T2 increase與T2* decrease方向不同」存在重大方向疑義，須回MCQ與所引review核對；本稿保留原主張於此，未另添加未查證的替代數值或方向。",
+    "原文<20異常與10–20輕中度／>20正常在20處邊界不一致；分級亦需限定磁場與協定。室間隔代表全心、心律干擾較少，以及鐵沉積稱「可逆」的條件需原來源確認，不能等同任何階段都完全恢復。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

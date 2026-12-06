@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "abdominal-organ-vertebral-levels",
+    "sha256": "b5201bfb9b21c10b3e35f2505b17b41bf42b21af0d51afd65b23fa0638a30bc5"
+  },
+  {
+    "slug": "abdominal-sarcoidosis",
+    "sha256": "4e99867efa06dca4c04542e7888b34c0714db08bbb3ae3cb0f1b8e720121ca23"
+  },
+  {
+    "slug": "acalculous-cholecystitis",
+    "sha256": "248b13add7fefc84ad6e0f233550ab0f4acd812d4b3340c75c82ea63909eda33"
+  },
+  {
+    "slug": "acquired-cystic-kidney-disease",
+    "sha256": "34903db28a2b6ce4a1a37bf98a08571541495580bdde021c25bd0a47e919ac44"
+  },
+  {
+    "slug": "acute-appendicitis-imaging",
+    "sha256": "44ee9cbebb1531586ee36b22d64c50644d7680d8fae7baf7b34ef5c55743aa7b"
+  },
+  {
+    "slug": "acute-cholecystitis",
+    "sha256": "6e9957ad3e754117cddfc5f8049f6f5695b4f283104265765fe0d600933b1d19"
+  },
+  {
+    "slug": "acute-hepatitis-us",
+    "sha256": "0e128473f24872892c17295615f9896398c002881387aa2b35afd01dfd486661"
+  },
+  {
+    "slug": "acute-mesenteric-ischemia",
+    "sha256": "99bd96ece6377587a80e71f2fcd72baac9caf8c39264bbb3d6d70d5840e3d6fe"
+  },
+  {
+    "slug": "acute-pancreatitis-ultrasound",
+    "sha256": "c1848fef7ae2c8b8b4a6c9807aaf1d1b847853078065068d50187b1a7da4ee96"
+  },
+  {
+    "slug": "acute-pyelonephritis",
+    "sha256": "457750770f3c364104f9557bee7277a074fb0f2cff6506327fead1a7928db612"
+  },
+  {
+    "slug": "adenoma-malignum",
+    "sha256": "33680d1f8e5e4a9b3d796f5a46120cab5281b9f42c9cac4c455b542e69d8ce10"
+  },
+  {
+    "slug": "adenomyosis-mri",
+    "sha256": "83025bdf9ff2727c971c440b687fc629d9e98ef826d5c3d32c9e52cfe058f362"
+  },
+  {
+    "slug": "adnexal-tumor-claw-sign",
+    "sha256": "98861e54a2db309a39f671b3aec220bce19fa1dda0fa35ee7f37235db82833b2"
+  },
+  {
+    "slug": "adpkd-complications",
+    "sha256": "ee7f0cb6576366937a511d120c3998dd100b782e0bf34c97c9722de46a103145"
+  },
+  {
+    "slug": "adpkd-diagnostic-criteria",
+    "sha256": "c8372a873a02158f5bc0a41e7de4a1559df44b5bf3a5214bc36cbcefd5d6c5c0"
+  },
+  {
+    "slug": "adrenal-adenoma",
+    "sha256": "d66aab2498ae00de8c64c34c1cc34b4a8783c1074a1fe5d7902cf13affe12cc6"
+  },
+  {
+    "slug": "adrenal-imaging",
+    "sha256": "7155e0a76cf1f1a4b300ef88bbb6ac4fdca5c5cd308b71e008fd419a6dfdaf92"
+  },
+  {
+    "slug": "adrenal-incidentaloma-washout",
+    "sha256": "cb51b803b1af4dc8c868b5163b216fba4626f15486c12c39c642c90944aa663d"
+  },
+  {
+    "slug": "adrenal-lesions",
+    "sha256": "ee27679c4a81c6994e354287c5e46708cd9062e8a71095a9bf811ee129331b3f"
+  },
+  {
+    "slug": "adrenocortical-carcinoma",
+    "sha256": "b06865f64c068d3120aeba281e78cd22313a17d72ea1a237e531dc7bdf01077b"
+  },
+  {
+    "slug": "adult-intussusception",
+    "sha256": "44fdba232ad0cf7a59cb670333d2eeda9a44512ca611e176e10912f4b4e21c38"
+  },
+  {
+    "slug": "androgen-insensitivity-syndrome",
+    "sha256": "aeabc00f61882adb76fd59854b2fb8ae2471798a68e4bfe5a5201d1a2a49dcfb"
+  },
+  {
+    "slug": "anomalous-pancreatobiliary-duct-union",
+    "sha256": "3a6678cbc46bfddb120c69fc2bdeadb294441a2076e65bb25bdd52321b8be6d3"
+  },
+  {
+    "slug": "appendix-anatomy",
+    "sha256": "4cc1be458b435314217e0ae1ef1eba03901bc48bd7c2ec7e01e51a8e28b72a0a"
+  },
+  {
+    "slug": "ascites-malignant-imaging",
+    "sha256": "f59ba53ca9b049a3d9b864c4a16cf19e03d4266d37af86f393c51fa8d235d276"
+  },
+  {
+    "slug": "autoimmune-pancreatitis",
+    "sha256": "1bf9b24d04066f69a683909064ee93c7705b1167aa501dd535969d8d24e9aa31"
+  },
+  {
+    "slug": "bclc-hcc",
+    "sha256": "ab6f396173ef202cc3d66d80765b060d359994677092a6496883e6783ce3bffc"
+  },
+  {
+    "slug": "bilateral-enlarged-kidneys-ddx",
+    "sha256": "4f3a3db5a73a5f47ddf7b2f73988cbaa964a48dbc7aad96ec0152075f4d224fa"
+  },
+  {
+    "slug": "biliary-atresia",
+    "sha256": "eeba53f8ae4f5fb3da8fa9ad27e17ff7b7ba12c5d0885dd4e025201fc73d76f6"
+  },
+  {
+    "slug": "biliary-hamartoma",
+    "sha256": "83e2dce9e8ddfe66868ec6281a5c8fffde6027dccc6c06a7d47392aceb6c603f"
+  },
+  {
+    "slug": "bladder-cancer-ajcc8-staging",
+    "sha256": "a3515fc1152fecee99bde4e9fd18831103662bffb289bf402bfeacb0386f4741"
+  },
+  {
+    "slug": "bladder-injury-ct-cystography",
+    "sha256": "d908e5d4ee302b8dd0b54a09baa934a3d351e46ca4248adc47f301fd1e2db87f"
+  },
+  {
+    "slug": "bosniak-classification",
+    "sha256": "e134c273b8a0ebab3f480a2b98c79cad60e3cc1b6a972cd5a05c6b9ace0e217f"
+  },
+  {
+    "slug": "bowel-rotational-abnormalities",
+    "sha256": "1aa397c912202d672d9ffe6fc874bb91f9146f3d7305cc7600f102345ff972d0"
+  },
+  {
+    "slug": "bowel-wall-layers",
+    "sha256": "e13fac9e687b933fbaeafcea32cf8c12368129d4f41c7d632fcece58701b7f86"
+  },
+  {
+    "slug": "bowel-wall-us-gut-signature",
+    "sha256": "57530c7e255c62f141aa982c567191852f9e7afb99fe6cd8891b114431d7a473"
+  },
+  {
+    "slug": "budd-chiari-syndrome",
+    "sha256": "b5d453c232192bd1f35b881bc5a40b3c6e6f13862f86bc25525009d0654028aa"
+  },
+  {
+    "slug": "calcified-liver-metastases",
+    "sha256": "9b5f8dbc7c38a3a6c15845635a6cc06dea9fad351157789262521b23b933510a"
+  },
+  {
+    "slug": "candida-esophagitis",
+    "sha256": "9766cdfb3066be133be0867cf8a0217458d28ee3485bc383e6e43207a9a650a2"
+  },
+  {
+    "slug": "cervical-cancer-staging",
+    "sha256": "2ecc62d424c530f18e98d89dae8b408526fd94826dcab0f84a003a0e7b382e73"
+  },
+  {
+    "slug": "ceus-liver-nodule-patterns",
+    "sha256": "ecea0b4142bf7f00f0f54cad7ffdea031cb0e7278a4bf54dbf010cbba247f6ee"
+  },
+  {
+    "slug": "ceus-microbubble-agents",
+    "sha256": "7678b08326e1fd0b3d5cc344ed3294a5e2800ecace5f02b1fe54082bbdd080f1"
+  },
+  {
+    "slug": "chemical-shift-artifact",
+    "sha256": "5cda01ef897f46ed22b6ca5819610bd1b1c41a3de6154510893c6ee054040fcf"
+  },
+  {
+    "slug": "chemical-shift-mri",
+    "sha256": "a90ab166e7d96235826c4535966c94f99dee14c8cdf0c0e70385cd60dc31af35"
+  },
+  {
+    "slug": "cholangiocarcinoma-precursors",
+    "sha256": "d34329950701743b3f4f97aefec8fbdfbec8219561de801b463a2eea352edb2d"
+  },
+  {
+    "slug": "choledochal-cyst",
+    "sha256": "3b880f87e2020a61dd90f15aa8cff587f7d61b99f9b08e8027fc337a192d507d"
+  },
+  {
+    "slug": "chronic-cholecystitis",
+    "sha256": "9246b1e3203e368352ff603629b338a43a57160452a7be4d52bc0716d828e4c0"
+  },
+  {
+    "slug": "cirrhosis-morphology-imaging",
+    "sha256": "7bfbd801d52ff81389df348fdeb4706f1c174a928933bd62e8ec8e152094389e"
+  },
+  {
+    "slug": "cirrhotic-liver-nodules",
+    "sha256": "4ea6103bc8a6665783583df539ddb4a2fc7fa7a093dd83ea3303bfc7d0e17b09"
+  },
+  {
+    "slug": "colon-volvulus",
+    "sha256": "cbb103c5b1b98eff934b4f8c249bad5aafd692b0f4c8203e2d331f17269183d2"
+  },
+  {
+    "slug": "colorectal-cancer-obstruction",
+    "sha256": "1b278b953dac60fda3befae0bb9a00b6f41e2cdf824e9ae968743908d9211bc2"
+  },
+  {
+    "slug": "colorectal-cancer-screening",
+    "sha256": "b1cd412ec9df7f80e17e0a6ce15c6d533366322fee4495f08f268ac58b501ca1"
+  },
+  {
+    "slug": "column-of-bertin",
+    "sha256": "7e243d55893afdae3155b3b2c119f45da945e2acd36fe5dc0293207e860280ae"
+  },
+  {
+    "slug": "congenital-adrenal-hyperplasia",
+    "sha256": "47ba112f70999104bf94b6d33edf2ce75fa851768f99408122d573c287e0bc25"
+  },
+  {
+    "slug": "congenital-hydronephrosis",
+    "sha256": "807f31ef9f1ce889a241dd2f708ecc83095a980c86af8e0aa23896ef10fc309f"
+  },
+  {
+    "slug": "contrast-enhanced-ultrasound",
+    "sha256": "07d93225c161e1f856ca19c311edaaa25a3e87c9aa7ceceb3201cca20a8578db"
+  },
+  {
+    "slug": "contrast-induced-aki",
+    "sha256": "38b27267ab10c5b7928d6b2e82567b7606991797c6fd54ffb476138dc34b7213"
+  },
+  {
+    "slug": "contrast-media-safety",
+    "sha256": "3efb63ffc5275d02d6302d21e8d0cba1a16c7c41e9bdbdb8eaee80bdc0de75b8"
+  },
+  {
+    "slug": "cross-fused-renal-ectopia",
+    "sha256": "5e25850e0ecadf0185ba899671d981be0c617d14576e0eadcec08a86bcfdb036"
+  },
+  {
+    "slug": "ct-urography",
+    "sha256": "a8b14da625f55eeb71cef8ecc0adca72efb181c6796b5c43677c7a21957397ab"
+  },
+  {
+    "slug": "desmoid-tumor",
+    "sha256": "9fca9ca161270e319e516d1284ab923d53f6e225760e176e7402fa80dbac0dbe"
+  },
+  {
+    "slug": "diverticulitis-vs-colon-cancer",
+    "sha256": "5e856a05ce7d8856f179b8683086251720ad776320833eb01d3b62320b3a36d9"
+  },
+  {
+    "slug": "double-contrast-barium-study",
+    "sha256": "831af8a5e763d61bb2581030fe7e1f9e640d0e27adccb9827648276c2e4062bc"
+  }
+]

@@ -1,0 +1,10 @@
+Use case: scientific-educational. Generate one finished landscape 16:9 radiology summary infographic. ONE DISEASE educational summary. No unsolicited DDx comparison. White background, navy large title, teal accents, discreet warm warning accent. Crisp original simplified diagrams, ample whitespace, readable Traditional Chinese and English medical terms. No real patient scans. Title verbatim: Superficial siderosis
+Print ONLY these facts verbatim:
+- 反覆出血可使腦表面 hemosiderin 沉積。
+- GRE／SWI 可見沿表面包覆的低訊號黑線。
+- Classic 型偏小腦、腦幹、顱神經及脊髓。
+- Classic 型常有感音性聽損與小腦性共濟失調。
+- Cortical 型偏大腦凸面腦溝，常與 CAA 相關。
+Composition: Two panels Classic and Cortical ONLY, with exact matching supplied facts. Classic: sagittal hindbrain with black thin coating along cerebellar folia and brainstem/spinal surface; Cortical: separate close-up cortical sulci with curvilinear black coating. Caption GRE／SWI 表面低訊號示意. No blood clots or deep intraparenchymal dots.
+Footer verbatim: 示意圖・教學摘要・醫師覆核前草稿
+Strict constraints: no added diagnoses, treatments, facts, percentages, additional labels not specified, disease counts, citations or blank rows. Do not duplicate facts. Prioritize all exact qualifiers and text correctness. Any anatomy must be precise or explicitly conceptual, not a misleading pseudo scan.

@@ -1,0 +1,53 @@
+{
+  "id": "fleischner-pulmonary-nodule",
+  "source_sha256": "9ca6f6192db3a56254c2644147b6826faceb1a3f8f92db5ed3db52860d59061d",
+  "draft": "vault/concept-rewrites/fleischner-pulmonary-nodule.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "fleischner-pulmonary-nodule",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary（依 2005 版，本題所依）",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "Summary（依 2017 版 Solid Nodules 表，2018交換所依）",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一、三至四步"
+    },
+    {
+      "original_section": "ACCP 肺癌風險因子分類（Fleischner 2017 所採用）",
+      "draft_destination": "第四步"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "兩版本各自完整表格、所有原風險因子與題目獨有數字保留，未補原稿缺的追蹤格。"
+  ],
+  "uncertainties": [
+    "原量最長徑、≥35／35歲以上、已知惡性病史的範圍與高風險>5%須核對正式條文；2017還含subsolid，本稿只是原solid範圍，不以簡表取代完整指引。",
+    "原「1→4增加／≥5下降」與≥10不指惡性不可當排除癌症規則；原題NELSON/PanCan與來源校正不同，完整保留。性別/種族與VDT及OR應放回研究族群，原marginal speculation疑spiculation拼誤。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

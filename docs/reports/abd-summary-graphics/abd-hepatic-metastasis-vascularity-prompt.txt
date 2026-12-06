@@ -1,0 +1,10 @@
+Create a polished landscape 16:9 radiology teaching infographic, white background, navy title, teal rounded section headers, sparse muted accent colors, professional clear Traditional Chinese with English medical terms. This is an educational SCHEMATIC, not a real CT/MRI or patient image. No fabricated scan screenshots, no grayscale scan textures. Crisp vector-like medical diagram with generous whitespace and large legible text.
+Title (verbatim): 肝轉移：乏血管 vs 富血管
+Layout: Two-column comparison with two rows of illustrative liver diagrams: hypovascular column arterial relatively dark lesion and portal phase darker lesion against brighter liver; hypervascular column arterial bright red enhancing nodules and later phase three small distinct possibilities (washout darker, fading similar, persistent brighter), explicitly not a required sequential progression. Small text examples under each column. Do not use black/white to imply absence of all vascularity, no circulation route arrows from primary organs. Fourth caption bottom. White/navy/teal readable infographic, no fake CT/MRI screenshots.
+Include EXACTLY these short fact captions, retaining every qualifier such as 常、可; no extra clinical facts, no added percentages, numerical thresholds or treatment advice:
+1. 乏血管：常見於胃腸道腺癌等，門脈期病灶常較肝實質低。
+2. 富血管：可見於神經內分泌瘤、RCC、黑色素瘤及甲狀腺癌。
+3. 富血管病灶動脈期較亮，後續可洗出、淡化或持續增強。
+4. 血管性需相對肝實質及時相判讀；不能單靠亮暗認定原發癌。
+Footer verbatim: 示意圖｜內容待醫師覆核
+No watermark, logo, fake source citation, new labels not essential to these captions. Keep all text inside cards without clipping. Put diagnostic uncertainty/cautions clearly at bottom. Anatomy must match the explicitly specified directions and relationships.

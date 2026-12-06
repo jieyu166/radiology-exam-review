@@ -1,0 +1,36 @@
+{
+  "id": "intra-arterial-thrombectomy",
+  "source_sha256": "90b1b63ccecae29fdaf3b10eb982a9a2fc2347b58c0faa104c5bbf15923143cd",
+  "draft": "vault/concept-rewrites/intra-arterial-thrombectomy.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "標準窗與臨床五句整併，預後因子依時點分層。"
+  ],
+  "uncertainties": [
+    "HIGH PRIORITY: 2019選案/台灣NIHSSmRS/成人後循環不代表現行，醒目歷史框。",
+    "ASPECTS≤6vs≥6與NIHSS6–30/8–30機關版本待核對，DAWN非單純perfusionmismatch。",
+    "HERMES NNT終點、橋接比較及GA RCT結論不可泛化。"
+  ],
+  "coverage_notes": [
+    "全ASPECTSNIHSSmRSGCS與所有原題年齡/再通率2016→第一步。",
+    "6–24進階影像→第二步。",
+    "HERMES5試驗/cOR2.49/NNT2.6/>300與死亡出血→第三步。",
+    "側支>50/slow/mTICI2b3/NIHSS/IVtPA→第四步。",
+    "GA3RCT/個別化/不等IV反應/doorpuncture/ECR→第五步。",
+    "原2題refs查詢原樣保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

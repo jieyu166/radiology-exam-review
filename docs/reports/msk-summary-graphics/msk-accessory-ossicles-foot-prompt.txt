@@ -1,0 +1,9 @@
+Use case: scientific-educational. Create ONE finished 16:9 Traditional Chinese radiology summary infographic. White background, navy title, teal rounded panels, original clear educational schematic illustrations, NO real or imitation medical scans. Title: 足部常見 accessory ossicles
+Print these exact fact sentences with their qualifiers:
+Os trigonum：距骨後外側
+Accessory navicular：舟狀骨內側；Type II 可有症狀
+Os peroneum：骰骨外側足底、腓骨長肌腱內
+副骨常有完整皮質；疼痛時仍需評估骨折或周邊病變
+Composition: Three isolated close-up anatomical schematic location cards rather than one overloaded foot: lateral hindfoot labeled talus with tiny ossicle behind it; medial midfoot labeled navicular plus separate type-II ossicle; plantar lateral midfoot labeled cuboid and peroneus longus tendon with ossicle inside tendon. Fourth caution card shows smooth corticated ossicle and question marker. Carefully label view direction. No full-body or extra variants.
+Footer: 示意圖・教學摘要・醫師覆核前草稿
+No added diagnoses, facts, thresholds, treatments, percentages, logos, sources, or unlabeled anatomical decoration. Prioritize precise simple diagrams and legible Traditional Chinese.

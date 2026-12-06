@@ -1,0 +1,31 @@
+{
+  "id": "solid-pseudopapillary-neoplasm",
+  "source_sha256": "007ff1dc3d0488c9610e58b8c26f3b612479e858ba4144c6a2b04239dd4fc3eb",
+  "draft": "vault/concept-rewrites/solid-pseudopapillary-neoplasm.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原來源定義",
+    "原題Dataview與Summary圖如有"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床與DDx重複整併"
+  ],
+  "uncertainties": [
+    "比例與年齡範圍來自不同分母",
+    "外分泌分類不證明起源",
+    "脾侵犯小系列不能推永不影響預後",
+    "DWI非高惡性轉化單一標準",
+    "原題僅限胰臟排他措辭待查"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "年輕女性的大胰臟腫塊，體積能直接代表惡性程度嗎？",
+    "第一步：把背景當線索，不當排除條件",
+    "第二步：先拆解腫塊裡的成分",
+    "第三步：大小影響外觀，別只背大而囊實混合",
+    "第四步：依強化、成分與族群比較 DDx",
+    "生物行為：低惡性潛能不是保證良性",
+    "考題與來源界限",
+    "回顧"
+  ]
+}

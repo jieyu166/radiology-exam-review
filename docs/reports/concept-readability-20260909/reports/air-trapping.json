@@ -1,0 +1,67 @@
+{
+  "id": "air-trapping",
+  "source_sha256": "b102a70e53e1e093b4bee3c60de3f3719223580f326c8c861b0fc2fe7a31a161",
+  "draft": "vault/concept-rewrites/air-trapping.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "air-trapping",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "第一、三、四步"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "開頭、第三、四步"
+    },
+    {
+      "original_section": "影像判讀骨架（HRCT）",
+      "draft_destination": "第一至四步"
+    },
+    {
+      "original_section": "定義與技術",
+      "draft_destination": "第一、二步"
+    },
+    {
+      "original_section": "Mosaic attenuation 三大成因鑑別",
+      "draft_destination": "第二步表格"
+    },
+    {
+      "original_section": "常見病因",
+      "draft_destination": "第三步"
+    },
+    {
+      "original_section": "判讀重點與陷阱",
+      "draft_destination": "第一、四步及待核對區"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "原後半 HRCT 骨架與前半判讀清單大幅重複，整併為一次技術解釋、三成因表與病因／程度；所有原數字、疾病和相關 same 連結保留。"
+  ],
+  "uncertainties": [
+    "原稿把呼氣相「數目增加或體積增大」當規則，需核對指實際滯留區絕對體積、相對正常肺的比例，或可見程度增加；原句保留於第一步，未逕改數據。",
+    "原稿以「CTEPH 呼氣相不加重、無 air trapping」作絕對鑑別，需核對是否限於單純血管性表現，不能據此排除混合病因；「呼氣相才看得到／一定要有」亦應核對其技術語氣。",
+    "原稿「約 50% CT、<25% 多無意義、隨年齡增、吸菸者多」部分僅掛 [^1] 輔助來源；母群、呼氣技術與年齡／吸菸支持位置待核實，不能視為患者個別安全門檻。",
+    "原稿稱 HP 為「常見可逆病因」，並列 ~75% air trapping、中上肺分布；需核對纖維化與非纖維化病型、原研究族群，勿將所有 HP 當成必然可逆。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

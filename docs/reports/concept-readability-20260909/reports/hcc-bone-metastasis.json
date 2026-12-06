@@ -1,0 +1,38 @@
+{
+  "id": "hcc-bone-metastasis",
+  "source_sha256": "56bc2850a511d7f9335862e4092ee2f0978263974afb27e15193fb960b275312",
+  "draft": "vault/concept-rewrites/hcc-bone-metastasis.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "CT/MRI/型態與肋骨左右重複整併；骨掃文獻分歧並列表。"
+  ],
+  "uncertainties": [
+    "骨掃偽陰性與早期增加攝取保留不同研究；存活數月與14.9月、各分母不能合併。",
+    "一般骨轉移來源不全為HCC、50–70%門檻適用範圍需核對。",
+    "院內病例HCC切片不等同肋骨病灶已切片，本稿不發布。",
+    "原footnote PDF wikilink在vault不存在；依引用保留規則逐字保留，屬繼承失效連結，尚未取得原PDF。"
+  ],
+  "coverage_notes": [
+    "全部blowout原發/19%/3–20%/一般70%型態→第一步。",
+    "300/22/7.3%/17男5女/54歲/20多發2單/全部骨部位與另一PET比例→第二步。",
+    "肋骨胸膜外/股骨骨折/所有MRI/CT與50–70%→第三步。",
+    "全部核醫研究及96.7/52.7、FDG/acetate/MDP/gallium/antiferritin→第四步。",
+    "71歲/750.9/左11肋全部原病例、14.9月預後→案例。",
+    "Fig1–7原圖號重點全保留；原PDF參照留原footnote，正文原concept連結已rebase。",
+    "原note圖片refs查詢保留。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "pulmonary-vasculitis-classification",
+  "source_sha256": "cc7d64fb251c23332bd125f942c7bc5a51aeebe93eb24d869d7b8f0727377688",
+  "draft": "vault/concept-rewrites/pulmonary-vasculitis-classification.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "pulmonary-vasculitis-classification",
+      "draft_destination": "新標題與開頭判讀問題"
+    },
+    {
+      "original_section": "Summary",
+      "draft_destination": "三口徑、機轉與variable類別"
+    },
+    {
+      "original_section": "判讀骨架",
+      "draft_destination": "ANCA區別與Behçet例外"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "題目",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [],
+  "uncertainties": [
+    "原開頭GPA／MPA「ANCA associated / immune complex associated」斜線易誤解，正文較明確的ANCA分類保留；anti-GBM歸類用語需對照原命名文件。",
+    "原ANCA80%、40–60%僅教科書考題轉引，未本輪實讀確認；不可把陰性當排除。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "retropharyngeal-abscess",
+  "source_sha256": "4ceebad947785f34ce0cd52d1e0fe5f3134feecbcded583abf21c7c3e34a9e54",
+  "draft": "vault/concept-rewrites/retropharyngeal-abscess.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先定位感染，再沿筋膜間隙追擴散",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先定位感染，再沿筋膜間隙追擴散／待核對：不要用環狀增強直接下引流醫囑",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "待核對：不要用環狀增強直接下引流醫囑；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "先定位感染，再沿筋膜間隙追擴散；待核對：不要用環狀增強直接下引流醫囑；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原稿稱「**環狀增強低密度＝可引流膿瘍**，此鑑別直接決定切開引流」，又將膿瘍形成一律接引流；需結合液化程度、部位、臨床與來源判準，不能只看一個 CT 特徵。原稿治療主軸是高劑量抗生素、必要時引流，但本次未制定具體療程。[^2]\n\n「CT 無視野限制」亦為過度概括，實際涵蓋範圍仍需確認。T4 界標與最常見部位則保留原來源年齡／解剖情境。[^1][^2]"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 1,
+  "image_count": 0,
+  "footnote_count": 2,
+  "legacy_original_block_links": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先定位感染，再沿筋膜間隙追擴散／待核對：不要用環狀增強直接下引流醫囑",
+      "待核對：不要用環狀增強直接下引流醫囑；回顧",
+      "先定位感染，再沿筋膜間隙追擴散；待核對：不要用環狀增強直接下引流醫囑；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "scope": "CH/CV first 12 pedagogical rewrites",
+  "drafts": 12,
+  "errors": [],
+  "medical_review": "pending physician review; structural validation is not clinical approval",
+  "new_sources": 0,
+  "rows": [
+    {
+      "id": "aaa-evar-followup-imaging",
+      "source_sha256": "6aa27dd3a50261b4f7be046127c26ff5b44102e48de60e48720e3eb79f0a4820",
+      "draft_sha256": "65b457b7975046093784425db3f41a08235f2c1f5c1416e57fa8a16cdf3b6096",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acaos",
+      "source_sha256": "4f24eb051716cfdf96ba4a87f807ed87c55a64bd0096451c3ba9f3e3cdf2486c",
+      "draft_sha256": "00c3d3b1dbcd8fce6681569b7f5f2676becf07081a4c4300b1dfdd6d2d2a19ac",
+      "status": "needs-source-verification",
+      "footnote_count": 8,
+      "question_count": 5,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "accessory-cardiac-bronchus",
+      "source_sha256": "c06c966913ea099b4c9d3fa2b3edb68768e6e724694c927ce8540a7fbb54906c",
+      "draft_sha256": "4844758a6c5a3cce6f407d4ea05f6dd4aaed6c389e219e5df42fa40f650b5b93",
+      "status": "needs-physician-review",
+      "footnote_count": 2,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acute-aortic-syndrome",
+      "source_sha256": "5f84f8e68ef25920036751b57cd64b71ce692dad69d9725cbeae3b36ae97892d",
+      "draft_sha256": "f280564bd4f008eb073eaf970e94780df41b5bf9cce004cd67eb17746ec803b9",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acute-chest-pain-ct",
+      "source_sha256": "47ff8539bbac6f228f7e83233a88043950f4f310e443fd537ccc8c3307747e15",
+      "draft_sha256": "d1201ae3c4172128187819823fb4052609a4270cce18f90f77081db4d6a13651",
+      "status": "needs-source-verification",
+      "footnote_count": 3,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acute-interstitial-pneumonia",
+      "source_sha256": "c93eeafd5930c0678598ccd5179a10bf64553dc43bf97b39bc6455435165a0e9",
+      "draft_sha256": "f5ecc034414abebc7ca2a13e2312341869e111ba220935a92507a5b639ba1b1e",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 2,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acute-papillary-muscle-rupture",
+      "source_sha256": "8c00fc9060117aaf992134257239b4e9ae5753c11ce8ba490b1c0e0902a6fbfb",
+      "draft_sha256": "59724ce90617529636489f29dfa1ff5aa55d60cbcc40651ff1f03972c2b98ad9",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "acute-pe-ct-severity",
+      "source_sha256": "74763631b1c9a1fef2aecd36a50ceff139894fd7aa30ab8d4b9bb0d9f307df3b",
+      "draft_sha256": "c0742d672fd696f55ba49d33e11749e4abc3c055034a6b6650afba0f37bb5b25",
+      "status": "needs-source-verification",
+      "footnote_count": 4,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "adult-congenital-heart-disease-followup",
+      "source_sha256": "7ea90b052dfa9f11d08c68b0908564a66eb4db2687062beab9f7f6a8d246bed8",
+      "draft_sha256": "0fbf73d97af691420784a1182a88df858ffd97bfb5292c17691e1f5919b65bc8",
+      "status": "needs-source-verification",
+      "footnote_count": 1,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "air-bronchogram",
+      "source_sha256": "f70a4f28e7145fadd73525dbe076587cada908a648966262a8894c4a8150d59f",
+      "draft_sha256": "53e1befbbddeee7fc6d388758bb69104bcf7d966d8b6618cdf1cd22aafb8df2e",
+      "status": "needs-source-verification",
+      "footnote_count": 2,
+      "question_count": 3,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "air-trapping",
+      "source_sha256": "b102a70e53e1e093b4bee3c60de3f3719223580f326c8c861b0fc2fe7a31a161",
+      "draft_sha256": "931c0a9bee7eec29203431e1b686a3727fc20b0ead8d362e1e8bd250ce3cb66e",
+      "status": "needs-source-verification",
+      "footnote_count": 6,
+      "question_count": 0,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    },
+    {
+      "id": "alcapa-bland-white-garland",
+      "source_sha256": "7e3c16f990529c30ddb3ba8b61ba4f94f101878e32653c0f8ccf7038dd71e2c0",
+      "draft_sha256": "330b8d2b02b096195212cabc4cf640c8660be1695a0fde198b69e760bccaa593",
+      "status": "needs-source-verification",
+      "footnote_count": 1,
+      "question_count": 1,
+      "dataview_count": 1,
+      "images_in_source": 0,
+      "source_unchanged": true,
+      "preserved_reference_question_tail": true
+    }
+  ]
+}

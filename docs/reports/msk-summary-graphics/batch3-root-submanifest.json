@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "multiple-myeloma-vs-bone-metastasis",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-multiple-myeloma-vs-bone-metastasis.md",
+    "image": "vault/summary-graphics/images/msk-multiple-myeloma-vs-bone-metastasis-v1.png",
+    "qa": "已讀回 MM 溶骨／骨髓浸潤與轉移溶骨／硬化／混合示意、骨掃描限制及椎弓根非排除條件；圖文皆保留診斷限定詞。"
+  },
+  {
+    "slug": "pip-soft-tissue-swelling-ddx",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-pip-soft-tissue-swelling-ddx.md",
+    "image": "vault/summary-graphics/images/msk-pip-soft-tissue-swelling-ddx-v4.png",
+    "qa": "v1 關節面凹凸顛倒，v2 修正為上方中節骨基底凹面／下方近節骨頭凸面。v3 關節腔指線仍落軟骨，v4 移除不準確的關節腔標示；已讀回滑膜腫脹位於關節囊內、皮下增厚位於其外，以及不能以無侵蝕排除早期 RA／JIA 的限定文字。"
+  },
+  {
+    "slug": "rheumatoid-arthritis-imaging",
+    "status": "generated",
+    "reason": "已讀回來源文案與圖面；待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/msk-rheumatoid-arthritis-imaging.md",
+    "image": "vault/summary-graphics/images/msk-rheumatoid-arthritis-imaging-v2.png",
+    "qa": "v1 將整個關節間隙畫成軟骨，v2 改為兩側骨面的薄軟骨層與中央間隙。已讀回 MCP／PIP／腕分布、bare area 侵蝕、滑膜炎、MRI 骨髓水腫非專屬及風險用語。"
+  }
+]

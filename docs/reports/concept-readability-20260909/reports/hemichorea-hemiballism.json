@@ -1,0 +1,34 @@
+{
+  "id": "hemichorea-hemiballism",
+  "source_sha256": "41b02c0e7c1a2a39a2b77f42cb321e6c6986042aff65c7007b19ef8b97e4da2a",
+  "draft": "vault/concept-rewrites/hemichorea-hemiballism.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "CT密度考點與分布重複整併，症狀/影像時序分開。"
+  ],
+  "uncertainties": [
+    "非鈣化性與組織清單calcium需區分層次；機轉推測非每例定論。",
+    "中風低密度/鈣化對稱等DDx概括不能單項排除；5天與影像數日週為系列範圍。"
+  ],
+  "coverage_notes": [
+    "成因/症狀對側/尾被蒼白/全部MRI與2/16→第一步。",
+    "五種組織與慢性缺血推測→第二步。",
+    "所有DDx及高密度陷阱→第三步。",
+    "16人67.6/11.9/5新診斷/酮尿/5天與影像時程→臨床。",
+    "原題note圖引用查詢保留；same連原concept。"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "honeycombing-lung",
+  "source_sha256": "4a7a7f302737d688cc9601336b42f90f7a074e41227e8cf66f5c87dc3a7a8aaf",
+  "draft": "vault/concept-rewrites/honeycombing-lung.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "original_section": "Summary",
+      "draft_destination": "第三步及回顧"
+    },
+    {
+      "original_section": "放射科醫師影像判讀重點",
+      "draft_destination": "第一至二步"
+    },
+    {
+      "original_section": "臨床重點（5 句）",
+      "draft_destination": "第三步及回顧"
+    },
+    {
+      "original_section": "參考來源",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    },
+    {
+      "original_section": "考題",
+      "draft_destination": "原稿參考來源／題目／考題區原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "保留六組病因、四分類、影像假象與生物標記建議，題內巢狀Dataview原樣保留。"
+  ],
+  "uncertainties": [
+    "原「有蜂窩就UIP、無就probable」忽略分布與替代特徵；引用2018指引的切片與air-trapping三葉條件需查完整條文與版本。氣喘不產生蜂窩不代表無共存ILD。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐節人工改寫主體，保留獨特數字、限制、鑑別與病程；原引用沿用，未新增查證。",
+    "原題目、Dataview、footnote 定義與 note 考點原樣保留；本篇原稿無圖片。",
+    "人工讀回：檢查重點去向、數字方向、因果限制；結構驗證不等於醫師覆核。"
+  ]
+}

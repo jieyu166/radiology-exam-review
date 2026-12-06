@@ -1,0 +1,23 @@
+{
+  "id": "choledochal-cyst",
+  "source_sha256": "f2bbe4287b2fb528f7bf868fdacce7fd7a4f27bfe20a3f10d2c4782c4741b469",
+  "draft": "vault/concept-rewrites/choledochal-cyst.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題、Dataview"
+  ],
+  "merged_repetitions": [
+    "重複摘要與判讀重新串成教學正文"
+  ],
+  "uncertainties": [
+    "原來源範圍、絕對句與內部差異已在正文標示"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "Todani全型與比例→第一節",
+    "模態相通與產前→第二節",
+    "PBM全部定義與併發症→第三節",
+    "Caroli全部比較數字→第四節",
+    "惡性研究→第五節"
+  ]
+}

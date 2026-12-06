@@ -1,0 +1,34 @@
+{
+  "id": "facial-nerve-schwannoma",
+  "source_sha256": "fcb9ec80794ed21721920af18ab1c3bc635606ca782ce710d9d358f333a5028a",
+  "draft": "vault/concept-rewrites/facial-nerve-schwannoma.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原 footnote 定義逐字保留",
+    "原題目與 Dataview 逐字保留",
+    "原 Summary 圖區塊逐字保留",
+    "原考點 note 區塊逐字保留"
+  ],
+  "new_sources": [],
+  "merged_repetitions": [
+    "膝狀最常見與迷路延伸集中"
+  ],
+  "uncertainties": [
+    "跨三段>90%族群",
+    "labyrinthine正常不增強技術條件",
+    "不同盛行率分母"
+  ],
+  "coverage_notes": [
+    "全段別外形三段尺寸 → 第一節",
+    "全部MRICT含oticcapsule → 第二節",
+    "全部DDx → 第三節",
+    "<1%50歲70/50%NF2病理 → 第四節"
+  ],
+  "verification": {
+    "source_hash_unchanged": true,
+    "footnote_definitions_preserved": true,
+    "source_media_preserved": true,
+    "question_tail_preserved": true,
+    "manual_readback": "逐節依原稿重組；疑義原主張保留於待核對區，未新增醫學主張。"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hepatoblastoma-imaging",
+  "source_sha256": "618cc1aa257359f0c18b5b8967773eac7d7c6338c6c361fef5092d9eb9ce9db3",
+  "draft": "vault/concept-rewrites/hepatoblastoma-imaging.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    {
+      "source_section": "標題後導讀",
+      "destination": "先辨認幼兒肝腫瘤，再畫出可切除範圍",
+      "operation": "以原稿情境建立判讀問題，重新組織學習順序"
+    },
+    {
+      "source_section": "Summary",
+      "destination": "先辨認幼兒肝腫瘤，再畫出可切除範圍／各模態各自提供什麼線索",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "放射科醫師影像判讀重點",
+      "destination": "各模態各自提供什麼線索；用血流與囊實性縮小鑑別；PRETEXT 先畫四區，再數相鄰的未侵犯區；分期還要找血管、破裂與轉移；待核對：年齡情境、特殊分期與風險版本；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "臨床重點（5 句）",
+      "destination": "分期還要找血管、破裂與轉移；待核對：年齡情境、特殊分期與風險版本；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "PRETEXT 分期系統（PRE-Treatment EXTent of tumor）",
+      "destination": "各模態各自提供什麼線索；用血流與囊實性縮小鑑別；PRETEXT 先畫四區，再數相鄰的未侵犯區；分期還要找血管、破裂與轉移；待核對：年齡情境、特殊分期與風險版本；回顧",
+      "operation": "獨特內容保留；重複重點合併，來源及原題塊不改寫"
+    },
+    {
+      "source_section": "參考來源",
+      "destination": "原有參考來源（每條腳註定義原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "題目",
+      "destination": "原有題目（question callout 原樣保留）",
+      "operation": "原樣保留"
+    },
+    {
+      "source_section": "考題",
+      "destination": "考題（Dataview 原樣保留）",
+      "operation": "原樣保留"
+    }
+  ],
+  "merged_repetitions": [
+    "開頭、Summary、影像與臨床段重複的定義／鑑別／數值，整併進逐步判讀；歷史考點及題目仍完整保留。"
+  ],
+  "uncertainties": [
+    "原超音波來源偏 fetal／OB，而 DSA hypervascular 與一般兒童腫瘤描述來自不同情境，血流差異需按來源理解。Hemihypertrophy 2% 的分母須確認；caudate-only PRETEXT II 的官方條文未逐字核實。高風險 AFP 上下限及 annotation 組合須標明版本，不能直接替代當前分層；監測方案也需另查適用族群。"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "逐篇閱讀完整原稿後撰寫，重新組織全篇主體，不採通用前言加原文。",
+    "人工逐節讀回定義、影像、臨床、數值與限定語；重大原稿疑義保留原主張並集中待核對，未自行當成已查證修正。",
+    "所有既有腳註、圖片 callout、note/question callout 與 Dataview 原樣保留；原稿未覆寫。",
+    "未新增醫學文獻或宣稱來源重新 verified；結構驗證不等於醫師覆核。"
+  ],
+  "question_count": 2,
+  "image_count": 1,
+  "footnote_count": 4,
+  "legacy_original_block_links": [],
+  "original_reference_links_preserved": [],
+  "manual_readback": {
+    "completed": true,
+    "scope": [
+      "先辨認幼兒肝腫瘤，再畫出可切除範圍／各模態各自提供什麼線索",
+      "各模態各自提供什麼線索；用血流與囊實性縮小鑑別；PRETEXT 先畫四區，再數相鄰的未侵犯區；分期還要找血管、破裂與轉移；待核對：年齡情境、特殊分期與風險版本；回顧",
+      "分期還要找血管、破裂與轉移；待核對：年齡情境、特殊分期與風險版本；回顧"
+    ],
+    "clinical_approval": false
+  }
+}

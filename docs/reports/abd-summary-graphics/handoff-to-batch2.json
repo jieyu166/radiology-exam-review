@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "hepatic-hemangioma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-hemangioma.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-hemangioma-v2.png"
+  },
+  {
+    "slug": "hepatic-hydatid-cyst",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-hydatid-cyst.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-hydatid-cyst-v1.png"
+  },
+  {
+    "slug": "hepatic-iron-overload-mri",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-iron-overload-mri.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-iron-overload-mri-v1.png"
+  },
+  {
+    "slug": "hemochromatosis-mri",
+    "status": "shared",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hemochromatosis-mri.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-iron-overload-mri-v1.png"
+  },
+  {
+    "slug": "hepatic-schistosomiasis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-schistosomiasis.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-schistosomiasis-v1.png"
+  },
+  {
+    "slug": "hepatocellular-adenoma",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatocellular-adenoma.md",
+    "image": "vault/summary-graphics/images/abd-hepatocellular-adenoma-v1.png"
+  },
+  {
+    "slug": "infiltrative-hcc",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-infiltrative-hcc.md",
+    "image": "vault/summary-graphics/images/abd-infiltrative-hcc-v1.png"
+  },
+  {
+    "slug": "hcc-bone-metastasis",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hcc-bone-metastasis.md",
+    "image": "vault/summary-graphics/images/abd-hcc-bone-metastasis-v1.png"
+  },
+  {
+    "slug": "hepatic-neoplasm-pediatric",
+    "status": "generated",
+    "reason": "來源與圖面已讀回，待醫師覆核。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-neoplasm-pediatric.md",
+    "image": "vault/summary-graphics/images/abd-hepatic-neoplasm-pediatric-v1.png"
+  },
+  {
+    "slug": "hepatic-lymphoma-myeloma",
+    "status": "hold",
+    "reason": "PHL、secondary lymphoma 與 myeloma 混合，族群與發生率分母需拆開補來源。",
+    "brief": "vault/summary-graphics/briefs/abd-hepatic-lymphoma-myeloma.md",
+    "image": null
+  }
+]

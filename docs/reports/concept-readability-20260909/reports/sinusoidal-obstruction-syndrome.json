@@ -1,0 +1,35 @@
+{
+  "id": "sinusoidal-obstruction-syndrome",
+  "source_sha256": "709e3864f4f203cb0cd869a1f3d71da52e97fbc971845824e1c95b570cafe3d9",
+  "draft": "vault/concept-rewrites/sinusoidal-obstruction-syndrome.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "全部原腳註定義",
+    "原題與Dataview"
+  ],
+  "merged_repetitions": [
+    "Summary影像臨床重點依教學路線整併"
+  ],
+  "uncertainties": [
+    "原永不DWI restriction與實讀Fig5相反",
+    "ADC兩數值族群序列及CIFH定義待查",
+    "第三肝段由個案不可推好發",
+    "2019準則評論非現行評估"
+  ],
+  "new_sources": [
+    {
+      "pmid": "31748956",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6868080/",
+      "access": "Chrome full article plus PubMed search abstract",
+      "scope": "Hepatic parenchymal heterogeneity and Fig5 diffusion limitation; segmentIII case not prevalence"
+    }
+  ],
+  "coverage_notes": [
+    "先辨識問題：化療後新出現的肝異常，一定是轉移嗎？",
+    "第一步：理解原稿所描述的損傷範圍",
+    "第二步：把各模態的線索整合，而非單看一個數字",
+    "第三步：局部 SOS 與轉移的重疊，要保留例外",
+    "臨床準則與治療文字的適用範圍",
+    "回顧"
+  ]
+}

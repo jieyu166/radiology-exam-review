@@ -1,0 +1,20 @@
+{
+  "id": "axillary-adenopathy-mammography",
+  "source_sha256": "cc008cb2f66ffd8f3db8b58610271bb8517b8a85c1ff734d359591fc5c641ae7",
+  "draft": "vault/concept-rewrites/axillary-adenopathy-mammography.md",
+  "status": "needs-source-verification",
+  "preserved_sections": [
+    "原圖片、全部原腳註、原題目與Dataview"
+  ],
+  "merged_repetitions": [
+    "原Summary/主體/臨床重複主張整併"
+  ],
+  "uncertainties": [
+    "原研究門檻與族群、題目及管理版本詳列"
+  ],
+  "new_sources": [],
+  "coverage_notes": [
+    "完整保留原獨特資料，變更閱讀順序",
+    "未新增處置或研究數值"
+  ]
+}
