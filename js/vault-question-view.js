@@ -70,15 +70,28 @@ const VaultQuestionView = (function () {
     return value === true || (typeof value === 'string' && value.trim().toLowerCase() === 'true');
   }
 
-  // repeatedAs: ids of identical questions (same stem + options) merged into this card.
-  // Shown before reveal: it tells the reader the question recurs, not what the answer is.
+  // Recurrence line, shown before reveal (it says the question recurs, not what the answer is).
+  // Two sources must agree with the list's year column: `year` (every exam year the question
+  // appeared in) and `repeatedAs` (ids of identical cards merged into this one). Each year counts
+  // once per card id from that year; a year with no card id of its own is shown as the bare year.
+  function _asList(raw) {
+    return (Array.isArray(raw) ? raw : (raw == null || raw === '' ? [] : [raw])).map(v => String(v).trim()).filter(Boolean);
+  }
+
   function _repeatHtml(record) {
     const fm = (record && record.frontmatter) || {};
-    const raw = fm.repeatedAs;
-    const others = (Array.isArray(raw) ? raw : (raw == null || raw === '' ? [] : [raw])).map(v => String(v).trim()).filter(Boolean);
-    if (!others.length) return '';
-    const ids = [String(record.id || '')].filter(Boolean).concat(others);
-    return `<div class="vault-question-repeat" title="題幹與選項完全相同的題目已合併為此題">重複出題 ${ids.length} 次：${_esc(ids.join('、'))}</div>`;
+    const ids = [String((record && record.id) || '')].filter(Boolean).concat(_asList(fm.repeatedAs));
+    const years = _asList(fm.year);
+    ids.forEach(id => { const y = id.slice(0, 4); if (/^\d{4}$/.test(y) && !years.includes(y)) years.push(y); });
+    years.sort();
+    const items = [];
+    years.forEach(y => {
+      const inYear = ids.filter(id => id.slice(0, 4) === y);
+      if (inYear.length) items.push(...inYear); else items.push(y);
+    });
+    ids.forEach(id => { if (!items.includes(id)) items.push(id); });
+    if (items.length < 2) return '';
+    return `<div class="vault-question-repeat" title="依出題年份與已合併的相同題目統計">重複出題 ${items.length} 次：${_esc(items.join('、'))}</div>`;
   }
 
   function _explanationStatusHtml(record) {

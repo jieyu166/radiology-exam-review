@@ -96,6 +96,12 @@ assert(View.isExplanationReviewed(null) === false, 'null record is unreviewed');
   for (const none of [undefined, [], '', null]) {
     assert(!View.renderHtml(makeNote({ checked: false, repeatedAs: none }), { revealed: false }).includes('vault-question-repeat'), `no repeat line for ${JSON.stringify(none)}`);
   }
+  // year list and repeatedAs agree with the list's year column (2018-033 case).
+  const both = View.renderHtml(makeNote({ checked: false, year: [2016, 2019, 2022], repeatedAs: ['2016-446'] }), { revealed: false });
+  assert(both.includes('重複出題 4 次：2016-001、2016-446、2019、2022'), 'years without own card id are listed as bare years');
+  const yearsOnly = View.renderHtml(makeNote({ checked: false, year: [2016, 2024] }), { revealed: false });
+  assert(yearsOnly.includes('重複出題 2 次：2016-001、2024'), 'multi-year card without repeatedAs still shows the line');
+  assert(!View.renderHtml(makeNote({ checked: false, year: [2016] }), { revealed: false }).includes('vault-question-repeat'), 'single year, no merge: no line');
 }
 
 console.log('question review badge tests passed');
