@@ -70,7 +70,7 @@ dateRev: 2026-07-10
 > **C（CT HU 不適用於鑑別 hemorrhagic cyst 破裂與 hemoperitoneum）為錯誤敘述**——CT HU 確實可用：囊內出血呈高衰減，破裂後 hemoperitoneum 為高衰減腹水（未凝血約 30–45 HU、凝血塊 45–70 HU、水樣 0–15 HU），可見 hematocrit level／sentinel clot。其餘正確：A 出血性囊腫多源自 corpus luteum（黃體）而非 follicular cyst；B 破裂可與性交、外傷、懷孕相關；D MR 隨出血期而異（可 T1／T2 皆高，或 T1 高、T2 低）。[^3][^4]
 
 > [!question]- 關於 O-RADS MRI 報告附件病灶，下列何者正確？(2024-274)
-> **官方答案 D（O-RADS 4: incomplete evaluation）**，但依 O-RADS MRI，incomplete evaluation 是 **O-RADS 0**，4 為 intermediate risk（約 50%）；反而 **A（O-RADS 1＝normal ovaries）才符合定義**——⚠️ 答案疑義，待人工裁決。B 錯：2 為 almost certainly benign（非 intramural myomas）；C 錯：3 為 low risk，high risk 是 5。[^5]
+> **原官方答案 D（O-RADS 4: incomplete evaluation）**，但依 O-RADS MRI，incomplete evaluation 是 **O-RADS 0**，4 為 intermediate risk（約 50%）；反而 **A（O-RADS 1＝normal ovaries）才符合定義**——醫師 2026-12-06 裁決改答案為 A。B 錯：2 為 almost certainly benign（非 intramural myomas）；C 錯：3 為 low risk，high risk 是 5。[^5]
 
 > [!question]- 關於 O-RADS MRI lexicon，下列何者正確？(2024-316)
 > **E（以上皆是）**——A：由 ACR O-RADS MRI 委員會以共識流程建立的附件病灶 MRI 標準化用語（「multidisciplinary international」措辭依出題來源）；B：統一用語可改善判讀一致與跨科溝通（提升準確度與優化處置部分依出題來源）；C：首選 DCE，無法做時以注射後 30–40 秒非動態增強評估；D：實質組織也見於良性病灶（如 T2 暗／DWI 暗屬 2 分）。[^6][^5]

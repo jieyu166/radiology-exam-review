@@ -57,7 +57,7 @@ dateRev: 2026-12-06
 
 ## 題目
 > [!question]- 下列哪一個構造不在右心室？(2024-378)
-> 答案 crista terminalis：它是右心房上部、介於兩腔靜脈開口間的肌嵴；moderator band 才是右心室的恆定構造。注意 Eustachian valve 位於右心房 IVC 開口，同樣不在右心室，本題 (B)(C) 皆符合題意、有答案疑義。[^2][^3][^9]
+> 答案 crista terminalis（及 Eustachian valve）：它是右心房上部、介於兩腔靜脈開口間的肌嵴；moderator band 才是右心室的恆定構造。注意 Eustachian valve 位於右心房 IVC 開口，同樣不在右心室，本題 (B)(C) 皆符合題意，醫師 2026-12-06 裁決兩者皆給分。[^2][^3][^9]
 
 ## 考題
 ```dataview
