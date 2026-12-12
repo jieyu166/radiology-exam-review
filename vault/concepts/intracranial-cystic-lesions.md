@@ -9,7 +9,7 @@ aliases:
   - epidermoid cyst DWI
   - pineal cyst
   - 顱內囊性病灶
-dateRev: 2026-06-30
+dateRev: 2026-12-12
 ---
 
 # intracranial-cystic-lesions
@@ -21,6 +21,7 @@ dateRev: 2026-06-30
 - **Choroid plexus cyst**：常含蛋白質,**可呈 DWI 高訊號**。[^1]
 - **Neurenteric cyst**：含黏液/蛋白,**可呈 DWI 高訊號**。[^1]
 - **Pineal cyst**：松果體內囊,訊號**多與 CSF 相近**;**ADC 不顯示限制擴散（不會 DWI 限制）**;可有薄壁強化。[^1]
+- **Connatal cyst（又稱 coarctation of the lateral ventricles、frontal horn cyst；2025-456）**：位於**側腦室額角及體部的上外側角（superolateral angle）處或其下方、Monro 孔之前**，常為多發、呈「string of pearls」；被視為**正常變異**（側腦室壁局部貼合／coarctation，內襯 ependyma），多見於新生兒，常於 1–2 個月內消退，無需治療。DDx 含 subependymal pseudocyst（位於 caudothalamic groove 前）、anterior choroid plexus cyst（脈絡叢內、可「bounce」）、cystic PVL（位於額角上外側角或其上方、伴白質體積減少）。[^4][^5]
 
 ### 胚胎來源分類（Osborn）[^1]
 - **內胚層（endoderm）**：**neurenteric cyst、Rathke cleft cyst、colloid cyst**。
@@ -55,6 +56,8 @@ dateRev: 2026-06-30
 [^1]: 官方 2017 詳解；Osborn AG, Preece MT. Intracranial cysts: radiologic-pathologic correlation and imaging approach. Radiology 2006;239(3):650-664：epidermoid 限制擴散（與 arachnoid 區分）;choroid plexus/neurenteric cyst 含蛋白可 DWI 高訊號;pineal cyst 近 CSF、不限制擴散。
 [^2]: *Chapter 27, Imaging of the brain*. Elsevier/Saunders, Philadelphia（2018 交換考題詳解 p.261 引用；Tier 2 教科書）。colloid cyst、neurenteric cyst、Rathke cleft cyst為內胚層(endodermal)來源；dermoid cyst為先天性包涵囊（畸胎瘤性、含發育成熟實質組織），胚胎來源與前述內胚層囊腫不同。
 [^3]: *Expert Differential Diagnosis: Brain and Spine* 2009, 1st edition, Section 4, p.28（2018 交換考題詳解 p.262 引用；Tier 2 教科書）。CP angle cistern之epidermoid cyst與arachnoid cyst鑑別以DWI最佳：epidermoid於DWI呈高訊號(限制擴散)，arachnoid隨CSF無限制擴散。
+[^4]: **Tier 1** Radswiki T, Di Muzio B. Connatal cyst. Radiopaedia.org, rID 12648, DOI 10.53347/rID-12648（last revised 30 Dec 2024；實際查證 accessed 2026-12-12）：別名 coarctation of the lateral ventricles／frontal horn cysts；位於側腦室體部與額角上外側緣、US 見額角上外側且位於 Monro 孔前的薄壁多發囊（string of pearls）；為正常變異；<2 個月嬰兒追蹤可消退；DDx 為 periventricular leukomalacia、germinal matrix pseudocyst。
+[^5]: **Tier 1** Jhaveri MD, Osborn AG, Blaser SI. Periventricular Cyst. STATdx（Brain, Dx, updated 08/14/25）Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：connatal cyst 位於額角及／或側腦室體部上外側角處或其下方、Monro 孔前，常多發呈 string of pearls、可能為正常變異（ependyma 襯裡、側腦室壁 coarctation），典型於新生兒、常 1–2 個月內消退；與 subependymal pseudocyst、anterior choroid plexus cyst、cystic PVL 的位置鑑別；Reporting tip：影像上難以可靠區分額角 connatal cyst 與 SEPC。**DWI 表現於此二來源均未提及，查不到。**
 
 ## 題目
 > [!question]- 下列 intracranial cystic lesion 中,何者「不會」有 diffusion restriction? (2017-204)
@@ -71,6 +74,9 @@ dateRev: 2026-06-30
 
 > [!question]- Which MR imaging technique or image is the BEST for differentiating Epidermoid cyst and Arachnoid cyst located in the cerebellar pontine angle cistern? (2018-353)
 > **DWI (diffusion weighted imaging)（D）**——epidermoid cyst於DWI呈高訊號（限制擴散），arachnoid cyst隨CSF無限制擴散，DWI為兩者鑑別最佳序列。[^1][^3]
+
+> [!question]- Where are connatal cysts usually found? (2025-456)
+> **側腦室（Lateral ventricles，A）**——位於額角及體部的上外側角、Monro 孔前，為新生兒的正常變異，多於 1–2 個月內消退；第三腦室、導水管、第四腦室皆非其位置。[^4][^5]
 
 ## 考題
 ```dataview

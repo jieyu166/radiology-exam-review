@@ -9,7 +9,7 @@ aliases:
   - hypertrophic olivary degeneration
   - dentato-rubro-olivary
   - 齒狀核紅核橄欖三角
-dateRev: 2026-07-12
+dateRev: 2026-12-12
 ---
 
 # guillain-mollaret-triangle
@@ -23,7 +23,7 @@ dateRev: 2026-07-12
   - **Contralateral dentate nucleus（對側齒狀核，小腦）**。
 - 連接（迴路方向）：齒狀核傳出經**上小腦腳（brachium conjunctivum）**上行、於紅核下方交叉 → 經**中央被蓋束**下行至下橄欖核 → 橄欖傳出跨中線經**下小腦腳**回到原齒狀核。[^1][^2]
 - **損傷 → 肥大性橄欖核退化（HOD）**：下橄欖核『肥大』＋T2 高訊號；機轉為**跨突觸退化（transsynaptic degeneration）——為神經元肥大而非萎縮**，是少數「退化卻變大」的特例。症狀性顎肌震顫／HOD 與三角**前兩臂（齒狀→紅核、紅核→橄欖）**病灶相關，而非橄欖齒狀纖維。[^2][^5]
-- **側別**：HOD 多為**單側**；腦幹病灶 → **同側**橄欖、小腦病灶 → **對側**橄欖。原始病理—MR 對照即指出：**中央被蓋束（CTT）病灶 → 同側 HOD；齒狀核／上小腦腳病灶 → 對側 HOD**。[^2][^5]
+- **側別**：HOD 多為**單側**；腦幹病灶 → **同側**橄欖、小腦病灶 → **對側**橄欖（Goyal 全文原句）；雙側 HOD 見於累及上小腦腳交叉／brachium conjunctivum 中線病灶（Goyal 系列中 1 例右中腦被蓋出血造成雙側）。[^7]原始病理—MR 對照即指出：**中央被蓋束（CTT）病灶 → 同側 HOD；齒狀核／上小腦腳病灶 → 對側 HOD**。[^2][^5]
 
 ### 解剖迴路（判讀骨架）
 - **三臂走向**（順時針，記憶「齒狀傳出 → 紅核 → 橄欖 → 回齒狀」）：[^3]
@@ -43,9 +43,11 @@ dateRev: 2026-07-12
 - **第二期（約 4–6 個月起，典型 10–18 個月；原始研究記載肥大約 5–15 個月）**：T2 高訊號**合併橄欖肥大（mass-like 膨大但無 mass effect）**；仍**不強化**。[^1][^3][^5]
 - **第三期（約 3–4 年後）**：肥大**消退**、橄欖回復正常體積甚或**萎縮**，但 **T2 高訊號可長期／永久殘留**。[^1][^3]
 - 數據以 45 病人／58 次 MR 之 meta-analysis 為準：T2 高訊號病灶後約 **1 個月**首現、持續**至少 3–4 年**；橄欖肥大最早約 **6 個月**、約 **3–4 年後消退**。[^1]
+- **考點：『HOD 時常發生在腦幹受傷後 3 個月內』為錯誤敘述。** 1 個月左右只有 T2 高訊號、尚無肥大；肥大最早約 6 個月才出現（Goyal 結論另寫典型在 10–18 個月，7 位 4 年後追蹤者僅 1 位仍肥大、5 位仍有 T2 高訊號）；Requisites 寫前 2 個月僅 T2 高訊號、6 個月至 3–4 年為肥大合併高訊號，之後肥大消退、高訊號持續。Goyal 全文**未**指定『最大肥大』的月份，勿背成固定數字。[^2][^7][^8]
+- **來源分歧（並列）**：Van Eetvelde 2016 引 Goyal 分期，寫第二期約 4–6 個月起、第三期肥大約 10–16 個月消退、T2 訊號長期留存；與 Goyal 原文『3–4 年消退』不同；該文另引病理報告（Goto）橄欖肥大約 8.5 個月、3–4 年後萎縮。時程以 Goyal 原文＋Requisites 為準，分歧處考試以『肥大需數月、非 3 個月內』為共通結論。[^3][^7][^8]
 
 ### 臨床對應
-- 典型症狀為**顎肌震顫／顎肌陣攣（palatal myoclonus/tremor）**，可伴眼顎震顫（oculopalatal tremor）；震顫常在橄欖肥大期出現且**睡眠不消失**。可合併 Holmes tremor（紅核附近病灶）。[^4]
+- 典型症狀為**顎肌震顫／顎肌陣攣（palatal myoclonus/tremor）**，Goyal 稱症狀性 palatal tremor 通常由三角內病灶造成（原發性／essential palatal tremor 無 HOD 的 MR 變化）；Van Eetvelde 記載 palatal myoclonus 可於傷後約 2–40 個月出現，且影像證實 HOD 者不一定有症狀；可伴眼顎震顫（oculopalatal tremor）；震顫常在橄欖肥大期出現且**睡眠不消失**。可合併 Holmes tremor（紅核附近病灶）。[^4]
 
 ### DDx 與陷阱
 - **核心鑑別點**：下橄欖核 **T2 高訊號 ＋ 局部肥大 ＋ 不強化、無瀰散受限**，且病變**侷限於橄欖核輪廓內**，配合**後顱窩遠端原發病灶史** → HOD 幾乎是唯一能同時解釋全部所見的診斷。[^3]
@@ -64,8 +66,13 @@ dateRev: 2026-07-12
 [^4]: **Tier 2（摘要／案例層級，accessed 2026-06-29）**。HOD 與顎肌震顫之臨床—影像對應綜整，參 AJNR Case Collection: Hypertrophic Olivary Degeneration（ajnr.org/ajnr-case-collections-diagnosis）及 Nature Sci Rep 2025（DOI: 10.1038/s41598-025-14912-1，腦幹／小腦出血後 HOD 臨床特徵）。
 [^5]: **Tier 1** Kitajima M, Korogi Y, Takahashi M, et al. *Hypertrophic olivary degeneration: MR imaging and pathologic findings.* Radiology. 1994;192(2):539-543（DOI [10.1148/radiology.192.2.8029428](https://doi.org/10.1148/radiology.192.2.8029428)；PMID 8029428；摘要 accessed 2026-07-12）：側別規則——中央被蓋束病灶 → 同側 HOD、齒狀核／上小腦腳病灶 → 對側 HOD；T2 高訊號約 3 週先現、橄欖肥大約 5–15 個月；HOD 為跨突觸性神經元肥大。
 [^6]: *Hypertrophic olivary degeneration*. Radiopaedia.org（rID 1478；DOI [10.53347/rID-1478](https://doi.org/10.53347/rID-1478)；搜尋摘要 accessed 2026-07-12）：Guillain-Mollaret 三角破壞後的下橄欖核跨突觸退化性肥大、T2 高訊號、不強化。
+[^7]: **Tier 1** Goyal M, Versnick E, Tuite P, et al. Hypertrophic olivary degeneration: metaanalysis of the temporal evolution of MR findings. AJNR Am J Neuroradiol 2000;21(6):1073-1077. PMID 10871017, PMC7973904（PMC 全文實際查證 accessed 2026-12-12）：T2 高訊號傷後約 1 個月首現、持續至少 3–4 年；肥大最早 6 個月、3–4 年消退；典型 10–18 個月；腦幹病灶同側、小腦病灶對側；中線 brachium conjunctivum 病灶可致雙側。
+[^8]: **Tier 1** Watanabe M. Neurodegenerative Diseases and Hydrocephalus（Hypertrophic Olivary Degeneration 段）. Neuroradiology: The Requisites, Ch. 7, p. 257. Elsevier（本機教科書 PDF 實際查證 accessed 2026-12-12）：三角＝紅核、下橄欖核、對側齒狀核；前 2 個月 T2 高訊號，6 個月至 3–4 年肥大合併高訊號，後期肥大消退、高訊號持續；典型 palatal myoclonus；圖例右齒狀核病灶致左延髓橄欖變化。
 
 ## 題目
+> [!question]- 關於 hypertrophic olivary degeneration（HOD），下列何者**不正確**：「時常發生在腦幹受傷後 3 個月內」？（2025-192）
+> 此敘述不正確。T2 高訊號約 1 個月出現但無肥大，橄欖核肥大最早約 6 個月才發生、約 3–4 年消退；典型症狀為 palatal myoclonus，T2 高訊號橄欖核與腦幹病灶同側、與小腦齒狀核病灶對側。[^7][^8]
+
 > [!question]- Which statement is correct?（Hypertrophic olivary degeneration / Guillain-Mollaret）(2021-170)
 > **E（All of above）**——A–D 皆正確：A. HOD 為 dentato-rubro-olivary 路徑（Guillain-Mollaret 三角）破壞後之跨神經元退化；B. 三角＝同側下橄欖核＋紅核＋對側齒狀核；C. 典型 MRI 為下橄欖核 T2 高訊號＋肥大，隨時間演變為萎縮但 T2 高訊號殘留；D. 臨床典型為顎肌陣攣（palatal myoclonus）。
 

@@ -8,7 +8,7 @@ aliases:
   - extragenital endometriosis
   - bowel endometriosis
   - 子宮外/腸道子宮內膜異位症
-dateRev: 2026-07-03
+dateRev: 2026-12-12
 ---
 
 # endometriosis-extragenital-sites
@@ -17,6 +17,7 @@ dateRev: 2026-07-03
 
 ## Summary
 - **全身分布（依頻率）**：**卵巢（~75%，最常見）** > 前/後 cul-de-sac（~70%）> 後闊韌帶（~50%）> 薦子宮韌帶（~35%）> 子宮（~10%）> 結腸（~5%）；Radiopaedia：**卵巢最常見、其次骨盆腹膜**。[^1][^2]
+- **骨盆內最常見部位（補充，教科書與超音波世代）**：Core Radiology 指出最常見部位為卵巢，其次為骨盆各腔室的韌帶與腹膜面（含後方 cul-de-sac 所在的 posterior compartment）；Crack the Core 指出實質（solid）內異症最常見於 uterosacral ligaments；TVUS 世代研究亦以 uterosacral ligament、腸、卵巢最多，POD 閉塞常見。**教科書未列子宮／輸卵管／輸尿管為主要部位**，故選項只有 uterus、tube、cul-de-sac、ureter 時，選 cul-de-sac；子宮 ~10%、輸卵管 ~5%、輸尿管 ~3% 的百分比僅見於官方詳解／Primer 表，本次未能獨立再讀到。[^4][^5][^6]
 - **GI 侵犯內部排序**：**rectosigmoid junction 最常見** > **appendix > cecum > distal ileum**。[^1][^2]
 - **少見部位**：剖腹產疤痕（scar endometriosis）、深部腹膜下、膀胱、胸腔（含肺，catamenial 氣胸/咳血）、皮下組織。[^1]
 - **腸道併發**：腸道受累者 **7-23% 可致小腸阻塞**；bowel nodule 呈 hypoechoic，末端可有 'comet' tail。[^2]
@@ -45,10 +46,16 @@ dateRev: 2026-07-03
 [^1]: 官方 2017 詳解——子宮內膜異位症全身分布卵巢(75%)>cul-de-sac(70%)>後闊韌帶(50%)>薦子宮韌帶(35%)>子宮(10%)>結腸(5%)；GI 侵犯中以 rectosigmoid 最常見（appendix>cecum>distal ileum）；少見部位含剖腹產疤痕、膀胱、胸腔、皮下（結論已由下述 Radiopaedia 一手來源查核佐證）。
 [^2]: Gaillard F, et al. *Endometriosis*. Radiopaedia, rID-6699, DOI 10.53347/rID-6699（輔助來源）——功能性子宮內膜組織於子宮外（表淺/卵巢 endometrioma/深部）；**最常見部位為卵巢、其次骨盆腹膜**；**腸道 rectosigmoid > appendix > cecum > distal ileum**；腸道受累 7-23% 致 SBO、bowel nodule hypoechoic 有 comet tail；MRI 敏感 90%/特異 91%。
 [^3]: **Tier 1** Tran-Harding K, Nair RT, Dawkins A, et al. *Endometriosis revisited: an imaging review of the usual and unusual manifestations with pathological correlation*. Clin Imaging 2018;52:163-71（據 PubMed，DOI [10.1016/j.clinimag.2018.07.017](https://doi.org/10.1016/j.clinimag.2018.07.017)；Review；實際查證 accessed 2026-07-04）——**MRI 為高準確度、可完整測繪骨盆各腔（優於單一超音波）**；T2 為關鍵序列（DIE 低訊號纖維化 ± 高訊號腺體點）、T1 FS 提高小灶偵測；涵蓋**少見部位（scar/腹壁 endometriosis 週期性疼痛結節、膀胱 dome 結節週期性血尿、胸腔 catamenial 氣胸/咳血、皮下、臍 Villar nodule）**；rectosigmoid 前壁結節 comet tail/mushroom cap、pouch of Douglas 封閉；**標準治療為手術，放射科須熟悉各表現利術前規劃**。原「官方」弱來源已由本次 review Tier 1 查核升級。
+[^4]: **Tier 1** Core Radiology: A Visual Approach to Diagnostic Imaging, 2nd ed. Abdominal Imaging, GU 章 Ectopic endometrium／Endometriosis, p.306（本機教科書實際查證 accessed 2026-12-12）：內異症三型（superficial、endometrioma、deep infiltrating）；最常見部位卵巢，其次為骨盆前、後、中腔室的韌帶與腹膜面；少見部位含手術疤痕與骨盆外器官。
+[^5]: **Tier 1** Crack the Core Vol 1, 9th ed. (2022). ABD, Uterus/Ovary 章 Endometrioma 段（本機教科書實際查證 accessed 2026-12-12）：實質內異症最常見位置為 uterosacral ligaments，亦見於剖腹產疤痕；見 endometrioma 時應找深部骨盆 dropped implants。
+[^6]: **Tier 1** Manieri Rocha R, Leonardi M, Eathorne A, Armour M, Condous G. Anatomical distribution of endometriosis: a cross-sectional analysis of transvaginal ultrasound in symptomatic patients. Australas J Ultrasound Med 2023;26(3):131-141. DOI 10.1002/ajum.12327（PMC10493340；PubMed 摘要實際查證 accessed 2026-12-12）：549 例 TVUS 中 uterosacral ligament、腸、卵巢為最常見部位，POD 閉塞（negative sliding sign 25.3%）常見。Radiopaedia Endometriosis 本次查證時回應 HTTP 402，未能重讀。
 
 ## 題目
 > [!question]- Which is the most common site of extragenital endometriosis? (2017-292)
 > **Rectum and rectosigmoid junction（B）**——GI 侵犯中最常見部位（注意此非全身最常見，全身以卵巢約 75% 最常見）。[^1][^2]
+
+> [!question]- 骨盆內子宮內膜異位症的種植部位，下列選項中何者最常見：子宮、輸卵管、cul-de-sac、輸尿管？
+> **Cul-de-sac**——全身以卵巢最常見，其次為骨盆腹膜與韌帶（含後 cul-de-sac、uterosacral ligaments）；子宮、輸卵管、輸尿管皆為少見部位。[^1][^4][^5][^6]
 
 ## 考題
 ```dataview

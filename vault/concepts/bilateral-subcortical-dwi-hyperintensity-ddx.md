@@ -8,7 +8,7 @@ aliases:
   - corticomedullary junction DWI
   - NIID DWI sign
   - 皮質下 DWI 高訊號鑑別
-dateRev: 2026-07-12
+dateRev: 2026-12-12
 ---
 
 # bilateral-subcortical-dwi-hyperintensity-ddx
@@ -20,6 +20,7 @@ dateRev: 2026-07-12
 - **Canavan disease**：白質病變早期／最重位於皮質下並累及 U-fibers，之後中央白質亦可受累，符合由皮質下向中央進展的方向性。[^6][^10]
 - **FXTAS**：典型 MRI 軸為中小腦腳徵象，另可見腦室旁白質、胼胝體壓部及腦幹 T2/FLAIR 異常；此來源不支持將其概括為 NIID-like 皮質下 DWI 型態，故原題 f08 的相似性敘述保留為待人工判讀。[^7]
 - **Alexander disease—原題判讀**：經典型態以前額葉優勢的深部白質異常為主，並可累及基底核與腦幹；原題因此將其列為不符合「雙側多灶皮質下 DWI 高訊號」者，但罕見 late-onset 病例曾報告多灶 diffusion restriction，故此排除僅適用於原題的經典型態，不能視為絕對規則。[^8][^9]
+- **NIID 臨床／病理（補充）**：病理特徵為中樞與周邊神經系統及內臟器官出現**嗜酸性透明核內包涵體（eosinophilic hyaline intranuclear inclusions）**；為 **NOTCH2NLC 的 GGC repeat 擴增**所致、polyglycine 蛋白聚集的神經退化病；臨床多樣，**認知退化最常見**（其次震顫，另有行為改變、發作性腦病變），主要見於東亞成人；**皮膚切片（核內包涵體）加 NOTCH2NLC 基因檢測與腦 MRI（DWI 皮質髓質交界高訊號，一個彙整 63 例中約 81%）使診斷數增加**，尤其成人型。[^11][^12]
 
 ## 放射科醫師影像判讀重點
 - **NIID 判讀關鍵**：DWI 沿皮質-髓質交界（corticomedullary junction）的「緞帶狀（ribbon-like / subcortical lace）」高訊號，**分布沿皮質下、不累及深部腦室旁白質**（此為 2021-269 選項 C 敘述「深部腦室旁白質 DWI 高訊號」為錯的判讀依據）；伴瀰漫白質病變；皮膚切片見嗜酸性核內包涵體。corticomedullary junction DWI 高訊號被視為 NIID 的特異徵象。[^1][^5]
@@ -46,6 +47,8 @@ dateRev: 2026-07-12
 [^8]: van der Knaap MS, Naidu S, Breiter SN, et al. *Alexander disease: diagnosis with MR imaging*. AJNR Am J Neuroradiol. 2001;22(3):541-552（PMC7976831；全文查證 accessed 2026-07-29）：典型 MRI 準則包括前額葉優勢白質異常、基底核／視丘與腦幹異常。
 [^9]: Park J, Jung NY, Kim YJ, et al. *A Novel GFAP Mutation in Late-Onset Alexander Disease Showing Diffusion Restriction*. J Clin Neurol. 2017;13(4):426-429. DOI: [10.3988/jcn.2017.13.4.426](https://doi.org/10.3988/jcn.2017.13.4.426)（article 全文查證 accessed 2026-07-29）：late-onset Alexander disease 曾出現雙側腦室旁白質與皮質區多灶 diffusion restriction，構成經典型態之外的罕見例外。
 [^10]: Hoshino H, Kubota M. *Canavan disease: Clinical features and recent advances in research*. Pediatr Int. 2014;56(4):477-483. DOI: [10.1111/ped.12422](https://doi.org/10.1111/ped.12422)（publisher article page 查證 accessed 2026-07-29）：MRI 異常以皮質下白質最嚴重且可輕度腫脹，腦室旁白質與內囊早期通常保留；中央白質可隨疾病進展而受累，支持早期皮質下優勢與後續中央延伸的方向性。
+[^11]: **Tier 1** Zhao B, Yang M, Wang Z, et al. Clinical characteristics of two patients with neuronal intranuclear inclusion disease and literature review. Front Neurosci 2022;16:1056261. DOI 10.3389/fnins.2022.1056261（PMC9762495；PubMed 摘要實際查證 accessed 2026-12-12，全文未逐段讀）：NIID 病理為中樞／周邊神經與內臟的嗜酸性透明核內包涵體；皮膚切片與基因檢測有助診斷；NOTCH2NLC GGC 重複擴增、polyG 聚集；63 例中最常見表現為認知障礙、其次震顫，DWI 皮質髓質交界對稱高訊號約 81%。
+[^12]: **Tier 1** Li F, Wang Q, Zhu Y, et al. Unraveling rare form of adult-onset NIID by characteristic brain MRI features: a single-center retrospective review. Front Neurol 2022;13:1085283. DOI 10.3389/fneur.2022.1085283（PMC9798416；PubMed 摘要實際查證 accessed 2026-12-12，全文未逐段讀）：成人型 NIID 臨床異質性高；皮質髓質交界 DWI 高訊號（ribbon sign）為強烈診斷線索；以此徵象回溯 21,563 例成人 MRI 找出 5 例，經 NOTCH2NLC GGC 擴增與／或皮膚切片核內透明包涵體證實；亦見 T2 白質高訊號、萎縮。
 
 ## 題目
 > [!question]- Which of the following diseases does NOT demonstrate bilateral multifocal subcortical DW hyperintensities? (2022-413)
@@ -53,6 +56,9 @@ dateRev: 2026-07-12
 
 > [!question]- Which of the following description is false regarding the adult-onset neuronal intranuclear inclusion disease (NIID)? (2021-269)
 > **C（MRI shows high DWI signal in deep periventricular white matter）**——錯誤；NIID 的招牌 DWI 高訊號沿皮質-髓質交界（corticomedullary junction）呈帶狀分布，且不擴及深部白質，即使晚期亦然。A（可由皮膚切片診斷）、B（緩慢進展神經退化病）、D（顯著白質腦病 leukoencephalopathy）皆正確。
+
+> [!question]- 關於成人型 NIID，下列敘述何者正確（病理、臨床、診斷、影像）？
+> **皆正確**——嗜酸性透明核內包涵體見於中樞與周邊神經及內臟；表現多樣含認知退化與行為改變；皮膚切片與 MRI 的應用使成人型診斷增加（NOTCH2NLC GGC 擴增）；DWI 皮質髓質交界對稱帶狀高訊號為招牌表現。[^1][^11][^12]
 
 ## 考題
 ```dataview

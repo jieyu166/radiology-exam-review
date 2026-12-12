@@ -9,7 +9,7 @@ aliases:
   - hilar cholangiocarcinoma
   - Klatskin tumor
   - 肝門部膽管癌
-dateRev: 2026-07-01
+dateRev: 2026-12-12
 ---
 
 # klatskin-tumor
@@ -34,6 +34,16 @@ dateRev: 2026-07-01
 - **分期與可切除性判讀**：須評估縱向膽管侵犯範圍(Bismuth-Corlette)、門脈與肝動脈是否受侵、肝葉萎縮(atrophy-hypertrophy complex)、淋巴結與腹膜轉移；MRI/MRCP + 對比增強 CT 為術前分期主力，血管受侵與雙側二級膽管受累影響可切除性。[^2]
 - **判讀陷阱**：良性狹窄(原發性硬化性膽管炎、IgG4 相關、術後/缺血性狹窄)可模擬 Klatskin，需結合病史與型態鑑別；勿將瀰漫性膽管炎的廣泛變化誤判為單一匯流處阻塞。[^2]
 
+### Bismuth 分型用於膽管損傷／狹窄（與膽管癌分型不同用途）
+- **Bismuth 膽管損傷分型（以損傷／狹窄相對於左右肝管匯合處的位置分）**：[^3][^4]
+  - **Type I**：總膽管／低位總肝管（CHD）損傷，距匯合處 **>2 cm**。
+  - **Type II**：近端 CHD 損傷，距匯合處 **<2 cm**（CHD 殘端短於 2 cm）。
+  - **Type III**：肝門損傷、無殘餘 CHD，匯合處本身仍完整（Bismuth 原作者：僅匯合處『頂部』完整）。
+  - **Type IV**：匯合處被破壞，左右肝管互相分離。
+  - **Type V**：異常右區段肝管單獨受傷，或併 CHD 損傷。
+- **Strasberg E 型為 Bismuth 的對應分型**：E1 狹窄距肝門 >2 cm、E2 <2 cm、E3 肝門狹窄但左右肝管仍相通、E4 肝門狹窄且左右肝管分離、E5 為總膽管併右後區段肝管。[^3]
+- 判讀陷阱：Bismuth 原作者提醒『已形成的狹窄通常比手術當下損傷高一個層級』；此外，此題型考的是醫源性（腹腔鏡膽囊切除）損傷分型，不是 Klatskin tumor 的腫瘤分型。[^4]
+
 ## 臨床重點（5 句）
 - 肝門部(perihilar)膽管癌是膽管癌中最常見的解剖亞型，屬肝膽系統第二常見惡性腫瘤。[^2]
 - 影像在偵測、特徵化、分期與可切除性評估上不可或缺，直接影響手術與治療策略。[^2]
@@ -44,6 +54,13 @@ dateRev: 2026-07-01
 ### 參考來源
 [^1]: 2019 交換考詳解；Sonography Exam Review: Physics, Abdomen, Obstetrics and Gynecology, Edition 2, p.131。
 [^2]: **Tier 1** Joo I, Lee JM, Yoon JH. *Imaging Diagnosis of Intrahepatic and Perihilar Cholangiocarcinoma: Recent Advances and Challenges*. Radiology 2018;288(1):7-13（據 PubMed，DOI [10.1148/radiol.2018171187](https://doi.org/10.1148/radiol.2018171187)；實際查證 accessed 2026-07-04）——回顧肝內與肝門部膽管癌之最新影像技術，說明其於偵測、特徵化、分期與可切除性評估之角色，並討論分類系統、膽管癌前病變新概念與治療趨勢；管周浸潤型多呈延遲性強化，分期須評估縱向膽管與血管受侵。原「Sonography Exam Review 教科書」弱來源已由本次 DOI Tier 1 查核升級。
+
+[^3]: **Tier 1** Chun K. Recent classifications of the common bile duct injury. Korean J Hepatobiliary Pancreat Surg 2014;18(3):69-72. DOI 10.14701/kjhbps.2014.18.3.69, PMC4492327（PMC 全文實際查證 accessed 2026-12-12）：Bismuth I–V 定義（以 2 cm 與匯合處完整性區分）、Strasberg A–E 與 Bismuth 的對應。
+[^4]: **Tier 1** Bismuth H, Majno PE. Biliary strictures: classification based on the principles of surgical treatment. World J Surg 2001;25(10):1241-1244. DOI 10.1007/s00268-001-0102-8, PMID 11596882（PubMed 摘要實際查證 accessed 2026-12-12；全文未讀）：Type I 殘端 >2 cm、Type II <2 cm、Type III 僅匯合處頂部完整、Type IV 匯合處中斷、Type V 併獨立右支狹窄；常用於描述急性膽管損傷，但已成形狹窄通常比損傷時高一層級。
+
+## 題目
+> [!question]- 膽管損傷位於左右肝管匯合處遠端 <2 cm，Bismuth 分型為何？（2025-363）
+> Bismuth type II（Type I >2 cm；Type III 匯合處完整但無殘餘 CHD；Type IV 左右肝管分離）。[^3][^4]
 
 ## 考題
 ```dataview

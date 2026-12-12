@@ -8,7 +8,7 @@ aliases:
   - rotator cuff interval
   - rotator interval
   - 旋轉肌間隙
-dateRev: 2026-07-01
+dateRev: 2026-12-12
 ---
 
 # rotator-cuff-interval
@@ -41,6 +41,8 @@ dateRev: 2026-07-01
   - SGHL／CHL 為細小結構,**非關節攝影 MR 易低估**;直接 MR 關節攝影＋高解析 matrix 為展示滑車個別構件之首選。[^3]
   - Adhesive capsulitis 與 interval 滑車病變表現重疊（皆 CHL／interval 增厚）;前者多瀰漫水腫＋脂肪三角消失,後者多局灶＋LHBT 不穩,須結合臨床（活動度受限 vs 二頭肌痛）。[^1][^5]
 - **沾黏性關節囊炎（adhesive capsulitis）**:interval 處關節囊與 **CHL 增厚**、喙突下脂肪三角（subcoracoid fat triangle）消失為最具特徵之 MR 表現;可伴 interval 軟組織 T2 水腫／強化（fluid-sensitive 高訊號、注射後強化）。診斷閾值（specificity/sensitivity）：**CHL 厚度 ≥4 mm**（sp 95%、sn 59%）、**interval 關節囊厚度 ≥7 mm**（sp 86%、sn 64%）、**subcoracoid fat triangle 消失**（sp 100%、sn 32%,於早期 stage 1–2 較常見）。[^1][^5][^6]
+- **Subcoracoid fat triangle（喙突下脂肪三角）的訊號判讀**：正常為 CHL、關節囊與 subscapularis 圍成的脂肪充填三角（sagittal oblique 最易看）；adhesive capsulitis 時脂肪被低訊號滑膜／軟組織取代——T1 呈低於皮下脂肪的訊號，fat-suppressed T2 上為三角被滑膜組織完全填滿（obliteration）。Park 等以 fat-suppressed T2 評估 103 位患者，**subcoracoid fat triangle obliteration 與 axillary recess 囊壁水腫在早期（stage 1–2）較常見**。依所讀來源，三角內『取代脂肪的組織』在 PDFS／FS-T2 呈較脂肪（被抑制）高的訊號是合理的影像表現，但所讀文獻措辭為『脂肪三角消失／被取代』，沒有逐字寫『三角在 PDFS 高訊號』。[^7][^8]
+- **選項釐清（2025-222 型）**：subcoracoid triangle 屬 rotator interval 旁的肩前方構造，為本題正解；triangular space（肩後方，teres minor／major 與肱三頭肌長頭所圍）、Hesselbach triangle（腹股溝）屬其他部位解剖，Bermuda triangle 不是肩部影像構造——所讀 PMC10670865 全文查無『Bermuda』與『triangular space』字樣，上述其他構造的解剖定義為標準解剖知識，本次未另行查到來源。[^8]
 
 ### 參考來源
 [^1]: Petchprapa CN, et al. *The Rotator Interval: A Review of Anatomy, Function, and Normal and Abnormal MRI Appearance.* AJR Am J Roentgenol. 2010 — 旋轉肌間隙邊界、CHL/SGHL/LHBT、sagittal 評估 CHL、adhesive capsulitis 之 CHL／關節囊增厚與脂肪三角消失。https://ajronline.org/doi/10.2214/AJR.10.4406（摘要層級／全文需訂閱）
@@ -49,6 +51,13 @@ dateRev: 2026-07-01
 [^4]: Habermeyer 分類（biceps pulley injury）— Group 1：孤立 SGHL；2：＋supraspinatus 關節側部分撕裂、LHBT 前移；3：＋subscapularis 關節側部分撕裂、LHBT 脫入 subscapularis；4：supraspinatus＋subscapularis 皆受累、LHBT 完全脫出滑車。https://radiopaedia.org/articles/habermeyer-classification-of-biceps-pulley-injury（免費）;原始研究 PMC7256895（*Lesions of the biceps pulley: a prospective study and classification update* — 100 例中 Group 1/2/3/4 分別 3/20/6/35；LCHL 損傷 95%、MCHL-SGHL 損傷 64%）。https://pmc.ncbi.nlm.nih.gov/articles/PMC7256895/（免費全文）
 [^5]: *An MRI Study of Symptomatic Adhesive Capsulitis* / ESR ECR 教學海報 — adhesive capsulitis 之 CHL 與 interval 關節囊增厚定量、interval 強化／水腫。https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474834/（免費全文）
 [^6]: *Adhesive Capsulitis of the Shoulder: Current Concepts on the Diagnostic Work-Up and Evidence-Based Protocol for Radiological Evaluation.* PMC10670865 — CHL ≥4 mm（sp 95%、sn 59%）、interval 關節囊 ≥7 mm（sp 86%、sn 64%）、subcoracoid fat triangle 消失（sp 100%、sn 32%,早期 stage 1–2 較常見）、fluid-sensitive 高訊號＋注射後強化。https://pmc.ncbi.nlm.nih.gov/articles/PMC10670865/（免費全文）
+
+[^7]: **Tier 1** Park S, Lee DH, Yoon SH, Lee HY, Kwack KS. Evaluation of Adhesive Capsulitis of the Shoulder With Fat-Suppressed T2-Weighted MRI: Association Between Clinical Features and MRI Findings. AJR Am J Roentgenol 2016;207(1):135-141. DOI 10.2214/AJR.15.15200, PMID 27070051（PubMed 摘要實際查證 accessed 2026-12-12；全文未讀）：103 例，fat-suppressed T2 評估 axillary recess 囊壁水腫、subcoracoid fat triangle obliteration 等，後二者於早期 stage 較常見。
+[^8]: **Tier 1** PMC10670865（見 [^6]；MRI 段（Section 8）；PMC 全文前 100000 字元實際查證 accessed 2026-12-12）：subcoracoid fat triangle 於 sagittal oblique 最佳、T1 被低訊號滑膜取代、FS-T2 呈完全被滑膜組織填滿；特異度 100%、敏感度 32%（引 Mengiardi）；全文未提 Bermuda／triangular space。
+
+## 題目
+> [!question]- 70 歲女性肩活動受限、US 顯示旋轉肌腱完整，MRI PDFS 預期出現訊號異常的三角構造是哪一個（subcoracoid triangle／triangular space／Hesselbach triangle／Bermuda triangle）？（2025-222）
+> Subcoracoid triangle：adhesive capsulitis 時 CHL、關節囊與 subscapularis 間的喙突下脂肪三角被滑膜軟組織取代而消失，早期較常見，對診斷特異度高（100%）但敏感度低（32%）。[^7][^8]
 
 ## 考題
 ```dataview

@@ -9,7 +9,7 @@ aliases:
   - cardiac myxoma
   - most common cardiac tumor
   - 心臟腫瘤
-dateRev: 2026-06-28
+dateRev: 2026-12-12
 down:
   - "[[papillary-fibroelastoma]]"
 ---
@@ -93,6 +93,14 @@ down:
 - **右心房寬基底、出血、不均強化的惡性外觀** → angiosarcoma。
 - **脂肪訊號（T1 高、fat-sat 被壓掉、CT 脂肪密度）** → lipoma。
 
+## Myxoma 與 Carney complex／Carney triad（易混考點）
+
+- **Carney complex（CNC）＝心臟與皮膚（乳房等）myxoma＋spotty 皮膚色素沉著（lentigines、blue nevi）＋內分泌過度活躍**（如 PPNAD 造成 ACTH 非依賴性 Cushing、肢端肥大症），體染色體顯性、多因 PRKAR1A 失活突變。[^11][^12]
+- **Carney triad＝胃 GIST（Core Radiology 寫 gastric leiomyosarcoma）＋肺軟骨瘤（pulmonary chondroma）＋腎上腺外副神經節瘤／pheochromocytoma**；教科書特別提醒勿與 Carney complex（心臟黏液瘤＋皮膚色素沉著）混淆。[^13][^14]
+- 因此「心臟與皮膚黏液瘤、皮膚色素沉著、內分泌過度活躍」稱為 Carney **complex**，不是 Carney triad。[^11][^13]
+- 與 CNC 相關的 myxoma 傾向**年輕發病、可多發、可發生於任何心腔**且較易復發；散發性 myxoma 則 75–80% 位於左心房、起自／融合於房中隔，最常在卵圓窩，多有蒂。[^11][^12][^15]
+- 本次未能重新讀到：myxoma『女性約 60%』與『含造血、腺體、間質、內分泌成分』的來源原文（題卡 reference 載為 STATdx，當時查證），故本卡不新增這兩項數字。
+
 ## 陷阱
 
 - 「最常見」依情境分流，勿混（整體＝轉移；原發成人＝myxoma；兒童＝rhabdomyoma；瓣膜＝papillary fibroelastoma；原發惡性＝angiosarcoma）。
@@ -110,8 +118,16 @@ down:
 [^8]: *Clinical and Imaging Features of Primary Cardiac Angiosarcoma*. Diagnostics 2020;10(10):776（PMC7600236）（依搜尋摘要查證、未讀全文，accessed 2026-06-28）。病灶均位於右心房、寬基底；常侵犯三尖瓣/右心室/腔靜脈/心包；CT 平掃密度不均、增強不均向心性；MRI 不均、T1/T2 出血灶高訊號、「花椰菜」外觀、強烈不規則或 rim 強化。
 [^9]: *Prognostic utility of differential tissue characterization of cardiac neoplasm and thrombus via LGE CMR*（PubMed 29025425）／*First-Pass Perfusion CMR for Cancer-Associated Cardiac Masses*（PMC11783222）（依搜尋摘要查證、未讀全文，accessed 2026-06-28）。血栓在 first-pass perfusion 與 LGE 皆不強化；長 inversion time（~600 ms）LGE 可 null 無血管組織呈低訊號，用以與腫瘤/轉移區分。
 [^10]: *Thoracic Imaging*, 2nd edition, Webb, p.825 & p.832（2018 交換考題詳解 p.156/155 引用；Tier 2 教科書，Table 35.2 Typical Sites of Origin of Cardiac Tumors / Table 35.4 Imaging Features of Malignant Cardiac Tumors）。心臟性嗜鉻細胞瘤好發peri-left atrium/retroaortic/aorticopulmonary window；lipoma好發右心房/心房中隔(非左心房)；惡性心臟腫瘤8項影像特徵不含附壁血栓增厚。
+[^11]: **Tier 1** Kamilaris CDC, Faucz FR, Voutetakis A, Stratakis CA. Carney Complex. Exp Clin Endocrinol Diabetes 2019;127(2-03):156-164. DOI 10.1055/a-0753-4943, PMID 30428497（PubMed 摘要實際查證 accessed 2026-12-12；全文未讀）：CNC 為常染色體顯性多發性內分泌腫瘤與 lentiginosis 症候群，PRKAR1A 缺陷；PPNAD、肢端肥大；心臟、乳房等處 myxoma。
+[^12]: **Tier 1** Losada Grande EJ, et al. [Carney complex]. Endocrinol Nutr 2011;58(6):308-314. DOI 10.1016/j.endonu.2011.03.001, PMID 21536508（PubMed 摘要實際查證 accessed 2026-12-12；西班牙文、全文未讀）：CNC＝spotty 皮膚色素沉著、心臟與皮膚 myxoma、內分泌過度活躍；心臟 myxoma 可多發、可在任何心腔、較易復發。
+[^13]: **Tier 2** Crack the Core Vol 1, 9th ed. (2022), ABD 冊 p.479（本機教科書 PDF 實際查證 accessed 2026-12-12）：Carney triad＝extra-adrenal pheo、GIST、pulmonary chondroma；勿與 Carney complex（cardiac myxoma＋skin pigmentation）混淆。另見 Chest/CV 冊 p.143：myxoma 年輕者應想 syndromic（Carney complex）。
+[^14]: **Tier 2** Core Radiology 2nd ed., ABD 冊 pheochromocytoma/paraganglioma 症候群條列（本機教科書 PDF 實際查證 accessed 2026-12-12）：Carney's triad＝gastric leiomyosarcoma、pulmonary chondroma、paragangliomas。
+[^15]: **Tier 1** Hrabak-Paar M, Muršić M, Balaško-Josipović T, Dilber D, Bulj N. Multimodality Imaging of Cardiac Myxomas. Rev Cardiovasc Med 2024;25(6):204. PMC11270062（PMC 全文實際查證 accessed 2026-12-12）：75–80%（CT 段 80%）位於左心房；多有蒂、長於或融合於房中隔、最常在卵圓窩；Carney complex 可見非典型部位的多灶 myxoma；年輕與非典型位置復發率較高。
 
 ## 題目
+> [!question]- 關於 cardiac myxoma，下列何者錯誤：『心臟與皮膚黏液瘤、皮膚色素沉著、內分泌過度活躍稱為 Carney triad』？（2025-296）
+> 此敘述錯誤，該組合是 Carney complex；Carney triad 為胃 GIST、肺軟骨瘤與腎上腺外副神經節瘤。Myxoma 本身多在左心房、起自卵圓窩附近房中隔。[^11][^13][^15]
+
 > [!question]- The higher incidences of primary malignant cardiac tumor is (2018-231)
 > **Angiosarcoma（C）**——心臟原發惡性腫瘤中發生率最高、好發右心房。Myxoma為最常見「良性」原發心臟腫瘤，非惡性。[^2]
 

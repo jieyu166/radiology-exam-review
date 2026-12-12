@@ -15,7 +15,7 @@ aliases:
   - intravenous leiomyomatosis
   - benign metastasizing leiomyoma
   - lipoleiomyoma
-dateRev: 2026-06-28
+dateRev: 2026-12-12
 ---
 
 # parasitic-leiomyoma
@@ -59,7 +59,7 @@ dateRev: 2026-06-28
 
 ### 位置分型（FIGO）[^2]
 - **Submucosal（黏膜下）**：FIGO **0**（完全腔內、有蒂）、**1**（<50% intramural）、**2**（≥50% intramural）——最易致經血過多。
-- **Intramural（肌壁內,FIGO 3–4）**：最常見位置。
+- **Intramural（肌壁內,FIGO 3–4）**：最常見位置；**submucosal 為最少見**（但最易致症狀）。[^7][^8]
 - **Subserosal（漿膜下,FIGO 5–7）**：6/7 可向外突或**有蒂**（pedunculated,可扭轉）。
 - **Cervical／其他（FIGO 8）**：含子宮頸肌瘤、parasitic 等特殊位置。
 - **FIGO 細節補充**：**3＝100% 壁內但接觸內膜**、4＝完全壁內（不碰內膜也不碰漿膜）；**5＝漿膜下、壁內 ≥50%**、6＝漿膜下、壁內 <50%、7＝有蒂漿膜下；同時影響內膜與漿膜者為 **hybrid**，以連字號寫兩個數字（前＝與內膜關係、後＝與漿膜關係，如 2-5）；臨床使用時觀察者間一致性差異大。[^5]
@@ -72,6 +72,12 @@ dateRev: 2026-06-28
 - **Disseminated peritoneal leiomyomatosis (DPL,leiomyomatosis peritonealis disseminata)**：腹膜面**多發小平滑肌結節**、生育年齡、與雌激素/懷孕/OCP/腹腔鏡 myomectomy 相關、停荷爾蒙刺激後可消退;**主要 DDx＝腹膜轉移癌**（後者有體重減輕/腹水/進展）。[^2]
 - **Lipoleiomyoma**（盛行率 ~0.8%）：脂肪退化、含成熟脂肪 → CT/MRI 見**巨觀脂肪**（T1 高、脂肪抑制下降;chemical shift 可與出血鑑別）。[^3]
 - 其他罕見位置：retroperitoneal、vulva、ovary（卵巢肌瘤占良性卵巢瘤 0.5–1%、80% 合併子宮肌瘤）、膀胱/尿道。[^2]
+
+### 子宮肌瘤基本盤（考點：最常見腫瘤／多無症狀／最常見位置／US）[^7][^8][^9]
+- 子宮肌瘤為子宮**最常見的腫瘤**（良性平滑肌腫瘤）；好發育齡、對雌激素敏感（懷孕時增大、停經後縮小）。[^7][^8]
+- **多無症狀**，常為臨床檢查或影像的偶發發現；有症狀時為異常子宮出血、骨盆壓迫、頻尿、便秘等。[^9]
+- **位置**：intramural 最常見、submucosal 最少見、另有 subserosal 與罕見的 cervical；**「submucosal 最常見」為錯誤敘述**。[^7][^8]
+- **超音波**：典型為略不均質的**低迴音**子宮腫塊，伴線狀聲影；常見鈣化，囊性退化時呈無迴音伴後方增強；Crack the Core 稱 hypoechoic、可見周邊血流與 Venetian blind 聲影。[^7][^8]
 
 ### 典型與退化型 MRI 訊號[^3]
 - **典型（無退化）**：**T2 低訊號、邊界清楚**;T1 與肌層等訊號;不等程度強化。
@@ -95,6 +101,9 @@ dateRev: 2026-06-28
 [^4]: IVL/BML 補充：*Aberrant uterine leiomyomas with extrauterine manifestation: intravenous leiomyomatosis and benign metastasizing leiomyomas*（PMC6046354,**開放全文已讀** accessed 2026-06-28）：IVL 蠕蟲狀沿靜脈延伸、好發經產婦/D&C 史、分期 I–IV;BML 遠端良性平滑肌（肺最常見）、SMA/ER/PR 陽性。
 [^5]: Radiopaedia: *FIGO classification system for uterine leiomyoma*, last revised 17 Sep 2026（實際查證 accessed 2026-12-06）：submucosal 0（有蒂腔內）/1（壁內 <50%）/2（壁內 ≥50%）；3（100% 壁內、接觸內膜）/4（壁內）；5（漿膜下、壁內 ≥50%）/6（<50%）/7（有蒂漿膜下）；8 其他（子宮頸、寄生性）；hybrid 以連字號記內膜－漿膜關係；臨床一致性差異大。
 [^6]: Hindman N, Kang S, Fournier L, et al. MRI Evaluation of Uterine Masses for Risk of Leiomyosarcoma: A Consensus Statement. Radiology 2023;306(2):e211658. DOI 10.1148/radiol.211658（PMC9885356 全文已讀，表格為圖檔未讀，accessed 2026-12-06）：LMS 特徵＝T2 中等至高訊號、邊界不規則、高 b 值 DWI 高訊號＋ADC 低訊號、腹膜植入／淋巴結腫大（約 1/20）；ADC ≤0.905 ×10⁻³ mm²/s（小 ROI、存活強化組織、最低訊號處）；準確度 88–95%；盛行率 1/770。
+[^7]: **Tier 1** Core Radiology: A Visual Approach to Diagnostic Imaging, 2nd ed. Abdominal Imaging, GU 章 Fibroid (leiomyoma), pp.307-308（本機教科書實際查證 accessed 2026-12-12）：極常見的良性平滑肌腫瘤；位置 intramural 最常見，另有 submucosal、subserosal、cervical（罕見）；US 典型為略不均質低迴音腫塊伴線狀聲影，常有鈣化，囊性退化可呈無迴音。
+[^8]: **Tier 1** Crack the Core Vol 1, 9th ed. (2022). ABD, Masses and Tumors of the Uterus and Vagina 章 Fibroids（本機教科書實際查證 accessed 2026-12-12）：最常見的子宮腫塊；位置為 submucosal（最少見）、intramural（最常見）、subserosal；US 通常低迴音，常有周邊血流與 Venetian blind 聲影；MRI T1 暗、T2 暗。
+[^9]: De La Cruz MSD, Buchanan EM. Uterine Fibroids: Diagnosis and Treatment. Am Fam Physician 2017;95(2):100-107（PubMed 摘要實際查證 accessed 2026-12-12）：子宮肌瘤為常見良性腫瘤，許多為無症狀女性於檢查或影像偶然發現；症狀含異常子宮出血、骨盆壓迫、泌尿與腸道症狀；超音波為首選影像；無症狀者採期待觀察。
 
 ## 題目
 > [!question]- 關於子宮肌瘤 FIGO 位置分型，何者正確？(2024-273)
@@ -102,6 +111,9 @@ dateRev: 2026-06-28
 
 > [!question]- 下列哪一個 MRI 特徵與 leiomyosarcoma 沒有強相關？(2024-275)
 > **B（DWI 高訊號且 ADC 超過 0.905 ×10⁻³ mm²/s）**——LMS 是高 b 值 DWI 高訊號配 ADC **低**訊號，共識切點為 ADC **≤**0.905 ×10⁻³ mm²/s，題述方向相反。T2 中等至高訊號、腹膜植入與遠端轉移、邊界不規則皆為 LMS 相關特徵（「pushing border」一詞未見於共識內文）。[^6]
+
+> [!question]- 關於子宮肌瘤（uterine leiomyoma）的描述，何者錯誤：最常見的子宮腫瘤、多無症狀、submucosal 為最常見位置、US 典型低迴音但可不均質？
+> **「submucosal 為最常見位置」錯誤**——最常見為 intramural，submucosal 最少見但最易致症狀；其餘三項正確。[^7][^8][^9]
 
 ## 考題
 ```dataview

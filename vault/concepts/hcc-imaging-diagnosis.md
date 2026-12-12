@@ -10,7 +10,7 @@ aliases:
   - Milan criteria
   - UCSF criteria
   - 肝癌影像診斷
-dateRev: 2026-07-10
+dateRev: 2026-12-12
 ---
 
 # hcc-imaging-diagnosis
@@ -21,6 +21,7 @@ dateRev: 2026-07-10
 
 ### 適用族群與監測
 - **LI-RADS 只用於高危族群**：肝硬化、慢性 B 肝、或現有／曾有 HCC 者。**不可用於** <18 歲、或先天性肝纖維化／血管性病因（Budd-Chiari、心因性鬱血、瀰漫性結節性增生）所致之肝硬化。[^3]
+- **LI-RADS v2018 適用族群（高危族群）**：成人（≥18 歲）肝硬化、慢性 B 型肝炎（即使無肝硬化）、現有或曾有 HCC（含肝移植候選／術後）。**排除**：<18 歲；先天性肝纖維化或**血管性疾病**所致肝硬化（如 Budd-Chiari、慢性門靜脈阻塞、心因性鬱血、遺傳性出血性微血管擴張症）；瀰漫性結節性再生增生（DNRH）；無危險因子者。「vascular disorder」故不在適用族群內（2025-029 考點）。[^13][^14]
 - 高危族群的肝結節走「影像即可診斷」路線——典型者**不需切片**即可定性為 HCC，這是 HCC 診斷有別於其他實體腫瘤的關鍵。[^3]
 
 ### LI-RADS 主要特徵（major features，決定 LR-3/4/5）
@@ -125,6 +126,8 @@ dateRev: 2026-07-10
 [^10]: *Early arterial phase*. Radiopaedia.org, rID-91603. DOI: https://doi.org/10.53347/rID-91603（實查 2026-07-10）——~15–25 秒，對比劑仍在動脈內、尚未到達器官/軟組織；用途為血管定界。
 [^11]: *Late arterial phase*. Radiopaedia.org, rID-91605. DOI: https://doi.org/10.53347/rID-91605（實查 2026-07-10）——~30–40 秒（亦稱 corticomedullary／early venous portal phase）；主動脈 290–360 HU、門靜脈已濃染 145±20 HU、肝實質僅 20–30 HU；為偵測富血流肝病灶（HCC）之最佳期相。
 [^12]: *Portal venous phase*. Radiopaedia.org, rID-91786. DOI: https://doi.org/10.53347/rID-91786（實查 2026-07-10）——~70–90 秒（亦稱 late portal／hepatic phase）；門靜脈與肝靜脈皆完全強化、肝實質峰值 >110 HU；適合偵測乏血流病灶。
+[^13]: **Tier 1** *Liver Imaging Reporting and Data System (LI-RADS): A Comprehensive Review.* Cureus 2026（PMC13526276, DOI 10.7759/cureus.113706；實際查證 accessed 2026-12-12，Introduction／Eligibility 段）：at-risk 族群含肝硬化、慢性 HBV、既往 HCC／肝移植；LI-RADS 不應用於 <18 歲、無危險因子者，或先天性肝纖維化或血管性疾病（HHT、Budd-Chiari、慢性門靜脈阻塞、心臟鬱血、DNRH）所致肝硬化。
+[^14]: **Tier 1** *Preventing false positive imaging diagnosis of HCC: differentiating HCC from mimickers and practical approaches.* J Liver Cancer 2025（PMC12518988, Table 1；實際查證 accessed 2026-12-12）：LI-RADS v2018 目標族群＝肝硬化、慢性 HBV 無肝硬化、現有或曾有 HCC 無肝硬化；排除 <18 歲與血管性病因之肝硬化。另 ACR LI-RADS 官方頁（acr.org，accessed 2026-12-12）僅述適用於具 HCC 危險因子者，未列細項排除，細項以 Core 第 2 章為準（本次未取得）。
 
 ## 題目
 > [!question]- Which of the following is NOT a typical ultrasound finding of hepatocellular carcinoma? (2020-267)
@@ -150,6 +153,9 @@ dateRev: 2026-07-10
 
 > [!question]- 肝臟動態攝影中，下列哪個描述是最適合用來偵測 HCC 血管性的動脈相 (arterial dominant phase)? (2021-301)
 > **B（肝動脈對比增強，門靜脈部分對比增強，肝靜脈完全無對比增強）**——此即 late arterial／arterial dominant phase（~30–40 秒），為偵測富血流 HCC 之最佳期相。A「只有肝動脈強化」＝early arterial（~15–25 秒），太早、門脈未顯影；C「三管皆強化」＝portal venous（~70–90 秒），太晚、HCC 多已 washout。[^10][^11][^12]
+
+> [!question]- 使用 CT/MRI LI-RADS v2018 診斷 HCC 時，下列何者不屬適用的高危族群？ (2025-029)
+> **血管性疾病（vascular disorder，如 Budd-Chiari）所致肝硬化**不適用；肝硬化、慢性 B 肝、現有或曾有 HCC 皆為適用族群。另 <18 歲與先天性肝纖維化亦排除。[^13][^14]
 
 ## 考題
 ```dataview
