@@ -47,6 +47,7 @@ dateRev: 2026-12-12
 - **蒼白球 vs 殼核**：CO 中毒／慢性肝性腦病侵犯**雙側蒼白球**（CO 保留殼核）；**甲醇中毒相反**——選擇性**殼核**壞死、相對保留蒼白球、可伴視神經壞死。[^4][^6]
 - **T1 高訊號（免顯影）**：慢性肝性腦病之**錳沉積**呈雙側蒼白球（±黑質）T1 高訊號；糖尿病性紋狀體病變呈單側紋狀體 T1 高訊號。[^4][^6]
 - **Metronidazole 毒性**：**雙側對稱齒狀核** T2/FLAIR 高訊號（±中腦、胼胝體壓部），停藥後多可逆——為 2021-062 之對應實體。[^6]
+- **STATdx（Metronidazole Toxicity）**：對稱 T2 高訊號於**小腦齒狀核**、胼胝體壓部、延腦背側、橋腦背側與中腦；少見部位為皮質下白質、基底核、下橄欖核、視丘、中小腦腳；擴散受限不一定、**不強化**；停藥後病灶完全或部分消退。DDx：Wernicke、腸病毒腦炎、methyl bromide 中毒、楓糖尿症、transient splenial lesion（2025-065 齒狀核對稱＝metronidazole）。[^17]
 - **對稱皮質型**：低血糖侵犯頂枕葉/海馬/內囊後肢；急性高血氨侵犯扣帶回/腦島/視丘且**特徵性保留枕葉與 peri-rolandic 皮質**。[^6]
 - **Lentiform fork sign（豆狀核叉子徵）**：MRI 見雙側對稱基底核高訊號，外圍一圈高訊號框住豆狀核——為豆狀核周圍白質（內囊、外囊與 medullary laminae）T2/FLAIR 高訊號，形似叉子；為 **uremic encephalopathy 之特徵表現**，推測源自**各種原因之代謝性酸中毒**（如末期腎病），少數亦見於自體免疫腦炎等。[^7]
 - **Lentiform fork sign 的病因清單**：個案文獻列出尿毒症、粒線體疾病、**甲醇／乙二醇中毒**等代謝性酸中毒狀態，多認為代表血管源性水腫、常可逆；**metformin 腦病變**（末期腎病誤用 metformin）亦可出現，密集洗腎後神經症狀完全恢復。[^8]
@@ -56,12 +57,19 @@ dateRev: 2026-12-12
 - **新生兒低血糖（補充）**：**無單一血糖值可定義**低血糖（閾值受酮體、時間、病程影響），PES 指引以治療目標而非診斷切點立論（出生後 <48 小時 >50 mg/dL、之後 >60 mg/dL）；常見危險因子含糖尿病母親之嬰兒、早產或過期產、SGA／宮內生長遲滯、圍產期窘迫（窒息）、先天高胰島素血症與代謝異常；Gu 2019 病例系列則有 poor feeding、SGA、早產、高胰島素血症、先天代謝病（GA II）。[^11][^12]
 - **新生兒低血糖 MRI（與成人不同）**：最典型是**雙側頂枕葉皮質與皮質下白質**（較少為基底核）異常，DWI 可早期偵測；66 例中 54.5% MRI 異常、全部白質病變皆在頂枕葉，基底核／內囊後肢僅 9.1%，且基底核受累與預後較差；Core Radiology 亦寫成人／一般型以頂枕與顳葉灰質為主、**相對保留視丘、白質與小腦**。故「典型為基底核與腦室周圍擴散受限」為錯誤敘述。[^12][^13]
 - **查不到的細節**：「geniculostriate fibers 特別易受傷」與「< 35 mg/dL、24 小時內」之定義，及「敗血症」為病因，在已讀 PES 指引與 Gu 2019 全文中均未出現，本次不補。[^11][^12]
+- **STATdx 補到的部分（Pediatric Hypoglycemia）**：定義寫為**出生 24 小時內血漿葡萄糖 <30–35 mg/dL、24 小時後 <40–45 mg/dL**（與 PES「無單一切點」並列）；病因含 IUGR、子癲前症、早產、母親糖尿病、高胰島素血症，以及「續發性低血糖」伴隨的 CNS 疾病（HII、顱內出血、**sepsis**）；best diagnostic clue＝新生兒癲癇＋**雙側枕／頂葉 DWI 高訊號**，分布 occipital > parietal > frontal、temporal，± 基底核、視丘、腦幹；早產兒白質損傷可偏腦室周圍；DWI 第一週後正常化；病理侵犯上層皮質（HII 為中、深層）、不選擇性侵犯分水嶺；多於出生 3 天內發病，長期預後與 MR 白質損傷相關；DWI 異常不等於梗塞。「geniculostriate fibers」一詞 STATdx 亦未見。[^15]
+- **STATdx（Adult Hypoglycemia）**：低血糖＝血糖驟降 <50 mg/dL，典型為接受 insulin／sulfonylurea 的糖尿病人；頂／顳／枕葉、基底核 ± 海馬 T2 高訊號＋擴散受限；**視丘、皮質下／深部白質、小腦大致保留**，但**內囊後肢、corona radiata、centrum semiovale、中小腦腳可受侵犯**（2025-058「不會有 centrum semiovale 病灶」錯）；MRS NAA 下降、lactate 上升；DDx＝急性梗塞、HIE、PRES。[^16]
 
 ### 糖尿病性紋狀體病變（Diabetic striatopathy）與其他代謝性腦病鑑別
 - **糖尿病性紋狀體病變**：控制不良之第二型糖尿病合併**非自主運動(舞蹈症)**，MRI呈現**單側紋狀體(unilateral striatum)T1高訊號**，為其特徵表現。[^4]
 - **慢性肝性腦病(chronic hepatic encephalopathy)**：**雙側**蒼白球(globi pallidi)與黑質(substantiae nigrae)T1高訊號（約80-90%慢性肝衰竭病患），與**錳(manganese)沉積**有關。[^4]
 - **一氧化碳中毒**：**雙側**蒼白球受累而保留殼核（putamina），為其classic finding；靜脈注射海洛因過量之腦中風併發症亦典型侵犯**雙側**蒼白球（可達10%病例），與CO中毒影像表現類似。[^4]
 - **甲醇中毒**：選擇性/主要侵犯**殼核(putamina)**而**相對保留蒼白球(globi pallidi)**，與CO中毒/慢性肝性腦病之蒼白球侵犯模式相反；依中毒嚴重度可伴皮質下白質、小腦侵犯與**視神經壞死(optic nerve necrosis)**，重症呈出血性壞死。[^4]
+- **STATdx DDx：Bilateral Basal Ganglia Lesions（Fischbein）**——分級照原文：
+  - **Common**：enlarged perivascular spaces、physiologic mineralization、metallic ion deposition（Mn：TPN／慢性肝病；Gd：常合併齒狀核）、lacunar infarction、hypoxic-ischemic injury（低血糖可侵犯同區）、neoplasm（CNS lymphoma 常雙側）、trauma、**toxin exposure／drug abuse**（CO 典型對稱蒼白球 T2 高訊號、常伴延遲性白質損傷；heroin 可似 CO；cyanide 侵犯蒼白球、視丘下核、小腦；methanol、isopropyl alcohol 致基底核壞死）。
+  - **Less common**：demyelinating disorder（ADEM）、**osmotic demyelination syndrome**（腦橋外以尾狀核、殼核常見，對稱 T2 高 ± 擴散受限，可有可無 CPM）、PRES（基底核受累多伴皮質下白質）、免疫低下感染（cryptococcus、toxoplasmosis）、免疫正常感染（病毒腦炎、SARS-CoV-2）、venous ischemia、NF1。
+  - **Rare**：CJD（前殼核較後殼核明顯）、mitochondrial（MELAS 外多對稱）、metabolic（kernicterus、hypoglycemia、Wilson、PKAN eye-of-the-tiger）、Fahr、drug side effect（vigabatrin：蒼白球等深部構造對稱可逆 T2 高）、Huntington、neurosarcoidosis。
+  - 替代思路：**雙側蒼白球對稱**＝HII、CO、Mn、Gd、PKAN；**尾狀核＋殼核對稱**＝HII、EPM、Wilson、先天代謝病；擴散受限＝HII、血管炎、CJD、腦炎、代謝／粒線體病。[^14]
 - **判讀分水嶺**：雙側對稱蒼白球病灶多提示CO中毒/肝性腦病/海洛因過量等，而**單側**紋狀體病灶則應優先考慮糖尿病性紋狀體病變。[^4]
 
 ## 放射科醫師影像判讀重點
@@ -106,6 +114,10 @@ dateRev: 2026-12-12
 [^11]: **Tier 1** Thornton PS, Stanley CA, De Leon DD, et al. Recommendations from the Pediatric Endocrine Society for Evaluation and Management of Persistent Hypoglycemia in Neonates, Infants, and Children. J Pediatr 2015;167(2):238-245. DOI 10.1016/j.jpeds.2015.03.057（PMC11891912 全文實際查證 accessed 2026-12-12）：低血糖不能以單一血糖值定義；出生後 48 小時內為過渡期；高危新生兒治療目標 <48 小時 >50 mg/dL、之後 >60 mg/dL；風險表含 IDM、早產／過期產、SGA、圍產窘迫、先天症候群；未列 35 mg/dL 或敗血症。
 [^12]: **Tier 1** Gu MH, Amanda F, Yuan TM, et al. Brain Injury in Neonatal Hypoglycemia: A Hospital-Based Cohort Study. Clin Med Insights Pediatr 2019;13:1179556519867953. DOI 10.1177/1179556519867953（PMC6688136 全文實際查證 accessed 2026-12-12）：66 例新生兒低血糖（定義 ≤2.6 mmol/L），成因含高胰島素血症、早產、SGA、poor feeding、GA II；36 例（54.5%）MRI 異常，最常見頂枕葉，白質病變皆在枕頂葉，6 例（9.1%）見基底核／內囊後肢異常；異常 MRI 與低血糖持續天數相關。
 [^13]: **Tier 1** Core Radiology: A Visual Approach to Diagnostic Imaging, 2nd ed. Neuro Brain 章 Hypoglycemic encephalopathy, p.739（本機教科書實際查證 accessed 2026-12-12）：最常見為對稱 FLAIR 高訊號與擴散受限於頂枕與顳葉灰質，相對保留視丘、白質與小腦；基底核受累與預後不良相關。
+[^14]: **Tier 1** Fischbein NJ. Bilateral Basal Ganglia Lesions. STATdx Brain, DDx topic（Supratentorial Brain Parenchyma > Anatomically Based Differentials），Last updated 02/17/23. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：Common／Less common／Rare 三級鑑別（依 Helpful Clues 段）；CO 對稱蒼白球、heroin 似 CO、methanol 基底核壞死；EPM 尾狀核／殼核；Mn／Gd 蒼白球 T1 高；雙側蒼白球與尾狀核殼核的替代鑑別思路。
+[^15]: **Tier 1** Moore KR, Jhaveri MD. Pediatric Hypoglycemia. STATdx Brain, Dx topic, Last updated 08/19/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：定義 24 小時內 <30–35 mg/dL、之後 <40–45 mg/dL；病因含母親糖尿病、早產、IUGR、高胰島素血症、伴 sepsis 等之續發性低血糖；枕 > 頂 > 額顳葉 DWI 高訊號 ± 基底核／視丘／腦幹；上層皮質受侵、不選擇性侵犯分水嶺；預後與白質損傷相關。
+[^16]: **Tier 1** Jhaveri MD. Adult Hypoglycemia. STATdx Brain, Dx topic, Last updated 08/19/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：血糖 <50 mg/dL；頂顳枕葉、基底核 ± 海馬擴散受限；視丘、白質、小腦大致保留，但內囊後肢、corona radiata、centrum semiovale、中小腦腳可受累；DDx 急性梗塞、HIE、PRES。
+[^17]: **Tier 1** Jhaveri MD. Metronidazole Toxicity. STATdx Brain, Dx topic, Last updated 08/20/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：對稱 T2 高訊號於齒狀核、胼胝體壓部、延腦／橋腦背側、中腦；不強化；停藥後可逆；DDx 清單。
 
 ## 題目
 > [!question]- Which is most likely finding of Wernicke encephalopathy? (2020-341)
@@ -136,7 +148,13 @@ dateRev: 2026-12-12
 > **以上皆是（E）**——雙側內囊後肢、頂枕葉與島葉皮質、海馬、基底核 T2/FLAIR 高訊號；成人通常保留小腦/腦幹/視丘但新生兒可侵犯；胼胝體壓部可呈 boomerang sign；DWI 擴散受限使其易與缺血性梗塞混淆（約 20% 類似中風）。[^9][^10]
 
 > [!question]- 關於新生兒低血糖的 MRI 表現，何者錯誤：基底核與腦室周圍為典型擴散受限、對稱且好發易傷區域、擴散受限可逆可輔助預後？
-> **「基底核與腦室周圍為典型」錯誤**——新生兒典型為雙側頂枕葉皮質及皮質下白質；基底核受累較少且預後較差。[^12][^13]
+> **「基底核與腦室周圍為典型」錯誤**——新生兒典型為雙側頂枕葉皮質及皮質下白質；基底核受累較少且預後較差。[^12][^13]STATdx 亦以雙側枕／頂葉 DWI 高訊號為 best diagnostic clue，並寫 24 小時內 <30–35 mg/dL 的定義與 sepsis 相關的續發性低血糖。[^15]
+
+> [!question]- 成人低血糖腦病變何者錯誤：常侵犯頂枕與島葉皮質及基底核、不會有 centrum semiovale 白質病灶、常擴散受限、多與降血糖藥過量有關、可模仿缺氧缺血？（2025-058）
+> **「不會有 centrum semiovale 白質病灶」錯誤**——白質大致保留，但內囊後肢、corona radiata、centrum semiovale 仍可受侵犯。[^16]
+
+> [!question]- MRI 上雙側對稱齒狀核病灶最常見於 CO 中毒、甲醇中毒、metronidazole 毒性、PRES 中的哪一個？（2025-065）
+> **Metronidazole 毒性**——齒狀核、胼胝體壓部、腦幹背側對稱 T2 高訊號，停藥可逆；CO 為蒼白球、甲醇為殼核。[^14][^17]
 
 ## 考題
 ```dataview

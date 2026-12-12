@@ -42,6 +42,9 @@ dateRev: 2026-12-12
   - Adhesive capsulitis 與 interval 滑車病變表現重疊（皆 CHL／interval 增厚）;前者多瀰漫水腫＋脂肪三角消失,後者多局灶＋LHBT 不穩,須結合臨床（活動度受限 vs 二頭肌痛）。[^1][^5]
 - **沾黏性關節囊炎（adhesive capsulitis）**:interval 處關節囊與 **CHL 增厚**、喙突下脂肪三角（subcoracoid fat triangle）消失為最具特徵之 MR 表現;可伴 interval 軟組織 T2 水腫／強化（fluid-sensitive 高訊號、注射後強化）。診斷閾值（specificity/sensitivity）：**CHL 厚度 ≥4 mm**（sp 95%、sn 59%）、**interval 關節囊厚度 ≥7 mm**（sp 86%、sn 64%）、**subcoracoid fat triangle 消失**（sp 100%、sn 32%,於早期 stage 1–2 較常見）。[^1][^5][^6]
 - **Subcoracoid fat triangle（喙突下脂肪三角）的訊號判讀**：正常為 CHL、關節囊與 subscapularis 圍成的脂肪充填三角（sagittal oblique 最易看）；adhesive capsulitis 時脂肪被低訊號滑膜／軟組織取代——T1 呈低於皮下脂肪的訊號，fat-suppressed T2 上為三角被滑膜組織完全填滿（obliteration）。Park 等以 fat-suppressed T2 評估 103 位患者，**subcoracoid fat triangle obliteration 與 axillary recess 囊壁水腫在早期（stage 1–2）較常見**。依所讀來源，三角內『取代脂肪的組織』在 PDFS／FS-T2 呈較脂肪（被抑制）高的訊號是合理的影像表現，但所讀文獻措辭為『脂肪三角消失／被取代』，沒有逐字寫『三角在 PDFS 高訊號』。[^7][^8]
+- **STATdx（Adhesive Capsulitis, Shoulder）把各徵象分序列列出**：**T1WI**——interval 低訊號纖維化、**subcoracoid triangle sign（CHL、喙突與關節囊間脂肪三角被軟組織取代）**、CHL 與 axillary recess 增厚；**T2WI FS**——axillary recess 與關節囊增厚水腫＋關節囊周圍水腫（best diagnostic clue）；T1 C+ FS 關節囊增厚強化；MR 關節攝影閾值：CHL ≥4 mm、interval 關節囊 ≥7 mm、axillary recess 關節囊／滑膜 >3–4 mm、關節容量 <8–10 mL、axillary recess 容積 <0.7 mL。圖說：CHL ≥4 mm 敏感度 60%、特異度 95%（PMC10670865 寫 59%／95%，並列）；interval 水腫常見於早期。**Protocol：須加非脂肪抑制 T1 oblique sagittal 看 subcoracoid triangle**。[^9]
+- **STATdx 臨床分期與流病**：Stage 1（0–3 月，疼痛＋活動受限）、Stage 2（3–9 月 freezing，最常見的就診期）、Stage 3（9–15 月 frozen）、Stage 4（15–24 月 thawing）；40–60 歲、女性遠多於男性、族群盛行率 2–5%；多為特發，糖尿病、甲狀腺功能低下、嚴重外傷為誘因；**AdC 是臨床診斷，影像只能提示**；US 可見 CHL ≥3 mm 與 interval 內低迴音軟組織。[^9]
+- **STATdx（Rotator Interval Tear）**：RI＝底在喙突、外側頂點在 transverse humeral ligament 的三角，**上界 supraspinatus 前緣、下界 subscapularis 上緣**；CHL 與 SGHL 在外側融合成 biceps pulley（防止二頭肌腱脫位的主要結構）；一般 MR 僅約 60% 看得到 CHL。RCI lesion 分 **Type 1＝纖維化（即 adhesive capsulitis）**、**Type 2＝撕裂**；撕裂於 T2 FS 呈 interval 高訊號 ± CHL／SGHL 纖維中斷，MR 關節攝影見顯影劑延伸至喙突基部；「hidden lesion」＝pulley 小撕裂致二頭肌腱於溝口半脫位。前脫位病人最多 50% 有 interval 撕裂；**評估 RCI 用 oblique sagittal**；疑 RCI 撕裂時關節攝影勿由 RI 途徑進針。[^10]
 - **選項釐清（2025-222 型）**：subcoracoid triangle 屬 rotator interval 旁的肩前方構造，為本題正解；triangular space（肩後方，teres minor／major 與肱三頭肌長頭所圍）、Hesselbach triangle（腹股溝）屬其他部位解剖，Bermuda triangle 不是肩部影像構造——所讀 PMC10670865 全文查無『Bermuda』與『triangular space』字樣，上述其他構造的解剖定義為標準解剖知識，本次未另行查到來源。[^8]
 
 ### 參考來源
@@ -54,10 +57,12 @@ dateRev: 2026-12-12
 
 [^7]: **Tier 1** Park S, Lee DH, Yoon SH, Lee HY, Kwack KS. Evaluation of Adhesive Capsulitis of the Shoulder With Fat-Suppressed T2-Weighted MRI: Association Between Clinical Features and MRI Findings. AJR Am J Roentgenol 2016;207(1):135-141. DOI 10.2214/AJR.15.15200, PMID 27070051（PubMed 摘要實際查證 accessed 2026-12-12；全文未讀）：103 例，fat-suppressed T2 評估 axillary recess 囊壁水腫、subcoracoid fat triangle obliteration 等，後二者於早期 stage 較常見。
 [^8]: **Tier 1** PMC10670865（見 [^6]；MRI 段（Section 8）；PMC 全文前 100000 字元實際查證 accessed 2026-12-12）：subcoracoid fat triangle 於 sagittal oblique 最佳、T1 被低訊號滑膜取代、FS-T2 呈完全被滑膜組織填滿；特異度 100%、敏感度 32%（引 Mengiardi）；全文未提 Bermuda／triangular space。
+[^9]: **Tier 1** Blankenbaker DG, Gyftopoulos S, Davis KW. Adhesive Capsulitis, Shoulder. STATdx Musculoskeletal, Dx topic（Trauma > Shoulder and Humerus > Capsule and Labrum），Last updated 03/17/26. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：好發 rotator interval 與下關節囊；subcoracoid triangle sign 列於 T1WI、T2 FS 列 axillary recess／關節囊增厚水腫；MR 關節攝影各閾值；CHL ≥4 mm 敏感 60%／特異 95%；需非 FS T1 oblique sagittal；四期臨床分期、40–60 歲、F>>M、盛行率 2–5%；臨床診斷。
+[^10]: **Tier 1** Tuite MJ, Blankenbaker DG, Gyftopoulos S. Rotator Interval Tear. STATdx Musculoskeletal, Dx topic（Trauma > Shoulder and Humerus > Muscles and Tendons > Rotator Cuff），Last updated 03/17/26. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：RI 三角邊界、CHL＋SGHL 形成 biceps pulley、一般 MR CHL 可見率 60%；RCI lesion Type 1 纖維化／Type 2 撕裂；hidden lesion；oblique sagittal 評估；前脫位最多 50% 合併 interval 撕裂。
 
 ## 題目
 > [!question]- 70 歲女性肩活動受限、US 顯示旋轉肌腱完整，MRI PDFS 預期出現訊號異常的三角構造是哪一個（subcoracoid triangle／triangular space／Hesselbach triangle／Bermuda triangle）？（2025-222）
-> Subcoracoid triangle：adhesive capsulitis 時 CHL、關節囊與 subscapularis 間的喙突下脂肪三角被滑膜軟組織取代而消失，早期較常見，對診斷特異度高（100%）但敏感度低（32%）。[^7][^8]
+> Subcoracoid triangle：adhesive capsulitis 時 CHL、關節囊與 subscapularis 間的喙突下脂肪三角被滑膜軟組織取代而消失，早期較常見，對診斷特異度高（100%）但敏感度低（32%）。[^7][^8]注意 STATdx 把 subcoracoid triangle sign 列在 T1WI，T2 FS 列的是 axillary recess 與關節囊水腫；題幹「PDFS 高訊號」措辭與 STATdx 不完全吻合，但選項中仍只有 subcoracoid triangle 屬沾黏性關節囊炎徵象。[^9]
 
 ## 考題
 ```dataview

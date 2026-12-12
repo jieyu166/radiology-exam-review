@@ -36,6 +36,14 @@ dateRev: 2026-12-12
 - **功能性影像（缺血影像）**：負荷超音波以區域性收縮期室壁增厚異常（RWTA）偵測缺血；若無禁忌且可得，壓力 CMR 在 pre-test likelihood 中等或高（> 15%–85%）或已知 CCS 時是一個選項，尤其需要心臟功能與組織特性資訊時。[^1]
 - **特殊族群**：HF 且有心絞痛（或等同症狀）、經最佳藥物治療仍存在時，CCTA 或 ICA 用來確認是否為阻塞性 CAD；瓣膜心臟病需手術或經皮與手術之選擇未決時，ICA 或 CCTA 用以決定是否需要血運重建。[^1]
 
+### STATdx 的影像量化（Coronary Artery Stenosis）
+- **CCTA 狹窄分級**：minimal 1–24%、mild 25–49%、moderate 50–69%、severe ≥ 70%；left main ≥ 50% 即有意義。64 排 CT 為最低標準；偵測狹窄敏感度 > 90%，特異度在影像品質不佳時較低（動作、大鈣化斑塊、雜訊）。報告用 CAD-RADS。[^4]
+- **解剖與功能的落差**：傳統以直徑狹窄 > 70%（left main 50%）視為有血流動力學意義，但解剖嚴重度與血流動力學相關性差；FFR 已取代血管攝影成為判定標準。除 left main 或近端 LAD > 90% 狹窄外，指引要求血運重建前先證明缺血。[^4]
+- **CT-FFR 與 CT perfusion**：建議用於 50–90% 狹窄或 ≥ 40% 狹窄合併高風險斑塊；CT-FFR ≤ 0.75 有意義、> 0.80 無意義、0.76–0.80 為臨界。[^4]
+- **鈣化分數**：有鈣化代表有動脈粥樣硬化，但不代表有顯著狹窄；沒有鈣化使阻塞性 CAD 不太可能但非不可能。[^4]
+- **功能影像**：adenosine 壓力 MR 看負荷時有、休息時無的灌流缺損；LGE 呈穿壁或心內膜下並符合血管分布代表陳舊梗塞；SPECT 的固定缺損代表疤痕，判讀要注意 apical thinning、乳房與橫膈衰減假影、束支傳導阻滯。[^4]
+- **指引定位（STATdx 敘述）**：傳統以缺血檢查為第一線，近期指引將 CCTA 列為無已知 CAD 的中度風險病人（急性與穩定胸痛皆然）的第一線選項，原文寫「Class Ia recommendation」。[^4]
+
 ### 鑑別診斷
 CCS 的重點不是影像鑑別，而是「哪些臨床情境算 CCS」。下表整理題目常考的歸類，依據 ESC 2024 與 AHA/ACC 2023 的定義文字（兩份指引未使用 STATdx 式的分級）。
 
@@ -46,6 +54,12 @@ CCS 的重點不是影像鑑別，而是「哪些臨床情境算 CCS」。下表
 | 曾心肌梗塞或曾血運重建（含 post-PCI）且處於穩定期 | 是 | ESC 定義涵蓋 ACS 之後的穩定期；AHA/ACC 範圍含曾 MI 或血運重建者。[^1][^2] |
 | 只由非侵入性檢查診斷的缺血性心臟病 | 是 | AHA/ACC 範圍。[^2] |
 | NSTEMI／STEMI／不穩定型心絞痛（ACS） | 否 | ESC 把 ACS 描述為 CCS 可能隨時惡化而發生的事件；AHA/ACC 則把照護範圍界定在 ACS 急性期之後的門診管理。[^1][^2] |
+
+> [!note] 名詞範圍的分歧（並列）
+> STATdx 的 *Coronary Artery Stenosis* 把 CCS 當作「固定阻塞性 CAD（stable CAD）」的較新替代名稱；2024 ESC 的 CCS 定義更廣，包含 ANOCA／INOCA 與微血管、血管痙攣。考 2024 ESC 指引的題目（2025-322）以 ESC 的定義為準。[^1][^4]
+
+> [!note] FFR 閾值的寫法
+> STATdx 同一篇內寫「FFR < 0.80 有血流動力學意義」，也寫「FFR ≤ 0.80 考慮血運重建」，照原文並列。[^4]
 
 ### 陷阱與報告要點
 > [!warning] 「Post PCI」不等於急性事件
@@ -59,6 +73,7 @@ CCS 的重點不是影像鑑別，而是「哪些臨床情境算 CCS」。下表
 - 症狀的表現因年齡、性別、種族、社經地位與地區而異，因此問診是所有 CCS 情境的第一步。[^1]
 - 病生理概念已由「固定、局部、限流的大血管狹窄」擴展到大血管與微血管的結構與功能異常，包括瀰漫性動脈粥樣硬化但無明顯管腔狹窄、心肌橋、先天冠狀動脈異常、血管痙攣與微血管功能障礙。[^1]
 - 美國資料：AHA/ACC 估計美國約有 2010 萬人罹患 CCD、1110 萬人有慢性穩定型心絞痛，且每年心肌梗塞中約四分之一（約 20 萬）發生在曾有心肌梗塞的 CCD 病人。[^2]
+- STATdx：血運重建在缺血心肌 > 約 10%、left main 有意義狹窄或多支血管有意義狹窄時才有預後價值；穩定型 CAD 最常見的鑑別為肌肉骨骼痛與胃食道逆流。[^4]
 - 治療目標在於症狀緩解、改善生活品質，並降低動脈粥樣硬化心血管事件與心衰竭風險；2024 ESC 另有血運重建與血管痙攣誘發試驗等章節。[^1][^2]
 
 ### 參考來源
@@ -66,12 +81,17 @@ CCS 的重點不是影像鑑別，而是「哪些臨床情境算 CCS」。下表
 [^2]: **Tier 1** Virani SS, Newby LK, Arnold SV, et al. *2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease*. Circulation 2023;148:e9–e119. DOI 10.1161/CIR.0000000000001168（AHA 期刊全文實際查證 accessed 2026-12-12；僅讀 Introduction 與 Epidemiology 的範圍與流行病學段落，診斷建議表未讀）：CCD 的範圍與「由 ACS 後延續」的連續體、美國流行病學。
 [^3]: **Tier 2** *Core Radiology: A Visual Approach to Diagnostic Imaging*, 2nd ed., Cardiac 章 Coronary CT angiography, p.505（本機教科書 PDF「Core Radiology 2nd - CV, IR」實際查證 accessed 2026-12-12）：CCTA 陰性預測值近 100%、鈣化 blooming、急診低到中度風險胸痛情境。
 
+[^4]: **Tier 1** Canan A, Abbara S, Auerbach A. *Coronary Artery Stenosis*. STATdx, Cardiac, Dx topic, Last updated 12/10/24. Elsevier（院內 app.statdx.com 實際查證 accessed 2026-12-12）：STATdx 無以「chronic coronary syndrome」為名的專題，此為最接近的 topic；CCS 為 stable CAD 替代名稱、CCTA 狹窄分級、FFR／CT-FFR 閾值、鈣化分數意義、壓力 MR／SPECT／壓力超音波判讀、CCTA 指引定位、血運重建時機、鑑別診斷。
+
 ## 題目
 > [!question]- 依 2024 ESC 慢性冠心症指引，下列何者不屬於 CCS：post PCI、INOCA、NSTEMI、ANOCA？(2025-322)
 > NSTEMI。它是急性冠心症（ACS），屬急性事件；穩定期的 post-PCI、INOCA、ANOCA 都屬 CCS 的範圍。[^1][^2]
 
 > [!question]- 2024 ESC 在疑似 CCS 的初始診斷，CCTA 與運動心電圖誰優先？(2025-322)
 > 現代功能性影像與 CCTA 的診斷效能優於運動心電圖，因此應優先作為第一線；鈣化嚴重的老年病人功能性檢查可能比 CCTA 更合適。[^1]
+
+> [!question]- CCTA 看到 60% 狹窄，下一步怎麼判斷是否有血流動力學意義？
+> 中度（50–69%）狹窄不等於缺血；可加 CT-FFR 或 CT perfusion（建議用於 50–90% 狹窄），CT-FFR ≤ 0.75 有意義、> 0.80 無意義、0.76–0.80 臨界；或做功能性影像、侵入性 FFR。[^1][^4]
 
 ## 考題
 ```dataview

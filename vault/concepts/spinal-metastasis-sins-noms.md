@@ -31,6 +31,8 @@ dateRev: 2026-12-12
 - **Systemic**：評估整體疾病範圍、共病與耐受度、預期存活，由腫瘤科與手術風險評估決定。[^1]
 - **SINS**：六項（位置、疼痛、骨病灶外觀、脊柱排列、椎體塌陷、後側結構侵犯）、總分 0–18；0–6 穩定、7–12 潛在不穩定、13–18 不穩定；7 分以上建議外科會診。[^1][^2][^3]
 - **SINS 沒有的東西**：沒有全身疾病的存在或類型，也沒有病人功能狀態；所以實務要加 NOMS 的其他項。[^1][^2]
+- **把全身狀況納入的外科分層（STATdx）**：Tokuhashi 評分 6 項（全身狀況、脊椎外骨轉移數、椎體轉移數、主要內臟轉移、原發癌部位、脊髓麻痺嚴重度），> 9 分考慮切除手術、< 5 分為緩和手術；Tomita 評分以惡性度（慢長 1 分→快長 4 分）、內臟轉移（無 0 分→無法治療 4 分）、骨轉移（單發 1、多發 2）加總，2–3 分建議廣泛切除求長期局部控制、8–10 分為非手術支持性照護。這類評分正是補 ESCC 與 SINS 不含的全身預後。[^4]
+- **STATdx 的 ESCC 定義與 RadioGraphics 一致**：grade 0 只有骨；1a 硬膜外侵犯但硬膜囊未變形；1b 硬膜囊變形未碰脊髓；1c 硬膜囊變形並碰到脊髓但未壓迫；2 脊髓受壓但周圍仍有 CSF；3 脊髓受壓且看不到 CSF。STATdx 該 topic 沒有列出 SINS 計分表。[^4]
 
 ## 評分與解剖重點
 ### SINS 計分（Radiopaedia）
@@ -54,6 +56,12 @@ dateRev: 2026-12-12
 - 放射抗性腫瘤＋高度 ESCC：建議先手術；separation surgery 把腫瘤自脊髓切開（至少 2 mm 距離）後再給 SBRT，可降低 corpectomy 的併發症。[^1]
 - 高度 ESCC 的轉移：RadioGraphics 指出減壓與穩定後再輔助放療，在步行、大小便控制與麻醉止痛藥需求上優於單用傳統放療。[^1]
 
+### 影像學補充（STATdx Lytic Osseous Metastases）
+- 分布與紅骨髓成正比（腰椎 > 胸椎 > 頸椎）；腫瘤通常先侵犯椎體後部，再到椎弓根；X 光需 50–70% 骨破壞且腫瘤 > 1 cm 才看得到，正面片可見椎弓根消失（missing pedicle）。[^4]
+- 惡性壓迫性骨折線索：椎體後緣外凸、溶骨延伸到 neural arch、骨外軟組織；良性骨折的周邊血腫／水腫通常 < 5 mm。已知原發腫瘤病人的骨折約 1/3 是良性，看似骨質疏鬆病人的骨折約 1/4 是惡性。[^4]
+- MRI：T1 低訊號取代脂肪骨髓，STIR 比 FSE T2 更明顯；未加脂肪抑制的 T1 C+ 可能使病灶反而不明顯；DWI 用途有爭議（不少高訊號是 T2 shine-through）。建議全脊椎 MRI 評估骨轉移、硬膜外腫瘤與脊髓壓迫；無法做 MRI 時才用脊髓攝影。[^4]
+- 治療後 T1 低訊號持續，可能是殘存腫瘤也可能是纖維化。[^4]
+
 ### 陷阱與報告要點
 > [!warning] 不要把 ESCC 與 SINS 混為一談
 > ESCC（Bilsky）只描述腫瘤對硬膜囊與脊髓的壓迫程度，屬 NOMS 的 neurologic；描述機械不穩定的是 SINS，屬 mechanical。報告同時給兩者最有用。[^1][^2]
@@ -71,6 +79,7 @@ dateRev: 2026-12-12
 - 機械性不穩定的臨床表現包含不因類固醇緩解的嚴重活動相關疼痛、症狀性或進行性脊柱畸形，以及在生理負荷下的神經受損。[^1]
 - 手術的常見適應症包含高度 ESCC、神經缺損、機械不穩定、難治性疼痛、放射抗性組織型與放療後腫瘤進展。[^1]
 - 傳統分次放療（CEBRT）為 1–15 次非消融劑量，常用於緩和與無法手術的高度 ESCC；立體定位消融放療（SABR/SBRT）為 1–5 次高劑量，常用於初發轉移、術後輔助或再放療。[^1]
+- STATdx：脊椎為骨轉移最常見部位，占全部骨轉移約 40%；系統性癌症病人約 5% 發生脊髓壓迫（70% 單一部位、30% 多處）；原發不明占 15–25%。[^4]
 - SABR 在初發或術後情境下，疼痛反應與局部控制率報告為 80–95%。[^1]
 - 放射敏感腫瘤的患者，放療後神經功能與疼痛較易改善；放射抗性腫瘤要依 ESCC 程度決定是否先做 separation surgery。[^1]
 
@@ -78,6 +87,8 @@ dateRev: 2026-12-12
 [^1]: **Tier 1** Gottumukkala S, Srivastava U, Brocklehurst S, et al. *Fundamentals of Radiation Oncology for Treatment of Vertebral Metastases*. RadioGraphics 2021;41(7):2136-2156. DOI 10.1148/rg.2021210052（經 pubs.rsna.org 全文實際查證 accessed 2026-12-12；SINS 評分表 Table 1 在文字版未呈現）：NOMS 四項、Bilsky ESCC 分級與治療、separation surgery、SINS 分數類別、機械不穩定的臨床定義、CEBRT 與 SABR 的比較與療效。
 [^2]: **Tier 2** Radiopaedia: *Spinal instability neoplastic score (SINS)*, Radiology Reference Article（實際查證 accessed 2026-12-12；頁面修訂日期未擷取）：六項參數與各分數、位置分類（junctional／mobile／semirigid／rigid）、0–6／7–12／13–18 分類。
 [^3]: **Tier 1** Fisher CG, Versteeg AL, Schouten R, et al. *Reliability of the Spinal Instability Neoplastic Scale Among Radiologists: An Assessment of Instability Secondary to Spinal Metastases*. AJR Am J Roentgenol 2014;203(4):869-874. DOI 10.2214/AJR.13.12269（PubMed 摘要，PMID 25247954，accessed 2026-12-12；僅讀摘要）：信效度數據、SINS 類別、7–18 分建議外科會診。
+
+[^4]: **Tier 1** Ross JS. *Lytic Osseous Metastases*. STATdx, Spine, Dx topic, Last updated 02/25/25. Elsevier（院內 app.statdx.com 實際查證 accessed 2026-12-12）：ESCC 六級定義、Tokuhashi 與 Tomita 外科分層、影像表現（分布、X 光偵測閾值、MRI 序列、DWI 爭議）、良惡性骨折比例、流行病學。STATdx 無 SINS 或 NOMS 專題，本 topic 也未列 SINS 計分。
 
 ## 題目
 > [!question]- SINS 包含哪六項？不包含什麼？（2024-093、2025-056）
@@ -91,6 +102,9 @@ dateRev: 2026-12-12
 
 > [!question]- SINS 幾分建議外科會診？放射科醫師使用的可信度？（2024-093）
 > 7–18 分建議外科會診；放射科醫師使用二分法的效度 κ 0.88、觀察者間 κ 0.76、觀察者內 κ 0.82。[^3]
+
+> [!question]- 哪些脊椎轉移外科評分把全身狀況與原發腫瘤納入？（2025-056 選項 D 的「額外評分」）
+> Tokuhashi（6 項含全身狀況、內臟轉移、原發部位、脊髓麻痺；> 9 分切除、< 5 分緩和）與 Tomita（惡性度＋內臟轉移＋骨轉移；2–3 分廣泛切除、8–10 分支持性照護）；NOMS 的 systemic 也是同一概念。[^1][^4]
 
 ## 考題
 ```dataview

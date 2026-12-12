@@ -46,10 +46,16 @@ dateRev: 2026-12-12
 - **考點：『HOD 時常發生在腦幹受傷後 3 個月內』為錯誤敘述。** 1 個月左右只有 T2 高訊號、尚無肥大；肥大最早約 6 個月才出現（Goyal 結論另寫典型在 10–18 個月，7 位 4 年後追蹤者僅 1 位仍肥大、5 位仍有 T2 高訊號）；Requisites 寫前 2 個月僅 T2 高訊號、6 個月至 3–4 年為肥大合併高訊號，之後肥大消退、高訊號持續。Goyal 全文**未**指定『最大肥大』的月份，勿背成固定數字。[^2][^7][^8]
 - **來源分歧（並列）**：Van Eetvelde 2016 引 Goyal 分期，寫第二期約 4–6 個月起、第三期肥大約 10–16 個月消退、T2 訊號長期留存；與 Goyal 原文『3–4 年消退』不同；該文另引病理報告（Goto）橄欖肥大約 8.5 個月、3–4 年後萎縮。時程以 Goyal 原文＋Requisites 為準，分歧處考試以『肥大需數月、非 3 個月內』為共通結論。[^3][^7][^8]
 
+- **STATdx 補充（Gaddikeri & Jhaveri）**：三期寫法為——傷後 **6 個月內**僅 T2 高訊號、無肥大；**6 個月至 3–4 年**高訊號合併肥大；肥大消退後僅剩高訊號、可無限期持續，最終橄欖萎縮。同頁「Natural History」段另寫肥大可於 3 週至 11 個月出現（通常 4–6 個月內）、最大肥大 5–15 個月、肥大通常 10–16 個月消退——**同一 topic 內兩段時程不一致，並列不取捨**。病理六期：24 小時內無變化、2–7 天 amiculum 退化、3 週輕度肥大、**8.5 個月最大肥大**、9.5 個月後假性肥大、3–5 年後萎縮。[^9]
+- **STATdx 影像細節**：best diagnostic clue＝**T2 高訊號、不強化的 ION 膨大**；肥大期 axial 可見**前、後橄欖溝（pre-/postolivary sulci）消失**；PD 影像比 T2WI 更易看到橄欖高訊號；CT 通常看不到 HOD；PET 可見延髓局部葡萄糖高代謝。側別四型：同側（病灶限於腦幹 CTT）、對側（小腦 DN 或 SCP）、雙側（中線／旁中線腦幹累及 brachium conjunctivum），以及**單側腦幹＋小腦同時受累亦可雙側**；STATdx 圖例另記單側小腦病灶亦可致雙側 HOD。[^9]
+
 ### 臨床對應
 - 典型症狀為**顎肌震顫／顎肌陣攣（palatal myoclonus/tremor）**，Goyal 稱症狀性 palatal tremor 通常由三角內病灶造成（原發性／essential palatal tremor 無 HOD 的 MR 變化）；Van Eetvelde 記載 palatal myoclonus 可於傷後約 2–40 個月出現，且影像證實 HOD 者不一定有症狀；可伴眼顎震顫（oculopalatal tremor）；震顫常在橄欖肥大期出現且**睡眠不消失**。可合併 Holmes tremor（紅核附近病灶）。[^4]
 
+- **STATdx 臨床**：palatal myoclonus **通常在原發病灶後 10–11 個月出現**；傷後出現 palatal myoclonus 者幾乎都有 HOD，但並非所有 HOD 都有症狀；可先出現 Holmes tremor（2–5 Hz 上肢震顫）；震顫很少改善，屬自限性、以症狀治療。[^9]
+
 ### DDx 與陷阱
+- **STATdx DDx（延髓前部 T2 高訊號）**：Top differential＝vertebrobasilar perforating artery infarct、demyelination（MS、小血管病）、ALS、HIV/AIDS、rhombencephalitis；另列腫瘤（astrocytoma、metastasis、lymphoma）、Wallerian degeneration、TB、sarcoidosis。判讀 pearl：雙側對稱 ION 病灶不支持亞急性梗塞與椎動脈剝離；避免誤判為腫瘤或 MS。[^9]
 - **核心鑑別點**：下橄欖核 **T2 高訊號 ＋ 局部肥大 ＋ 不強化、無瀰散受限**，且病變**侷限於橄欖核輪廓內**，配合**後顱窩遠端原發病灶史** → HOD 幾乎是唯一能同時解釋全部所見的診斷。[^3]
   - vs **腫瘤／感染**：兩者多會**強化**；HOD 不強化。[^3]
   - vs **急性梗塞**：梗塞有**瀰散受限**；HOD 無。[^3]
@@ -68,10 +74,11 @@ dateRev: 2026-12-12
 [^6]: *Hypertrophic olivary degeneration*. Radiopaedia.org（rID 1478；DOI [10.53347/rID-1478](https://doi.org/10.53347/rID-1478)；搜尋摘要 accessed 2026-07-12）：Guillain-Mollaret 三角破壞後的下橄欖核跨突觸退化性肥大、T2 高訊號、不強化。
 [^7]: **Tier 1** Goyal M, Versnick E, Tuite P, et al. Hypertrophic olivary degeneration: metaanalysis of the temporal evolution of MR findings. AJNR Am J Neuroradiol 2000;21(6):1073-1077. PMID 10871017, PMC7973904（PMC 全文實際查證 accessed 2026-12-12）：T2 高訊號傷後約 1 個月首現、持續至少 3–4 年；肥大最早 6 個月、3–4 年消退；典型 10–18 個月；腦幹病灶同側、小腦病灶對側；中線 brachium conjunctivum 病灶可致雙側。
 [^8]: **Tier 1** Watanabe M. Neurodegenerative Diseases and Hydrocephalus（Hypertrophic Olivary Degeneration 段）. Neuroradiology: The Requisites, Ch. 7, p. 257. Elsevier（本機教科書 PDF 實際查證 accessed 2026-12-12）：三角＝紅核、下橄欖核、對側齒狀核；前 2 個月 T2 高訊號，6 個月至 3–4 年肥大合併高訊號，後期肥大消退、高訊號持續；典型 palatal myoclonus；圖例右齒狀核病灶致左延髓橄欖變化。
+[^9]: **Tier 1** Gaddikeri S, Jhaveri MD. Hypertrophic Olivary Degeneration. STATdx Brain, Dx topic（Pathology-Based Diagnoses > Acquired Toxic/Metabolic/Degenerative Disorders），Last updated 08/20/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：三角＝紅核、同側 ION、對側 DN；三期 MR（6 個月內僅高訊號、6 個月至 3–4 年肥大、之後僅高訊號）與 Natural History 段（4–6 個月出現、5–15 個月最大、10–16 個月消退）並存；病理六期（8.5 個月最大肥大）；四種側別型態；pre-/postolivary sulci 消失、不強化、PD 較敏感；palatal myoclonus 通常 10–11 個月出現；DDx 清單。
 
 ## 題目
 > [!question]- 關於 hypertrophic olivary degeneration（HOD），下列何者**不正確**：「時常發生在腦幹受傷後 3 個月內」？（2025-192）
-> 此敘述不正確。T2 高訊號約 1 個月出現但無肥大，橄欖核肥大最早約 6 個月才發生、約 3–4 年消退；典型症狀為 palatal myoclonus，T2 高訊號橄欖核與腦幹病灶同側、與小腦齒狀核病灶對側。[^7][^8]
+> 此敘述不正確。T2 高訊號約 1 個月出現但無肥大，橄欖核肥大最早約 6 個月才發生、約 3–4 年消退；典型症狀為 palatal myoclonus，T2 高訊號橄欖核與腦幹病灶同側、與小腦齒狀核病灶對側。[^7][^8]STATdx 亦寫前 6 個月僅 T2 高訊號、無肥大，palatal myoclonus 通常 10–11 個月才出現。[^9]
 
 > [!question]- Which statement is correct?（Hypertrophic olivary degeneration / Guillain-Mollaret）(2021-170)
 > **E（All of above）**——A–D 皆正確：A. HOD 為 dentato-rubro-olivary 路徑（Guillain-Mollaret 三角）破壞後之跨神經元退化；B. 三角＝同側下橄欖核＋紅核＋對側齒狀核；C. 典型 MRI 為下橄欖核 T2 高訊號＋肥大，隨時間演變為萎縮但 T2 高訊號殘留；D. 臨床典型為顎肌陣攣（palatal myoclonus）。

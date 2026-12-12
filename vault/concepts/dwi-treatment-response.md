@@ -26,6 +26,8 @@ dateRev: 2026-12-12
 - **血管破壞劑（vascular disrupting agents）**：治療前 ADC 偏高預測反應良好，與傳統化療相反。[^1]
 - **較新療法（如免疫治療）**：早期 ADC 下降反映腫瘤微環境改變，代表反應良好；之後出現腫瘤壞死時，ADC 再上升。[^1]
 - **暫時性早期 ADC 下降**：治療開始後不久可見 ADC 暫時下降，可能與細胞腫脹、血流減少或細胞外空間改變有關；幅度與持續時間依治療類型、腫瘤種類與影像時間點而異。[^2]
+- **STATdx 的機轉圖解**：細胞腫脹與腫瘤細胞緊密排列會限制水分擴散、使 ADC 下降；壞死與細胞凋亡則增加擴散、使 ADC 上升。高細胞密度腫瘤＝擴散受限、ADC 低。[^3]
+- **早於 RECIST（STATdx，肝臟局部治療）**：TACE 後 1–2 週 ADC 即顯著上升，早於約 6 個月後才出現的 RECIST 變化；Y-90 放射栓塞後 1 個月可偵測到 ADC 變化。[^3]
 - **治療後改變與殘存／復發**：較高的 ADC 較可能代表治療後細胞外水腫，較低的 ADC 則懷疑仍有活性腫瘤。[^2]
 
 ## 放射科醫師影像判讀重點
@@ -44,6 +46,15 @@ dateRev: 2026-12-12
 | 治療前基線：血管破壞劑 | — | 偏高者反應較好 | 預測反應[^1] |
 | 治療後病灶 ADC 偏高 | — | 偏高 | 偏向治療後細胞外水腫[^2] |
 | 治療後病灶 ADC 偏低 | — | 偏低 | 懷疑殘存或復發的活性腫瘤[^2] |
+
+### STATdx：DWI 在療效標準中的位置
+- 尺寸型標準（WHO、RECIST 1.0／1.1）的共同限制是不分辨存活腫瘤與壞死；STATdx 指出這在免疫治療尤其是問題。[^3]
+- irRC：免疫治療初期腫瘤變大或出現新病灶不直接算惡化（T 細胞浸潤造成的 pseudoprogression），須間隔至少 4 週的兩次影像確認體積增加。[^3]
+- STATdx 直腸癌圖例：新輔助治療前 ADC 0.7 × 10⁻³ mm²/s，治療後降期並升至 1.4 × 10⁻³ mm²/s，代表良好反應。[^3]
+- DWI 限制：訊雜比低、影像品質差、良惡性 ADC 重疊、ADC 隨機型與 b 值而變。IVIM 可把真擴散與灌流分開，區分良惡性的準確度較 DWI 高。[^3]
+
+> [!note] 治療前基線值的分歧（並列）
+> Broncano 2023：治療前 ADC 偏低預測標準化療反應佳、偏高預測血管破壞劑反應佳。[^1] STATdx 另舉 sorafenib 治療的 HCC：IVIM 的基線擴散係數（diffusion coefficient）在反應者較高。[^3] 兩者藥物類別不同（細胞毒性化療 vs 標靶藥），不能互相套用；題目 2025-009 的考點以 Broncano 2023 為準。
 
 > [!warning] 選項陷阱（2025-009）
 > 「有效＝高 b 值訊號升高、ADC 下降」把方向寫反；「初期 ADC 下降＝免疫治療無效」也不對（Broncano 2023 說初期下降反而代表有效）；「治療前 ADC 高預測血管破壞劑反應差」同樣相反（高才好）。可記為：標準化療看低 ADC 好；血管破壞劑看高 ADC 好。[^1]
@@ -65,6 +76,8 @@ dateRev: 2026-12-12
 [^1]: **Tier 1** Broncano J, Steinbrecher K, Marquis KM, et al. Diffusion-weighted Imaging of the Chest: A Primer for Radiologists. RadioGraphics 2023;43(7):e220138. DOI 10.1148/rg.220138（經 pubs.rsna.org 全文實際查證 accessed 2026-12-12）：「DWI and Treatment Response」一節的 teaching point（高 b 值訊號下降、ADC 上升、直方圖右移）、NSCLC 一個週期後 ADC 上升的圖例（0.9→1.4 × 10⁻³ mm²/sec）、低治療前 ADC 預測標準化療反應、高治療前 ADC 預測血管破壞劑反應、免疫治療等新療法初期 ADC 下降代表有效、T2 shine-through。
 [^2]: **Tier 1** Padhani AR, Liu G, Koh DM, et al. Diffusion-weighted magnetic resonance imaging as a cancer biomarker: consensus and recommendations. Neoplasia 2009;11(2):102-125. DOI 10.1593/neo.81328（PMC2631136 全文實際查證 accessed 2026-12-12）：「Monitoring Treatment Response」與相關段落——細胞死亡與血管變化早於大小改變、ADC 隨成功治療上升的部位、暫時性早期 ADC 下降與其機轉、治療前 ADC 預後意義與壞死的關係、治療後改變與復發的 ADC 區分、與 RECIST 的比較須謹慎。
 
+[^3]: **Tier 1** Zaheer A. *Treatment Response Assessment*. STATdx, Gastrointestinal, Dx topic, Last updated 03/23/25. Elsevier（院內 app.statdx.com 實際查證 accessed 2026-12-12）：STATdx 無「DWI 療效評估」專題，此為最接近的 topic；WHO／RECIST／Choi／EASL／mRECIST／irRC 比較、DWI 機轉（細胞腫脹降 ADC、壞死與凋亡升 ADC）、TACE 後 1–2 週 ADC 上升早於 RECIST、直腸癌 ADC 0.7→1.4 圖例、DWI 限制、IVIM 與 sorafenib 基線擴散係數。
+
 ## 題目
 > [!question]- 評估癌症治療反應時，DWI 的哪一項敘述正確：治療前 ADC 低預測標準化療反應佳，還是反應差？(2025-009)
 > 低治療前 ADC 預測標準化療反應良好；高治療前 ADC 則預測血管破壞劑反應良好。[^1]
@@ -74,6 +87,9 @@ dateRev: 2026-12-12
 
 > [!question]- 免疫治療後早期 ADC 下降代表什麼？
 > 代表反應良好（腫瘤微環境改變），之後腫瘤壞死出現時 ADC 再上升；不能解讀為無效。[^1][^2]
+
+> [!question]- 為什麼 DWI 能比 RECIST 更早看到療效？
+> 細胞死亡與壞死先讓 ADC 上升，腫瘤大小較晚才變；STATdx 舉 TACE 後 1–2 週 ADC 就升高，RECIST 約 6 個月後才變化。[^2][^3]
 
 ## 考題
 ```dataview

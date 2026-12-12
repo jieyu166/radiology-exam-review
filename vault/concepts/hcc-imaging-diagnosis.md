@@ -22,6 +22,8 @@ dateRev: 2026-12-12
 ### 適用族群與監測
 - **LI-RADS 只用於高危族群**：肝硬化、慢性 B 肝、或現有／曾有 HCC 者。**不可用於** <18 歲、或先天性肝纖維化／血管性病因（Budd-Chiari、心因性鬱血、瀰漫性結節性增生）所致之肝硬化。[^3]
 - **LI-RADS v2018 適用族群（高危族群）**：成人（≥18 歲）肝硬化、慢性 B 型肝炎（即使無肝硬化）、現有或曾有 HCC（含肝移植候選／術後）。**排除**：<18 歲；先天性肝纖維化或**血管性疾病**所致肝硬化（如 Budd-Chiari、慢性門靜脈阻塞、心因性鬱血、遺傳性出血性微血管擴張症）；瀰漫性結節性再生增生（DNRH）；無危險因子者。「vascular disorder」故不在適用族群內（2025-029 考點）。[^13][^14]
+- **STATdx（Summary of CT/MR LI-RADS 2018）同樣寫法**：適用肝硬化、慢性 B 肝（即使無肝硬化）、現有或曾有 HCC（含移植候選與移植後）；**不適用** <18 歲，以及先天性肝纖維化、HHT、Budd-Chiari、慢性門靜脈阻塞、鬱血性肝病、DNRH 與**其他血管性疾病**所致肝硬化——理由是血管性肝硬化會長出貌似 HCC 的 hyperplastic nodules；亦不用於已病理證實的惡性腫瘤，LR-TR 只涵蓋局部治療。[^15]
+- **版本時效（雙層寫法）**：考題與本卡以 **CT/MRI LI-RADS v2018** 為準；STATdx 摘要頁 Last updated 03/28/22，同站另有 LI-RADS US Surveillance v2024 與 CEUS LI-RADS 專題。CT/MRI LI-RADS 是否已有 v2018 之後的新版，本次未至 ACR 官網查證，臨床使用前請以 ACR 最新版為準。[^15]
 - 高危族群的肝結節走「影像即可診斷」路線——典型者**不需切片**即可定性為 HCC，這是 HCC 診斷有別於其他實體腫瘤的關鍵。[^3]
 
 ### LI-RADS 主要特徵（major features，決定 LR-3/4/5）
@@ -30,6 +32,10 @@ dateRev: 2026-12-12
 - **Enhancing capsule（強化包膜）**：病灶周圍**平滑、薄**的環狀強化，見於門脈／delayed／transitional 期；由早到晚**漸進強化**——藉此與會「漸退」的灌流異常區別。影像無法、也不需區分真包膜與 pseudocapsule。**non-enhancing capsule 僅算 ancillary（偏惡性）**。包膜敏感度略高於 washout、特異度相近。[^3]
 - **Threshold growth（閾值生長）**：≤6 個月內直徑增 ≥50% 且絕對增 ≥5 mm；或前次影像 >6 個月時須增 ≥100%；或 24 個月內前次未見、現 ≥10 mm 的新病灶。[^3]
 - **Size**：分 <10 / 10–19 / ≥20 mm。量測取**最大外緣對外緣**徑；**勿在動脈期或 DWI 量**（APS／corona 使邊界模糊而高估）。[^3]
+
+- **STATdx v2018 寫法（與上方 v2017 並列）**：major features＝nonrim APHE、enhancing capsule（靜脈或延遲期 rim 強化）、nonperipheral washout、threshold growth；**threshold growth 簡化為 ≤6 個月內增大 ≥50%**（只適用於明確腫塊、前次檢查可準確量測，須同平面同期相量）——上方 Schima（v2017）另列「>6 個月增 ≥100%」與「新病灶 ≥10 mm」，**屬版本差異**。STATdx 摘要頁的 major feature 清單未單列 size，size 是以診斷表的大小分層處理；量測含包膜、外緣到外緣，避用動脈期。LR-3/4/5 依 APHE＋其他 major features 查診斷表（表為圖檔）；ancillary 可升降一級但**不可升到 LR-5**；兩級間猶豫時**選較低級**。[^15]
+- **STATdx 處置建議**：LR-3 3–6 個月重複檢查；LR-4、LR-5、LR-TIV 多專科討論（LR-4／TIV 可考慮切片）；LR-M 多專科討論、常需切片；LR-TR nonevaluable／nonviable／equivocal ≤3 個月追蹤。LR-5 通常不需切片。[^15]
+- **STATdx vs OPTN**：OPTN 對 10–19 mm 僅 APHE＋washout（無包膜、無閾值生長）者不給 OPTN 分級，但 LI-RADS 已屬 LR-5；替移植中心判讀時應寫明大小與特徵。[^15]
 
 ### 各模態與期相
 - **多期 CT**（≥8 排）：late arterial＋portal venous＋delayed 三期；曾接受局部治療者須加非顯影期。[^3]
@@ -45,7 +51,10 @@ dateRev: 2026-12-12
 > [!note] 考點六：偵測 HCC 血管性最適的 arterial dominant phase 描述為？
 > **肝動脈強化、門靜脈部分強化、肝靜脈完全無強化（B）**＝late arterial／arterial dominant phase（~35 秒）。A「只有肝動脈強化」＝early arterial，太早；C「三管皆強化」＝portal venous，太晚。[^10][^11][^12]
 
+- **STATdx 期相建議**：CT 與 MR 皆**強烈建議取 late arterial phase**（肝動脈與分支完全強化、門靜脈已開始強化），HCC 強化與顯著度最佳；肝膽特異劑 MR 需含 transitional phase（2–5 分鐘）與 hepatobiliary phase（約 20 分鐘）；單期檢查不可套用 LI-RADS。[^15]
+
 ### Ancillary features（輔助特徵）
+- **STATdx v2018 ancillary 清單**：偏惡性＝US 可見之獨立結節、subthreshold growth、restricted diffusion、輕中度 T2 高訊號、corona enhancement、腫塊內 fat sparing／iron sparing、transitional-phase 低訊號、HBP 低訊號、nonenhancing capsule、nodule-in-nodule、mosaic architecture、內部出血、內部脂肪；偏良性＝>2 年大小穩定、自發縮小、parallels blood pool、血管穿過不變形、病灶內鐵、**marked T2 hyperintensity**、HBP 等訊號。**Size 不在 ancillary 清單內**（2025-487 考點）。[^15]
 - **偏 HCC／惡性（可上修一級，最多到 LR-4，不可到 LR-5）**：HBP 低訊號、transitional 期低訊號、輕中度 T2 高訊號、restricted diffusion、distinctive rim、corona enhancement、mosaic architecture、nodule-in-nodule、病灶內脂肪、lesional iron／fat sparing、blood products、未達閾值的生長。[^3]
 - **偏良性（可下修一級）**：可由 LR-4→LR-3 或 LR-3→LR-2。**缺乏 ancillary 不可拿來下修**。良惡 ancillary 衝突時**不調整**分類。[^3]
 
@@ -68,6 +77,8 @@ dateRev: 2026-12-12
 - **周邊暈環(peripheral halo)**：部分HCC周邊可見**低迴聲暈(hypoechoic halo)**，對應病理上之局部脂肪缺失(focal fatty sparing)或纖維包膜；**並非高迴聲暈(hyperechoic halo)**——此為常考陷阱。[^6]
 - **鈣化**：HCC出現鈣化**罕見(rare)**。[^6]
 - **門脈侵犯**：HCC**可見侵犯門脈(portal vein invasion)**之影像表現，此與LI-RADS之tumor-in-vein概念一致。[^6]
+- **STATdx 超音波（Burrowes & Kamaya）**：**低迴音為最常見表現**；可被**薄層低迴音暈（hypoechoic halo，即包膜）**環繞；高迴音者反映脂肪變性或富血流，可模仿血管瘤／局部脂肪——高危病人不可逕判血管瘤；**未治療者鈣化罕見**（fibrolamellar 例外）；門靜脈、較少為肝靜脈侵犯高度提示 HCC。成人原發肝惡性腫瘤 80–90% 為 HCC。[^16]
+- **STATdx（GI，Zaheer）**：best diagnostic clue＝CT／MR 動脈期高強化＋靜脈或延遲期 washout（敏感 66–82%、特異 >90%）。[^17]
 
 > [!note] 考點三：何者「非」HCC典型US表現？
 > 「**周邊薄層高迴聲暈(thin hyperechoic halo)**」非典型——HCC周邊暈環典型為**低迴聲(hypoechoic halo)**，對應局部脂肪缺失/纖維包膜。可呈高迴聲、鈣化罕見、可侵犯門脈皆為典型/正確敘述。[^6]
@@ -86,6 +97,7 @@ dateRev: 2026-12-12
 - **Milan criteria**：單一腫瘤 ≤5 cm,或 ≤3 顆且各 ≤3 cm,無大血管/肝外侵犯。[^2][^8]
 - **UCSF criteria**：單一 <6.5 cm,或 ≤3 顆各 <4.5 cm 且累積 <8 cm。UCSF 較 Milan 寬一號（5→6.5、3→4.5、加總和 <8 限制）。[^2]
 - **須為 HCC**：膽管癌（ICC）不符移植條件。[^2]
+- **STATdx Milan 寫法**：移植適用於小腫瘤、無血管侵犯或轉移者——單顆 HCC ≤5 cm，或最多 3 顆各 ≤3 cm，**且無血管侵犯、無肝外腫瘤**；STATdx 該 topic 未列 UCSF criteria。[^17]
 
 ### 移植的絕對禁忌（考點）
 - **肝外轉移(extrahepatic metastases)＝絕對禁忌**——Milan criteria 明訂須「no extra-hepatic metastases」；一旦有肝外播散，移植無法治癒，屬絕對禁忌。[^8][^9]
@@ -128,6 +140,9 @@ dateRev: 2026-12-12
 [^12]: *Portal venous phase*. Radiopaedia.org, rID-91786. DOI: https://doi.org/10.53347/rID-91786（實查 2026-07-10）——~70–90 秒（亦稱 late portal／hepatic phase）；門靜脈與肝靜脈皆完全強化、肝實質峰值 >110 HU；適合偵測乏血流病灶。
 [^13]: **Tier 1** *Liver Imaging Reporting and Data System (LI-RADS): A Comprehensive Review.* Cureus 2026（PMC13526276, DOI 10.7759/cureus.113706；實際查證 accessed 2026-12-12，Introduction／Eligibility 段）：at-risk 族群含肝硬化、慢性 HBV、既往 HCC／肝移植；LI-RADS 不應用於 <18 歲、無危險因子者，或先天性肝纖維化或血管性疾病（HHT、Budd-Chiari、慢性門靜脈阻塞、心臟鬱血、DNRH）所致肝硬化。
 [^14]: **Tier 1** *Preventing false positive imaging diagnosis of HCC: differentiating HCC from mimickers and practical approaches.* J Liver Cancer 2025（PMC12518988, Table 1；實際查證 accessed 2026-12-12）：LI-RADS v2018 目標族群＝肝硬化、慢性 HBV 無肝硬化、現有或曾有 HCC 無肝硬化；排除 <18 歲與血管性病因之肝硬化。另 ACR LI-RADS 官方頁（acr.org，accessed 2026-12-12）僅述適用於具 HCC 危險因子者，未列細項排除，細項以 Core 第 2 章為準（本次未取得）。
+[^15]: **Tier 1** Raman SP. Summary of CT/MR LI-RADS 2018. STATdx Gastrointestinal, Dx topic, Last updated 03/28/22. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：適用與排除族群（含 HHT、Budd-Chiari、慢性門靜脈阻塞、鬱血性肝病、DNRH 等血管性病因）；major features 與 threshold growth（≤6 個月 ≥50%）；ancillary 偏惡性／偏良性清單；不可升到 LR-5、兩級擇低；late arterial phase 建議、HBP ~20 分鐘；各級處置；OPTN 差異。
+[^16]: **Tier 1** Burrowes D, Kamaya A. Hepatocellular Carcinoma. STATdx Ultrasound, Dx topic, Last updated 07/07/21. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：低迴音最常見、薄層低迴音暈（包膜）、高迴音可模仿血管瘤、未治療鈣化罕見、門／肝靜脈侵犯高度提示 HCC。
+[^17]: **Tier 1** Zaheer A. Hepatocellular Carcinoma. STATdx Gastrointestinal, Dx topic, Last updated 05/09/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：APHE＋washout 敏感 66–82%、特異 >90%；Milan criteria（單顆 ≤5 cm 或 ≤3 顆各 ≤3 cm、無血管侵犯或肝外腫瘤）；未列 UCSF。
 
 ## 題目
 > [!question]- Which of the following is NOT a typical ultrasound finding of hepatocellular carcinoma? (2020-267)
@@ -155,7 +170,10 @@ dateRev: 2026-12-12
 > **B（肝動脈對比增強，門靜脈部分對比增強，肝靜脈完全無對比增強）**——此即 late arterial／arterial dominant phase（~30–40 秒），為偵測富血流 HCC 之最佳期相。A「只有肝動脈強化」＝early arterial（~15–25 秒），太早、門脈未顯影；C「三管皆強化」＝portal venous（~70–90 秒），太晚、HCC 多已 washout。[^10][^11][^12]
 
 > [!question]- 使用 CT/MRI LI-RADS v2018 診斷 HCC 時，下列何者不屬適用的高危族群？ (2025-029)
-> **血管性疾病（vascular disorder，如 Budd-Chiari）所致肝硬化**不適用；肝硬化、慢性 B 肝、現有或曾有 HCC 皆為適用族群。另 <18 歲與先天性肝纖維化亦排除。[^13][^14]
+> **血管性疾病（vascular disorder，如 Budd-Chiari）所致肝硬化**不適用；肝硬化、慢性 B 肝、現有或曾有 HCC 皆為適用族群。另 <18 歲與先天性肝纖維化亦排除。[^13][^14][^15]
+
+> [!question]- CT/MRI LI-RADS v2018 下，哪一項不是 ancillary feature：US 可見獨立結節、HBP 低訊號、marked T2 高訊號、size？（2025-487）
+> **Size**——size 屬 major feature（以診斷表分層），不是 ancillary；US 可見與 HBP 低訊號為偏惡性 ancillary，marked T2 高訊號為偏良性 ancillary。[^15]
 
 ## 考題
 ```dataview

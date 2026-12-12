@@ -36,6 +36,7 @@ dateRev: 2026-12-12
   - 常有**大引流靜脈**。
   - 動脈血供可由 MRA（或 CTA）顯示。
   - CT/MRI 影像與子宮肌瘤相似。
+- **成因（STATdx）**：屬罕見的子宮外肌瘤亞型，推測由**有蒂漿膜下肌瘤扭轉後與子宮體分離**而來，靠「寄生」鄰近構造或誘發新生血管存活；STATdx 將「漿膜下肌瘤蒂扭轉→可能形成 parasitic leiomyoma」列為肌瘤併發症，圖例 CECT 見明顯供血血管。[^10]
 
 > [!note] 考點：何者「不是」parasitic leiomyoma 的特徵?
 > 「**由子宮長出的有蒂(pedunculated)軟組織腫塊**」不是——parasitic leiomyoma **與子宮分離**、自腹膜血管獲血供。大引流靜脈、影像似子宮肌瘤、動脈血供 MRA 可見皆正確。[^1]
@@ -77,6 +78,7 @@ dateRev: 2026-12-12
 - 子宮肌瘤為子宮**最常見的腫瘤**（良性平滑肌腫瘤）；好發育齡、對雌激素敏感（懷孕時增大、停經後縮小）。[^7][^8]
 - **多無症狀**，常為臨床檢查或影像的偶發發現；有症狀時為異常子宮出血、骨盆壓迫、頻尿、便秘等。[^9]
 - **位置**：intramural 最常見、submucosal 最少見、另有 subserosal 與罕見的 cervical；**「submucosal 最常見」為錯誤敘述**。[^7][^8]
+- **STATdx（Uterine Leiomyoma）**：**最常見的子宮腫瘤**，>35 歲女性約 40% 有；**多數無症狀**，有症狀者約 25–30%，異常子宮出血為最常見症狀與主要治療適應症；**intramural 為最常見位置**，submucosal 約占 5%；US 典型為均質低迴音腫塊 ± 聲影（平滑肌與纖維介面造成銳利條狀聲影）；MR 呈 T2 低訊號、邊界清楚、均質，周邊可有水腫／擴張淋巴與靜脈造成的高訊號環；**bridging vessel sign**（子宮與腫塊間有血管相連）可確立漿膜下肌瘤的子宮來源——反過來說，parasitic leiomyoma 已與子宮分離。[^11]
 - **超音波**：典型為略不均質的**低迴音**子宮腫塊，伴線狀聲影；常見鈣化，囊性退化時呈無迴音伴後方增強；Crack the Core 稱 hypoechoic、可見周邊血流與 Venetian blind 聲影。[^7][^8]
 
 ### 典型與退化型 MRI 訊號[^3]
@@ -104,6 +106,8 @@ dateRev: 2026-12-12
 [^7]: **Tier 1** Core Radiology: A Visual Approach to Diagnostic Imaging, 2nd ed. Abdominal Imaging, GU 章 Fibroid (leiomyoma), pp.307-308（本機教科書實際查證 accessed 2026-12-12）：極常見的良性平滑肌腫瘤；位置 intramural 最常見，另有 submucosal、subserosal、cervical（罕見）；US 典型為略不均質低迴音腫塊伴線狀聲影，常有鈣化，囊性退化可呈無迴音。
 [^8]: **Tier 1** Crack the Core Vol 1, 9th ed. (2022). ABD, Masses and Tumors of the Uterus and Vagina 章 Fibroids（本機教科書實際查證 accessed 2026-12-12）：最常見的子宮腫塊；位置為 submucosal（最少見）、intramural（最常見）、subserosal；US 通常低迴音，常有周邊血流與 Venetian blind 聲影；MRI T1 暗、T2 暗。
 [^9]: De La Cruz MSD, Buchanan EM. Uterine Fibroids: Diagnosis and Treatment. Am Fam Physician 2017;95(2):100-107（PubMed 摘要實際查證 accessed 2026-12-12）：子宮肌瘤為常見良性腫瘤，許多為無症狀女性於檢查或影像偶然發現；症狀含異常子宮出血、骨盆壓迫、泌尿與腸道症狀；超音波為首選影像；無症狀者採期待觀察。
+[^10]: **Tier 1** Olpin JD, Tubay MS. Leiomyomas: Degeneration, Variants, and Complications. STATdx Gynecology, Dx topic, Last updated 08/11/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：parasitic leiomyoma 為罕見子宮外肌瘤亞型，推測由有蒂肌瘤扭轉後與子宮體分離，靠寄生或誘發鄰近構造新生血管存活；漿膜下肌瘤蒂扭轉可致缺血壞死並可能形成 parasitic leiomyoma；圖例 CECT 見明顯供血血管。STATdx 無 parasitic leiomyoma 獨立專題，此為最接近的 topic。
+[^11]: **Tier 1** Olpin JD, Rezvani M. Uterine Leiomyoma. STATdx Gynecology, Dx topic, Last updated 08/07/25. Elsevier（經奇美醫院授權實際查證 accessed 2026-12-12）：最常見子宮腫瘤、>35 歲女性 40%；多數無症狀、有症狀 25–30%；intramural 最常見、submucosal ~5%；US 均質低迴音 ± 聲影；MR T2 低訊號；bridging vessel sign 確立子宮來源。
 
 ## 題目
 > [!question]- 關於子宮肌瘤 FIGO 位置分型，何者正確？(2024-273)
@@ -113,7 +117,7 @@ dateRev: 2026-12-12
 > **B（DWI 高訊號且 ADC 超過 0.905 ×10⁻³ mm²/s）**——LMS 是高 b 值 DWI 高訊號配 ADC **低**訊號，共識切點為 ADC **≤**0.905 ×10⁻³ mm²/s，題述方向相反。T2 中等至高訊號、腹膜植入與遠端轉移、邊界不規則皆為 LMS 相關特徵（「pushing border」一詞未見於共識內文）。[^6]
 
 > [!question]- 關於子宮肌瘤（uterine leiomyoma）的描述，何者錯誤：最常見的子宮腫瘤、多無症狀、submucosal 為最常見位置、US 典型低迴音但可不均質？
-> **「submucosal 為最常見位置」錯誤**——最常見為 intramural，submucosal 最少見但最易致症狀；其餘三項正確。[^7][^8][^9]
+> **「submucosal 為最常見位置」錯誤**——最常見為 intramural，submucosal 最少見但最易致症狀；其餘三項正確。[^7][^8][^9]STATdx 亦寫 intramural 最常見、submucosal 約 5%，多數無症狀。[^11]
 
 ## 考題
 ```dataview

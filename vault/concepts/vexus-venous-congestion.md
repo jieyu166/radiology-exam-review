@@ -49,6 +49,13 @@ dateRev: 2026-12-12
 - 2024-055 考的是 Budd-Chiari 與被動性肝充血的鑑別（肝靜脈與 IVC 口徑、門靜脈搏動），並沒有考 VExUS 評分本身；兩者共享同一套生理：右心壓上升時，肝靜脈波形失去正常模式、門靜脈搏動增加。見 [[passive-hepatic-congestion]]、[[budd-chiari-syndrome]]、[[portal-vein-doppler]]。[^2]
 - VExUS 針對的是系統性（右心衰竭或容積過多）靜脈壅血，不是肝靜脈流出道本身阻塞；若肝靜脈或 IVC 內有阻塞病灶，不能直接套用 VExUS 分級。（此點為依兩種疾病定義所作的推論，來源只描述了 VExUS 的適用對象是系統性靜脈壅血，未直接討論 Budd-Chiari。）[^2]
 
+### STATdx 的對照（被動性肝充血 Dx topic）
+- STATdx 無 VExUS 專題；最接近的是 *Passive Hepatic Congestion*，描述的是同一套右心壓上升的肝端表現，可當 VExUS 肝靜脈與門靜脈兩項的影像學背景。[^4]
+- 灰階：IVC 與肝靜脈擴張、肝腫大、± 腹水；肝靜脈正常內徑 5–6 mm，被動充血時 8–13 mm。[^4]
+- Doppler：失去正常三相波（triphasic）、頻譜可呈 M 形、肝靜脈與 IVC 來回（to-and-fro）血流、門靜脈 Doppler 搏動增加；三尖瓣逆流時順向收縮波變小，原文寫 S:D 流速比 < 0.6（正常 > 4.0）；心因性肝硬化時肝靜脈波形變平。[^4]
+- CT：動脈期顯影劑由右心房逆流進擴張的 IVC 與肝靜脈、肝實質斑駁的 nutmeg 型態、門脈周圍低密度（淋巴水腫）。[^4]
+- STATdx 的鑑別：Budd-Chiari 是 IVC 或肝靜脈變窄；肝硬化與急性病毒性肝炎的肝靜脈口徑與波形正常。這與本卡「VExUS 不適用於流出道阻塞」的推論方向一致。[^4]
+
 ### 陷阱與報告要點
 > [!warning] 不要單看一個指標
 > Beaubien-Souligny 2020：IVC 擴張單獨使用特異度僅 41%，不足以辨識有臨床意義的壅血；各單項都有陷阱，因此應合併判讀。[^1]
@@ -64,12 +71,15 @@ dateRev: 2026-12-12
 - 在腎臟、腦等被包膜的器官，間質水腫會使間質壓快速上升，並降低器官血流。[^1]
 - 傳統的 CVP 為侵入性測量，即使有經驗者也有明顯測量誤差，且不清楚多高的 CVP 才有害，所以 POCUS 提供非侵入性的替代指標。[^1]
 - VExUS 的重點在於評估靜脈壓升高的臨床意義，用來提供「是否要減容積」的線索；原作者提醒它只提供靜脈端的資訊，仍需合併動脈灌流等其他資料。[^1][^2]
+- STATdx：被動性肝充血多來自充血性心衰竭、縮窄性心包炎、三尖瓣閉鎖不全與右心衰竭；急性期矯正心臟病可完全恢復，慢性期的心因性肝硬化即使心功能改善也可能不可逆。[^4]
 - 實證範圍有限：原始研究是單中心、小型、僅限心臟手術病人；統合分析顯示在非心臟手術的重症病人，壅血與 AKI 的關聯不顯著（OR 1.69，95% CI 0.25–11.53），且與死亡率無顯著關聯。[^1][^3]
 
 ### 參考來源
 [^1]: **Tier 1** Beaubien-Souligny W, Rola P, Haycock K, et al. Quantifying systemic congestion with Point-Of-Care ultrasound: development of the venous excess ultrasound grading system. Ultrasound J 2020;12:16. DOI 10.1186/s13089-020-00163-w（PMC7142196 全文實際查證 accessed 2026-12-12）：145 位心臟手術病人、四個測量位置、輕重度定義、VExUS A–E 原型、VExUS C grade 3 的 HR 與 +LR、各單項效能、IVC 單獨特異度 41%、各指標限制。
 [^2]: **Tier 1** Rola P, Miralles-Aguiar F, Argaiz E, et al. Clinical applications of the venous excess ultrasound (VExUS) score: conceptual review and case series. Ultrasound J 2021;13:32. DOI 10.1186/s13089-021-00232-8（PMC8214649 全文實際查證 accessed 2026-12-12）：0–3 級定義、肝靜脈 A/S/D 波形生理、門靜脈與腎內靜脈波形進展、各指標陷阱（腹內壓、肺高壓、TR、肝硬化／脂肪肝、腎實質疾病）。
 [^3]: **Tier 1** Melo RH, Gioli-Pereira L, Melo E, Rola P. Venous excess ultrasound score association with acute kidney injury in critically ill patients: a systematic review and meta-analysis of observational studies. Ultrasound J 2025;17(1):16. DOI 10.1186/s13089-025-00413-9（PMC11876505 全文實際查證 accessed 2026-12-12）：9 項研究 1036 位重症病人、VExUS ≥ 2 與 AKI 的 OR 2.63（I² 74%）、心臟手術族群 OR 3.86、非心臟手術族群 OR 1.69（不顯著）、與死亡率無關聯。
+
+[^4]: **Tier 1** Zaheer A, Federle MP. *Passive Hepatic Congestion*. STATdx, Gastrointestinal, Dx topic, Last updated 04/23/25. Elsevier（院內 app.statdx.com 實際查證 accessed 2026-12-12）：STATdx 無 VExUS 專題，此為最接近的 topic；肝靜脈與 IVC 擴張、三相波消失、to-and-fro 血流、門靜脈搏動增加、三尖瓣逆流的波形、CT nutmeg 型態、與 Budd-Chiari／肝硬化／病毒性肝炎的鑑別、病因與預後。
 
 ## 題目
 > [!question]- 在 VExUS 研究中，哪一種嚴重靜脈壅血的定義與術後 AKI 的關聯最強？(2025-329)
@@ -80,6 +90,9 @@ dateRev: 2026-12-12
 
 > [!question]- Rola 2021 的 VExUS grade 3 是什麼意思？
 > 在 IVC plethoric 的前提下，肝、門、腎三個器官中至少兩個出現重度壅血的 Doppler 型態。[^2]
+
+> [!question]- 被動性肝充血在肝靜脈與門靜脈 Doppler 上有哪些表現？如何與 Budd-Chiari 區分？
+> 肝靜脈與 IVC 擴張（肝靜脈 8–13 mm）、三相波消失、來回血流、門靜脈搏動增加；Budd-Chiari 則是 IVC 或肝靜脈變窄。[^4]
 
 ## 考題
 ```dataview
