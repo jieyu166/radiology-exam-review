@@ -22,7 +22,8 @@ dateRev: 2026-12-12
 ## Summary
 - **定義與性質**：ICRP 把 DRL 描述為協助最佳化診斷與介入檢查醫療曝露的「調查水平」，屬輔助工具，不是限值，也不可套用在單一病人或當成個別檢查的警示門檻。[^1][^2]
 - **怎麼訂**：DRL 值取各院（或登錄資料）中位數分布的第 75 百分位；區域 DRL 用各國國家值的中位數；比較時用中位數而非平均，因為中位數較不受離群值影響。[^1][^2]
-- **常用劑量量**：CT 用 CT dose index（CTDIvol）與 dose length product（DLP）；平片與透視用入射皮膚劑量（ESD）與 dose area product（DAP）。[^2][^3]
+- **常用劑量量**：CT 用 CT dose index（CTDIvol）與 dose length product（DLP）；平片與透視用入射皮膚劑量（ESD）與 dose area product（DAP）。[^2][^3]STATdx 列出的 CT 劑量指標還包括 CTDIw、size-specific dose estimate（SSDE）與有效劑量（E）。[^7]
+- **介入放射的參考水平**：STATdx 引用 Miller 等人（Radiology 2009）提出的美國介入處置初始參考水平，以各處置 air kerma 與 kerma-area product 的第 75 百分位表示，並說明個別處置劑量可因多種因素差很多，參考水平是劑量比較與品質改善的基準。[^6]
 - **層級**：國家 DRL 來自多院資料可跨院比較；local DRL 來自單一院，可比較同院不同機台或房間。[^2]
 - **何時檢討**：國家與區域 DRL 建議每 3–5 年修訂，或在技術、協定、影像後處理有重大改變時更早；本院調查在 CT 與介入檢查建議約每年重複，平片約每 3 年。[^1]
 - **超標怎麼做**：若本院中位數多數情況都超過 DRL，應盡快調查並視需要採取矯正；同時要檢查影像品質，不是只降劑量；若遠低於國家中位數，應先確認影像品質。[^1][^2]
@@ -44,6 +45,9 @@ dateRev: 2026-12-12
 ### 報告與品管要點
 > [!warning] DRL 的三個常見誤用
 > （1）把 DRL 當劑量限值；（2）把單一病人的劑量與 DRL 比較就判定有問題；（3）只追求低於 DRL 而不看影像品質。ICRP 與 Radiopaedia 都明確寫 DRL 不是限值、不用於個別曝露。[^1][^2]
+
+> [!note] DRL 不等於介入後的病人追蹤門檻
+> STATdx 列出的是另一組數字：介入處置若峰值皮膚劑量 > 3 Gy、reference point air kerma > 5 Gy、kerma-area product > 500 Gy·cm² 或透視時間 > 60 分鐘，應告知病人可能的皮膚副作用並安排追蹤（依當地法規與慣例）。這是針對單一病人的臨床追蹤門檻，和以多院第 75 百分位訂出、用於族群比較的 DRL 用途不同。[^6][^1]
 
 > [!note] 另一種「參考值」寫法：教科書列出的 CTDIvol 數值
 > Core Radiology 2nd ed. 的物理章節把 CTDIvol「應低於參考值」列為成人頭部 75 mGy（16 cm phantom）、成人腹部 25 mGy（32 cm phantom）、兒童腹部 20 mGy（16 cm phantom）；這是考試記憶用的數字，語氣與 ICRP「DRL 非限值」不同，且各國與各時期的實際 DRL 數值不一，引用時要註明來源與年代。[^5][^1]
@@ -72,6 +76,8 @@ dateRev: 2026-12-12
 [^3]: **Tier 2** 同 [^2]（劑量量部分：ESD、DAP、CTDI、DLP）。
 [^4]: **Tier 1** Hwang J, Yoon HM, Hwang JY, et al. Establishment of Local Diagnostic Reference Levels for Pediatric Neck CT at Nine University Hospitals in South Korea. Korean J Radiol 2025;26(1):65-74. DOI 10.3348/kjr.2024.0689（PMC11717862 全文已讀；實際查證 accessed 2026-12-12）：兒童 local DRL、分組、院內外變異、降劑量技術、流病數字。
 [^5]: **Tier 1** Core Radiology 2nd ed.「Ob, NM, Physics」冊, Physics 章「CT physics／Radiation dosimetry」, 書頁標示 p.1209–1210（本機教科書 PDF，以 pdftotext 已讀，實際查證 accessed 2026-12-12；版權年與出版社資訊 PDF 抽取文字中未取得）：CTDI、CTDIvol、DLP 公式與參考值。
+[^6]: **Tier 1** Davis C, Wible BC. Radiation Safety. STATdx（Interventional Radiology／Procedures／General Principles）, Last updated 06/28/22（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12；STATdx 無 DRL 專題 topic，此為最接近的 topic）：介入處置 air kerma 與 KAP 第 75 百分位參考水平（引用 Miller 2009）、介入後病人追蹤門檻。
+[^7]: **Tier 1** McCarthy CJ, Shah LM. Computed Tomography. STATdx（Interventional Radiology／Imaging Modalities）, Last updated 01/08/20（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12）：CT 劑量指標（CTDIw、DLP、CTDIvol、SSDE、E）。
 
 ## 題目
 > [!question]- 多院的兒童 CT DRL 研究，其劑量指標隨年齡與體重增加，但在院內與院際是否「沒有顯著變異」？
@@ -79,6 +85,9 @@ dateRev: 2026-12-12
 
 > [!question]- 兒童 DRL 以年齡或體重分組哪一個較精確？
 > 體重（及 WED）較精確，因為同一年齡組內體型差異很大；國際指引主張以體重與體型為主要分組依據，年齡只是過渡期的輔助。[^4]
+
+> [!question]- 介入處置後「峰值皮膚劑量 > 3 Gy 要追蹤病人」是 DRL 嗎？
+> 不是；那是針對單一病人的追蹤門檻（另有 reference point air kerma > 5 Gy、KAP > 500 Gy·cm²、透視 > 60 分鐘）。介入的參考水平是以各處置 air kerma 與 KAP 的第 75 百分位訂出，用於比較與品質改善。[^6]
 
 > [!question]- DRL 是劑量限值嗎？如何使用？
 > 不是限值；取各院中位數分布的第 75 百分位，用於比較本院中位數、超標時調查設備與協定並兼顧影像品質，不可套用在單一病人。[^1][^2]

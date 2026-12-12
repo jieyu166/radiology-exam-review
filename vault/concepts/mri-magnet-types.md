@@ -29,6 +29,9 @@ dateRev: 2026-12-12
 - **勻場（shim）**：磁場要達 ppm 級均勻度；可以調整極片形狀、加可移動磁性片，或用電子勻場線圈。[^3][^1]
 - **超導磁體的安全特性**：quench 會使磁體線圈失去超導並釋放氦氣，氦氣取代氧氣，需緊急撤離；fringe field 於受控區域外不得超過 5 Gauss。[^4]
 - **耗能（單一研究數字）**：一台 1.5 T 超導機每年約 241,508 kWh；一台 0.4 T 永久磁體系統耗電約為超導系統的 3%（該文引用 Heye 等人的資料）。[^2]
+- **永久磁體的材料與重量**：永久磁體是 60–70% 鐵與 30–32% 稀土（其中最多 30% 為釹）的合金，一台永久磁體 MRI 含超過 2000 kg 的釹，而全球約 90% 的 NdFeB 磁鐵在中國生產，因此作者認為普及需要無稀土的新磁性材料；該研究的 0.4 T 氣冷永久磁體系統重 14.8 公噸，全年系統耗電（含冷卻）7022 kWh。[^2]
+- **開放式與封閉式**：STATdx 指出開放式 MR 系統使用較低場強，訊噪比低於封閉式（closed-bore）系統；封閉式影像品質較好，但病人與器械的進出空間受限。射頻造成的加熱風險隨場強增加。[^5]
+- **場強與金屬假影**：STATdx 的脊椎金屬假影 topic 把「較低磁場強度」列為減少金屬易感性假影的方法之一，並以 3 T 與 1.5 T 的對照影像說明低場的假影較少。[^6]
 - **市場現況的分歧**：MAGMA 2026 文章稱電阻式與永久磁體已「退出市場」，但 Marques 2019 的綜述寫幾乎所有商用低場掃描器仍使用 NdFeB 永久磁體，只有少數例外為電阻式磁體與 MgB2 高溫超導磁體；兩者年代與焦點不同，並列保留。[^2][^3]
 
 ## 放射科醫師影像判讀重點
@@ -61,9 +64,11 @@ dateRev: 2026-12-12
 
 ### 參考來源
 [^1]: **Tier 1** Patton JA. MR imaging instrumentation and image artifacts. RadioGraphics 1994;14(5):1083-1096. DOI 10.1148/radiographics.14.5.7991815（pubs.rsna.org 頁面僅摘要可讀，全文為 PDF 未讀；實際查證 accessed 2026-12-12）：四種磁體類型、場強與優缺點、勻場。
-[^2]: **Tier 1** Net zero emission MR imaging using a permanent 0.4 T magnet. MAGMA 2026（Europe PMC PMC13719785 全文，經頁面擷取工具彙整 Discussion／Methods／Results 的磁體、氦氣、耗電段落，作者與卷期未取得；實際查證 accessed 2026-12-12）：永久與超導磁體特性、氦氣用量、耗能比較。
+[^2]: **Tier 1** Klein HM. Net zero emission MR imaging using a permanent 0.4 T magnet. MAGMA 2026;39(5):933-940. DOI 10.1007/s10334-026-01385-0（PMID 42371332；PMC13719785 全文經 PubMed MCP 逐段讀完（Introduction、Materials and methods、Results、Discussion）；實際查證 accessed 2026-12-12）：永久與超導磁體特性（永久磁體場強約限 0.5 T、壽命可達 100 年、耗電約為超導的 3%；超導 1 T 至 7 T 以上、1000–2000 L 液氦）、0.55 T 新型超導只用 0.7 L 液氦、NdFeB 材料與重量、低場與隧道式系統的適用範圍。
 [^3]: **Tier 1** Marques JP, Simonis FFJ, Webb AG. Low-field MRI: An MR physics perspective. J Magn Reson Imaging 2019;49(6):1528-1542. DOI 10.1002/jmri.26637（PMC6590434；經頁面擷取工具彙整前約 10 萬字（Introduction、Magnet Geometries／Materials、Field Dependence 等），其餘約 7.5 萬字未讀；書目欄位經 PubMed PMID 30637943 核對；實際查證 accessed 2026-12-12）：磁體幾何與材料、成本、重量、fringe field、SNR 與場強的縮放。
 [^4]: **Tier 1** Core Radiology 2nd ed.「Ob, NM, Physics」冊, Physics 章「MRI physics」, 書頁標示 p.1214（本機教科書 PDF，pdftotext 已讀，實際查證 accessed 2026-12-12）：quench、fringe field 5 Gauss、FDA 規範項目。
+[^5]: **Tier 1** McCarthy CJ. Magnetic Resonance Imaging. STATdx（Interventional Radiology／Imaging Modalities）, Last updated 01/13/20（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12；STATdx 沒有磁體種類的專題 topic，此為最接近的 topic，內容未逐一列出四種磁體）：開放式系統場強較低、SNR 較低，封閉式影像較佳但空間受限；加熱風險隨場強上升；MR safe／conditional 標示。
+[^6]: **Tier 1** Ross JS. Metal Artifact. STATdx（Spine／Diagnosis／Hardware）, Last updated 02/25/25（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12）：較低場強可減少金屬易感性假影（3 T 與 1.5 T 對照）。
 
 ## 題目
 > [!question]- 下列哪些可作為 MRI 系統的主磁體：超導、電阻式、永久磁體？

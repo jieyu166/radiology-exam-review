@@ -46,6 +46,7 @@ dateRev: 2026-12-12
 ### 放大模式與劑量
 - Core Radiology：視野縮小為一半（例如 10 cm 變 5 cm）時，縮小的視野投影到整個輸出 phosphor，影像暗為 4 倍，自動曝光控制會把皮膚曝露提高 4 倍；把曝光面積從 10 cm 縮到 7 cm，入射 air kerma 約增為 2 倍。[^3]
 - Wang & Blackburn：放大倍率加倍時，為維持相同雜訊，劑量變為 4 倍；越小的視野、越高的放大、病人劑量越高；放大模式同時提高空間解析度（增強管約 4–6 lp/mm）。[^1]
+- STATdx 的介入放射安全 topic：幾何放大與電子放大通常都會增加劑量，電子放大增加的程度較幾何放大小；降劑量要限制放大並準直。[^4]
 
 > [!warning] 直徑比不是面積比
 > minification gain 是面積比。看到「輸入 6 inch、輸出 0.5 inch」不能直接用 6/0.5 = 12；要平方成 144 再乘 flux gain。若題目直接給面積，就不必再平方。[^1][^2]
@@ -73,6 +74,7 @@ dateRev: 2026-12-12
 [^1]: **Tier 1** Wang J, Blackburn TJ. The AAPM/RSNA Physics Tutorial for Residents: X-ray Image Intensifiers for Fluoroscopy. RadioGraphics 2000;20(5):1471-1477. DOI 10.1148/radiographics.20.5.g00se181471（經 pubs.rsna.org 全文實際查證 accessed 2026-12-12）：brightness gain 的兩個來源與定義、minification gain 以面積比、flux gain、conversion factor 與其 1% 關係、22 cm 輸入／2 cm 輸出的計算例（約 120 × 100 ≈ 12,000）、放大模式與劑量、各種偽影、品質管制。
 [^2]: **Tier 2** Radiopaedia: Image intensifier（Gain and conversion factor 一節）. Radiopaedia.org（經 Chrome 實際查證 accessed 2026-12-12；本次讀到的頁面文字未顯示 rID 與最後修訂日）：brightness gain 為 minification gain 與 flux gain（electron gain）之乘積；minification gain＝輸入與輸出 phosphor 面積比，不改善影像品質與對比；conversion factor＝輸出亮度 ÷ 入射曝露率。
 [^3]: **Tier 1** Shi J, Sun EX, Mandell JC. Imaging Physics（Fluoroscopy physics）. In: Sun EX, Shi J, Mandell JC. Core Radiology: A Visual Approach to Diagnostic Imaging, 2nd ed., Ch. 15, p. 1209（本機 PDF「Core Radiology 2nd - Ob, NM, Physics」）（accessed 2026-12-12）：電子放大使影像變暗並使皮膚曝露增為 4 倍、透視技術與劑量上限（100／200 mGy/min）、降低劑量的方法。
+[^4]: **Tier 1** Davis C, Wible BC. Radiation Safety. STATdx（Interventional Radiology／Procedures／General Principles）, Last updated 06/28/22（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12；STATdx 沒有影像增強管或 brightness gain 的 topic，此 topic 只支撐放大與劑量的關係）：幾何與電子放大增加劑量，電子放大增加較少。
 
 ## 題目
 > [!question]- 輸入螢幕 6 inch、輸出螢幕 0.5 inch、flux gain 50 倍的影像增強管，brightness gain 是多少？(2025-386)

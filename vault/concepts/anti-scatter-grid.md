@@ -29,6 +29,8 @@ dateRev: 2026-12-12
 - **Grid cutoff**：grid 使用不當（尤其平行 grid 在短 SID）造成 primary 束被鉛條「切掉」，表現為整體光學密度降低或左右不均；平行 grid 發生 cutoff 的距離＝SID / grid ratio；交叉 grid 需把 primary 束對準中心與角度。[^5]
 - **何時不用**：Core Radiology 寫四肢攝影不用 grid（骨的有效原子序高且不厚）；Radiopaedia 則寫一般用於解剖厚度 >10 cm（腹部、顱骨、脊椎、顯影劑檢查等）；小兒透視移除 grid 可降低劑量，代價是散射增加。[^2][^6][^1]
 - **數位攝影的細節**：一項以成人與小兒 phantom 的研究指出，在數位攝影用 grid 時，不一定需要把曝露量補到 Bucky factor 所預測的程度；成人 phantom（10:1，80 kVp）Bucky factor 為 5.87，小兒 phantom（6:1，60 kVp）為 3.04；屬單一 phantom 實驗，作者表示需臨床影像驗證。[^7]
+- **為什麼數位攝影不必照 Bucky factor 補劑量**：screen-film 的光學密度會隨 grid 吸收而下降，所以補劑量是必要的；數位攝影的影像亮度與劑量無關，關鍵改看 SNR。該研究以 SNR 改善因子（SIF）評估：成人 phantom（200 mm、80 kVp）SIF 1.54，小兒 phantom（100 mm、60 kVp）SIF 1.09；視覺評分顯示成人 phantom 降劑量 ≤36% 仍與無 grid 相當或較佳，小兒 phantom 在相同劑量下與無 grid 大致相當、降 11% 就變差。[^7]
+- **Grid 線假影**：數位系統的 grid 線可因 aliasing 形成 moiré 圖樣，需要 grid 線移除處理；乳房攝影的往復式 grid 若在曝露中沒有移動（曝露時間很短或往復馬達故障），會看到 grid 線，grid 假影也可能被「校正」進增益校正檔而出現在之後每一張影像。[^7][^10]
 
 ## 放射科醫師影像判讀重點
 ### 12:1 與 8:1 grid 的比較（本題考點）
@@ -42,6 +44,12 @@ dateRev: 2026-12-12
 ### 陷阱與報告要點
 > [!warning] 「用 grid 能降低病人劑量」是錯的
 > Grid 吸收散射並提升對比，但為維持影像品質需增加曝露（Bucky factor），故病人劑量增加；小兒透視要減劑量時反而是移除 grid（同時降低 frame rate、拉長 SSD、避免電子放大）。[^3][^6]
+
+> [!note] 小兒透視的其他降劑量手段（2021-372 其餘選項）
+> STATdx 的介入放射安全 topic 列出：用脈衝透視並採最低可行 frame rate（frame rate 越低劑量越低）、盡量拉大射源到病人的距離（升高檢查台）、病人盡量靠近偵檢器、限制放大（幾何與電子放大通常都增加劑量，電子放大增加的程度較幾何放大小）、準直；該 topic 未提到 grid。[^9]
+
+> [!warning] 「用 grid 必增加劑量」有文獻分歧
+> Core Radiology 與 Radiopaedia 以 Bucky factor 說明 grid 增加曝露，2021-372 的答案也以此為前提；但 Kawashima 2023 的 phantom 研究主張數位攝影用 grid 不必增加劑量，成人腹部甚至可降劑量。兩者並列：考試答案依前者，臨床協定可參考後者，但後者尚待臨床影像驗證。[^2][^3][^7]
 
 > [!note] 辨識 grid cutoff
 > 比較影像兩側的骨細節（如 AP 直立胸部兩側肩帶），若有差異且整體偏白，要想到 grid cutoff；問題幾乎只見於固定（stationary）grid，檯面與立架多用 oscillating grid。[^5]
@@ -60,8 +68,10 @@ dateRev: 2026-12-12
 [^4]: 同 [^1] 與 [^2]（Bucky factor 數值 3–5 與 5–10 的並列來源）。
 [^5]: **Tier 2** Murphy A, Silverstone L, Glick Y, et al. Grid cut-off. Radiopaedia, rID-54189, DOI 10.53347/rID-54189（頁面全文已讀，實際查證 accessed 2026-12-12；最後修訂日期頁面未取得）：cutoff 成因、距離公式、辨識。
 [^6]: **Tier 1** Core Radiology 2nd ed.「Ob, NM, Physics」冊, Physics 章「Effects of fluoroscopy techniques on dose」, 書頁標示 p.1209（本機教科書 PDF，已讀，accessed 2026-12-12）：移除 grid 降低劑量（小兒）、SSD、濾過、放大。
-[^7]: **Tier 1** Kawashima H, Ichikawa K, Kitao A, et al. Radiation dose considerations in digital radiography with an anti-scatter grid: A study using adult and pediatric phantoms. J Appl Clin Med Phys 2023;24(9):e14081. DOI 10.1002/acm2.14081（Europe PMC PMC10476983 全文，經頁面擷取工具彙整 Methods／Results／Discussion／Conclusion；實際查證 accessed 2026-12-12）：Bucky factor 實測與劑量補償討論。
+[^7]: **Tier 1** Kawashima H, Ichikawa K, Kitao A, et al. Radiation dose considerations in digital radiography with an anti-scatter grid: A study using adult and pediatric phantoms. J Appl Clin Med Phys 2023;24(9):e14081. DOI 10.1002/acm2.14081（PMID 37491809；PMC10476983 全文經 PubMed MCP 逐段讀完（Introduction 至 Conclusion）；實際查證 accessed 2026-12-12）：Bucky factor 與 SIF 實測、數位與 screen-film 的差異、降劑量的視覺評分、grid 線 aliasing／moiré 與研究限制。
 [^8]: **Tier 1** Core Radiology 2nd ed.「Ob, NM, Physics」冊, Physics 章「Mammography image quality」段（5:1 grid、Bucky factor 約 2；本機教科書 PDF，已讀，書頁標示 accessed 2026-12-12 未逐頁核對）。
+[^9]: **Tier 1** Davis C, Wible BC. Radiation Safety. STATdx（Interventional Radiology／Procedures／General Principles）, Last updated 06/28/22（app.statdx.com 頁面全文已讀，實際查證 accessed 2026-12-12；STATdx 無 grid 專題 topic）：透視降劑量方法（frame rate、射源距離、偵檢器距離、放大、準直）。
+[^10]: **Tier 1** Berg WA, Andre MP, Winkler NS. Artifacts: Mammography and Tomosynthesis. STATdx（Breast／Special Topics／Artifacts）, Last updated 09/17/26（app.statdx.com 頁面中與 grid 有關的段落與圖說已讀，全文其餘段落未逐段讀；實際查證 accessed 2026-12-12）：Bucky 未移動造成 grid 線、grid 假影被校正進增益校正檔。
 
 ## 題目
 > [!question]- 12:1 與 8:1 的 grid 相比，哪一項是正確的？
@@ -69,6 +79,9 @@ dateRev: 2026-12-12
 
 > [!question]- 小兒透視時，使用 anti-scatter grid 能否降低病人劑量？
 > 不能；grid 提升對比但需增加曝露，病人劑量上升。要降低劑量應降低脈衝透視 frame rate、拉遠檯面離射源（增加 SSD）、避免電子放大，並可移除 grid。[^3][^6]
+
+> [!question]- 乳房攝影影像出現細密的斜向 grid 線，可能原因？
+> 往復式 grid（Bucky）在曝露期間沒有移動，例如曝露時間很短或往復馬達故障；正常曝露時 grid 移動會把 grid 線模糊掉。[^10]
 
 > [!question]- 什麼是 Bucky factor？
 > 入射到 grid 的輻射與穿透輻射的比值，代表使用 grid 後為維持影像品質需增加的曝露倍數；隨 grid ratio 與 kVp 增加。典型值 Core Radiology 寫 5–10、Radiopaedia 寫 3–5。[^3][^2][^1]
